@@ -142,6 +142,19 @@ def main():
         for j in wanted[: int(CFG.get("max_details", 15))]:
             j["description"], j["criteria"] = detail(j["id"])
             pause()
+        # a few ids from details_queue.txt per scheduled run, at the same slow pace
+        qf, dfile = HERE / "details_queue.txt", out / "details.json"
+        queue = [l.strip() for l in qf.read_text().splitlines() if l.strip()] if qf.exists() else []
+        dd = json.loads(dfile.read_text()) if dfile.exists() else {}
+        took = 0
+        for jid in queue[: int(CFG.get("queue_per_run", 5))]:
+            if jid not in dd:
+                text, crit = detail(jid)
+                dd[jid] = {"description": text, "criteria": crit}
+                pause()
+            took += 1
+        qf.write_text("".join(x + "\n" for x in queue[took:]))
+        dfile.write_text(json.dumps(dd, ensure_ascii=False, indent=1))
     except Refused as e:
         stopped = f"LinkedIn kept refusing (429) at {e}; saved what was collected"
     state["next"] = (i0 + max(done, 1)) % len(searches)  # a refused search is retried next run
