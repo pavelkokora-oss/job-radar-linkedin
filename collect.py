@@ -152,5 +152,29 @@ def main():
     return 0
 
 
+
+def details_mode():
+    """Fetch descriptions for job ids listed in details_queue.txt (max N per run), merge
+    them into out/details.json and remove them from the queue. Same slow pace."""
+    qf, out = HERE / "details_queue.txt", HERE / "out" / "details.json"
+    queue = [l.strip() for l in qf.read_text().splitlines() if l.strip()] if qf.exists() else []
+    done = json.loads(out.read_text()) if out.exists() else {}
+    n = int(CFG.get("details_per_run", 45))
+    took = 0
+    try:
+        for jid in queue[:n]:
+            if jid not in done:
+                text, crit = detail(jid)
+                done[jid] = {"description": text, "criteria": crit}
+                pause()
+            took += 1
+    except Refused:
+        pass
+    qf.write_text("".join(x + "\n" for x in queue[took:]))
+    out.write_text(json.dumps(done, ensure_ascii=False, indent=1))
+    print(f"details fetched={took} left={len(queue) - took} total={len(done)}")
+    return 0
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(details_mode() if "--details" in sys.argv else main())

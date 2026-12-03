@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: "20 4-16/2 * * *"  # 7 runs: 05:20 ... 17:20 Madrid (winter), 8 searches each
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "collect or details"
+        default: collect
 permissions:
   contents: write
 concurrency: collect
@@ -17,11 +21,11 @@ jobs:
           python-version: "3.12"
       - name: public IP of this runner
         run: echo "RUNNER_IP=$(curl -s https://api.ipify.org)" | tee out/ip.txt
-      - run: python collect.py
+      - run: python collect.py ${{ github.event.inputs.mode == 'details' && '--details' || '' }}
       - name: commit results
         run: |
           git config user.name "job-radar-bot"
           git config user.email "job-radar-bot@users.noreply.github.com"
-          git add out
+          git add out details_queue.txt 2>/dev/null || git add out
           git commit -m "collect $(date -u +%Y-%m-%dT%H:%MZ)" || echo "nothing new"
           git push
