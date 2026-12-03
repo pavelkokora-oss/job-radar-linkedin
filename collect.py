@@ -85,7 +85,14 @@ def detail(jid):
     text = clean(m.group(1)) if m else ""
     crit = dict(re.findall(r'job-criteria__subheader[^>]*>\s*(.*?)\s*</h3>.*?job-criteria__text[^>]*>\s*(.*?)\s*</span>',
                            page, re.S))
-    return text[:4000], {clean(k): clean(v) for k, v in crit.items()}
+    crit = {clean(k): clean(v) for k, v in crit.items()}
+    # offsite "Apply" button: the company's own careers page, wrapped in a LinkedIn redirect
+    m = re.search(r'id="applyUrl"[^>]*>\s*<!--"(.*?)"-->', page, re.S)
+    if m:
+        raw = html.unescape(m.group(1))
+        q = urllib.parse.parse_qs(urllib.parse.urlparse(raw).query)
+        crit["apply_url"] = q.get("url", [raw])[0]
+    return text[:4000], crit
 
 
 def pause():
