@@ -1,19 +1,44 @@
 {
- "generated_utc": "2026-12-03T13:40:23+00:00",
+ "generated_utc": "2026-12-04T08:40:08+00:00",
  "jobage_days": 3,
  "stopped": "",
  "searches_this_run": {
-  "general manager@Spain": 10,
-  "country manager@European Union [remote]": 10,
-  "head of product@Barcelona, Catalonia, Spain": 10,
-  "growth product manager@European Union [remote]": 10,
-  "monetization product manager@European Union [remote]": 10,
-  "business unit director@Spain": 10,
-  "head of growth@Barcelona, Catalonia, Spain": 10,
-  "chief product officer@European Union [remote]": 10
+  "product manager@Barcelona, Catalonia, Spain": 10,
+  "senior product manager@Spain [remote]": 10,
+  "product lead@European Union [remote]": 10,
+  "head of product@European Union [remote]": 10,
+  "pricing@European Union [remote]": 10,
+  "head of monetization@European Union [remote]": 10,
+  "general manager@European Union [remote]": 10,
+  "country manager@Spain": 10
  },
- "next_search": 8,
+ "next_search": 16,
  "jobs": [
+  {
+   "id": "4495776785",
+   "title": "Senior Product Manager",
+   "company": "EcoVadis",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4495776785",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "product manager@Barcelona, Catalonia, Spain",
+    "senior product manager@Spain [remote]"
+   ]
+  },
+  {
+   "id": "4497381591",
+   "title": "Directeur de magasin H/F",
+   "company": "Orchestra",
+   "location": "Le Kremlin-Bicêtre, Île-de-France, France",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4497381591",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "general manager@European Union [remote]"
+   ]
+  },
   {
    "id": "4498105850",
    "title": "General Manager – DealFlex (Fintech)",
@@ -271,7 +296,9 @@
    "searches": [
     "product manager@Barcelona, Catalonia, Spain",
     "senior product manager@Spain [remote]"
-   ]
+   ],
+   "description": "About the company Biorce is a pioneering Healthtech company dedicated to revolutionizing drug development through the power of AI. We are passionate about accelerating medical advancements and improving patient outcomes. Our team comprises seasoned clinical research professionals, data scientists, and AI experts, working collaboratively to bridge the gap between cutting-edge technology and real-world clinical needs. With an unwavering commitment to revolutionize healthcare, we envision a world where all patients benefit from accelerated and cost-effective access to treatments. Biorce is poised to redefine the landscape of healthcare, shaping a future where innovation and accessibility converge for the betterment of humanity. About the role ABOUT THE ROLE We're looking for an ambitious, highly autonomous Senior Product Manager to take end-to-end ownership of key products within our AI-native clinical development platform. This is an opportunity for someone who thrives in a fast-moving, high-growth environment, takes initiative without waiting for direction, and knows how to turn complex challenges into scalable product solutions. You'll own the full product lifecycle, from discovery and strategy through execution, launch, and continuous improvement. Working closely with Engineering, Design, Data, and Scientific teams, you'll be responsible for defining what we build, why we build it, and how we deliver meaningful value to our customers. At Biorce, AI isn't just part of our product; it's embedded in how we work. You'll operate in an AI-first, agentic product development environment, leveraging tools like Claude Code to accelerate product discovery, specification, development, and delivery. We're looking for someone who connects the dots others miss, challenges conventional thinking, and has the ownership mentality to build products that can redefine an industry. KEY RESPONSIBILITIES End-to-End Product Ownership Own the complete product lifecycle, from initial discovery and requirements gathering through development, launch, and iteration. Drive product strategy and execution in alignment with Biorce's broader business objectives. Take full accountability for product quality, delivery timelines, and overall success. Identify opportunities for innovation, improvement, and scalability across the platform. Product Strategy & Roadmap Define product requirements, specifications, features, and functionality based on customer needs and business priorities. Build, manage, and continuously prioritize product backlogs and roadmaps. Translate complex business and scientific challenges into actionable product initiatives. Use data, customer feedback, and market insights to make informed product decisions. Cross-Functional Leadership & Execution Partner closely with Engineering, Design, Data, Scientific, and Product Owner teams to drive successful product delivery. Ensure features and initiatives are delivered on time, to the expected quality standards, and in line with the original product vision. Proactively identify blockers, resolve dependencies, and keep development moving forward. Build strong relationships across the organization and align stakeholders around product priorities. Customer & Market Intelligence Act as the voice of the customer, gathering insights from users, internal stakeholders, and commercial teams. Translate customer feedback and industry challenges into meaningful product improvements. Develop a strong understanding of clinical development workflows and the challenges facing pharmaceutical and biotechnology companies. Monitor product performance and continuously refine the user experience. AI-Driven Product Development Leverage AI-powered tools and agentic workflows to accelerate product management and delivery. Utilize tools such as Claude Code to support feature specifications, prototyping, development collaboration, and execution. Identify opportunities to integrate AI and automation into both product functionali",
+   "criteria": {}
   },
   {
    "id": "4498124704",
@@ -283,7 +310,9 @@
    "searches": [
     "product manager@Barcelona, Catalonia, Spain",
     "senior product manager@Spain [remote]"
-   ]
+   ],
+   "description": "We're partnering with a rapidly scaling US gaming and consumer technology company to hire a Senior Product Manager who will play a key role in shaping and scaling its product experience through its next phase of growth. The business operates a high-monetization consumer platform combining sports prediction gaming, social competition and mobile game mechanics. Its experiences bring together sports fandom, competitive gameplay and progression systems, creating new ways for fans to engage, compete and win through their sports knowledge. This is an opportunity to join an ambitious, fast-growing business and work closely with its founders and cross-functional teams, driving product development, user engagement and monetization across its core gaming experiences. Key Responsibilities Own and drive the product roadmap across multiple gameplay verticals. Translate user insights, player feedback, and market trends into clear product requirements. Lead cross-functional collaboration with engineering, design, data, and operations. Drive experimentation and iteration through A/B testing and product analytics. Optimize core product metrics including DAU, retention, conversion, ARPU, and LTV. Ensure cohesion across free-to-play progression systems, fantasy gameplay, and sweepstakes mechanics. Monitor competitors across DFS, social casino, and sports gaming to identify opportunities for differentiation. Partner with legal and compliance teams to ensure alignment with U.S. sweepstakes and gaming regulations. Requirements 5+ years of experience in product management for mobile games, consumer apps, or sports/gaming platforms. Proven track record of shipping and scaling impactful mobile features. Strong analytical and data-driven mindset. Excellent communication skills, with the ability to translate business objectives into clear product direction. Deep user empathy and passion for building engaging consumer experiences. Ability to balance short-term growth opportunities with long-term product development. Interest in sports, competition, and social gaming. Nice to Have Experience with F2P economies, progression systems, or live-ops mechanics. Exposure to fantasy sports, sweepstakes models, or real-money gaming ecosystems. Hands-on experience with A/B testing and retention optimization. Understanding of game design mechanics around prediction, rewards, and competition. Why This Opportunity You'll be joining at a pivotal stage of growth, contributing directly to the evolution of a product that brings together sports fandom, social competition, and mobile gaming progression. With major sports partnerships and a scalable sweepstakes model already in place, this is an opportunity to take ownership of meaningful product challenges and help build a category-defining platform.",
+   "criteria": {}
   },
   {
    "id": "4498168251",
@@ -294,7 +323,9 @@
    "url": "https://www.linkedin.com/jobs/view/4498168251",
    "searches": [
     "product manager@Barcelona, Catalonia, Spain"
-   ]
+   ],
+   "description": "Product Manager | Based in Barcelona If you are a product person who wants to own a market-leading product and grow with it, this is worth reading. Kantox is a BNP Paribas-backed fintech with a product that solves a real, measurable problem for CFOs and Treasurers. We are looking for someone to join our Dynamic Hedging team, take full ownership of one product variant, and support the growth of another. We build Currency Management Automation software that helps companies turn FX from an operational burden into a competitive advantage. Our clients are CFOs and Treasurers at mid-to-large corporates across 75 countries, and they trust us to move serious money: over $20 billion and counting. What you will work on Running discovery: client calls, hypothesis validation, and market insight, to always understand the why before the what Owning and nurturing a healthy, insight-driven backlog with clear prioritisation Writing clear, well-structured PRDs and making well-informed product decisions Being an active participant in scrum ceremonies and staying close to the development process Defining and tracking OKRs for your product area, outcome over output Documenting new features and training internal teams when shipping Communicating product updates clearly across the company The setup You will be based in our Barcelona office, close to clients from day one: joining calls, gathering insights, and bringing the voice of the customer into everything you build. Internally, you will work closely with engineering, data, sales, and client success, among others. We will give you the context, the access, and the trust to make things happen. Who you are You have lived a proper PDLC, not just read about it. You come from a client-driven environment; you have a background in finance or treasury, and you understand how CFOs and Treasurers think. You move work forward quickly, keep it organized, and take responsibility for outcomes. You raise your hand before things escalate. Concretely: 3 to 5 years of product experience Background in treasury or corporate finance, with practical knowledge of FX derivatives; you speak the language of our clients Proven track record of running discovery, writing PRDs, and delivering in a structured PDLC Scrum-certified or equivalent hands-on agile experience You manage your work independently, take responsibility for outcomes, and focus on results; you chase your manager, not the other way around Strong written and verbal communication: clear, short, sharp Embraces AI as part of how they work and learn every day, not a feature, a habit Based in Barcelona, or willing to relocate Experience in fintech or financial services is a plus Degree in Engineering, Business, or Finance; CFA or similar is a plus What we offer Competitive base salary 31 days of annual leave Private health insurance Free language lessons (Spanish, English and French) Flexible working hours and short Fridays Sponsored learning and development budget Hybrid working model (3 days in office, 2 days from home) Barcelona office with 360° views of the city Fresh fruit, unlimited coffee and Pizza Fridays About Kantox We are a 200-person fintech and a BNP Paribas company, with offices in London and Barcelona. We built a product that handles real financial complexity for clients who depend on it every day. If you want to own a product that handles real financial complexity for clients who depend on it every day, and build with a team that will push you to make it better, this is the role. Kantox is an equal opportunity employer. We hire on merit and welcome applicants regardless of background, nationality, gender, age, sexual orientation, or disability status.",
+   "criteria": {}
   },
   {
    "id": "4498154248",
@@ -306,7 +337,9 @@
    "searches": [
     "product manager@Barcelona, Catalonia, Spain",
     "senior product manager@Spain [remote]"
-   ]
+   ],
+   "description": "Ready to embark on the quest of joining Hack The Box? At the end of this thrilling journey, you'll become a proud member of Hack The Box, with the ultimate mission to help cybersecurity professionals and organizations enhance their cyber-attack readiness. Get ready for an exciting adventure into the world of cybersecurity! The Core Mission of the Sr Product Manager As a Senior Product Manager within the Enterprise Product team, your mission is to define and deliver products that help enterprise customers adopt, manage, and scale Hack The Box across their organisations. You will work cross-functionally with Engineering, Design, Customer Success, Sales, and Product Marketing to solve complex customer problems, drive product strategy, and deliver measurable business impact. Success in this role means balancing customer needs, technical feasibility, and commercial priorities to build enterprise-grade experiences that accelerate growth and strengthen customer retention. Location & Work Mode: Europe (EoR - Employee of Record through Deel) OR Athens, Greece (we'll support your relocation) If in Athens, Greece: Hybrid (2 days in office) Full time ✈️ Relocation We offer a 10% relocation bonus on the annual salary to support your move. In addition, you would benefit from a 50% tax reduction on your income as part of the relocation. We'll support you with accommodation during the first few weeks Interesting Resources You Should Check Meet the humans behind the screens Pavlos’ journey into product management The adventures that await you after becoming Sr Product Manager: Product Ownership: Lead the discovery and delivery of data-centric features, ensuring high adoption of reporting tools. Outcome-Oriented Roadmap: Define and implement a roadmap backed by KPIs, focusing on data accuracy and user engagement with insights. Data Collaboration: Work daily with Analytics and Data Engineering teams; you should be comfortable reading raw data and translating it into a product vision. Cross-functional Follow-through: Partner with Engineering and Design for implementation, then align with Product Marketing, Sales, and Customer Success to ensure users understand the value of our insights. Customer Research: Conduct deep-dive sessions with B2B customers to quantify their data needs and translate them into feature requirements. Autonomy: Take full ownership of the product area, setting independent goals and priorities that align with the broader company vision. Skills, knowledge, and experience points required to unlock the role of Sr Product Manager: Experience: 3-5 years of Product Management experience with a B2B SaaS Product, dealing with enterprise customers, Product Marketing, etc. Technical Data Skills: Hands-on experience with analytics tools like Tableau, Metabase, Mixpanel, or Amplitude. Agile Mastery: Strong knowledge of agile/scrum methodologies and experience working closely with engineering teams. Communication: Superior ability to articulate data plans to non-technical stakeholders and translate complex \"data-speak\" into meaningful features. The ability to demonstrate knowledge of converting data to insights (be prepared to share a specific story on this). AI Proficiency: Experience using AI for prompting, prototyping, and research; understanding of fine-tuning and human-evaluation on top of AI models. Adaptability: Agility in your way of working, with the ability to pivot based on data-driven insights. Nice to Haves Experience in data-heavy industries (LMS, Reporting, or Logging). Technical background: Ability to follow architectural discussions regarding data pipelines. Cybersecurity knowledge: Specifically understanding nuances like Framework coverage (e.g., MITRE ATT&CK). ️ What your Hack The Box adventure will have in store: You'll have the exhilarating opportunity to contribute to a product that is highly appreciated by users and the cybersecurity community at large. You'll experience a highly supportive and caring environment, f",
+   "criteria": {}
   },
   {
    "id": "4498134642",
@@ -317,7 +350,9 @@
    "url": "https://www.linkedin.com/jobs/view/4498134642",
    "searches": [
     "product manager@Barcelona, Catalonia, Spain"
-   ]
+   ],
+   "description": "Location: Barcelona Salary: €40k Languages: Spanish (C2) Experience: 4+ years WHAT IS THE PROJECT? The project is for you to bring your talent and ambition to a tech company building the commercial operating system for food and beverage distributors. They automate order taking via WhatsApp, integrate with their clients' ERPs, and provide sales teams with the tools they need to sell more. You will work directly with the founding team in a startup environment where you will have full ownership over a core product: a CRM designed to work for the sales rep, preparing their visits, detecting at-risk customers, and logging activity without forms, while giving sales management a reliable view of what is happening in the field. YOUR ROLE IN THIS As Product Manager, you will report to the CPO and take full ownership of the CRM roadmap, from discovery to impact measurement. Conduct continuous discovery with sales reps, sales managers, and commercial directors of clients in Spain, including interviews, field ride-along, and usage analysis Define, prioritize, and defend the CRM roadmap using data Write clear specifications and work daily with engineering to bring each feature to production Define success metrics for each feature and track them post-launch Coordinate product launches and adoption alongside the sales and Customer Success teams Reach key milestones in your first 90 days: complete at least 10 field discoveries during the first month, present the first version of the roadmap and metrics in the second, and launch the first measured features into production in the third WHAT DO YOU NEED? 4-5 years of experience as a Product Manager, ideally in B2B products Proficiency in SQL to extract your own data autonomously Experience with analytics tools such as Mixpanel, Amplitude, Metabase, Hex, or similar Native or bilingual Spanish to conduct customer discoveries in Spain Knowledge of Python (a plus) Previous experience building or implementing a CRM (a plus) Experience working with field sales teams in sectors such as distribution or FMCG (a plus) Experience with products that integrate LLMs (a plus) Plus... You are the type of person with high autonomy and execution ability who enjoys getting into the field to understand real user problems and turn them into measurable product solutions within a startup environment.",
+   "criteria": {}
   },
   {
    "id": "4425598509",
@@ -339,7 +374,9 @@
    "url": "https://www.linkedin.com/jobs/view/4495490342",
    "searches": [
     "product lead@European Union [remote]"
-   ]
+   ],
+   "description": "Help shape how millions of players connect with the games they love. We’re looking for a Product Lead to lead the next chapter of our Community Hub, turning an in-game news space into a more useful, engaging part of the player experience. The Community Tech team builds products that connect players, creators, and our game teams. The Community Hub, formerly the in-game inbox, is one of those products. Following its redesign, we see opportunities to help players discover more of what makes our games and communities special. What should a new player find when they open the Hub? How could we help someone discover a creator, join a community event, or find content that matters to them? You’ll help us answer these questions through player insight, clear priorities, and experiments that turn promising ideas into experiences we can learn from. You’ll own the Hub’s product direction and lead a small team, working closely with game teams, community, marketing, engineering, and external partners. There’s room to shape both the product and how we build it. We’re looking for someone who brings clarity, makes thoughtful decisions, and helps others do their best work. What You’ll Be Doing Own the Community Hub’s product vision, strategy, and roadmap, connecting player needs with the priorities of our game and community teams. Identify the most valuable problems to solve, challenge assumptions, and make clear choices about what to build, test, postpone, or stop. Lead discovery and delivery with engineers and partners, turning ideas into focused experiments and improvements that reach players. Define success measures, establish baselines, and combine product data with player feedback to decide what happens next. Explore opportunities across news, creator content, community events, and more personalized experiences, validating their value before expanding them. Align teams on priorities, responsibilities, dependencies, and rollout plans, keeping decisions clear and ways of working practical. Lead and develop a team of internal colleagues and external contributors, setting clear expectations, supporting autonomy, and building trust. Share results and lessons across game teams so successful approaches can be adapted and reused. What You Have Experience owning a digital product or platform from strategy and discovery through launch and ongoing improvement. A track record of bringing clarity to uncertain problems: identifying gaps, weighing trade-offs, and turning priorities into work a team can deliver. Experience developing hypotheses, defining useful measures, and using experiments and feedback to improve a product or change direction. Experience working closely with engineers, with enough technical understanding to discuss feasibility, dependencies, and product trade-offs. People leadership experience, including coaching colleagues, giving constructive feedback, and creating clear accountability. The ability to build shared direction across teams with different priorities and to move work forward through collaboration and influence. Clear, concise communication in English, an openness to challenge, and a willingness to take responsibility for decisions and learn from mistakes. A strong interest in games, online communities, and what makes players want to return and participate. Would Be Nice if You Also Have Experience with consumer products involving creators, communities, content discovery, or personalization. Experience working with a mix of internal teams and external development partners. Experience building products for international audiences with different language and content needs. Experience in gaming or with live operations. What Success Looks Like The Hub has a clear purpose and a focused roadmap that the team and its partners understand. The team ships, measures, and improves experiences regularly, using evidence to decide what to expand or stop. Players find more relevant reasons to use the Hub, with progress demonstrated through",
+   "criteria": {}
   },
   {
    "id": "4497115411",
@@ -350,7 +387,9 @@
    "url": "https://www.linkedin.com/jobs/view/4497115411",
    "searches": [
     "head of product@European Union [remote]"
-   ]
+   ],
+   "description": "🚀 Mayday, c’est quoi ? Mayday, leader des plateformes de knowledge management, révolutionne la gestion des connaissances avec la première suite logicielle de knowledge empowerment. Conçue pour libérer le potentiel de votre connaissance, cette solution tout-en-un, enrichie par l'IA, se structure autour de trois piliers complémentaires : Mayday Knowledge : base de connaissances intelligente pour centraliser, structurer et délivrer vos connaissances à l’aide de l’IA Mayday Academy : plateforme de formation interactive (LMS) pour former et accélérer la montée en compétence de vos équipes. Mayday Selfcare : FAQ intelligente pour autonomiser vos clients et améliorer leur expérience. Déjà adoptée par plus de 100 entreprises, telles que Fnac Darty, EDF, Free, ou Doctolib, Mayday catalyse l’excellence opérationnelle, améliore le quotidien des conseillers et renforce la satisfaction client. 🌍 Contexte : une phase de scale structurante pour devenir leader mondial du CSKM Mayday est une plateforme de Knowledge Empowerment boostée par l’IA , conçue pour aider les entreprises à structurer, activer et faire vivre leur connaissance au service de la performance de la relation client. Après plusieurs années de forte croissance en France, Mayday entre dans une nouvelle phase décisive : Un rapprochement stratégique avec USU , acteur international de référence des solutions IT et Service Management, permettant à Mayday d’accélérer son déploiement à l’échelle mondiale. Une ambition claire : devenir le leader mondial du Customer Service Knowledge Management (CSKM) d’ici 2028 . Un positionnement assumé comme tiers de confiance IA , en faisant de la connaissance le socle indispensable de tous les cas d’usage IA en relation client (conseillers, selfcare, bots, formation). 💼 Descriptif du poste : un rôle clé pour notre croissance Pour passer ce cap, nous cherchons un·e Head of/Director of Product qui prendra la tête de la vision et de l’organisation produit et design de Mayday. Ton rôle : bâtir le roadmap de l’année, structurer une vision différenciante, faire croître une équipe produit capable de scaler, et faire de notre produit IA la référence du CSKM, en France comme à l’international avec USU. L’équipe Product conçoit un SaaS utilisée chaque jour par les conseillers et les clients de nos clients. Elle est la pierre angulaire des autres équipes en travaillant main dans la main avec les équipes Engineering, Data et Design, et avec les équipes Sales et Success qui portent la voix du client. Tu prendras la tête d’une équipe composée de 5 personnes. Tu reporteras à Hannes, Vice President & Global Head of Product ‑ USU Scale. Ton rôle s’articule autour des axes suivants : Stratégie produit et roadmap : Tu portes la vision et la roadmap priorisée, assures la cohérence de l'ensemble du portefeuille et veilles à ce que la stratégie produit de Mayday reste clairement positionnée sur le marché. Revenus et impact business : Tu as ta part de responsabilité sur l'ARR et la croissance, tu pilotes le pricing, le packaging, la rétention et l'expansion, et tu diriges l'activité à partir de KPI fondés sur la donnée. Orientation clients et marché : Tu traduis les besoins clients et les tendances du marché en facteurs de différenciation, et tu accompagnes les clients stratégiques, les deals stratégiques en avant vente. IA : Tu es responsable de la roadmap d'IA agentique de Mayday, qui couvre les agents autonomes, les insights proactifs sur la connaissance et des workflows conçus pour garantir la fiabilité des réponses (accuracy by design). Tu travailles de manière AI-native (approche spec-first, prototypes IA, planification pilotée par la qualité) et tu positionnes nos features de façon crédible. Collaboration et leadership : Tu fédères les équipes impliquées autour de priorités communes, tu exerces un leadership fonctionnel sans lien hiérarchique et tu contribues à faire grandir la communauté PM. Tu te positionnes en tant que partenaire des Heads Engineering, Data, De",
+   "criteria": {}
   },
   {
    "id": "4498144079",
@@ -394,7 +433,9 @@
    "url": "https://www.linkedin.com/jobs/view/4497136984",
    "searches": [
     "head of monetization@European Union [remote]"
-   ]
+   ],
+   "description": "En Port Hotels seguimos creciendo y queremos incorporar a una persona que lidere nuestra estrategia de Revenue Management, Distribución, Call Center y Grupos.🏨🌊 Una posición clave para transformar la estrategia comercial en decisiones de precio, inventario y distribución que impulsen el RevPAR y el GOPPAR de nuestra cartera. ¿Cuál será tu misión? Liderar las áreas de Revenue, Distribución, Call Center y Grupos, desarrollando un equipo sénior ya consolidado y optimizando el rendimiento de una cartera hotelera inmersa en un ambicioso plan de expansión. 💼 Funciones principales: Estrategia de revenue: pricing, restricciones e inventario por hotel y segmento. Optimizar el mix entre canal directo, OTAs, turoperación y grupos. Forecast y presupuesto: preparar y seguir el budget de ingresos de la cartera, el forecast mensual y los análisis de desplazamiento de grupos y contratos. Dirección de equipo: fijar objetivos, KPIs y autonomía para cada responsable, organizar polivalencias y backups, evaluar el desempeño y desarrollar al equipo. Coordinación entre áreas: resolver los conflictos entre Revenue, Call Center, Reservas y Grupos con datos. Trabajar con los directores de hotel, Comercial y Marketing. Distribución y canal directo: parity, channel manager, rendimiento de la web y del call center, y coste de distribución. Reporting: pickup, OTB vs SDLY y presentación de resultados a la Dirección Comercial y al comité. Herramientas y procesos: sacar el máximo partido al RMS y al BI, y automatizar informes. 🔍 Requisitos imprescindibles Al menos 3 años gestionando un equipo propio de forma demostrable en el puesto actual. 8 años o más en revenue hotelero multi-hotel. Se valora mucho la experiencia en vacacional y en turoperación. Experiencia en presupuesto y forecast de cartera, con responsabilidad real sobre los resultados. Inglés alto. Se valora alemán u otro idioma de mercado emisor. Manejo avanzado de RMS, PMS, channel manager y Excel/Power BI. Disponibilidad para trabajar de forma presencial en Alicante. 👤 Perfiles objetivo Senior, Area o Corporate Revenue Manager que esté liderando un equipo y busque dar el salto a dirigir el departamento. Director o directora de Revenue regional de una gran cadena. Profesionales que trabajen en el extranjero y quieran volver a España, sobre todo a Alicante. 📈 Competencias Liderazgo con equipos sénior, capacidad de tomar decisiones con autonomía, visión de negocio por encima de lo técnico, comunicación con dirección y con los hoteles, y orientación a resultados. 🌟 Ofrecemos Retribución competitiva con bonus por objetivos. Un proyecto en expansión, con autonomía real y un equipo ya consolidado. Si quieres asumir un reto estratégico, liderar un equipo sénior y participar activamente en el crecimiento de Port Hotels , nos encantará conocerte.",
+   "criteria": {}
   },
   {
    "id": "4495458172",
@@ -405,7 +446,9 @@
    "url": "https://www.linkedin.com/jobs/view/4495458172",
    "searches": [
     "head of monetization@European Union [remote]"
-   ]
+   ],
+   "description": "Ready for a challenge? Then Just Eat Takeaway.com might be the place for you. We're a leading global online delivery platform, and our vision is to empower everyday convenience. Whether it's a Friday-night feast, a post-gym poke bowl, or grabbing some groceries, our tech platform connects tens of millions of customers with hundreds of thousands of restaurant, grocery and convenience partners across the globe. About This Role We are looking for a Head of Customer Value — International Markets to own all customer value investment and performance across a diverse portfolio of JET markets at varying stages of maturity (Established: AT, PL, BE, CH; Emerging: IT, ES, SK). Based in either our Amsterdam or London office and reporting to the Director of Growth International Markets, you will serve as the most senior Growth leader after the Director, overseeing vouchering programmes, partner campaigns, city-level capital allocation, and investment ROI. Operating within a flat team structure, you will provide functional leadership to Partner Value Leads across the portfolio and make final decisions on customer and partner value investments. You will work alongside Strategy & Operations peers who own the promotional calendar and execution, ensuring capital is prioritized where it compounds fastest while respecting each market's unique competitive dynamics. These are some of the key components to the position: Own portfolio customer value strategy: Lead all platform customer value initiatives across International Markets—including Monthly Unique Buyers (MUB) vouchering, partner campaigns, and promotional pricing—with full accountability for ROI. Provide functional leadership: Guide and advise Customer and Partner Value Leads across the International Markets Growth team without direct line management, making final calls on partner value investments. Drive city-cluster allocation: Run city-level diagnostics across established and emerging markets to prioritize where to invest, pull back, or pivot budgets based on competitive intensity, retention signals, and profit discipline. Monitor performance with causal rigor: Track MUB, Order Volume (OV) growth, and retention by city and segment across the portfolio, flagging underperforming spend and recommending corrective actions backed by incrementality evidence. Lead outlook and financial governance: Own monthly OV and MUB outlook processes, ROI tracking, and margin impact reporting while aligning with Finance and Investment Governance frameworks. Orchestrate cross-functional priorities: Align trade planning, partner value, performance, and activation teams on investment priorities, interfacing with brand teams on NPD and co-funding optimization. Shape global playbooks and product: Feed portfolio learnings back to central Growth Planning and Data & Analytics while acting as the key contact for product changes impacting promotions and loyalty. Act as deputy to the Director of Growth: Step in on International Markets growth strategy, senior stakeholder management, and team leadership whenever required. What will you bring to the table? Proven experience in growth performance management, customer value investment, commercial analytics, or marketplace leadership with accountability for investment ROI and MUB/OV growth across multiple markets. Deep understanding of customer value mechanics—including voucher economics, promotional ROI, MUB stacking, retention drivers, and segment-level promotional sensitivity—applied across diverse market contexts. Strong analytical discipline, with experience running multi-market weekly trading reviews with causal rigor and distinguishing true incrementality from simple attribution. Experience managing city-level or regional capital allocation based on competitive intensity and retention signals across a multi-market portfolio. Sharp commercial judgment across customer value investments, partner co-funding, and market-level trade-offs at different maturity levels, back",
+   "criteria": {}
   },
   {
    "id": "4498134923",
@@ -416,7 +459,9 @@
    "url": "https://www.linkedin.com/jobs/view/4498134923",
    "searches": [
     "head of monetization@European Union [remote]"
-   ]
+   ],
+   "description": "Mentimeter is an engagement company with a simple goal: to make every leader better. Through interaction, insights and recommendations, its platform helps organizations turn participation into better understanding and stronger performance. Founded in Stockholm in 2012, Mentimeter is used by 20 million people each month across 1.3 million organizations. At Mentimeter, we believe better leadership starts with listening and that the strongest results are achieved together. That’s why we foster a culture built on curiosity, collaboration and shared ownership. By joining us, you’ll help leaders turn participation into deeper understanding and stronger performance, advancing our ambition to help more than one billion people listen, learn and work better together. The Role Mentimeter is a profitable, product-led growth (PLG) business. Millions of people use Menti to make meetings, lectures, and presentations interactive. The next chapter takes us from a single-tool product to a multi-product engagement suite, with self-service driving the majority of growth. As VP Growth, you own the PLG motion end to end — designing the growth model, building the systems behind it, and proving its ROI across acquisition, activation, retention, monetisation, and expansion. This is a Product Department Leadership (PDL) role reporting to the CPO. You'll co-own product strategy with the CTO, CDO, and Product Directors — shaping not just how we grow, but what we build. Sales runs the parallel sales-assisted motion; you'll design the PQA handover that makes both stronger. You'll lead a multidisciplinary Growth organisation — Growth Product, Experimentation, Lifecycle, Product Marketing, and Acquisition — a newly consolidated area under Product. Build a function, not inherit one. Your Mission Define and scale Mentimeter's PLG engine Own the PLG strategy across acquisition, activation, retention, monetisation, and expansion Design the growth model that takes us through our next stage of scale — and prove its ROI through compounding experiments, not one-off wins Set the North Star and supporting metrics, and build the data and experimentation infrastructure that growth depends on Own acquisition and self-service revenue Drive Registrations against budget and year-over-year, with improving unit economics (CAC, payback, LTV:CAC) Own acquisition across organic, paid, product-led, and AI-driven discovery surfaces — SEO, GEO/LLM visibility Hold P&L accountability for growth investment Orchestrate go-to-market and the PLG-to-Sales handover Own GTM planning so Acquisition, Lifecycle, Growth Product, and Product Marketing act on a shared plan — not in silos Engineer the PQA handover — the data foundations and triggers that surface high-intent accounts to Sales as a system, not a handoff meeting Lead positioning, messaging, and launch execution for major releases Build The Function And Shape Company Strategy Build, coach, and develop senior leaders across the Growth area Define what AI-native growth looks like at Mentimeter — across experimentation, content, lifecycle, personalization, and analytics Influence product roadmap, pricing, and multi-year strategy through growth signal as a PDL member What We're Looking For Experienced PLG growth executive 10+ years in Growth, Product Marketing, or related, with significant PLG SaaS leadership experience Track record of scaling PLG businesses through revenue inflection points Experience balancing PLG with sales-assisted motions so both reinforce each other Commercially minded and outcome driven Proven owner of acquisition and self-service revenue outcomes: Registrations, CAC, LTV, payback, ARR Designs growth strategies with demonstrable ROI on investment Translates growth signal into decisions we can act on A builder with a founder mindset Decides with incomplete information; moves first, refines second Owns outcomes, not activities and energy for ambiguity and change Builds systems and functions from imperfect starting po",
+   "criteria": {}
   },
   {
    "id": "4473515344",
@@ -427,7 +472,9 @@
    "url": "https://www.linkedin.com/jobs/view/4473515344",
    "searches": [
     "head of monetization@European Union [remote]"
-   ]
+   ],
+   "description": "Located in Austin, TX or Ghent, Belgium (hybrid, six days per month on site in either hub). Context & Impact Lansweeper plans to grow three to four times over the next three to five years, with an AI-native go-to-market. As Director, Strategic Revenue Operations, you tell leadership whether we are on track, explain why when we are not, and turn that into decisions. You own how we plan, forecast, price, pay, and report revenue, from lead to renewal. You report to the COO, partner daily with the CRO and CCO, and have regular exposure to the CEO. This is a Director role with a VP growth trajectory. Your Near-term Goals (next 12 To 24 Months) A forecast leadership can plan against, with accuracy measured every cycle One version of the truth across Marketing, Sales, and Customer Success, and the definitions that make it add up A RevOps function rebuilt for agents and automation, with every AI workflow tied to a business case The foundations to run Revenue Operations at the scale of a $300M+ ARR company Challenge The Main Challenges You'll Face Are Forecast predictability. Leadership needs a forecast it can plan against, with accuracy measured and improving cycle over cycle across segments, regions, and categories. One version of the truth. Marketing, Sales, and Customer Success each have their own view. You build the single funnel view all of them recognize as theirs, and you own the definitions that make it add up. An AI-native RevOps function. Not bolting AI onto today's processes, but asking what forecasting, analysis, planning, and deal operations look like when agents do much of the work, and holding the business case from hypothesis to realized value. Authority without a reporting line. The systems, data, and AI teams you depend on do not report to you. You get there with business cases and standards people accept. Key Responsibilities Forecasting Set the forecast process, methodology, stage and category definitions, and the tooling behind them Run forecast governance: roll-up, inspection cadence, scenario planning, risk escalation, and the business call to the COO, CEO, and Board Measure forecast accuracy every cycle and report it next to actuals Challenge the roll-up, surface the risk and upside it hides, and flag early where coverage does not support the commit Performance and Insight, Lead to Renewal Own the golden set of reports for the CRO, CEO, and board, and the definitions that make the funnel add up: lead and MQL criteria, stage conversion, attribution, handoffs, GRR, and NRR Define lead handling standards and handoffs across Marketing, Sales, and Customer Success, with GTM AI Labs building the automation Partner with Marketing on spend, pipeline contribution, funnel velocity, and conversion by source and segment Set the operating rhythm: forecast, pipeline, monthly business, and quarterly GTM reviews, with clear decisions, owners, and follow-up Annual Planning Lead annual planning and quarterly re-forecasts with the CRO, CCO, and CFO, including capacity, targets, territory and coverage inputs, and pipeline creation expectations Sales Operations, Deal Desk, and Pricing Operations Run GTM sales operations as a service to sales: deal structuring, data quality, account and lead assignment, and territory and quota administration Build and run a deal desk with standards, approval paths, and turnaround commitments Run discount governance, approval thresholds, price book maintenance, and the rollout of pricing and packaging changes Commissions Own commission mechanics, quota logic, accelerators, payout rules, and the accuracy and audit trail of the payout cycle Design plans with the CRO, CCO, and Finance Run rollout, seller queries, and disputes against clear service levels GTM Data and Systems Make GTM data quality and master data a permanent capability, and enforce the data contract with the teams that own the systems Turn GTM needs into one prioritized, business-cased demand list for GTM Apps, CRM, Data, and Quote-to-Ca",
+   "criteria": {}
   },
   {
    "id": "4497133309",
@@ -449,7 +496,9 @@
    "url": "https://www.linkedin.com/jobs/view/4497128311",
    "searches": [
     "general manager@European Union [remote]"
-   ]
+   ],
+   "description": "General Manager – Industrial Energy Regio Gouda | Fulltime | P&L-verantwoordelijkheid Voor een succesvolle en groeiende technische onderneming actief binnen de Nederlandse energie-infrastructuur zijn wij op zoek naar een ondernemende General Manager. De organisatie heeft de afgelopen jaren een sterke ontwikkeling doorgemaakt en bevindt zich in een volgende fase van groei en professionalisering. Als General Manager ben je integraal eindverantwoordelijk voor de Nederlandse organisatie. Je combineert commercieel ondernemerschap met operationeel leiderschap en draagt de volledige verantwoordelijkheid voor de P&L, verdere groei, ontwikkeling van het team en professionalisering van de organisatie. De onderneming maakt onderdeel uit van een grotere internationale groep, maar opereert met een hoge mate van ondernemerschap en zelfstandigheid. Daarmee biedt deze positie de mogelijkheid om de slagkracht van een ondernemende organisatie te combineren met de kennis, middelen en ambities van een internationale groep. De positie Als General Manager geef je richting aan de verdere ontwikkeling van de organisatie en vertaal je de strategische ambities naar concrete commerciële en operationele resultaten. Je bent zichtbaar aanwezig in de organisatie, staat dicht bij medewerkers en klanten en weet tegelijkertijd vanuit een breder strategisch perspectief naar de onderneming te kijken. Je verantwoordelijkheden bestaan onder andere uit: Integrale P&L-verantwoordelijkheid en sturen op omzet, marge, kosten en rendement Ontwikkelen en realiseren van de commerciële en operationele groeistrategie Identificeren en ontwikkelen van nieuwe markt- en klantmogelijkheden Verder professionaliseren en optimaliseren van processen, structuren en werkwijzen Bewaken van kwaliteit, leverbetrouwbaarheid, capaciteit en operationele performance Leidinggeven aan, coachen en verder ontwikkelen van het managementteam en de organisatie Creëren van een cultuur waarin ondernemerschap, samenwerking, accountability en continue verbetering centraal staan Onderhouden en verder ontwikkelen van relaties met strategische klanten, leveranciers en andere stakeholders Initiëren en leiden van verbeter- en veranderinitiatieven Waarborgen van een sterke kwaliteits- en veiligheidscultuur Fungeren als verbindende schakel tussen de Nederlandse organisatie en de internationale groep. De uitdaging De organisatie heeft een sterke positie opgebouwd in een markt die volop in ontwikkeling is. De energietransitie, elektrificatie en toenemende vraag naar betrouwbare energie-infrastructuur bieden aanzienlijke mogelijkheden voor verdere groei. De nieuwe General Manager krijgt de ruimte en verantwoordelijkheid om deze volgende fase vorm te geven. Daarbij gaat het niet om het opnieuw uitvinden van een succesvolle onderneming, maar om het verder uitbouwen van wat er staat: commerciële kansen benutten, de organisatie schaalbaar maken, processen verder professionaliseren en medewerkers meenemen in de volgende ontwikkelingsfase. Dit vraagt om een leider die strategie kan combineren met executie. Iemand die comfortabel is in een ondernemende omgeving, beslissingen durft te nemen en zelf dicht genoeg op de business staat om daadwerkelijk impact te maken. Het profiel Wij zoeken een ondernemende en verbindende leider met aantoonbare ervaring in een integraal verantwoordelijke managementpositie binnen een technische, industriële of projectmatige omgeving. Je beschikt bij voorkeur over: Ruime leidinggevende ervaring binnen een technische, industriële of aanverwante B2B-omgeving Aantoonbare P&L-verantwoordelijkheid Ervaring met het realiseren van commerciële groei en het verbeteren van operationele performance Een sterke combinatie van commercieel inzicht en operationeel management Ervaring met het leiden en ontwikkelen van technische en commerciële professionals Het vermogen om een ondernemende organisatie verder te professionaliseren zonder de snelheid en het ondernemerschap te verliezen Sterke financiële en bed",
+   "criteria": {}
   },
   {
    "id": "4282201311",
@@ -460,7 +509,9 @@
    "url": "https://www.linkedin.com/jobs/view/4282201311",
    "searches": [
     "general manager@European Union [remote]"
-   ]
+   ],
+   "description": "PRIMOTEQ is dé Nederlandse specialist in onderhoud, revisie en retrofit van CNC-productiemachines . Vanuit hun hypermoderne werkplaatsen in Rotterdam en Hengelo helpen zij klanten in de maakindustrie om hun machines te laten doen waarvoor ze gemaakt zijn: produceren . Met meer dan 150 jaar ervaring in huis werken ze aan de dingen die er écht toe doen voor hun klanten: Minimaliseren van de totale eigendomskosten (TCO) Maximaliseren van machinebeschikbaarheid Vergroten van veiligheid en performance Ze organiseren het werk rond vier naadloos verbonden disciplines : Excellent Maintenance: Preventief en voorspellend onderhoud. Geen brandjes blussen — rendement bewaken. Revisie & Retrofit: Levensduur verlengen van CNC- en bewerkingsmachines. Mechanisch gezond, digitaal vernieuwd. Storingsdienst & Service: 24/7 bereikbaar. Scherpe diagnose, duurzame oplossing. Automatisering & Inspectie: Slimme automatisering, geometrische inspectie, EKH/NEN-keuringen. De rol Als General Manager ben je eindverantwoordelijk voor de resultaten én de verdere ontwikkeling van PRIMOTEQ. Je combineert strategisch inzicht met een hands-on mentaliteit en bent zichtbaar — zowel binnen de organisatie als in de markt. Je krijgt de integrale verantwoordelijkheid voor de commerciële ontwikkeling, bedrijfsvoering en aansturing van beide vestigingen. De uitdaging: de marktpositie verstevigen, nieuwe klanten binnenhalen en de organisatie naar een volgende fase brengen. Jouw belangrijkste verantwoordelijkheden: Commerciële groei — marktpositie versterken, nieuwe klantrelaties ontwikkelen, commerciële kansen in de CNC-branche verzilveren Ondernemerschap — kansen signaleren, initiatief nemen, de organisatie commercieel en resultaatgericht maken Leiderschap — richting geven, medewerkers motiveren, een cultuur bouwen waarin eigenaarschap en ambitie centraal staan Organisatieontwikkeling — aansturing, samenwerking en verantwoordelijkheden binnen beide vestigingen verder professionaliseren Bedrijfsvoering — integrale P&L-verantwoordelijkheid: omzet, rendement, kwaliteit en klanttevredenheid Relatiemanagement — duurzame relaties opbouwen met klanten, leveranciers en strategische partners Wie we zoeken Een technisch gedreven ondernemer met uitzonderlijk commercieel talent en natuurlijk leiderschap . Iemand die de CNC-wereld van binnenuit kent, begrijpt wat klanten beweegt en technische expertise weet te vertalen naar commerciële resultaten. Technische kennis & branche-ervaring Diepgaande kennis van CNC-machines, verspaningstechnologie en de maakindustrie Aantoonbare ervaring in de CNC-branche of een direct aanverwante technische omgeving Vermogen om op inhoudelijk niveau te schakelen met klanten, leveranciers en specialisten Oprechte passie voor techniek, machines en technologische ontwikkelingen Commercieel ondernemerschap Sterke commerciële drive en aantoonbare ervaring met business development Vermogen om nieuwe klanten binnen te halen én bestaande relaties uit te bouwen Relevant netwerk binnen de CNC-wereld (of het vermogen dit snel te ontwikkelen) Proactief, ondernemend, resultaatgericht Leiderschap & management Aantoonbare ervaring met het aansturen en ontwikkelen van teams en organisaties Bedrijfskundig en financieel inzicht, bij voorkeur met P&L-verantwoordelijkheid Besluitvaardig, eigenaarschap, duidelijke visie Hands-on, maar met het vermogen om strategisch te denken Persoonlijkheid — minstens zo belangrijk als de ervaring Je bent energiek, daadkrachtig en ondernemend. Je inspireert, verbindt en enthousiasmeert. Je neemt zelf initiatief, geeft duidelijk richting en opereert met beide benen op de grond, midden in de organisatie. Je achtergrond Je komt bij voorkeur uit een van deze hoeken: CNC-machinehandel of -leveranciers — je kent de producten, klanten en commerciële dynamiek van deze markt van binnenuit CNC-machinefabrikanten — diepgaande technische productkennis en een sterk commercieel netwerk Technische toeleveranciers in de CNC-wereld — marktkennis, technisch",
+   "criteria": {}
   },
   {
    "id": "4495476243",
@@ -504,7 +555,9 @@
    "url": "https://www.linkedin.com/jobs/view/4489004238",
    "searches": [
     "general manager@European Union [remote]"
-   ]
+   ],
+   "description": "À propos de Bodycote Chez Bodycote, nous sommes plus que le leader mondial des services de traitement thermique et de procédés thermiques spécialisés – nous sommes avant tout une entreprise centrée sur l’humain. Notre engagement envers l’innovation et la durabilité guide tout ce que nous faisons. Avec une présence mondiale et une culture qui valorise la collaboration, la curiosité et l’amélioration continue, nous sommes fiers d’offrir un environnement où vous pouvez réellement faire la différence. Le rôle En tant que Directeur d’Usine, vous pilotez l’ensemble des opérations du site de Voreppe (3,7m€ de chiffre d’affaires annuel, 17 salariés) en lien étroit avec la direction de division. Vous assurez la performance industrielle, financière et humaine du site, tout en garantissant le respect des standards de qualité, de sécurité et de conformité. En optimisant les processus, en encadrant les équipes et en maîtrisant les budgets, vous contribuez directement à la rentabilité et à la satisfaction client. Profil recherché Compétences clés : Expérience confirmée en direction de site industriel dans les traitements thermiques et thermochimiques ou métallurgiste confirmé Solides compétences en gestion financière et pilotage de la performance notamment au travers du LEAN management Leadership éprouvé et capacité à fédérer des équipes Connaissance des référentiels qualité et des exigences HSE Maîtrise de l’anglais professionnel Leader proactif(ve), agile et orienté(e) résultats Ce que nous offrons Opportunités de s’épanouir dans un groupe international Exposition à des projets de transformation industrielle d’envergure Une culture qui valorise le développement et la progression professionnelle Rémunération et avantages sociaux compétitifs Lieu & Organisation du travail Poste basé à Voreppe, en présentiel . Des déplacements ponctuels peuvent être nécessaires. Prêt(e) à postuler ? Si l’idée de façonner l’avenir de la métallurgie avec Bodycote vous enthousiasme, nous serions ravis de recevoir votre candidature. Explorez cette opportunité et commencez votre parcours avec nous. Nous sommes un employeur garantissant l’égalité des chances. Tous les candidats qualifiés seront considérés sans distinction des caractéristiques protégées par la législation locale, notamment (le cas échéant) le genre, l’âge, le handicap, l’orientation sexuelle, la religion ou les convictions, et l’origine ethnique. Nous nous engageons à créer un environnement de travail diversifié et inclusif.",
+   "criteria": {}
   },
   {
    "id": "4497866273",
@@ -515,7 +568,9 @@
    "url": "https://www.linkedin.com/jobs/view/4497866273",
    "searches": [
     "general manager@European Union [remote]"
-   ]
+   ],
+   "description": "Veonet Ireland, part of Veonet Group – Europe’s leading ophthalmology group, delivers multi-specialty eye care services across the whole of Ireland. The organisation is committed to clinical innovation, fast access to advanced treatments, and consistent, high-quality patient care in both local communities and cross-border settings. The General Manager reports to the Director of Operations and has full ownership and accountability for the hospital's overall performance, including operational delivery, commercial growth, financial sustainability, people performance and patient experience. Working closely with the Principal Consultant, the GM will ensure the hospital delivers safe, high-quality care and market-leading patient outcomes, while driving commercial performance and growth. The role requires a commercially driven, proactive and visible leader who can inspire and develop a high-performing multidisciplinary team, build strong relationships with consultants, referrers and other key stakeholders, and create an environment where everyone understands their contribution to the hospital's success. The General Manager will champion the seven commitments of the People Charter, bringing the Veonet Ireland Way to life through their leadership, behaviours and everyday decisions. They will combine strategic thinking with operational excellence, identifying opportunities for growth, improving efficiency, anticipating risks and driving continuous improvement while maintaining the highest standards of clinical governance, patient safety and regulatory compliance. We’re looking for an experienced General Manager with at least 2–3 years’ management experience within healthcare, a clinical setting or similarly regulated environment. You’ll bring proven people leadership, strong operational and commercial awareness, and experience working effectively with senior clinicians and multidisciplinary teams. You’ll be comfortable managing capacity, performance and competing priorities, with a real drive to grow the hospital while delivering an exceptional patient experience.",
+   "criteria": {}
   },
   {
    "id": "4486758403",
@@ -526,6 +581,152 @@
    "url": "https://www.linkedin.com/jobs/view/4486758403",
    "searches": [
     "country manager@Spain"
+   ]
+  },
+  {
+   "id": "4490036861",
+   "title": "Senior Technical Product Manager",
+   "company": "Scopely",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4490036861",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "product manager@Barcelona, Catalonia, Spain",
+    "senior product manager@Spain [remote]"
+   ]
+  },
+  {
+   "id": "4489005618",
+   "title": "Senior Product Manager - Data Products",
+   "company": "Preply",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4489005618",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "product manager@Barcelona, Catalonia, Spain",
+    "senior product manager@Spain [remote]"
+   ]
+  },
+  {
+   "id": "4498157949",
+   "title": "Lead Product Manager - Asphalt Legends",
+   "company": "Gameloft Barcelona",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4498157949",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "product lead@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4498259649",
+   "title": "Principal Product Manager, Client Platform",
+   "company": "GetWhy",
+   "location": "Copenhagen, Capital Region of Denmark, Denmark",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4498259649",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "product lead@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4495700225",
+   "title": "Head of Product (all genders)",
+   "company": "Neuraum Ventures GmbH",
+   "location": "Berlin, Berlin, Germany",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4495700225",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "head of product@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4498171861",
+   "title": "Head of Product",
+   "company": "LABHOUSE",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4498171861",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "head of product@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4498243710",
+   "title": "Product Director (H/F/N)",
+   "company": "Ekimetrics",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4498243710",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "head of product@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4489997392",
+   "title": "Senior Pricing Specialist",
+   "company": "Dr. Max Italia",
+   "location": "Casalecchio di Reno, Emilia-Romagna, Italy",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4489997392",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "pricing@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4438010236",
+   "title": "Head of Revenue Management",
+   "company": "Details - Hospitality, Sports, Leisure",
+   "location": "Faro, Portugal",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4438010236",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "head of monetization@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4495721005",
+   "title": "Revenue & Commercial Strategy Director",
+   "company": "Panoram Hotel Management",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4495721005",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "head of monetization@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4497305541",
+   "title": "Revenue Director",
+   "company": "Randstad",
+   "location": "Rome, Latium, Italy",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4497305541",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "head of monetization@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4497186805",
+   "title": "GENERAL MANAGER KS SYSTEMS",
+   "company": "KS Industries",
+   "location": "Noord, North Brabant, Netherlands",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4497186805",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "general manager@European Union [remote]"
    ]
   },
   {
@@ -1621,6 +1822,90 @@
    "first_seen": "2026-12-03T13:40:23+00:00",
    "searches": [
     "chief product officer@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4494894176",
+   "title": "Technology Product Manager for Retail",
+   "company": "Louis Nielsen",
+   "location": "Aalborg, North Denmark Region, Denmark",
+   "date": "2026-12-01",
+   "url": "https://www.linkedin.com/jobs/view/4494894176",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "product lead@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4496214519",
+   "title": "Analista Pricing Técnico",
+   "company": "Aegon",
+   "location": "Greater Madrid Metropolitan Area",
+   "date": "2026-12-01",
+   "url": "https://www.linkedin.com/jobs/view/4496214519",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "pricing@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4488888783",
+   "title": "Pricing Analyst Confirmé - F/H",
+   "company": "La Banque Postale",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-01",
+   "url": "https://www.linkedin.com/jobs/view/4488888783",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "pricing@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4496708249",
+   "title": "Pricing Analyst till Rexel",
+   "company": "Bravura Sverige",
+   "location": "Gothenburg, Västra Götaland County, Sweden",
+   "date": "2026-12-01",
+   "url": "https://www.linkedin.com/jobs/view/4496708249",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "pricing@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4494840821",
+   "title": "Geschäftsführer (m/w/d) Süddeutschland",
+   "company": "Deutsche Hausverwaltung Plus GmbH",
+   "location": "Munich, Bavaria, Germany",
+   "date": "2026-12-01",
+   "url": "https://www.linkedin.com/jobs/view/4494840821",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "general manager@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4469705378",
+   "title": "Directeur d'Agence Dunkerque",
+   "company": "MISTRAS Group",
+   "location": "Greater Dunkerque Area",
+   "date": "2026-12-01",
+   "url": "https://www.linkedin.com/jobs/view/4469705378",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "general manager@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4485852427",
+   "title": "Operating Officer",
+   "company": "Alien Technology Transfer",
+   "location": "Las Palmas, Canary Islands, Spain",
+   "date": "2026-12-01",
+   "url": "https://www.linkedin.com/jobs/view/4485852427",
+   "first_seen": "2026-12-04T08:40:08+00:00",
+   "searches": [
+    "country manager@Spain"
    ]
   },
   {
