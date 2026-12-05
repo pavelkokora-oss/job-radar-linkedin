@@ -1,19 +1,128 @@
 {
- "generated_utc": "2026-12-04T19:14:06+00:00",
+ "generated_utc": "2026-12-05T13:29:26+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4495189949; saved what was collected",
+ "stopped": "",
  "searches_this_run": {
-  "chief operating officer@European Union [remote]": 10,
-  "head of operations@Barcelona, Catalonia, Spain": 10,
-  "strategy and operations@Barcelona, Catalonia, Spain": 10,
-  "business operations@Spain": 10,
-  "expansion manager@European Union [remote]": 10,
-  "launch manager@European Union [remote]": 10,
-  "growth lead@Spain": 10,
-  "entrepreneur in residence@European Union": 10
+  "founding team@European Union [remote]": 10,
+  "commercial director@Spain": 10,
+  "edtech product manager@European Union [remote]": 10,
+  "fintech product manager@Spain": 10,
+  "GTM transformation@European Union [remote]": 10,
+  "GTM transformation@Spain": 10,
+  "commercial excellence@Spain": 10,
+  "commercial excellence@European Union [remote]": 10
  },
- "next_search": 24,
+ "next_search": 32,
  "jobs": [
+  {
+   "id": "4497597678",
+   "title": "Founding Software Engineer (m/w/d)",
+   "company": "dreifach.ai",
+   "location": "Cologne, North Rhine-Westphalia, Germany",
+   "date": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4497597678",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "founding team@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4498839412",
+   "title": "Product Manager, Platform Growth",
+   "company": "Malwarebytes",
+   "location": "Bilbao, Basque Country, Spain",
+   "date": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4498839412",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "fintech product manager@Spain"
+   ]
+  },
+  {
+   "id": "4473141818",
+   "title": "EMEA Segment Growth Manager - Buildings",
+   "company": "Eaton",
+   "location": "Czechia",
+   "date": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4473141818",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "GTM transformation@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4498846518",
+   "title": "Chief of Staff GTM",
+   "company": "Lansweeper",
+   "location": "Ghent, Flemish Region, Belgium",
+   "date": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4498846518",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "GTM transformation@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4483188636",
+   "title": "Senior Product Marketing Manager | Sweden | Remote",
+   "company": "Grafana Labs",
+   "location": "Stockholm, Stockholm County, Sweden",
+   "date": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4483188636",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "GTM transformation@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4498892935",
+   "title": "Commercial Excellence Manager",
+   "company": "Array Technologies",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4498892935",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "GTM transformation@Spain",
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4488951446",
+   "title": "Senior Commercial Planning Manager",
+   "company": "Make",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4488951446",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4465025740",
+   "title": "Revenue Manager Eastern Europe",
+   "company": "Signify",
+   "location": "Warsaw, Mazowieckie, Poland",
+   "date": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4465025740",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial excellence@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4488934352",
+   "title": "Head of Pricing & Promotion",
+   "company": "MediaMarkt Benelux",
+   "location": "Rotterdam, South Holland, Netherlands",
+   "date": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4488934352",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial excellence@European Union [remote]"
+   ]
+  },
   {
    "id": "4495776785",
    "title": "Senior Product Manager",
@@ -51,7 +160,9 @@
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
     "chief operating officer@European Union [remote]"
-   ]
+   ],
+   "description": "About our client Our client is an established international retail group with a strong presence across Europe. Combining a broad customer offering with an extensive store network, the company operates in a dynamic and competitive market environment, with a clear focus on customer value, operational excellence and profitable growth. As the business continues to evolve and further develop its operations, it is seeking a chief operating officer (COO) to work closely with the CEO and play a central role in the company's leadership team. The COO will oversee key operational and corporate functions, driving efficiency, strengthening organisational capabilities and building scalable structures to support the company's continued development. Combining strategic perspective with strong operational and financial expertise, the successful candidate will take a hands-on approach to improving performance, fostering accountability and ensuring that the business remains agile, cost-conscious and customer-focused. The location is based in a Bavarian city. What the job involves Act as a strategic partner to the CEO, translating the company's strategy into clear operational priorities and ensuring their effective implementation Lead and develop key functions across finance, supply chain, logistics, marketing, HR, IT and legal, ensuring effective collaboration and clear accountability Drive operational excellence by developing scalable structures and processes that support international growth and manage seasonal fluctuations effectively Optimise the end-to-end supply chain, including inventory management, warehouse productivity, procurement and distribution, while ensuring product availability and cost efficiency Strengthen financial steering and performance management, ensuring transparent and timely reporting in line with the requirements of the listed parent company Further develop management reporting, KPIs, planning and budgeting processes to support agile, data-driven decision-making and effective business performance monitoring Lead operational transformation initiatives, challenging existing structures and processes and introducing more efficient, modern and technology-enabled ways of working Drive cost and resource optimisation across CAPEX and OPEX, while supporting working capital objectives and the company's profitability targets Establish a strong performance culture, promoting accountability, continuous improvement and the effective use of operational and financial data across the organisation Lead, coach and develop the management team, strengthening leadership capabilities and building a strong pipeline of future leaders across a complex and decentralised organisation Manage relationships with key stakeholders, including shareholders, auditors and tax advisors, ensuring transparent communication and reliable reporting Who we are looking for Extensive leadership experience as a COO, CFO/COO, head of operations or in a comparable senior executive role within a complex, decentralised organisation Proven experience in a consumer-facing or B2C business, ideally within non-food retail, discount retail, fashion or a multi-site retail environment A strong track record of leading operational transformation, process optimisation, organisational restructuring or the digitalisation of business processes Strong understanding of end-to-end supply chains, logistics and procurement, ideally within a fast-moving and seasonal retail environment Solid financial expertise, including financial planning, performance management, KPI-based steering and cost optimisation Demonstrated ability to scale operations and lead organisations through periods of significant growth and increasing complexity Experience managing multiple functions and aligning operational execution with broader commercial and financial objectives Experience in a listed or capital-markets-oriented environment, as well as with international leadership would be advantageous Strong lead",
+   "criteria": {}
   },
   {
    "id": "4498501745",
@@ -63,7 +174,9 @@
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
     "chief operating officer@European Union [remote]"
-   ]
+   ],
+   "description": "You understand the science. You understand the customer. And you know how to turn great technology into a scalable business. Ingenio is partnering with Biosimulytics to make one of the most important hires in the company’s next stage of growth. Biosimulytics is moving from product development into commercial scale, and we’re searching for a Chief Operating Officer to join its executive leadership team and work closely with the CEO and CTO. But this isn't a traditional COO role - It’s a rare opportunity for someone combining technical credibility, commercial instinct and operational leadership to help shape how an ambitious deep-tech business scales globally. Senior opportunities with this level of influence, ownership and potential upside don’t come around very often The role You’ll become a key leader responsible for turning commercial growth into a scalable operation. You could be discussing complex technology with a pharmaceutical customer one day, leading a deployment or partner negotiation the next, and then building the processes needed to support international growth. You’ll: Scale and operationalise the business as it grows. Lead customer onboarding, deployments and delivery. Own commercial operations from customer acquisition through implementation. Partner with the CTO on technical sales, customer engagements and solution presentations. Lead commercial negotiations and relationships with key third-party partners and suppliers. Build scalable processes, systems and operational infrastructure. Oversee business operations, commercial performance and financial oversight. Reduce operational dependency on the CEO and CTO as the company scales. We’re not looking for a traditional corporate COO. We’re looking for someone who can move comfortably between scientists, customers, commercial negotiations and operational execution. To succeed in this role, you’ll need: Proven experience scaling a high-growth technology startup. A strong technical background in Physics, Chemistry, Computer Science or a related scientific discipline. Experience within pharma, drug discovery, drug development or life sciences. Strong commercial and customer-facing experience, with the credibility to support complex technical sales conversations. The ability to quickly understand and communicate sophisticated scientific and technical concepts. A hands-on, builder mentality — comfortable creating processes, solving problems and wearing multiple hats. Dublin-based and comfortable with hybrid working, What’s on offer: Senior Leadership Package + significant equity Interested? If you have the technical credibility, commercial instincts and startup experience to help build a global business, Ingenio would like to hear from you. *****Apply to Ingenio directly for a confidential conversation***** #ChiefOperatingOfficer #COO #LifeSciences #LifeSciencesTechnology #DrugDiscovery #DrugDevelopment #PharmaTech #DeepTech #ComputationalScience #TechLeadership #StartupLeadership #ExecutiveJobs #DublinJobs #IrelandJobs #Hiring",
+   "criteria": {}
   },
   {
    "id": "4497516949",
@@ -76,7 +189,9 @@
    "searches": [
     "chief operating officer@European Union [remote]",
     "head of operations@Barcelona, Catalonia, Spain"
-   ]
+   ],
+   "description": "UPLIFT Founded in 2021, Uplift is a global executive search firm placing mid-to-senior and executive-level talent across EMEA, APAC, LATAM and the US. We’ve successfully placed leaders in 60 countries, partnering with international companies to build strong, future-ready leadership teams. Our Client A global industrial machinery group. The Role We are seeking an experienced and dynamic Chief Operating Officer (COO) to lead end-to-end operations across manufacturing, assembly, design, purchase, supply chain, quality, and after-sales service. The ideal candidate would have strong expertise in leading assembly of industrial machinery—especially printing, packaging, or converting equipment—and can scale operations with discipline and innovation. Key Responsibilities Lead overall operations to ensure efficient manufacturing/assembly, QA/QC, procurement, logistics, and service. Drive productivity, quality, and process excellence through Lean/Kaizen and structured improvements. Strengthen supply chain, optimize vendor management, control costs, and improve inventory efficiency. Partner with Sales team to ensure on-time machine delivery, installation, and superior customer service. Partner with finance team Develop operational plans, and budgets. Partner with HR team to build and mentor high-performing teams, fostering a culture of ownership, collaboration, and continuous improvement. Qualifications Bachelor’s degree in Mechanical/ Electrical/ Industrial Engineering/ related technical field; Technical understanding of printing machinery, production processes, or related equipment. Fluent in Spanish and English languages Experience 10 years’ experience in manufacturing/assembly of printing & packaging machinery Proven leadership experience in operations, supply chain, or a COO/Operations Head role. Strong understanding of machine assembly, vendor ecosystems, and technical service operations. Customer-focused, with strong problem-solving abilities. Excellent communication and people management abilities. What We Offer Leadership opportunity in a growing printing & packaging machinery business. Exposure to both manufacturing and trading operations. A culture that values accountability, innovation, and customer excellence.",
+   "criteria": {}
   },
   {
    "id": "4498544314",
@@ -88,7 +203,9 @@
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
     "chief operating officer@European Union [remote]"
-   ]
+   ],
+   "description": "Your New Role A growing specialist engineering organisation is seeking an experienced Chief Operating Officer (COO) / Group Operations Director to provide strategic and operational leadership across its operations in Ireland, the UK and Europe. Reporting directly to the Managing Director, this executive-level appointment offers the opportunity to play a pivotal role in the next phase of the company's development. The successful candidate will be responsible for driving operational performance, strengthening organisational capability, and ensuring the business is positioned to achieve its growth ambitions across multiple markets. Your New Company Our client is a well-established and expanding specialist engineering business delivering complex technical projects within a data centre environment across Ireland, the UK and Europe. The organisation operates within highly regulated, quality-focused environments and has earned a strong reputation for delivery excellence, technical expertise, and long-term client relationships. Predominantly working within data centre environments, the company supports the successful delivery of technically demanding projects through strong leadership, robust operational processes, and a culture of continuous improvement. As the business continues to expand its geographic reach and service offering, it is investing in senior leadership to ensure it has the operational structure, people, and governance required to support sustainable growth. The Opportunity This is a highly autonomous leadership role suited to an individual who enjoys building capability, driving performance, and delivering results through others. You will lead multi-regional operations, work closely with the Managing Director and senior leadership team, and take responsibility for converting strategic objectives into effective operational delivery. The position requires a commercially minded leader with a proven ability to improve operational effectiveness, develop high-performing teams, and create scalable processes that support business growth. Key Responsibilities Operational Leadership Provide leadership and oversight across operations in Ireland, the UK and Europe. Develop and enhance operational structures, systems, and processes to support business growth. Lead, mentor and develop senior operational managers and project leadership teams. Drive consistency, accountability, and best practice across all areas of delivery. Act as the senior escalation point for operational challenges and project delivery issues. Commercial & Financial Performance Hold responsibility for operational financial performance and business delivery objectives. Develop annual operational budgets and resource plans. Monitor performance across projects and business units, identifying opportunities to improve efficiency and profitability. Work closely with commercial stakeholders to ensure successful project outcomes and sustainable growth. Governance, Quality & Compliance Ensure operational activities are delivered in accordance with company policies, industry standards, and management systems. Champion a culture of quality, safety, and continuous improvement. Lead operational review meetings and performance management processes. Ensure appropriate governance and compliance standards are maintained across all locations. People & Organisational Development Develop and strengthen the operational leadership team. Support talent acquisition, succession planning, and leadership development initiatives. Foster a culture of accountability, collaboration, and professional growth. Build organisational capability to support future business objectives. Stakeholder Engagement Represent the organisation with key clients, partners, and external stakeholders. Provide regular operational and performance updates to the Managing Director and senior leadership team. Contribute to strategic business planning and organisational development initiatives. The Successful Candidate A",
+   "criteria": {}
   },
   {
    "id": "4495499408",
@@ -100,7 +217,9 @@
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
     "chief operating officer@European Union [remote]"
-   ]
+   ],
+   "description": "Chief Operating Officer (COO) – Lepolampi Group Etsimme kaupallisesti vahvaa hotellialan moniosaajaa kehittämään kolmen hotellin liiketoimintaa ja yhteisiä toimintamalleja. Lepolampi Group on kolmen hotellin muodostama suomalainen hotelliyhtiö, jonka portfolioon kuuluvat Hotelli Korpilampi, Hotelli Siuntio ja Hotelli Lepolampi. Hotellimme tarjoavat majoituksen lisäksi monipuolisia ravintola-, kokous-, juhla- ja hyvinvointipalveluita luonnonläheisissä ympäristöissä. Kehitämme määrätietoisesti liiketoimintaamme, palveluitamme ja yhteistä toimintamalliamme. Etsimme nyt joukkoomme Chief Operating Officeria (COO) vastaamaan konsernin kaupallisten toimintojen ja yhteisten liiketoimintaprosessien kehittämisestä yhdessä toimitusjohtajan ja hotellinjohtajien kanssa. COO:n roolissa yhdistyvät vahva kaupallinen ymmärrys, analyyttinen ote ja kyky viedä asioita käytäntöön. Hotellinjohtajat vastaavat itsenäisesti hotelliensa päivittäisestä operatiivisesta toiminnasta, henkilöstöstä ja palvelutuotannosta. COO:n vastuulla on konsernitason kaupallisen kokonaisuuden johtaminen, yhteisten toimintamallien kehittäminen ja liiketoiminnan tehokkuuden parantaminen. Keskeiset vastuualueesi 1. Kaupallinen johtaminen ja revenue management Majoituksen, kokousten ja juhlien kysynnän ennustaminen ja hinnoittelun optimointi. Jakelukanavien, hintapariteetin ja kampanjoiden hallinta sekä kilpailija-analyysit. Digitaalisen näkyvyyden ja myyntikanavastrategian kehittäminen. Yritys-, tapahtuma- ja matkailukumppanuuksien kehittäminen. 2. Myynnin johtaminen Vastaat myyntitiimin esihenkilötyöstä ja myynnin tavoitteellisesta kehittämisestä. Kehität myynnin prosesseja, toimintamalleja ja tuloksellisuutta. Luot yhtenäiset toimintamallit kolmen hotellin myynnin kasvattamiseksi. 3. Digitaalinen kehittäminen Vastaat konsernin hotelliliiketoiminnan järjestelmäkokonaisuuden ja digitaalisten työkalujen kehittämisestä. Edistät järjestelmien tehokasta hyödyntämistä, integraatioita ja liiketoimintaa tukevia digitaalisia ratkaisuja. 4. Yhteiset toimintamallit ja asiakaskokemus Kehität konsernin yhteisiä prosesseja, palvelustandardeja ja laadunhallinnan toimintamalleja yhteistyössä hotellinjohtajien kanssa. Kehität asiakaspolkua ja asiakaskokemusta sekä edistät parhaiden käytäntöjen jakamista hotellien välillä. Analysoit palveluiden kysyntää ja kannattavuutta. 5. Liiketoiminnan johtaminen tiedolla Kehität konsernin liiketoiminnan raportointia ja seurantaa. Määrittelet keskeiset seurattavat mittarit ja varmistat niiden hyödyntämisen päätöksenteossa. Seuraat liiketoiminnan kehitystä, analysoit tuloksia ja käynnistät tarvittavia kehitystoimenpiteitä. Mitä odotamme sinulta? Etsimme hotellialan ammattilaista, jolla on vahva kaupallinen osaaminen ja kyky tarkastella liiketoimintaa sekä strategisesta että käytännön näkökulmasta. Sinulla on: Kokemusta hotellialalta ja ymmärrystä majoitus-, ravintola-, kokous- ja tapahtumaliiketoiminnasta. Vahvaa osaamista revenue managementista, hinnoittelusta ja jakelukanavista. Näyttöjä kaupallisen toiminnan ja kannattavuuden kehittämisestä. Hyvä digitaalisten järjestelmien ja hotellialan teknologiaratkaisujen ymmärrys. Kokemusta myynnin johtamisesta ja tiimien kehittämisestä. Analyyttinen ja dataohjautuva työskentelytapa sekä vahva taloudellinen ymmärrys. Olet yrittäjähenkinen, oma-aloitteinen ja toimeen tarttuva kehittäjä. Viihdyt niin tunnuslukujen ja järjestelmien parissa kuin hotellien arjessa henkilöstön ja asiakkaiden kanssa. Osaat yhdistää kokonaisuuksien johtamisen konkreettiseen tekemiseen. Mitä tarjoamme? Tarjoamme mahdollisuuden päästä aidosti vaikuttamaan kasvavan hotelliyhtiön liiketoimintaan ja kehitykseen. Laaja ja monipuolinen vastuualue kolmen hotellin kokonaisuudessa. Mahdollisuus rakentaa ja kehittää yhteisiä toimintamalleja ja kaupallisia prosesseja. Tiivis yhteistyö toimitusjohtajan ja hotellinjohtajien kanssa. Välitön vaikutus liiketoiminnan tulokseen ja asiakaskokemukseen. Matalan hierarkian organisaatio, jossa päätöksiä tehdää",
+   "criteria": {}
   },
   {
    "id": "4452256481",
@@ -112,7 +231,9 @@
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
     "chief operating officer@European Union [remote]"
-   ]
+   ],
+   "description": "SumUp Limited is our Central Bank of Ireland regulated electronic money institution, and it's entering a defining period of its growth. As Chief Operating Officer, you'll take overall accountability for the firm's internal operations, working alongside the SumUp executive team to make sure our governance, resilience, and regulatory standards match the scale of what we're building. This is a rare chance to shape the operating backbone of a regulated fintech from a senior, board level seat, at a moment when the firm is actively strengthening its structure and controls to support future growth. What you'll do Set and deliver SumUp Limited's operational strategy in partnership with the senior leadership team Own the firm's outsourcing strategy, including governance, oversight, risk assessment, and the outsourcing register Maintain regulatory accountability documents, including the Statement of Responsibilities and the Management Responsibility Map under SEAR Act as a senior point of contact for the Central Bank of Ireland, supporting inspections and regulatory engagement Own operational resilience, business continuity, and wind down planning, including testing and incident response Provide regular operational reporting to the CEO, board, and Central Bank of Ireland on performance, risk, and compliance You'll be great for this role if… Significant senior leadership experience in an operations role within a Central Bank of Ireland regulated financial services firm or e-money institution Strong working knowledge of the Individual Accountability Framework, SEAR, and Fitness and Probity requirements, gained through holding or supporting a PCF role Track record of managing large, complex operational organisations across multiple markets Experience owning outsourcing governance, operational resilience frameworks, and regulatory compliance programmes Ability to deliver operational transformation and efficiency at scale while managing regulator relationships credibly and transparently Why you should join SumUp 🌎 Opportunity to work with a truly global, multicultural team from our homely, Dublin hub just steps from Harcourt Street Luas and charming Iveagh Gardens. This involves an office-first setup 🌈 Commitment to Diversity and Inclusion: be part of a workplace that values and promotes diversity, fostering an inclusive environment where everyone's perspectives are respected and embraced 🚀 Enrolment onto our VSOP programme: you will own a stake in SumUp's future success 📚 A dedicated annual L&D budget of €2000 for your individual development, which can be used to attend conferences and/or advance your career through further education 🏖 Generous time off: 25 days paid leave, plus bank holidays and special leaves 🏥 Well-being support: health insurance for you and your family, and subsidised gym membership when you stay active 🚲 Easy commute perks: participate in the Bike-to-Work or TaxSaver Commuter Ticket scheme 💼 Financial growth: retirement savings match—SumUp tops your contributions up to 5% 🌴 Break4me: 1-month sabbatical after 3 years of service🔗 Referral Bonus: earn additional rewards by referring talented individuals to join the SumUp team About SumUp Be empowered to do more that matters. At SumUp, we're on a mission to empower small businesses across the globe by providing simple and affordable tools that allow them to thrive. Today, over 4 million businesses in 37 markets rely on SumUp as their financial partner to manage payments, finance and customer relationships. Our commitment to small businesses is reflected in our diverse team of over 3,000 SumUppers from over 90 nationalities, united by global collaboration and an innovative mindset. Our core values lay the foundation for who we are and what we stand for, shaping our work culture and driving our success. We foster inclusivity and a continuous learning culture, providing a safe space for personal and professional growth. Our differences make us unique and strong as we strive t",
+   "criteria": {}
   },
   {
    "id": "4497522390",
@@ -124,7 +245,9 @@
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
     "head of operations@Barcelona, Catalonia, Spain"
-   ]
+   ],
+   "description": "We are Impress, the largest chain of digital orthodontic clinics in Europe. Recognised by Forbes as one of the fastest-growing HealthTech companies, we’ve revolutionised the invisible orthodontics industry by combining medical excellence with a seamless, high-converting digital patient journey. In Spain—our largest and flagship market with 40+ clinics nationwide —we generate thousands of high-intent leads every month. We are looking for a relentless, business-obsessed Country Manager to own our Spanish P&L, scale clinic profitability, and lead our country organisation to the next level. The Mission Reporting directly to the COO, you will act as the General Manager for Spain. You will directly lead our National Sales Manager (who oversees ~150 field sales staff across 4 regions), our Clinical Operations , and local support functions. Your #1 obsession: maximise country EBITDA, scale operational excellence across 40+ locations, and maintain an industry-leading patient experience ( NPS > 90 ). Your Responsibilities Own the Spanish P&L & Unit Economics: Hold full accountability for monthly and annual revenue, gross margin, staffing efficiency, and EBITDA across 80+ clinics. Identify underperforming centres fast and deploy structural turnaround plans. Lead & Align Country Leadership: Manage, challenge, and empower the National Sales Manager, Clinical Leads, and Area Management to ensure tight alignment between aggressive commercial conversion and medical excellence. Drive Operational Excellence & NPS (> 90): Standardise SOPs across every clinic to guarantee a flawless, consistent patient journey, high treatment acceptance, and top-tier brand image. Bridge HQ and the Field: Act as the executive link between Barcelona HQ and local operations—translating global strategy into crisp local execution, driving daily accountability, and maintaining a fast-paced, entrepreneurial culture. Protect Compliance & Manage External Stakeholders: Ensure 100% compliance with Spanish sanitary regulations, medical protocols, and labour frameworks. Lead high-stakes negotiations with landlords, strategic partners, and governing bodies. What You Need to Be Successful: Proven Multi-Site P&L Leader: 10+ years of experience as a Country Manager, General Manager, or Retail/Operations Director leading large B2C multi-location networks (40+ sites) in Spain. High-Touch B2C Retail DNA: Strong background in fast-paced, customer-centric sectors (Optical/Audiology, Medical Aesthetics, Healthcare Services, Fitness, or Specialised Retail)—where conversion, unit economics, and customer experience drive growth. Data-Obsessed & Analytical: You manage by numbers, dissect P&Ls and conversion funnels effortlessly, and know how to turn around underperforming regions fast. Hands-On Scale-Up Mindset: You thrive in lean, fast-moving environments. You combine executive vision with a roll-up-the-sleeves attitude and enjoy spending time in clinics across Spain. Languages & Mobility: Bilingual/Fluent in Spanish and English (mandatory for daily reporting to C-level/HQ). Based in Madrid or Barcelona with frequent travel nationwide. What We Offer: High-Impact Executive Role: Full P&L ownership of our flagship market, working directly with the COO and C-level leadership in one of Europe’s fastest-growing scale-ups. Tools & Perks: Full travel expenses covered, modern clinics, and discounts on Impress treatments. At Impress we cultivate a culture of inclusion and diversity. We celebrate our employees' individual strengths, views, and experiences and we encourage all candidates to apply, without regard to race, color, religion, gender identity, sexual orientation, age, national origin, disability, or any other factor. Our differences allow us to be a better team that makes better decisions, drives innovation and delivers better results. 🌈💪",
+   "criteria": {}
   },
   {
    "id": "4497537013",
@@ -136,7 +259,9 @@
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
     "head of operations@Barcelona, Catalonia, Spain"
-   ]
+   ],
+   "description": "Ets Director/a de Planta o d’Operacions? Has gestionat equips multidisciplinaris i projectes de millora contínua amb impacte en la productivitat, la qualitat i la rendibilitat? Resideixes a Osona o voltants, o tens disponibilitat per desplaçar-te? Si és així, aquesta oportunitat et pot interessar! Des de LHH , per a una companyia multinacional líder en el seu sector, busquem incorporar un/a Director/a de Planta per liderar l’activitat industrial d’una planta productiva estratègica. Tindràs la responsabilitat de definir i executar l’estratègia industrial de la planta, garantint la seguretat, la qualitat i la rendibilitat del negoci, impulsant alhora l’excel·lència operativa i el desenvolupament de les persones. Quines seran les teves funcions? Definir i implementar l’estratègia industrial de la planta, alineant els objectius operatius amb l’estratègia global de la companyia. Liderar la producció i garantir el compliment dels estàndards de qualitat, servei, seguretat i eficiència establerts per l’organització. Gestionar el pressupost d’operacions, fent un seguiment continu dels principals KPI’s industrials i promovent accions correctives davant possibles desviacions. Impulsar projectes de millora contínua, Lean Manufacturing, 5S, gestió visual i optimització de processos per incrementar la productivitat i reduir ineficiències. Coordinar les àrees de Producció, Qualitat, Enginyeria, Millora Contínua, Supply Chain, Recursos Humans i Finances per assegurar una gestió integral de la planta. Desenvolupar i liderar equips, fomentant una cultura de responsabilitat, col·laboració, orientació a resultats i millora contínua. Garantir el compliment de les normatives de seguretat, medi ambient, qualitat i sostenibilitat aplicables a l’operació industrial. Actuar com a interlocutor/a clau amb la direcció regional, facilitant la presa de decisions mitjançant l’anàlisi, el seguiment de resultats i una comunicació efectiva de riscos i oportunitats. Què esperem de tu? Titulació universitària en Enginyeria, Organització Industrial o similar. Experiència consolidada liderant operacions industrials en plantes productives. Experiència gestionant equips multidisciplinaris i desenvolupant comandaments intermedis. Sòlids coneixements en gestió de la producció, planificació, costos industrials, pressupostos i control de KPI’s. Experiència impulsant iniciatives de millora contínua i excel·lència operativa en entorns industrials. Nivell alt d’anglès per interactuar amb equips internacionals. Capacitat de lideratge, visió estratègica, orientació a resultats i habilitat per gestionar el canvi. Què s’ofereix? Posició estratègica amb responsabilitat sobre la gestió integral d’una planta industrial. Projecte estable amb capacitat real d’influència en l’evolució del negoci i de les operacions. Entorn dinàmic, internacional i orientat a la millora contínua. Paquet retributiu competitiu d’acord amb l’experiència aportada: 80.000 - 100.000 € SBA + 15% variable. T’hi esperem!",
+   "criteria": {}
   },
   {
    "id": "4496120634",
@@ -160,7 +285,9 @@
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
     "strategy and operations@Barcelona, Catalonia, Spain"
-   ]
+   ],
+   "description": "Ubicación: Barcelona L'Hospitalet de Llob, ES, 08908 Fecha de publicación: 4 dic 2026 ¿Te defines por tu talento y tu visión? Entonces, tú también puedes marcar la diferencia. Únete a un entorno profesional que contribuye a la transformación de empresas y sociedad. Alcanza tus metas, supera tus límites y únete a una firma que va más allá de los servicios profesionales. Porque marcar la diferencia no es solo algo que decimos. Es lo que hacemos. Desarrolla tu carrera con nosotros. Acerca del empleo ¿Tienes experiencia en consultoría y te motiva ayudar a entidades financieras a transformar su negocio en un entorno competitivo en constante evolución? En el equipo de FS Strategy & Transformation buscamos incorporar un/a Senior Consultant para nuestras oficinas de Barcelona. Te incorporarás a un equipo en crecimiento, con alta exposición a cliente y responsabilidad progresiva desde fases tempranas de los proyectos. ¿Qué harás? (impacto real en cliente) Contribuirás directamente a la transformación y rentabilidad de los modelos de negocio de entidades líderes del sector financiero en España. Trabajarás en proyectos de estrategia y transformación en 5 grandes frentes: Estrategia y crecimiento orgánico: definición de planes estratégicos, ideación y co-creación de palancas de crecimiento como nuevas líneas de servicio y modelos. Customer Centric & CX: definición de la estrategia de experiencia de cliente, optimización de customer journeys (CJs) y planes de captación, vinculación y fidelización. Transformación & Digitalización: rediseño y optimización de procesos (front/middle/back), mejora de la operativa y acompañamiento en la implantación. Tecnologías disruptivas aplicadas al negocio: uso de IA generativa, process mining, digital tools, etc., con foco en evolución hacia entidades data-driven. Nuevas formas de trabajo: agile, digital workplace y mejora de la experiencia del empleado. Además, impulsamos iniciativas transversales de alto interés: sostenibilidad / ESG y virtual assets & blockchain (VA&B). Trabajamos en verticales como banca, seguros, servicers, Asset & Wealth Management (A&WM) y nuevos incumbents. Tendrás la oportunidad de asumir progresivamente la responsabilidad de workstreams, estructurar recomendaciones y presentarlas con autonomía al cliente. ¿Qué buscamos? Buscamos un perfil que cumpla con los siguientes requisitos: Experiencia (2-5 años) en consultoría (estrategia y/o transformación) en banca/seguros y/o experiencia equivalente en industria en roles de análisis, planificación, transformación o desarrollo de negocio. Titulación en ADE, Economía o Ingeniería (posgrado, un plus). Capacidad analítica (cuantitativa/cualitativa), síntesis y pensamiento estructurado para entender necesidades ambiguas y convertirlas en soluciones concretas (recomendación + plan + impacto) Sólida capacidad de elaboración de materiales trabajando con PowerPoint y Excel. Buena comunicación y capacidad para interactuar con interlocutores senior (incl. Dirección), apoyando la toma de decisiones de negocio. Autonomía y ownership para llevar workstreams/proyectos, proponer mejoras y detectar oportunidades de valor para el cliente Inglés avanzado (otros idiomas, un plus). Además te ayudará a destacar si aportas conocimiento del sector financiero, y/o exposición a data y/o payments. ¿Qué ofrecemos? Te incorporarás a una compañía y a un departamento líder en la consultoría de negocio en el sector financiero, con un plan de carrera ambicioso y oportunidades reales de desarrollo profesional a largo plazo, trabajando en proyectos de envergadura para las principales entidades del mercado, directamente con puestos de alta dirección, en un entorno dinámico y exigente. ¿Qué valor añadido te podemos aportar? Un gran ambiente de trabajo, tanto dentro como fuera de la oficina Oportunidades internacionales y red de contactos global Formacióncontinuay plan de carrera a tu medida Salario competitivo y plan de remuneración flexible 31 días laborables de vacacione",
+   "criteria": {}
   },
   {
    "id": "4496711040",
@@ -184,7 +311,9 @@
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
     "strategy and operations@Barcelona, Catalonia, Spain"
-   ]
+   ],
+   "description": "Glovo is part of the Delivery Hero Group, the world’s pioneering local delivery platform, our mission is to deliver an amazing experience — fast, easy, and to your door. We operate in around 65 countries worldwide. Headquartered in Berlin, Germany. Delivery Hero has been listed on the Frankfurt Stock Exchange since 2017 and is part of the MDAX stock market index. Job Description Job Ref ID: JR0086166 YOUR MISSION At Glovo, every order is a promise: the right courier, at the right restaurant, at the right time, at the right cost. Across our International markets, that promise depends on a live balance of courier supply and demand that shifts every hour and every season, in some of the most competitive delivery markets we operate in. Your mission is to keep that balance sharp, so each market delivers faster, runs more efficiently and supports growth. As Supply Operations Lead in our International team, you will own supply performance across the PLECA region with comprises, turning data into clear priorities and actions that move delivery time, courier efficiency and cost per order. You will lead a high-performing team, act as a strategic partner to country General Managers and Heads of Operations, and build the standardised operating models that prepare every market for growth, seasonality and competition. THE JOURNEY Analyse operational data obsessively to identify trends, uncover root causes and define priorities that drive meaningful improvements for a great customer experience. Translate insights into clear action plans that improve delivery time, rider efficiency and cost performance. Help to hire, manage and develop a high-performing Operations team, setting clear expectations, ownership and growth paths. Own operational performance excellence metrics end-to-end, ensuring strong courier supply balance, delivery experience and partner operations. Understand, deep-dive and standardise scalable operating models across cities through supply readiness for seasonality, business growth and operational shifts. Work closely with the General Managers and Heads of Operations as a strategic partner, contributing to key decisions and supporting market-level priorities. Collaborate with global operations and cross-functional teams to deploy new tools, processes and products launches consistently. Establish strong relationships with key operational stakeholders, including courier communities and third-party fleet partners Qualifications WHAT YOU WILL BRING TO THE RIDE 3-5 years of experience in high paced environments such as operations, consulting, logistics, marketplace ops or similar fast-moving companies. Experience owning projects and leading teams in technical assignments. Bachelor’s/Master’s degree in Engineering, Economics, Business or a related field. An MBA or equivalent post-graduate program is a strong plus, especially if paired with operational experience in on-demand or last-mile delivery. Strong analytical capability, problem solving and data driven decision-making. You’re comfortable exploring dashboards, running pivot tables and using data to inform decisions and challenge assumptions. SQL or advanced Excel skills are a plus. Experience in KPIs creation & tracking, team delegation and understanding of marketplace or delivery business models, with the ability to align multiple stakeholders (Commercial, Legal, Partner & Courier Ops, Product and others) based on the company’s goals. Confidence in negotiating with external partners, from large organisations to courier communities and third-party fleets, while being able to clearly communicate Glovo’s value proposition. Excellent communication skills in English (B2+), both written and verbal. Hands-on mentality. You can zoom out on strategic topics, but you are willing to deep dive into details when the situation demands it. Ability to establish strong ways of working and comfort managing multiple priorities, stakeholders and tight timelines in a high-growth competitive envir",
+   "criteria": {}
   },
   {
    "id": "4498571519",
@@ -196,7 +325,9 @@
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
     "strategy and operations@Barcelona, Catalonia, Spain"
-   ]
+   ],
+   "description": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way. So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience. We are on an incredible journey to build a global leading company, with a unique culture . We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR. Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond. ⭐️ The Senior Revenue Operations job Our Business Strategy & Operations team runs the most critical, strategic, and data-driven projects at Alan. It sits at the intersection of Sales, Product, and Finance, and covers four core areas: sales strategy and planning, sales effectiveness, sales enablement, and business segment leadership. You'll be joining the Sales Effectiveness team , whose mission is to make our sales organization run at its best across France, Belgium, Spain, and Canada. This team is a key lever on one of the company's most watched metrics: our customer acquisition cost. Why is this role interesting? High-impact scope : You'll work across the full sales organization, from Account Executives to BDRs, Account Management, and Customer Success Managers. Real ownership : You'll own initiatives end to end, from strategy and design to execution and adoption, not just delivery. Builder's playground : You'll have access to a modern stack, combining low-code tools, AI (Dust, Claude), Salesforce, and SQL, to ship things fast and at scale. Tangible results : Recent examples from our roadmap include fully automating slide deck generation for Sales (saving 1,000+ hours per year) and building an AI-powered outbound machine reaching a 15% discovery rate. What will you do with us? You'll own effectiveness initiatives end to end, setting the roadmap, designing the solution, building it, driving execution, and managing change across the organization. You'll spend meaningful time in the field to spot gaps in our sales process, then design smarter workflows by eliminating steps and increasing automation. You'll evaluate new tools and technologies, run tests, and roll out what works. You'll mostly work with low-code tools (like Zapier or n8n), AI, Salesforce, SQL via Metabase, and whatever else the job calls for. Enablement is a key part of the role: you'll shadow, train, measure adoption, and iterate until change sticks. Learn more about the exciting challenges tackled by the team by reading this article about Carlos Targhetta's role at Alan 👀 ⭐ Is it you we're looking for? You'll be a great fit for the Revenue Operations team at Alan if you: Have at least 5 years of experience in RevOps / Sales Ops / Sales Effectiveness , several of them spent hands-on building the sales machine. You own initiatives end-to-end (scope, design, build, measure); Demonstrate strong ownership and project management skills, and are comfortable running initiatives; Have a builder mindset and love being hands-on; Are confident with change management , including shadowing, training, measuring adoption, and iterating; Can write and own SQL queries yourself (joins, basic data modeling), not just read them. Have proven experience with low-code tools and integrations (e.g. Clay, Make, Zapier, or equivalent) to build scalable workflows Have configured Sale",
+   "criteria": {}
   },
   {
    "id": "4497374195",
@@ -208,7 +339,9 @@
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
     "business operations@Spain"
-   ]
+   ],
+   "description": "At Aristocrat, our mission is to bring happiness to life through the power of play. As a world leader in Gaming & Entertainment, we push the boundaries of innovation, creativity, and technology. Our team of over 3000 employees operates in 90 countries, delivering outstanding results. We are looking for an ambitious and proven Operations Manager to join our European Integration Centre (EUIC) in Barcelona. This role is integral to ensuring flawless and efficient operations, contributing to our global success. If you are determined to drive continuous improvement and lead a world-class team, this opportunity is uniquely exciting! What You'll Do Manage day-to-day operational performance, including budget tracking, productivity, workflow efficiency, and team performance. Build strong, collaborative relationships with local and regional leaders across various functions, as well as global functional resources, to align operational priorities and ensure efficient execution. Communicate proactively with key collaborators and direct teams to ensure clear understanding and carrying out of priorities, expectations, risks, and operational actions. Identify and implement guidelines across manufacturing, fulfillment, warehousing, and logistics processes. Support European sales and operations planning by ensuring EUIC operational readiness to meet customer demand, revenue targets, regional delivery requirements, and service expectations. Coordinate general operations of the EUIC, including production, logistics, warehousing, facilities and maintenance, inventory control, customer service, and regional fulfillment activities. Build team capability, engagement, and accountability through mentoring direct reports and supporting a positive workplace culture passionate about collaboration and ownership of outcomes. Champion safety, wellbeing, and quality across the EUIC by ensuring a safe working environment and adherence to quality standards. Maintain and improve local policies, procedures, and standard operating practices for safe, efficient, and effective operations. Translate regional operational plans into clear team objectives, measurable benchmarks, and continuous improvement actions to support the company’s strategic priorities in Europe. Contribute to operational planning for future business changes, including capacity planning, customer service, quality, cost reduction, compliance, and process improvement initiatives. Ensure compliance with company policies, safety standards, regulatory requirements, and internal compliance obligations. What We're Looking For Degree or equivalent experience in Business Management, Logistics, Warehousing, Supply Chain, Engineering, or a related field. Over 5 years of experience in Supply Chain, Manufacturing, Logistics, or Operations management positions. Demonstrated experience leading operational teams, including performance management, mentoring, and capability development. Experience in a European operations setting, preferably within manufacturing, integration, logistics, fulfillment, or regulated gaming technology activities. Strong communication and collaborator management skills, with the ability to engage direct teams and cross-functional partners while promoting collaboration and accountability. Submitt your CV in English. Aristocrat Gaming is a part of Aristocrat and the world’s number one premium provider of casino games, innovative technology, and customer-experience solutions. We have over 70,000 electronic game machines and 10+ creative studios, and have been ranked as the #1 top game supplier for five consecutive years. Aristocrat Gaming supports every facet of gaming floor operations from product to sales, systems, and service. Our products are renowned for innovative hardware, vivid graphics, groundbreaking mechanics, and superior performance, and our creative and technical talent is the best in the industry. This job description may have been reviewed and enhanced using AI-assisted tool",
+   "criteria": {}
   },
   {
    "id": "4445771171",
@@ -220,7 +353,9 @@
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
     "business operations@Spain"
-   ]
+   ],
+   "description": "About Revolut People deserve more from their money. More visibility, more control, and more freedom. Since 2015, Revolut has been on a mission to deliver just that. Our powerhouse of products — including spending, saving, investing, exchanging, travelling, and more — help our 85+ million customers get more from their money every day. As we continue our lightning-fast growth,‌ 2 things are essential to our success: our people and our culture. In recognition of our outstanding employee experience, we've been certified as a Great Place to Work™. So far, we have 15,000+ people working around the world, from our offices and remotely, to help us achieve our mission. And we're looking for more brilliant people. People who love building great products, redefining success, and turning the complexity of a chaotic world into the simplicity of a beautiful solution. About The Role At Revolut, Operations means problem-solving at scale. Our team tackles the company’s toughest challenges with speed, precision, and creativity. They design systems that unlock efficiency and power global growth. We're looking for a Strategy & Operations Manager to play a critical role in delivering and scaling crypto products, ensuring full compliance with regulatory requirements. This is a unique opportunity to be at the forefront of crypto adoption in Europe, delivering financial innovation through sound operations. Watch this video from our team members about what goes into being a Strategy & Operations Manager at Revolut. Up to shape what's next in finance? Let’s get in touch. What You'll Be Doing Owning key operational processes for crypto products Leading new initiatives, from concept through execution, across Engineering, Legal, Product, Risk, and Treasury Designing scalable, resilient processes that meet compliance and regulatory standards across multiple regions Collaborating with internal and external partners (e.g., crypto issuers, blockchain providers, liquidity venues, custodians, etc.) Monitoring and improving key performance metrics for crypto operations and product health Supporting new market launches and adapting crypto operations to jurisdictional requirements Researching best practices in the market and recommending innovations for our roadmap Partnering with Product Managers to influence prioritisation and customer experience What You'll Need 4+ years of experience in operations, strategy, product, or consulting roles in high-growth or fast-paced environments A track record of owning projects end-to-end and driving measurable outcomes Excellent problem-solving skills and the ability to operate in ambiguity A data-driven mindset and to comfortable using tools like Excel or SQL Excellent communication and stakeholder management skills An interest in crypto and blockchain ecosystems (products, infrastructure, regulatory landscape) Nice to have Experience working on crypto, digital asset, or fintech products Exposure to regulated environments, especially in financial services and crypto Building a global financial super app isn’t enough. Our Revoluters are a priority, and that’s why in 2021 we launched our inaugural D&I Framework, designed to help us thrive and grow everyday. We're not just doing this because it's the right thing to do. We’re doing it because we know that seeking out diverse talent and creating an inclusive workplace is the way to create exceptional, innovative products and services for our customers. That’s why we encourage applications from people with diverse backgrounds and experiences to join this multicultural, hard-working team. Important notice for candidates: Job scams are on the rise. Please keep these guidelines in mind when applying for any open roles. Only apply through official Revolut channels. We don’t use any third-party services or platforms for our recruitment. Always double-check the emails you receive. Make sure all communications are being done through official Revolut emails, with an @revolut.com domain. W",
+   "criteria": {}
   },
   {
    "id": "4496118845",
@@ -232,7 +367,9 @@
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
     "business operations@Spain"
-   ]
+   ],
+   "description": "Somos una compañía global, líder en el desarrollo de infraestructuras regenerativas que generan un impacto positivo en la sociedad. Nuestra plantilla, formada por más de 65.000 profesionales y presente en más de 40 países de los cinco continentes, contribuye a nuestra misión de diseñar un planeta mejor. Buscamos personas que quieran marcar la diferencia, promover el desarrollo sostenible y encontrar soluciones a los mayores desafíos globales, incluidos el cambio climático, la sobrepoblación y la escasez hídrica. Únete a nosotros en la búsqueda de soluciones para lograr un futuro sostenible. ACCIONA, en su división de Facility Services, selecciona un/a Jefe/a de Operaciones para incorporarse a la Gerencia Norte, con ubicación en Zaragoza. Descripción del puesto La persona seleccionada colaborará, junto con el/la Gerente y bajo su dirección, en la gestión integral de la zona norte, proporcionando soporte técnico y operativo en la prestación de los servicios, así como en el control económico del negocio y la coordinación de los equipos de operaciones. Asumirá progresivamente responsabilidades delegadas por Gerencia, en función de las necesidades del negocio, y actuará como respaldo directo del/de la Gerente, asumiendo la responsabilidad y el control de la delegación en su ausencia. Será responsable de supervisar la correcta ejecución de los contratos de servicios, planificando, optimizando y controlando los procesos desarrollados en los distintos centros de trabajo, con el objetivo de garantizar el cumplimiento de los estándares de calidad, las condiciones contractuales y los costes establecidos. Funciones principales · Colaborar en la gestión integral de la zona, dando soporte y coordinando a los distintos equipos de operaciones (gestores/as, supervisores/as, jefes/as de proyecto, site managers, PRL, RRLL, etc.). · Gestionar y supervisar los contratos de servicios, realizando el seguimiento de su actividad y de sus cuentas de resultados. · Planificar y supervisar la actividad de los equipos a su cargo, garantizando la calidad del servicio durante todas sus fases de ejecución. · Realizar el seguimiento y control económico de los contratos, elaborando el precierre mensual de resultados para su reporte a Gerencia. · Colaborar con los/as gestores/as en la elaboración de planes de acción orientados a mejorar la rentabilidad de los servicios. · Mantener reuniones periódicas con los/as gestores/as para realizar el seguimiento de su desempeño y con Gerencia para revisar la evolución económica de los clientes y definir estrategias de mejora. · Gestionar y controlar pedidos, así como resolver incidencias y promover acciones de mejora continua. · Velar por el cumplimiento de la normativa de Prevención de Riesgos Laborales. · Mantener la interlocución con los comités de empresa. · Participar en la elaboración de ofertas y en los procesos de licitación. · Realizar el seguimiento de la calidad de los servicios y proponer mejoras innovadoras en su ejecución. · Impulsar el desarrollo y la promoción interna de los equipos a su cargo. · Colaborar estrechamente con el Departamento de Desarrollo de Negocio en el análisis y planificación de las oportunidades de crecimiento de la zona. · Participar en mesas de trabajo y foros internos orientados a la mejora de los procesos de la compañía. Requisitos del candidato - Formación universitaria. - Aprox. 5 años de experiencia demostrable en la gestión de servicios. - Conocimientos en normativa aplicable. - Experiencia en gestión de cuentas de resultados. - Manejo avanzado de paquete Office (Excel) y buen manejo de informática. - Persona proactiva, organizada, con capacidad de liderazgo, orientación al cliente. Somos una compañía que valora la diversidad como fuente de talento y por ello trabajamos para impulsar un entorno inclusivo en el que se promueve el respeto, la pertenencia y el compromiso de forma que todas las personas puedan participar en igualdad de oportunidades. Invitamos a todas las personas a",
+   "criteria": {}
   },
   {
    "id": "4496133408",
@@ -244,7 +381,9 @@
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
     "expansion manager@European Union [remote]"
-   ]
+   ],
+   "description": "Sales Line is looking for a Business Development Manager Italy for an international technology company, leader in Intelligent Transportation Systems and digital mobility solutions. Who are we? Sales Line is a headhunting company operating across Italy and Europe, supporting over 140 SMEs and multinational companies. Who is our client? Our client is a publicly listed German technology company with approximately 40 years of experience, a strong international presence and a solid track record of growth. The company develops advanced software and integrated solutions that support the digital transformation of public transportation worldwide. Who are we looking for? We are looking for a Business Development Manager Italy to lead the company's commercial expansion and become its key business reference in the Italian market. This is a strategic, entrepreneurial opportunity to transform an existing local presence into a broader, structured commercial operation. The successful candidate will operate with significant autonomy, building long-term customer relationships and creating the foundations for sustainable growth in close collaboration with international teams. Are you already selling technology solutions to public transport operators and authorities in Italy? Are you ready to move from managing a sales territory to shaping an entire market? Must have? Proven experience selling technology solutions or complex B2B systems directly to Italian public transport operators and transport authorities , with an established network of customer relationships. At least 5 years of experience in public procurement and tender-related activities , combined with a strong business development background. Want to know more? Read on… What does the Business Development Manager Italy do? Define and execute the Italian market development strategy, establishing commercial priorities and identifying growth opportunities. Build and strengthen relationships with public transport operators, transport authorities and senior decision-makers. Develop a qualified sales pipeline, monitoring upcoming public tenders, investment programmes and market developments. Promote the company's portfolio of software and integrated mobility solutions, including ticketing, fleet management and passenger information systems. Drive new customer acquisition and grow existing strategic accounts through cross-selling, upselling and additional projects. Support international bid teams with market intelligence, competitive analysis, customer insights and commercial guidance. Collaborate with global sales, engineering and project delivery teams to develop tailored proposals and support complex negotiations. Coordinate customer requirements and commercial activities through the handover to the responsible sales and proposal teams. Represent the company at industry events and conferences, strengthening its visibility in Italy. Coordinate marketing campaigns and customer engagement initiatives to support market development. Maintain oversight of the existing automatic passenger counting (APC) business while expanding into larger integrated projects. Ideal candidate At least 5 years of relevant experience in public procurement, tender management and complex B2B sales. Established customer relationships with Italian public transport operators and transport authorities, with direct access to key decision-makers. This is a mandatory requirement. Background in technology providers serving public transportation, intelligent transport systems (ITS), or companies supplying complex B2B solutions to the sector. Proven success in consultative enterprise selling, business development and strategic account management. Experience selling software or integrated technology solutions, preferably in ticketing, fleet management or mobility systems. Strong understanding of complex tender processes, multiple stakeholders and extended sales cycles. Entrepreneurial mindset, strategic vision and the ability to ",
+   "criteria": {}
   },
   {
    "id": "4474356096",
@@ -339,7 +478,8 @@
    "url": "https://www.linkedin.com/jobs/view/4496129279",
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
-    "growth lead@Spain"
+    "growth lead@Spain",
+    "GTM transformation@Spain"
    ]
   },
   {
@@ -364,6 +504,309 @@
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
     "entrepreneur in residence@European Union"
+   ]
+  },
+  {
+   "id": "4497529395",
+   "title": "HealthTech Co-Founder / Head of Product",
+   "company": "Jobgether",
+   "location": "Netherlands",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4497529395",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "founding team@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4497516768",
+   "title": "HealthTech Co-Founder / Head of Product",
+   "company": "Jobgether",
+   "location": "France",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4497516768",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "founding team@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4486181274",
+   "title": "Chief Technology & Product Officer (CPTO)",
+   "company": "StrangeBee",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4486181274",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "founding team@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4498589437",
+   "title": "Director/a Growth Iberia | Madrid",
+   "company": "Page Executive",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4498589437",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4496124219",
+   "title": "Director/a Growth Iberia | Madrid",
+   "company": "Michael Page",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4496124219",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4498575680",
+   "title": "Customer Strategy & Planning Director Iberia",
+   "company": "The Magnum Ice Cream Company",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4498575680",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial director@Spain",
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4482464752",
+   "title": "Commercial Director - Bilbao (m/f/d)",
+   "company": "Sanoptis",
+   "location": "Bilbao, Basque Country, Spain",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4482464752",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4492072109",
+   "title": "Product Owner Learning Content (AI enabled) (w/m/d) - Umschulungsstandort",
+   "company": "Karriere Tutor GmbH",
+   "location": "Munich, Bavaria, Germany",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4492072109",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "edtech product manager@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4492070237",
+   "title": "Product Owner Learning Content (AI enabled) (w/m/d) - 100% Remote",
+   "company": "Karriere Tutor GmbH",
+   "location": "Germany",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4492070237",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "edtech product manager@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4489514033",
+   "title": "Sr Product Manager - Virality, Referrals & KOL",
+   "company": "Kraken",
+   "location": "Spain",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4489514033",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "fintech product manager@Spain"
+   ]
+  },
+  {
+   "id": "4490590670",
+   "title": "Senior Product Manager, xP&A",
+   "company": "Lucanet",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4490590670",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "fintech product manager@Spain"
+   ]
+  },
+  {
+   "id": "4498286425",
+   "title": "Senior Product Marketing Manager, Industries",
+   "company": "Mistral",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4498286425",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "GTM transformation@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4488917700",
+   "title": "Product Marketing Manager",
+   "company": "Oneflow",
+   "location": "Stockholm, Stockholm County, Sweden",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4488917700",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "GTM transformation@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4498506782",
+   "title": "GTM & Product Marketing Manager",
+   "company": "IRiS Grupo Tecnológico",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4498506782",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "GTM transformation@European Union [remote]",
+    "GTM transformation@Spain"
+   ]
+  },
+  {
+   "id": "4491710765",
+   "title": "Senior Product Marketing Manager",
+   "company": "Appfire",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4491710765",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "GTM transformation@European Union [remote]",
+    "GTM transformation@Spain"
+   ]
+  },
+  {
+   "id": "4473553742",
+   "title": "Senior Product Marketing Manager",
+   "company": "Appfire",
+   "location": "Warsaw, Mazowieckie, Poland",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4473553742",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "GTM transformation@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4498519419",
+   "title": "GTM Global Industrial Segment Manager",
+   "company": "Mur&Partners",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4498519419",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "GTM transformation@Spain"
+   ]
+  },
+  {
+   "id": "4497560594",
+   "title": "Senior Product Manager, EMEA (Endoscopy, Product Marketing Team - Downstream)",
+   "company": "Boston Scientific",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4497560594",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "GTM transformation@Spain"
+   ]
+  },
+  {
+   "id": "4497506863",
+   "title": "Global Solutions Marketing Manager.",
+   "company": "NAGRA",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4497506863",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "GTM transformation@Spain"
+   ]
+  },
+  {
+   "id": "4472189588",
+   "title": "Global Head of Business Development Strategy & Planning",
+   "company": "Fever",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4472189588",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4498513274",
+   "title": "Pricing & Revenue Manager",
+   "company": "VivaGym",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4498513274",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4497501637",
+   "title": "Pricing & Commercial Performance Manager H/F",
+   "company": "Mercuri Urval",
+   "location": "Greater Lyon Area",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4497501637",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial excellence@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4489258905",
+   "title": "RGM Analyst",
+   "company": "Kraft Heinz",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4489258905",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial excellence@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4463386947",
+   "title": "RGM Manager",
+   "company": "Diageo",
+   "location": "Budapest, Budapest, Hungary",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4463386947",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial excellence@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4489944411",
+   "title": "Commercial Analyst, Sweden & Norway",
+   "company": "Hero",
+   "location": "Sundbyberg, Stockholm County, Sweden",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4489944411",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial excellence@European Union [remote]"
    ]
   },
   {
@@ -450,7 +893,8 @@
    "date": "2026-12-03",
    "url": "https://www.linkedin.com/jobs/view/4498126690",
    "searches": [
-    "head of product@Barcelona, Catalonia, Spain"
+    "head of product@Barcelona, Catalonia, Spain",
+    "edtech product manager@European Union [remote]"
    ]
   },
   {
@@ -529,7 +973,8 @@
    "date": "2026-12-03",
    "url": "https://www.linkedin.com/jobs/view/4481760626",
    "searches": [
-    "monetization product manager@European Union [remote]"
+    "monetization product manager@European Union [remote]",
+    "edtech product manager@European Union [remote]"
    ],
    "description": "About Voodoo Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. Team The Engineering & Data team builds innovative tech products and platforms to support the impressive growth of their gaming and consumer apps which allow Voodoo to stay at the forefront of the mobile gaming industry. Helix is our flagship Ad-Network team of around 60 top-tier engineers and data scientists spanning backend, mobile SDKs, data engineering, infrastructure, and AI. Helix has evolved beyond powering Voodoo's own gaming portfolio—our technology is now directly integrated into games from external, third-party publishers worldwide. Operating across millions of third-party devices in real-time bidding environments creates unique technical challenges around SDK performance, ultra-low latency, and intelligent automation. Within Helix, you'll join the RTB team, the group that owns the bidder and the services behind it that help it take the optimal bidding decision. Bidder, pricing, models and data are all built in-house, so nothing is out of reach when you want to change how a bid gets made. You will work with expert backend and machine-learning engineers in real-time bidding, on a system that prices ad requests across mobile gaming in real time, at a scale few teams get to work at. Role We’re looking for a Senior Product Manager - Real Time Bidding to join our Engineering & Data team. In this role, you’ll drive product decisions across the full bidding pipeline. You'll own projects end-to-end: roadmap, trade-offs, shipping, and cross-team contract. You will also: Own the roadmap of the bidding pipeline. How we target, price, pace and cap, and what goes live in the bid path and when. Own the delivery. Adapt to changes, set clear priorities, communicate effectively Own experimentation as a product. Other teams test ideas on the bidder through the framework we build. You make sure they can run the experiments they need, trust the results, and get an answer fast. Keep the pieces fitting together. You spot a change in one team that will break another before it reaches production. Contribute to the product strategy beyond your scope. Profile (Must have) Experience in programmatic advertising. You have worked on pricing, bidding or auction logic on a DSP, bidder or exchange, you know the pipeline from bid request to win, and you can explain the business impact of your work. Analytical mindset. You back decisions with data and understand the statistical basis of pricing and experimentation. You own outcomes across teams. When a change in one team is about to break another, you catch it and drive the fix before it ships. You use AI tooling daily to write specs, analyse data and prototype, and you move faster because of it. Profile (Nice to have) Mobile user acquisition: app install campaigns, attribution or mediation. Experience working with ML or data science teams. Supply-side experience: ad exchange or SSP. Background in statistics, operations research or economics. Benefits Competitive salary based on experience Swile Lunch voucher Gymlib (100% covered by Voodoo) Premium healthcare coverage with SideCare, 100% covered for you and your family Wellness activities in our Paris office Remote Fridays",
    "criteria": {}
@@ -649,7 +1094,8 @@
    "date": "2026-12-03",
    "url": "https://www.linkedin.com/jobs/view/4498168251",
    "searches": [
-    "product manager@Barcelona, Catalonia, Spain"
+    "product manager@Barcelona, Catalonia, Spain",
+    "fintech product manager@Spain"
    ],
    "description": "Product Manager | Based in Barcelona If you are a product person who wants to own a market-leading product and grow with it, this is worth reading. Kantox is a BNP Paribas-backed fintech with a product that solves a real, measurable problem for CFOs and Treasurers. We are looking for someone to join our Dynamic Hedging team, take full ownership of one product variant, and support the growth of another. We build Currency Management Automation software that helps companies turn FX from an operational burden into a competitive advantage. Our clients are CFOs and Treasurers at mid-to-large corporates across 75 countries, and they trust us to move serious money: over $20 billion and counting. What you will work on Running discovery: client calls, hypothesis validation, and market insight, to always understand the why before the what Owning and nurturing a healthy, insight-driven backlog with clear prioritisation Writing clear, well-structured PRDs and making well-informed product decisions Being an active participant in scrum ceremonies and staying close to the development process Defining and tracking OKRs for your product area, outcome over output Documenting new features and training internal teams when shipping Communicating product updates clearly across the company The setup You will be based in our Barcelona office, close to clients from day one: joining calls, gathering insights, and bringing the voice of the customer into everything you build. Internally, you will work closely with engineering, data, sales, and client success, among others. We will give you the context, the access, and the trust to make things happen. Who you are You have lived a proper PDLC, not just read about it. You come from a client-driven environment; you have a background in finance or treasury, and you understand how CFOs and Treasurers think. You move work forward quickly, keep it organized, and take responsibility for outcomes. You raise your hand before things escalate. Concretely: 3 to 5 years of product experience Background in treasury or corporate finance, with practical knowledge of FX derivatives; you speak the language of our clients Proven track record of running discovery, writing PRDs, and delivering in a structured PDLC Scrum-certified or equivalent hands-on agile experience You manage your work independently, take responsibility for outcomes, and focus on results; you chase your manager, not the other way around Strong written and verbal communication: clear, short, sharp Embraces AI as part of how they work and learn every day, not a feature, a habit Based in Barcelona, or willing to relocate Experience in fintech or financial services is a plus Degree in Engineering, Business, or Finance; CFA or similar is a plus What we offer Competitive base salary 31 days of annual leave Private health insurance Free language lessons (Spanish, English and French) Flexible working hours and short Fridays Sponsored learning and development budget Hybrid working model (3 days in office, 2 days from home) Barcelona office with 360° views of the city Fresh fruit, unlimited coffee and Pizza Fridays About Kantox We are a 200-person fintech and a BNP Paribas company, with offices in London and Barcelona. We built a product that handles real financial complexity for clients who depend on it every day. If you want to own a product that handles real financial complexity for clients who depend on it every day, and build with a team that will push you to make it better, this is the role. Kantox is an equal opportunity employer. We hire on merit and welcome applicants regardless of background, nationality, gender, age, sexual orientation, or disability status.",
    "criteria": {}
@@ -933,7 +1379,8 @@
    "first_seen": "2026-12-04T08:40:08+00:00",
    "searches": [
     "product manager@Barcelona, Catalonia, Spain",
-    "senior product manager@Spain [remote]"
+    "senior product manager@Spain [remote]",
+    "edtech product manager@European Union [remote]"
    ],
    "description": "We power people’s progress. At Preply, we create life-changing learning experiences. We help people discover the magic of the perfect tutor, build a personalized learning journey, and stay motivated to keep growing. We’ve reached unicorn status with a $150M Series D, accelerating our vision to transform education. Today 150,000+ tutors teach 90+ languages to learners in 180 countries - and we’re only getting started. Our philosophy internally mirrors how we think about our product: human-led and AI-enabled. Our people bring the creativity and judgement to decide which challenges to tackle and what to build, while our AI-native practices help us move faster. Joining Preply means building a platform that connects millions of learners and tutors around the world, so more people can turn learning into progress. Meet the team! Every great learning experience at Preply starts with great data. Our data product team builds foundational data products from governed, reusable data models and semantic layers. They power analytics, AI (classic ML and LLMs) and the necessary context for agentic products, helping Preply drive growth, innovate faster and become a truly AI-native company. We’re a new function with a greenfield mandate, working alongside a high-calibre product and engineering organisation, and you’ll be the first product manager dedicated to shaping what we build and in what order. What You’ll Be Doing Ownership: Shape and build the foundational data products for a fast-growing learning platform and marketplace, and modernise our data foundations and data platforms so every team can build on data that is trusted, governed and AI-ready. Strategy and roadmap: Decide which data products to build and in what order. Spot opportunities with business and product teams, especially those that build our data moat, and make sure the data we build gets adopted and used. Partners: Work hand in hand with analytics engineering, data science, engineering, product, finance and business teams. Success: Prove the return on our data products by showing how they drive company and product outcomes and business performance. What You Need To Succeed Experience in a senior product role, with proven experience building data products. Demonstrated business impact from data products, backed by tangible examples. Strong product craft: you plan and run an agile product process, build roadmaps, define metrics, coordinate stakeholders and make complex trade-offs with sound judgement. Experience working with data engineers or analytics engineers. A track record of driving adoption through compelling, high-quality data products that people choose to use, and of demoing new ways to use data that unlock new products and business experiences. Working knowledge of SQL, data governance tools and modern data platforms. Nice to have Experience leading data modernisation transformations. Experience building company-wide agentic analytics Why you'll enjoy working at Preply: An open, collaborative, dynamic, and diverse culture A generous monthly allowance for lessons on Preply.com Learning & Development budget and time off for your self-development A competitive financial package with equity, leave allowance, and health insurance Attractive relocation package for those not in Barcelona to join us in our Preply Barcelona Hub Access to free mental health support platforms Access to Gympass-partnered wellness and gym centers throughout Spain to promote and support well-being and physical health The opportunity to unlock the potential of learners and tutors through language learning and teaching in 175 countries (and counting!) Our Principles Care to change the world - We are passionate about our work and care deeply about its impact to be life changing. We do it for learners - For both Preply and tutors, learners are why we do what we do. Every day we focus on empowering tutors to deliver an exceptional learning experience. Keep perfecting - To create an outstanding custome",
    "criteria": {}
@@ -1043,7 +1490,9 @@
    "url": "https://www.linkedin.com/jobs/view/4495721005",
    "first_seen": "2026-12-04T08:40:08+00:00",
    "searches": [
-    "head of monetization@European Union [remote]"
+    "head of monetization@European Union [remote]",
+    "commercial director@Spain",
+    "commercial excellence@Spain"
    ],
    "description": "Revenue & Commercial Strategy Director At Panoram Hotel Management, we are looking for an experienced Revenue Management professional to lead revenue and commercial strategy across our growing multi-property portfolio in Spain and Italy. The role will work both with existing hotels and with new projects, helping define the commercial foundations of a property from the outset: market positioning, segmentation, pricing architecture, channel strategy, distribution mix and revenue strategy. This is a corporate role for someone with strong technical Revenue Management expertise, a solid understanding of hotel operations and the ability to identify revenue opportunities and translate market and performance data into commercial decisions. What you'll do Lead Revenue Management strategy across the hotel portfolio. Define and challenge pricing, segmentation, forecasting and distribution strategies. Analyse hotel and portfolio performance, identifying risks and revenue opportunities. Optimize channel mix based on acquisition cost and net contribution. Support new hotel projects, defining their competitive positioning, segmentation, pricing architecture and distribution strategy. Translate data into clear commercial recommendations for senior management and hotel owners. Work closely with General Managers, hotel Revenue teams and international hotel brands. What we're looking for 8+ years of experience in hotel Revenue Management, ideally within an international hotel group. Multi-property, cluster, area or regional Revenue Management experience. Strong knowledge of pricing, forecasting, segmentation and hotel distribution. Experience with RMS and market intelligence tools such as IDeaS, Lighthouse and STR. Strong analytical skills, including advanced Excel and ideally Power BI. Experience with openings, conversions or repositionings will be highly valued. Fluent Spanish and English. Italian is a plus. What we offer Private health insurance. Flexible working hours to support work-life balance. The opportunity to shape revenue strategy across a diverse international hotel portfolio. Involvement in new hotel openings and strategic projects. We are looking for someone who combines technical Revenue Management expertise with commercial judgement, challenges assumptions and can turn complex data into clear decisions. Location: Madrid | Scope: Full Portfolio",
    "criteria": {}
@@ -1145,7 +1594,8 @@
    "url": "https://www.linkedin.com/jobs/view/4497138308",
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain"
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "commercial excellence@Spain"
    ]
   },
   {
@@ -1314,6 +1764,318 @@
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
     "entrepreneur in residence@European Union"
+   ]
+  },
+  {
+   "id": "4480499864",
+   "title": "Senior Product Manager, Campaign Pages",
+   "company": "Fundraise Up",
+   "location": "Portugal",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4480499864",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "founding team@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4495740149",
+   "title": "Account Executive (founding team)",
+   "company": "Raison",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4495740149",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "founding team@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4495457643",
+   "title": "Managing Director / CEO",
+   "company": "Growing Marketing Startup",
+   "location": "Birkirkara, Malta",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4495457643",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "founding team@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4497132224",
+   "title": "Founding Engineer",
+   "company": "Stealth Startup",
+   "location": "Munich, Bavaria, Germany",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4497132224",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "founding team@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4495709469",
+   "title": "Director/a Comercial · Madrid",
+   "company": "Timup",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4495709469",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4495485207",
+   "title": "Director/a Comercial Internacional | Máquina-Herramienta",
+   "company": "Claire Joster",
+   "location": "Deva, Basque Country, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4495485207",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4495721515",
+   "title": "Director Comercial Menaje B2B",
+   "company": "thexpeople",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4495721515",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4497190281",
+   "title": "Director/a Comercial en empresa de Software",
+   "company": "Confidential",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4497190281",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4482465775",
+   "title": "Commercial Director - Sevilla (m/f/d)",
+   "company": "Sanoptis",
+   "location": "Seville, Andalusia, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4482465775",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4489020132",
+   "title": "Staff Product Manager - AI Platform",
+   "company": "Preply",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4489020132",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "edtech product manager@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4495497351",
+   "title": "Product Manager",
+   "company": "YOOBIC",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4495497351",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "edtech product manager@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4497127748",
+   "title": "Product Builder (m/f/d) - remote",
+   "company": "StudySmarter | Vaia",
+   "location": "Munich, Bavaria, Germany",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4497127748",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "edtech product manager@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4495477375",
+   "title": "Product Owner",
+   "company": "MAW",
+   "location": "Milan, Lombardy, Italy",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4495477375",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "edtech product manager@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4495719110",
+   "title": "Product Manager",
+   "company": "Twinco Capital",
+   "location": "Alcobendas, Community of Madrid, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4495719110",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "fintech product manager@Spain"
+   ]
+  },
+  {
+   "id": "4472307559",
+   "title": "Product Manager II - Financial Crime Operations",
+   "company": "Kraken",
+   "location": "Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4472307559",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "fintech product manager@Spain"
+   ]
+  },
+  {
+   "id": "4498260712",
+   "title": "Global Product Lead Embedded Finance",
+   "company": "BBVA",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4498260712",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "fintech product manager@Spain"
+   ]
+  },
+  {
+   "id": "4490340070",
+   "title": "Product Manager – Embedded Accounting",
+   "company": "Sage",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4490340070",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "fintech product manager@Spain"
+   ]
+  },
+  {
+   "id": "4498271092",
+   "title": "Senior Product Marketing Manager, Enterprise Products",
+   "company": "Mistral",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4498271092",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "GTM transformation@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4487739348",
+   "title": "B2B Product Marketing & Sales Enablement Specialist",
+   "company": "Isotrol",
+   "location": "Seville, Andalusia, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4487739348",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "GTM transformation@Spain"
+   ]
+  },
+  {
+   "id": "4498151953",
+   "title": "Business Development Manager",
+   "company": "JMCM Ventures",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4498151953",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "GTM transformation@Spain"
+   ]
+  },
+  {
+   "id": "4498224783",
+   "title": "Product Marketing Manager - GraphAware Solutions",
+   "company": "Neo4j",
+   "location": "Greater Madrid Metropolitan Area",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4498224783",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "GTM transformation@Spain"
+   ]
+  },
+  {
+   "id": "4495478130",
+   "title": "Revenue Enablement Senior Manager",
+   "company": "EcoVadis",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4495478130",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4473514440",
+   "title": "Strategy and Product Analyst",
+   "company": "ENGIE España",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4473514440",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4497182154",
+   "title": "Global Revenue Growth Manager (f/m/d)",
+   "company": "Loacker",
+   "location": "Bolzano, Trentino-Alto Adige, Italy",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4497182154",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial excellence@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4482126262",
+   "title": "RESPONSABLE COMMERCIAL EXCELLENCE & PERFORMANCE F/H- Stradal",
+   "company": "CRH",
+   "location": "Cergy, Île-de-France, France",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4482126262",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial excellence@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4482117361",
+   "title": "RESPONSABLE COMMERCIAL EXCELLENCE & PERFORMANCE F/H",
+   "company": "Stradal",
+   "location": "Cergy, Île-de-France, France",
+   "date": "2026-12-03",
+   "url": "https://www.linkedin.com/jobs/view/4482117361",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial excellence@European Union [remote]"
    ]
   },
   {
@@ -1878,7 +2640,8 @@
    "date": "2026-12-02",
    "url": "https://www.linkedin.com/jobs/view/4408779314",
    "searches": [
-    "senior product manager@Spain [remote]"
+    "senior product manager@Spain [remote]",
+    "fintech product manager@Spain"
    ]
   },
   {
@@ -2386,6 +3149,90 @@
    "first_seen": "2026-12-04T19:14:06+00:00",
    "searches": [
     "entrepreneur in residence@European Union"
+   ]
+  },
+  {
+   "id": "4480716070",
+   "title": "Lead Product Manager, Online Donations",
+   "company": "Fundraise Up",
+   "location": "Portugal",
+   "date": "2026-12-02",
+   "url": "https://www.linkedin.com/jobs/view/4480716070",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "founding team@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4497604720",
+   "title": "Commercial Officer",
+   "company": "Stealth Startup",
+   "location": "Leuven, Flemish Region, Belgium",
+   "date": "2026-12-02",
+   "url": "https://www.linkedin.com/jobs/view/4497604720",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "founding team@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4496925153",
+   "title": "Product Owner IA & Self-service F/H/X",
+   "company": "Galileo Global Education",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-02",
+   "url": "https://www.linkedin.com/jobs/view/4496925153",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "edtech product manager@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4496944106",
+   "title": "PRODUCT MANAGER - DESARROLLO DE NEGOCIO RIESGO",
+   "company": "VidaCaixa",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-02",
+   "url": "https://www.linkedin.com/jobs/view/4496944106",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "fintech product manager@Spain"
+   ]
+  },
+  {
+   "id": "4496927164",
+   "title": "Europe Sales Operations Manager (Model Strategy & GTM)- Germany/ Netherlands/Sweden",
+   "company": "NIO",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "date": "2026-12-02",
+   "url": "https://www.linkedin.com/jobs/view/4496927164",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "GTM transformation@European Union [remote]"
+   ]
+  },
+  {
+   "id": "4487232814",
+   "title": "Sales Operations Manager (Europe & Africa)",
+   "company": "Donaldson",
+   "location": "Terrassa, Catalonia, Spain",
+   "date": "2026-12-02",
+   "url": "https://www.linkedin.com/jobs/view/4487232814",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4497674337",
+   "title": "Analyst - Pricing & Revenue (M/F)",
+   "company": "LIPTON Teas and Infusions",
+   "location": "Warsaw, Mazowieckie, Poland",
+   "date": "2026-12-02",
+   "url": "https://www.linkedin.com/jobs/view/4497674337",
+   "first_seen": "2026-12-05T13:29:26+00:00",
+   "searches": [
+    "commercial excellence@European Union [remote]"
    ]
   },
   {
