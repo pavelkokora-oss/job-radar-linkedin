@@ -28,6 +28,7 @@ UA = "Mozilla/5.0 (compatible; job-radar/1.0)"
 INC = re.compile(CFG["title_include"], re.I)
 EXC = re.compile(CFG["title_exclude"], re.I)
 WT = {"onsite": "1", "remote": "2", "hybrid": "3"}
+SPAIN = re.compile(r"spain|españa|barcelona|madrid|valencia|m[aá]laga|sevilla|bilbao", re.I)
 
 
 class Refused(Exception):
@@ -139,6 +140,9 @@ def main():
             done += 1
         wanted = [j for j in jobs.values()
                   if "description" not in j and INC.search(j["title"]) and not EXC.search(j["title"])]
+        # describe Spanish postings first, newest first
+        wanted.sort(key=lambda j: j.get("date") or "", reverse=True)
+        wanted.sort(key=lambda j: not SPAIN.search(j.get("location") or ""))
         for j in wanted[: int(CFG.get("max_details", 15))]:
             j["description"], j["criteria"] = detail(j["id"])
             pause()

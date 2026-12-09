@@ -5,243 +5,195 @@
  "title_exclude": "engineer|developer|designer|\\bintern\\b|internship|junior|recruit|talent acquisition|account (manager|director|executive)|sales (rep|representative|manager|executive)|partner sales|\\bsdr\\b|\\bbdr\\b|legal|counsel|juridical|accountant|accounting|payroll|security|devops|scientist|machine learning|support|\\btax\\b|treasury|\\bqa\\b|\\bsre\\b|warehouse|driver|nurse|teacher|tutor|video|editor|communications|\\bpr\\b|analyst|specialist|coordinator|assistant|\\bassociate\\b|solutions|technical|(solutions?|software|cloud|data|security|technical|enterprise|it|network|ai) architect|infrastructure|hardware|data center|datacenter|finance director|controller|people partner|hr business|events?\\b|brand designer|copywriter|writer",
  "searches": [
   {
-   "q": "general manager",
-   "l": "Spain"
+   "q": "business operations",
+   "l": "Spain",
+   "pages": 2
   },
   {
-   "q": "country manager",
-   "l": "European Union",
-   "remote": "remote"
-  },
-  {
-   "q": "head of product",
-   "l": "Barcelona, Catalonia, Spain"
-  },
-  {
-   "q": "growth product manager",
-   "l": "European Union",
-   "remote": "remote"
-  },
-  {
-   "q": "monetization product manager",
-   "l": "European Union",
-   "remote": "remote"
+   "q": "commercial director",
+   "l": "Spain",
+   "pages": 2
   },
   {
    "q": "business unit director",
-   "l": "Spain"
-  },
-  {
-   "q": "head of growth",
-   "l": "Barcelona, Catalonia, Spain"
-  },
-  {
-   "q": "chief product officer",
-   "l": "European Union",
-   "remote": "remote"
-  },
-  {
-   "q": "product manager",
-   "l": "Barcelona, Catalonia, Spain"
-  },
-  {
-   "q": "senior product manager",
    "l": "Spain",
-   "remote": "remote"
-  },
-  {
-   "q": "product lead",
-   "l": "European Union",
-   "remote": "remote"
-  },
-  {
-   "q": "head of product",
-   "l": "European Union",
-   "remote": "remote"
-  },
-  {
-   "q": "pricing",
-   "l": "European Union",
-   "remote": "remote"
-  },
-  {
-   "q": "head of monetization",
-   "l": "European Union",
-   "remote": "remote"
-  },
-  {
-   "q": "general manager",
-   "l": "European Union",
-   "remote": "remote"
-  },
-  {
-   "q": "country manager",
-   "l": "Spain"
-  },
-  {
-   "q": "chief operating officer",
-   "l": "European Union",
-   "remote": "remote"
-  },
-  {
-   "q": "head of operations",
-   "l": "Barcelona, Catalonia, Spain"
-  },
-  {
-   "q": "strategy and operations",
-   "l": "Barcelona, Catalonia, Spain"
-  },
-  {
-   "q": "business operations",
-   "l": "Spain"
-  },
-  {
-   "q": "expansion manager",
-   "l": "European Union",
-   "remote": "remote"
-  },
-  {
-   "q": "launch manager",
-   "l": "European Union",
-   "remote": "remote"
+   "pages": 2
   },
   {
    "q": "growth lead",
    "l": "Spain"
   },
   {
-   "q": "entrepreneur in residence",
-   "l": "European Union"
-  },
-  {
-   "q": "founding team",
-   "l": "European Union",
-   "remote": "remote"
-  },
-  {
-   "q": "commercial director",
-   "l": "Spain"
-  },
-  {
-   "q": "edtech product manager",
-   "l": "European Union",
-   "remote": "remote"
-  },
-  {
    "q": "fintech product manager",
    "l": "Spain"
   },
   {
-   "q": "GTM transformation",
-   "l": "European Union",
-   "remote": "remote"
+   "q": "commercial excellence",
+   "l": "Spain"
   },
   {
    "q": "GTM transformation",
    "l": "Spain"
   },
   {
-   "q": "commercial excellence",
+   "q": "general manager",
    "l": "Spain"
-  },
-  {
-   "q": "commercial excellence",
-   "l": "European Union",
-   "remote": "remote"
-  },
-  {
-   "q": "revenue strategy",
-   "l": "European Union",
-   "remote": "remote"
   },
   {
    "q": "head of revenue operations",
    "l": "Spain"
   },
   {
-   "q": "sales transformation",
-   "l": "European Union"
+   "q": "country manager",
+   "l": "Spain"
   },
   {
-   "q": "AI sales transformation",
-   "l": "European Union"
+   "q": "senior product manager",
+   "l": "Spain",
+   "remote": "remote",
+   "pages": 2
+  },
+  {
+   "q": "head of product",
+   "l": "Spain",
+   "remote": "remote"
+  },
+  {
+   "q": "product lead",
+   "l": "Spain",
+   "remote": "remote"
+  },
+  {
+   "q": "pricing",
+   "l": "Spain",
+   "remote": "remote"
+  },
+  {
+   "q": "head of monetization",
+   "l": "Spain",
+   "remote": "remote"
+  },
+  {
+   "q": "head of growth",
+   "l": "Spain",
+   "remote": "remote"
+  },
+  {
+   "q": "growth product manager",
+   "l": "Spain",
+   "remote": "remote"
+  },
+  {
+   "q": "chief product officer",
+   "l": "Spain",
+   "remote": "remote"
+  },
+  {
+   "q": "founding team",
+   "l": "Spain",
+   "remote": "remote"
+  },
+  {
+   "q": "chief operating officer",
+   "l": "Spain",
+   "remote": "remote"
+  },
+  {
+   "q": "VP sales",
+   "l": "Spain",
+   "remote": "remote"
+  },
+  {
+   "q": "launch manager",
+   "l": "Spain",
+   "remote": "remote"
+  },
+  {
+   "q": "product manager",
+   "l": "Barcelona, Catalonia, Spain",
+   "pages": 2
+  },
+  {
+   "q": "strategy and operations",
+   "l": "Barcelona, Catalonia, Spain",
+   "pages": 2
+  },
+  {
+   "q": "head of operations",
+   "l": "Barcelona, Catalonia, Spain"
+  },
+  {
+   "q": "head of product",
+   "l": "Barcelona, Catalonia, Spain"
   },
   {
    "q": "head of sales",
    "l": "Barcelona, Catalonia, Spain"
   },
   {
-   "q": "VP sales",
-   "l": "European Union",
-   "remote": "remote"
-  },
-  {
-   "q": "chief revenue officer",
-   "l": "European Union",
-   "remote": "remote"
-  },
-  {
-   "q": "chief commercial officer",
-   "l": "European Union"
-  },
-  {
-   "q": "country manager",
-   "l": "European Union"
+   "q": "head of growth",
+   "l": "Barcelona, Catalonia, Spain"
   },
   {
    "q": "general manager",
    "l": "Barcelona, Catalonia, Spain"
   },
   {
-   "q": "head of growth",
-   "l": "European Union",
-   "remote": "remote"
+   "q": "pricing",
+   "l": "Barcelona, Catalonia, Spain"
   },
   {
-   "q": "country manager",
-   "l": "Worldwide",
-   "pages": 3
+   "q": "monetization",
+   "l": "Barcelona, Catalonia, Spain"
   },
   {
-   "q": "general manager",
-   "l": "Worldwide",
+   "q": "revenue operations",
+   "l": "Barcelona, Catalonia, Spain"
+  },
+  {
+   "q": "chief of staff",
+   "l": "Barcelona, Catalonia, Spain"
+  },
+  {
+   "q": "growth product manager",
+   "l": "Barcelona, Catalonia, Spain"
+  },
+  {
+   "q": "head of product",
+   "l": "Madrid, Community of Madrid, Spain"
+  },
+  {
+   "q": "product manager",
+   "l": "Madrid, Community of Madrid, Spain",
    "pages": 2
   },
   {
-   "q": "country lead",
-   "l": "Worldwide"
+   "q": "head of growth",
+   "l": "Madrid, Community of Madrid, Spain"
   },
   {
-   "q": "managing director startup",
-   "l": "Worldwide"
+   "q": "pricing",
+   "l": "Madrid, Community of Madrid, Spain"
   },
   {
-   "q": "country manager",
-   "l": "United Arab Emirates"
+   "q": "strategy and operations",
+   "l": "Madrid, Community of Madrid, Spain"
   },
   {
-   "q": "country manager",
-   "l": "Cyprus"
+   "q": "head of operations",
+   "l": "Madrid, Community of Madrid, Spain"
   },
   {
-   "q": "country manager",
-   "l": "Kazakhstan"
-  },
-  {
-   "q": "country manager",
-   "l": "Malaysia"
-  },
-  {
-   "q": "country manager",
-   "l": "Singapore"
+   "q": "revenue operations",
+   "l": "Madrid, Community of Madrid, Spain"
   },
   {
    "q": "general manager",
-   "l": "Cyprus"
+   "l": "Madrid, Community of Madrid, Spain"
   },
   {
-   "q": "launch manager",
-   "l": "Worldwide"
+   "q": "chief of staff",
+   "l": "Madrid, Community of Madrid, Spain"
   }
  ],
  "searches_per_run": 8

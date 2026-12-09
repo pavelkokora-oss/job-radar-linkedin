@@ -1,7 +1,7 @@
 name: collect
 on:
   schedule:
-    - cron: "20 4-16/2 * * *"  # 7 runs: 05:20 ... 17:20 Madrid (winter), 8 searches each
+    - cron: "20 3,19 * * *"  # backup only: GitHub drops most scheduled runs; main trigger is workflow_dispatch every 2 h
   workflow_dispatch:
     inputs:
       mode:
