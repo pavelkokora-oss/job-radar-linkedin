@@ -133,6 +133,8 @@ def main():
                     j = jobs.setdefault(c["id"], {**c, "first_seen": now.isoformat(timespec="seconds"), "searches": []})
                     if name not in j["searches"]:
                         j["searches"].append(name)
+                    if s.get("remote") == "remote":
+                        j["remote"] = True  # found by a remote-only search
                 got += len(cards)
                 if len(cards) < 10:
                     break
@@ -140,9 +142,9 @@ def main():
             done += 1
         wanted = [j for j in jobs.values()
                   if "description" not in j and INC.search(j["title"]) and not EXC.search(j["title"])]
-        # describe Spanish postings first, newest first
+        # describe Spanish and remote postings first, newest first
         wanted.sort(key=lambda j: j.get("date") or "", reverse=True)
-        wanted.sort(key=lambda j: not SPAIN.search(j.get("location") or ""))
+        wanted.sort(key=lambda j: not (SPAIN.search(j.get("location") or "") or j.get("remote")))
         for j in wanted[: int(CFG.get("max_details", 15))]:
             j["description"], j["criteria"] = detail(j["id"])
             pause()
