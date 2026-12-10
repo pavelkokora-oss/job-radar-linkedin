@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-10T10:40:15+00:00",
+ "generated_utc": "2026-12-10T12:40:16+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4500241659; saved what was collected",
+ "stopped": "",
  "searches_this_run": {
-  "head of sales@Barcelona, Catalonia, Spain": 10,
-  "head of growth@Barcelona, Catalonia, Spain": 10,
-  "general manager@Barcelona, Catalonia, Spain": 10,
-  "pricing@Barcelona, Catalonia, Spain": 10,
-  "monetization@Barcelona, Catalonia, Spain": 10,
-  "revenue operations@Barcelona, Catalonia, Spain": 10,
-  "chief of staff@Barcelona, Catalonia, Spain": 10,
-  "growth product manager@Barcelona, Catalonia, Spain": 10
+  "head of product@Madrid, Community of Madrid, Spain": 10,
+  "product manager@Madrid, Community of Madrid, Spain": 20,
+  "head of growth@Madrid, Community of Madrid, Spain": 10,
+  "pricing@Madrid, Community of Madrid, Spain": 10,
+  "strategy and operations@Madrid, Community of Madrid, Spain": 10,
+  "head of operations@Madrid, Community of Madrid, Spain": 10,
+  "revenue operations@Madrid, Community of Madrid, Spain": 10,
+  "general manager@Madrid, Community of Madrid, Spain": 10
  },
- "next_search": 34,
+ "next_search": 42,
  "jobs": [
   {
    "id": "4500616524",
@@ -58,7 +58,9 @@
    "first_seen": "2026-12-10T08:22:22+00:00",
    "searches": [
     "head of monetization@Spain [remote]",
-    "chief product officer@Spain [remote]"
+    "chief product officer@Spain [remote]",
+    "strategy and operations@Madrid, Community of Madrid, Spain",
+    "general manager@Madrid, Community of Madrid, Spain"
    ],
    "remote": true,
    "description": "T‑Systems is part of the Deutsche Telekom Group, with around 30.000 employees worldwide. We create technology with purpose to generate a positive impact on society. We are looking for curious talent, eager to learn, take on challenges, and contribute ideas that transform our customers’ experience. We trust people: we offer autonomy, continuous support, and a collaborative environment where you can grow without limits. We are one global team, guided by respect, integrity, and a passion for doing better every day. Job Description Role purpose Take end-to-end ownership for the regional implementation, launch, commercialization, operation and scale-up of the Hyperscaler Cloud Platform in Iberia, always in close coordination with TCP Central and within the global platform architecture, standards and governance. The role connects platform strategy, technology, operations, commercial execution and ecosystem development to establish a scalable and profitable cloud business, while ensuring alignment with Iberian market requirements, regulatory obligations and customer demand. Mission and scope The Head of Hyperscaler Platform Iberia acts as the regional platform business owner and is accountable for coordinating BUILD, LAUNCH, MIGRATE, RUN, SELL and SCALE in Iberia jointly with TCP Central. The role owns the Iberia business case, regional requirements, implementation roadmap, operating model, workload migration pipeline, go-to-market and ecosystem, within the global platform architecture, standards, roadmap and governance owned by TCP Central. The role has decision authority within the agreed regional scope and jointly manages or escalates global dependencies that affect time-to-market, compliance, customer commitments or profitability. Key responsibilities 1. Business leadership Define and execute the regional business strategy in alignment with global strategy, market trends and growth objectives. Manage the regional business performance end to end, including OE, revenue, profitability, EBITDA, efficiency and achievement of agreed targets. Prepare and maintain the business plan, budget, forecasts and scenarios; analyze variances and agree corrective actions. Manage the regional portfolio of services and offerings, prioritizing initiatives according to customer value, commercial potential, delivery capacity and profitability. Support Sales and Presales on strategic opportunities, proposals and negotiations; contribute to key deals and ensure that offerings align with the portfolio and delivery model. Oversee performance governance through KPIs, regular reviews and follow-up forums; report results, risks and decisions required to stakeholders. Coordinate with Delivery, Operations, Finance, Workforce/People, Sales, Solutions and other units on capacity, skills, resource allocation and execution quality. Drive operating-model transformation, automation, efficiency and continuous improvement, tracking benefits and dependencies. Own and coordinate with TCP Central the end-to-end Iberia platform implementation roadmap, milestones, critical path, investments, dependencies and launch-readiness criteria, including joint Go/No-Go governance in accordance with the agreed global and regional decision rights. Own the platform business case and cloud unit economics, including consumption, committed spend, utilization, revenue, gross margin, cost-to-serve, profitability and FinOps optimization. Translate commercial pipeline and workload forecasts into platform capacity, infrastructure, skills and investment requirements, managing demand, capacity and consumption ramp-up. Build and manage the Iberia customer and workload migration pipeline, prioritizing workloads by technical fit, regulatory requirements, strategic relevance, consumption potential and profitability. Define and operationalize the Iberia platform operating model, including RACI, service management, SRE and operations interfaces, support model, escalation paths, lifecycle governance and",
@@ -260,6 +262,162 @@
     "growth product manager@Barcelona, Catalonia, Spain"
    ],
    "description": "Barcelona, Spain | Product Management Opportunity MaxIT Consulting – Max Corporate Group is looking for a Senior Product Manager – AI-Powered Marketplace to join a fast-growing European technology company building an AI-powered workforce platform for the healthcare sector. The company's core marketplace enables hospitals and healthcare organizations to cover workforce needs through verified professionals, while AI already supports operational workflows such as matching, shift recommendations, support automation, and candidate interactions. About The Role You will own a core multi-sided marketplace product end to end, working closely with company leadership and the marketplace business team. This is a hands-on product role focused on outcomes rather than delivery management. You will work directly with users and enterprise customers, understand marketplace dynamics in depth, and design product and AI-driven solutions that reduce manual coordination across operational workflows. The ideal candidate has already built and deployed AI agents in real production environments and understands how to use automation responsibly within operational processes. Key Responsibilities Own a core marketplace product end to end, from discovery through launch and iteration. Work directly with healthcare professionals, enterprise customers, and internal operational teams. Analyze supply, demand, liquidity, matching, incentives, and trust across a multi-sided marketplace. Identify operational workflows that can be improved or automated through AI. Design and deploy AI agents that reduce manual coordination and improve marketplace efficiency. Define product priorities based on user behavior, operational data, and measurable business outcomes. Partner closely with engineering, design, operations, and business stakeholders. Conduct direct user research and field visits when needed. Measure product performance and continuously improve marketplace outcomes. Operate with high autonomy in a small, founder-led product organization. Required Qualifications 4+ years of Product Management experience working on marketplaces, platforms, or multi-sided products. Strong understanding of marketplace concepts including supply, demand, liquidity, matching, incentives, and trust. Hands-on experience building and deploying AI agents into real operational workflows. Experience working directly and regularly with users and enterprise customers. Comfort conducting field research and translating operational problems into product solutions. Ability to own outcomes rather than simply manage tickets, roadmaps, or delivery processes. Strong analytical and product judgment. Ability to work effectively in a small, fast-moving organization with significant ownership. Fluent Spanish. Particularly Relevant Experience Marketplaces involving supply-and-demand matching. Workforce, staffing, mobility, delivery, logistics, or similar operational platforms. AI agents used to automate real business processes. Products involving scheduling, matching, incentives, or operational coordination. High-growth technology companies with small product teams. Ideal Candidate Profile This role is best suited to a product leader who wants to stay close to users, data, engineering, and operational reality. You should be comfortable making product decisions directly, testing them with users, and measuring their impact rather than operating primarily as a project coordinator or delivery manager. Practical AI experience is important. The company is specifically looking for someone who has already put AI agents into production workflows and can discuss what worked, what failed, and how human oversight and product safeguards were handled. Compensation Base salary between €70,000 and €100,000 gross annually, depending on experience. Equity participation. Work Arrangement This opportunity is based in Barcelona, Spain . The exact on-site versus hybrid working arrangement is still being confirmed. Candidates sho",
+   "criteria": {}
+  },
+  {
+   "id": "4500820070",
+   "title": "Head of Heavy-Duty Truck Product Line",
+   "company": "Farizon Auto",
+   "location": "Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4500820070",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "head of product@Madrid, Community of Madrid, Spain"
+   ],
+   "description": "Scope of Management: German subsidiary Nationality / Base Location: Open to all nationalities / Based in Spain Job Overview: Fully responsible for the product strategy, full lifecycle management, financial performance, and market leadership of the company's heavy-duty truck brands in the European market. The role requires outstanding strategic vision, deep industry knowledge, strong commercial acumen, and leadership to drive product innovation, optimize the product portfolio, and grow market share and profitability — ensuring our heavy-duty truck products maintain an absolute leading position in Europe, the world's most mature and fiercely competitive market. II. Key Responsibilities 1. Product Strategy & Planning Develop and lead the execution of long-term, mid-term, and short-term strategic plans for heavy-duty truck products in Europe. Gain deep insight into European market trends, including customer needs, regulatory changes, technological evolution, and competitor dynamics. Lead concept definition, business case development, and project approval for new products, ensuring precise product positioning that meets segment-specific market needs. Own lifecycle management of the existing product portfolio, including upgrade, facelift, and phase-out decisions. 2. Financial & Profitability Management Take full accountability for the overall financial performance of the European heavy-duty truck product line, including revenue, profit margin, market share, and return on investment. Lead product pricing strategy, balancing market competitiveness with profitability. 3. Cross-Functional Leadership & Collaboration Work closely with R&D to translate the voice of the customer into clear product technical requirements, ensuring projects are delivered on time, within budget, and to specification. Develop effective go-to-market strategies, sales policies, and marketing campaigns to ensure successful product commercialization. Coordinate with production and supply chain teams to align capacity planning with market demand and optimize inventory levels. Partner with after-sales teams to develop product-related services, parts, and solutions that enhance customer lifetime value. 4. Market & Customer Insights Lead market research and competitive benchmarking, continuously assessing the competitiveness of our products. 5. Regulatory Compliance & Risk Management Identify and manage potential product-related risks, ensuring all products fully comply with Europe's stringent regulatory requirements. 6. Sales Performance & Channel/Customer Development Take direct responsibility for the sales performance of the European heavy-duty truck product line, leading the team to achieve annual and mid-to-long-term sales targets. Lead the development and management of key channel customers. Formulate and oversee the execution of channel development strategies. Empower and incentivize the sales network. III. Qualifications Bachelor's degree or above; 15+ years of experience in commercial vehicles, automotive, or related high-end B2B manufacturing industries, including at least 8 years in senior product management, strategy, or marketing leadership roles. Prior experience in heavy-duty truck product line management or senior roles at top-tier brands (e.g., Volkswagen-MAN Truck & Bus, Mercedes-Benz Trucks, Volvo Trucks, Scania) is preferred. Proven track record of managing complex product portfolios and complete product lifecycles (from concept to phase-out). Solid P&L management experience.",
+   "criteria": {}
+  },
+  {
+   "id": "4484067016",
+   "title": "Senior FX Product Manager - Hedging Conversion",
+   "company": "Ebury",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4484067016",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "product manager@Madrid, Community of Madrid, Spain"
+   ],
+   "description": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. If you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to discuss how Ebury can accelerate your career so you can shape the future. FX Senior Product Manager - Hedging conversion Ebury Madrid Office - Hybrid: 4 days in the office, 1 day working from home per week As Ebury scales globally, we are evolving from a delivery-led organisation into a platform-led product company - building shared foundations that allow teams to move faster, operate safely in regulated environments and deliver high-quality client experiences across channel The Opportunity We're looking for a Senior Product Manager to own one number: the share of Ebury's clients who convert into hedgers — and to build the journeys, workflows and decision tools that get them there. Ebury has a real hedging business. Thousands of clients already hedge with us, they're our most valuable and stickiest, and Hedge works. The problem isn't proof of concept — it's rate. For every client who converts, several more carry the same currency exposure, would benefit from the same forward, and never get there. Here's the honest reason why. Hedging isn't a product you sell; it's a conclusion a client reaches once they can see what their international business is actually exposed to. Today that seeing happens in a CPM's head and a spreadsheet, one client at a time. The client can't see their own exposure clearly, the CPM can't see it at scale, and so the conversation that should be obvious either happens late or never happens at all. This role builds the layer that changes that: guided journeys and lifecycle workflows that carry a client from unaware exposure to a first hedge to a standing policy — and the decision tools that let both the client and their CPM understand the client's international business well enough to make the right call, not just the next call. You'll sit at the intersection of product, data, and commercial, working closely with: CPMs and Sales teams who convert clients today Data and Analytics Design and Engineering Compliance and Risk Clients directly What You’ll Do You will own the end-to-end conversion journey into hedging, backed by a dedicated squad of developers, including: Journeys & Lifecycle Workflows The path from spot client → Hedge-active → policy client, and every drop-off point along it Guided, staged journeys rather than one-off prompts: the right message, to the right client, at the moment their exposure is real to them Triggered workflows off real events, a new currency pair, a large invoice, a rate move against them, a forward maturing Understanding what separates the clients who convert from the ones who don't, and building for the difference Decision Tools for Clients Showing a client what their international business is actually exposed to, in their own numbers and their own currencies Exposure views, scenario and impact modelling, MTM and forward comparisons a finance lead can act on without training Turning \"should I hedge?\" into a question the client can answer for themselves, with confidence Balancing honesty about risk against simplicity of decision, the goal is a well-made decision, not a sold one Tooling for CPMs Giving CPMs a portfolio-level view of client exposure, trades and performance, so they know who to talk to and what to say before the client asks Surfacing the signals that make a conversation timely: unhedged exposure, changing trade patterns, policy lapses Learning from the conversations that already convert clients, and productising them Repeat Hedging & Policy Turning a first hedge into a second and a third Moving clients from ad-hoc trades onto a standing hedging policy they run every mon",
+   "criteria": {}
+  },
+  {
+   "id": "4483478388",
+   "title": "Product Manager",
+   "company": "Homeclub",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4483478388",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "product manager@Madrid, Community of Madrid, Spain"
+   ],
+   "description": "Sobre Nosotros En Homeclub, gestionamos más de 1.500 apartamentos completamente equipados, decorados profesionalmente y diseñados pensando en la comodidad y el estilo de vida de nuestros clientes. Comenzamos en España y actualmente estamos expandiéndonos a Estados Unidos y Latinoamérica. Creemos en un mundo lleno de posibilidades, donde la ubicación es flexible y la vivienda no limita tus opciones. Únete a nosotros y forma parte de nuestra misión de redefinir el mercado de alquiler, llevando nuestra visión desde Madrid al resto del mundo. Nuestra cultura En Homeclub, promovemos una cultura que valora el aprendizaje continuo y el crecimiento personal, empoderando a cada miembro del equipo para que comparta nuevas ideas y asuma el control de su desarrollo profesional. Nuestro modelo de trabajo híbrido se adapta a las necesidades individuales, y creemos en la importancia de celebrar juntos, ya sea a través de eventos después del trabajo o reconociendo cada logro, grande o pequeño. Lo que harás Ser dueño del canal digital y de sus resultados: definirás los KPIs con el director de cada área afectada y, contribuirás, con las áreas que los poseen, a la retención de propietarios y a las extensiones de estancia. Construir una sola hoja de ruta: recogerás los problemas y objetivos de cada director de área, priorizarás por impacto en esos KPIs y explicarás qué entra, qué no y por qué. Hacer visible el cambio en tus primeros 90 días: desde las primeras semanas lanzarás quick wins, lo que hoy más frena a huéspedes y propietarios y se arregla rápido, y a la vez fijas el punto de partida de los KPIs. Gestionar el producto en producción: vigilarás la salud del producto (disponibilidad, errores, embudo de conversión), priorizarás los bugs, planificarás releases y versiones de la app, seguirás la valoración en las tiendas y el feedback de los usuarios, mantendrás la documentación y retirarás lo que no se usa. Poner el listón de la experiencia: tú decides qué problema resuelve cada recorrido y qué nivel tiene que alcanzar para salir. Antes de construir, hablarás con huéspedes y propietarios, les verás usar el producto, mirarás los datos y validarás con usuarios reales. Liderar al Product Owner y trabajar con ingeniería. Te encargarás de decidir qué se construye, por qué y con qué nivel de experiencia, y respondes del KPI. Con el Product Owner conviertes esas decisiones en backlog y las llevas a producción junto a Diseño. Llevar la IA al producto: con el equipo de AI & Transformation, decides dónde se aporta valor real al canal y la lanzarás de forma responsable y transparente. Acerca de ti Experiencia de al menos 4 años en producto digital, habiendo sido dueño de un producto o canal de cara a cliente desde negocio. Criterio de experiencia de uso. Has hecho research con usuarios, has decidido con prototipos y te manejas en Figma lo suficiente para proponer, no solo para comentar. Criterio con datos. Lees un embudo, defines KPIs, haces tus propias consultas y distingues una correlación de un efecto. Gestión de stakeholders. Español nativo e inglés profesional. ¿Por qué nosotros? Una oficina encantadora en el centro de Madrid. Un entorno de trabajo internacional; ¡contamos con más de 18 nacionalidades! En tu cumpleaños, te ofrecemos medio día libre. Cultura de autonomía, innovación, formación y feedback. Un ambiente de trabajo flexible y dinámico. Bebidas gratis: siempre tenemos té y café. Eventos after-work y una cultura interna increíble. Oportunidades de crecimiento interno. Descuentos en tiendas asociadas. Descuentos en nuestras propiedades para ti y tu familia. ________________________________________________________________ En Homeclub, creemos en crear un ambiente de trabajo positivo e inclusivo que empodere a nuestros miembros del equipo para tener éxito. Estamos comprometidos con la igualdad de oportunidades laborales, sin importar raza, color, ascendencia, religión, sexo, origen nacional, orientación sexual, edad, ciudadanía, estado civil",
+   "criteria": {}
+  },
+  {
+   "id": "4500683242",
+   "title": "Head of Growth",
+   "company": "Applivery",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4500683242",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "head of growth@Madrid, Community of Madrid, Spain"
+   ],
+   "description": "About Applivery Applivery is the next-generation, AI-driven Unified Endpoint Management (UEM) and app distribution platform. We empower IT and security teams worldwide to secure, automate, and scale their digital workplaces across Apple, Android, and Windows. Our software is trusted globally by market leaders including Mercedes-Benz, Starbucks, Snapchat, Supercell, and BNP Paribas. We are a high-velocity, product-first scale-up. We don’t do bloated hierarchies or corporate bureaucracy; we thrive on extreme autonomy, speed, and pride in execution. Here, you won’t be a cog in a machine—every person has a direct, visible impact on our product, our culture, and our trajectory. As we enter our next phase of hyper-growth, we are looking for builders who want to leverage AI, take extreme ownership, and help us scale a product that shapes how the world works. This is the perfect time to hop on board. About the role We are looking for a hands-on, deeply technical Head of Growth to scale Applivery’s acquisition engine. You will be the single owner of qualified inbound pipeline: how IT and security buyers find us (Search, Paid Media, AI Assistants), how we position against competitors (Intune, Jamf), and how that traffic converts into revenue. We don't burn capital on vanity traffic or broad brand awareness—every euro, campaign, and technical asset must be engineered to close enterprise deals. (Note: Brand identity, PR, and social media live in Marketing; Analyst Relations lives in Product. Your focus is pure acquisition, conversion, and pipeline). What you will do Paid Acquisition & Capital Allocation: Manage our performance budget (€1M+ scaling to ~€3M) across Google Ads, LinkedIn Ads, and emerging channels (ChatGPT Ads), running disciplined experiments tied directly to CAC and closed-won deals. SEO & AI Visibility (GEO): Lead technical SEO across our web properties (applivery.com, docs, AI pages) and drive non-branded share-of-voice inside LLM engines (ChatGPT, Perplexity, Copilot). Manage backlink authority and peer reviews on G2/Capterra. Technical Content Machine: Architect an intent-driven content engine (competitor comparisons, IT compliance guides, use cases). Direct the production pipeline using AI drafting with strict human QA to guarantee technical accuracy for SecOps buyers. Web & CRO: Own dedicated landing pages (lp.applivery.com) and conversion funnels. Run continuous A/B tests on messaging, CTAs, and qualification forms to maximize visitor-to-pipeline conversion. Lifecycle & Automation: Design HubSpot workflows, lead scoring, and routing rules to hand sales-ready leads to the commercial team with zero friction. Tracking & Attribution: Own the tracking plumbing end-to-end (GTM, GSC, GA4, offline conversions). Reconcile every channel and content asset directly with CRM pipeline data without waiting on engineering. Team Leadership: Guide internal contributors and automated agents, setting quality standards and delivery cadences. What you will need 5+ years in growth , performance marketing, or technical SEO, including hands-on experience coordinating team members or external contributors (strongly valued: experience in SaaS, B2B, and lead-generation environments). Budget Scale: Proven track record personally managing performance budgets of at least €1M/year with strict CAC and pipeline discipline. Technical Autonomy: Full independence configuring GTM, Google Search Console, GA4, and HubSpot. You build and troubleshoot tracking without relying on developers. Pragmatic AI Power-User: You understand the fundamentals of SEO, copy, and growth from first principles. You use AI to multiply execution speed, but you know how to audit and catch hallucinations. Analytical Discipline: Comfortable analyzing cohort data, unit economics (CAC, LTV), and pipeline velocity in spreadsheets or SQL. Languages: B1/B2 Spanish and fluent professional English (both written and spoken). Nice to have Experience in IT software, Cybersecurity, or Endpoi",
+   "criteria": {}
+  },
+  {
+   "id": "4500673231",
+   "title": "T-Cloud Public Regional Manager Iberia (m/f/d)",
+   "company": "T-Systems Iberia",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4500673231",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "head of growth@Madrid, Community of Madrid, Spain"
+   ],
+   "description": "T‑Systems is part of the Deutsche Telekom Group, with around 30.000 employees worldwide. We create technology with purpose to generate a positive impact on society. We are looking for curious talent, eager to learn, take on challenges, and contribute ideas that transform our customers’ experience. We trust people: we offer autonomy, continuous support, and a collaborative environment where you can grow without limits. We are one global team, guided by respect, integrity, and a passion for doing better every day. Job Description Role purpose Take end-to-end ownership for the regional implementation, launch, commercialization, operation and scale-up of the Hyperscaler Cloud Platform in Iberia, always in close coordination with TCP Central and within the global platform architecture, standards and governance. The role connects platform strategy, technology, operations, commercial execution and ecosystem development to establish a scalable and profitable cloud business, while ensuring alignment with Iberian market requirements, regulatory obligations and customer demand. Mission and scope The Head of Hyperscaler Platform Iberia acts as the regional platform business owner and is accountable for coordinating BUILD, LAUNCH, MIGRATE, RUN, SELL and SCALE in Iberia jointly with TCP Central. The role owns the Iberia business case, regional requirements, implementation roadmap, operating model, workload migration pipeline, go-to-market and ecosystem, within the global platform architecture, standards, roadmap and governance owned by TCP Central. The role has decision authority within the agreed regional scope and jointly manages or escalates global dependencies that affect time-to-market, compliance, customer commitments or profitability. Key responsibilities 1. Business leadership Define and execute the regional business strategy in alignment with global strategy, market trends and growth objectives. Manage the regional business performance end to end, including OE, revenue, profitability, EBITDA, efficiency and achievement of agreed targets. Prepare and maintain the business plan, budget, forecasts and scenarios; analyze variances and agree corrective actions. Manage the regional portfolio of services and offerings, prioritizing initiatives according to customer value, commercial potential, delivery capacity and profitability. Support Sales and Presales on strategic opportunities, proposals and negotiations; contribute to key deals and ensure that offerings align with the portfolio and delivery model. Oversee performance governance through KPIs, regular reviews and follow-up forums; report results, risks and decisions required to stakeholders. Coordinate with Delivery, Operations, Finance, Workforce/People, Sales, Solutions and other units on capacity, skills, resource allocation and execution quality. Drive operating-model transformation, automation, efficiency and continuous improvement, tracking benefits and dependencies. Own and coordinate with TCP Central the end-to-end Iberia platform implementation roadmap, milestones, critical path, investments, dependencies and launch-readiness criteria, including joint Go/No-Go governance in accordance with the agreed global and regional decision rights. Own the platform business case and cloud unit economics, including consumption, committed spend, utilization, revenue, gross margin, cost-to-serve, profitability and FinOps optimization. Translate commercial pipeline and workload forecasts into platform capacity, infrastructure, skills and investment requirements, managing demand, capacity and consumption ramp-up. Build and manage the Iberia customer and workload migration pipeline, prioritizing workloads by technical fit, regulatory requirements, strategic relevance, consumption potential and profitability. Define and operationalize the Iberia platform operating model, including RACI, service management, SRE and operations interfaces, support model, escalation paths, lifecycle governance and",
+   "criteria": {}
+  },
+  {
+   "id": "4500694912",
+   "title": "T-Cloud Public Regional Manager (m/f/d) Iberia",
+   "company": "Deutsche Telekom",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4500694912",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "head of growth@Madrid, Community of Madrid, Spain",
+    "general manager@Madrid, Community of Madrid, Spain"
+   ],
+   "description": "Job Description Role purpose Take end-to-end ownership for the regional implementation, launch, commercialization, operation and scale-up of the Hyperscaler Cloud Platform in Iberia, always in close coordination with TCP Central and within the global platform architecture, standards and governance. The role connects platform strategy, technology, operations, commercial execution and ecosystem development to establish a scalable and profitable cloud business, while ensuring alignment with Iberian market requirements, regulatory obligations and customer demand. Mission and scope The Head of Hyperscaler Platform Iberia acts as the regional platform business owner and is accountable for coordinating BUILD, LAUNCH, MIGRATE, RUN, SELL and SCALE in Iberia jointly with TCP Central. The role owns the Iberia business case, regional requirements, implementation roadmap, operating model, workload migration pipeline, go-to-market and ecosystem, within the global platform architecture, standards, roadmap and governance owned by TCP Central. The role has decision authority within the agreed regional scope and jointly manages or escalates global dependencies that affect time-to-market, compliance, customer commitments or profitability. Key responsibilities Business leadership Define and execute the regional business strategy in alignment with global strategy, market trends and growth objectives. Manage the regional business performance end to end, including OE, revenue, profitability, EBITDA, efficiency and achievement of agreed targets. Prepare and maintain the business plan, budget, forecasts and scenarios; analyze variances and agree corrective actions. Manage the regional portfolio of services and offerings, prioritizing initiatives according to customer value, commercial potential, delivery capacity and profitability. Support Sales and Presales on strategic opportunities, proposals and negotiations; contribute to key deals and ensure that offerings align with the portfolio and delivery model. Oversee performance governance through KPIs, regular reviews and follow-up forums; report results, risks and decisions required to stakeholders. Coordinate with Delivery, Operations, Finance, Workforce/People, Sales, Solutions and other units on capacity, skills, resource allocation and execution quality. Drive operating-model transformation, automation, efficiency and continuous improvement, tracking benefits and dependencies. Own and coordinate with TCP Central the end-to-end Iberia platform implementation roadmap, milestones, critical path, investments, dependencies and launch-readiness criteria, including joint Go/No-Go governance in accordance with the agreed global and regional decision rights. Own the platform business case and cloud unit economics, including consumption, committed spend, utilization, revenue, gross margin, cost-to-serve, profitability and FinOps optimization. Translate commercial pipeline and workload forecasts into platform capacity, infrastructure, skills and investment requirements, managing demand, capacity and consumption ramp-up. Build and manage the Iberia customer and workload migration pipeline, prioritizing workloads by technical fit, regulatory requirements, strategic relevance, consumption potential and profitability. Define and operationalize the Iberia platform operating model, including RACI, service management, SRE and operations interfaces, support model, escalation paths, lifecycle governance and business continuity. Lead local unit team, and their performance. Product management Define the regional product vision, positioning and value proposition in coordination with global Product Management and commercial and technical teams. Own the definition of Iberian platform requirements and specifications, translating market, customer, regulatory, operational and commercial needs into clear inputs for TCP Central. Lead regional negotiations, localization, implementation and readiness, while TCP Central retains ac",
+   "criteria": {}
+  },
+  {
+   "id": "4496276922",
+   "title": "Strategy & Operations",
+   "company": "Huspy",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4496276922",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "strategy and operations@Madrid, Community of Madrid, Spain"
+   ],
+   "description": "The Story So Far: We’re Building a Global Brand in Real Estate Huspy is one of the leading property technology companies in EMEA. Launched in 2020, we now operate in multiple cities across the UAE and Spain, expanding into Saudi Arabia and 3 more European markets by 2026. Today, we own the largest portion of the UAE mortgage market and are one of the fastest-growing players in every European city we’ve entered. We’ve raised over $140 million (Series A and Series B) from the world’s top investors, including Sequoia Capital and Balderton Capital, to reshape the homebuying journey through powerful technology and agent-first tools. We’ve built a SuperApp that empowers real estate agents and mortgage brokers, bringing cutting‑edge technology to one of the world’s most traditional industries. We’re transforming how property transactions happen — faster, smarter, and better for everyone. We’re not slowing down. The question is: will you be part of what’s next? About The Role We are looking for a highly driven Strategy & Operations to report directly to the CEO office and drive impactful actions to improve Huspy’s operational efficiency across Europe. This is a high-impact role at the intersection of strategy, operations, and execution. You will help design the operating model, establish scalable processes, and drive strategic initiatives across different european markets. The Main Event: What You’ll Drive, Build, and Own Reporting to the CEO Office, supporting the definition and execution of the growth strategy across Europe. Design and continuously optimize the operating model to support rapid business growth. Lead and support strategic central initiatives across Europe, driving programmes and initiatives that enable business growth and development.. Support business planning, reporting and P&L tracking to enable data-driven decision-making. Analyze business performance, identify operational bottlenecks, and implement improvement initiatives. Drive cross-functional projects across Sales, Operations, Product, Marketing, and Finance. Take ownership of high-priority strategic initiatives and ensure successful execution from concept to implementation. The Perfect Match: What It Takes to Succeed at Huspy 2–3 years of experience in at least one of the following: top-tier management consulting, fast-growth start-up or investment banking. Comfortable using no-code AI tools to streamline workflows, solve problems, and improve how the team operates. Strong analytical and problem-solving skills with the ability to turn strategy into execution. Experience designing operational processes, operating models or business frameworks. Comfortable working with data and business performance metrics, including revenue and P&L reporting. Excellent stakeholder management and communication skills. Entrepreneurial mindset with a willingness to build processes from scratch in a fast-paced environment. By submitting this application, I agree that my personal data will be collected, processed, and retained by the company solely for the purposes of managing and assessing my candidacy.",
+   "criteria": {}
+  },
+  {
+   "id": "4499686326",
+   "title": "Operations & Integration Lead (Director)",
+   "company": "ICF",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4499686326",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "strategy and operations@Madrid, Community of Madrid, Spain"
+   ],
+   "description": "Description About our work ICF’s EU Consulting and advisory business works primarily with the European Commission and EU agencies on some of Europe’s biggest public-policy challenges. We combine research, data and economic analysis, policy evaluation and subject-matter expertise to help clients understand what works and make better policy decisions. Our work goes beyond advisory into implementation, technical assistance, training and capacity building, across areas such as climate and energy, health, education and employment, migration, security and social policy. In this role, you’ll connect the people, expertise and operations behind that work, helping our business teams collaborate and support client delivery. The opportunity Enjoy bringing people, information and priorities together? As our Operations & Integration Lead (Director), you’ll turn business priorities into action and help a growing EU Consulting Division collaborate effectively. Reporting directly into and partnering with the Division Lead, plus our three business senior leaders (Cluster Leads), you will own agreed operational and coordination activities, improving resource visibility, knowledge sharing and communications so the Division Lead can focus on strategy, growth, senior client relationships and people. You’ll help shape how the business works as it grows, supporting integration and business change and driving operational excellence. This means bringing teams and processes together, helping colleagues adopt better ways of working and turning improvement ideas into practical results. What You Will Do Keep priorities moving. Own agreed operational activities, coordinate leadership meetings and the governance calendar, track decisions and commitments, and resolve issues or escalate when needed. Turn information into action. Bring together business and operational reporting across clusters, including financial information supplied by Finance, to support planning, performance reviews and informed decisions. Connect skills with delivery needs. Work with Cluster Leads to improve visibility of capacity, expertise and upcoming requirements, identifying constraints and opportunities to share resources as the pipeline develops. Make knowledge easier to use. Coordinate how teams capture and share project experience, methodologies and lessons learned, using Teams, SharePoint and practical digital and AI tools. Draw on colleagues’ expertise rather than produce all technical content yourself. Help colleagues stay connected. Coordinate clear, engaging divisional updates and leadership messages, improving information flow and sharing priorities, opportunities and achievements. Support integration, business change and operational excellence. Help integrate teams and capabilities, simplify processes and reduce duplication. Coordinate agreed improvements, engage colleagues in adopting new ways of working and track progress, recognising different business team needs. You will enable the business, not add another management layer. The Division Lead retains overall business accountability; Cluster Leads retain responsibility for their businesses, people and clients, with Cluster Leads and project teams accountable for delivery, quality and project risk. This role carries no direct business development, account growth or sales targets. What You Will Bring You will have extensive experience in professional services, specifically management consultancy, advisory business or matrix organisation, navigating shared responsibilities and coordinating across consulting business teams. Your background ideally needs be in operational excellence, business operations, project or programme management, ideally within a multidisciplinary professional service’s/management consultancy environment. You will bring structure, build relationships and follow through. Strong organisation: managing competing priorities and coordinating work across teams. Analytical confidence: using operational info",
+   "criteria": {}
+  },
+  {
+   "id": "4499355358",
+   "title": "Director of Customer Operations & AI Transformation",
+   "company": "XTB online investing",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4499355358",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "head of operations@Madrid, Community of Madrid, Spain"
+   ],
+   "description": "We are not looking for a traditional Customer Support Director. We are looking for a strategic leader who will fundamentally transform how XTB serves its clients across all markets, combining a consistent global service model with technology and AI. You will lead approximately 200 employees across 30 teams operating in 10 languages, supporting XTB's operations across the EU, UK, Dubai, Asia and Latin America. You will own the end-to-end client journey from registration to an active client, and you will drive the next phase of the function's transformation. Your mission Define and build a consistent, scalable global customer support model that ensures a unified service standard across all markets and channels. Maximize end-to-end automation of customer onboarding, AML/KYC, post-onboarding processes, MiFID-related processes, claims and customer inquiries across all communication channels. Own the onboarding journey, continuously improving conversion, removing barriers and enhancing the client experience. Transform the department from manual case processing to automated self-service execution, with employees primarily focused on monitoring, quality control and exceptions management. Drive scalability, cost efficiency and customer experience while ensuring regulatory compliance. Lead cross-departmental initiatives with Product, Technology, Operations, Compliance and Marketing, turning your ideas into decisions and winning support from executive leadership. Build and lead a high-performing international organization. Your profile At least 7 years of experience managing and developing teams in customer support, customer service or customer experience in an international environment, including at least 5 years in senior leadership roles. Proven experience leading a global or multi-market support function, with a focus on consistent standards and scalable operating models. Experience designing or optimizing customer onboarding and conversion processes. Proven track record of delivering large-scale, technology-driven transformations, including new processes, tools or operating models. Practical experience implementing AI, automation and self-service solutions at scale. Strong command of service metrics (CSAT, SLA, First Response Time, Resolution Time, onboarding conversion) and a data-driven approach to decisions. Ability to influence stakeholders without direct line authority, and to build compelling business cases and defend them at executive level. Ability to challenge the status quo and make difficult personnel and organizational decisions. Excellent leadership, communication and interpersonal skills, with a customer-oriented mindset. Financial services or fintech experience is an advantage, as is knowledge of financial instruments and online trading platforms. Fluency in English. We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
+   "criteria": {}
+  },
+  {
+   "id": "4498732803",
+   "title": "Cluster General Manager (M/F/D) - Madrid",
+   "company": "iU Talent",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4498732803",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "head of operations@Madrid, Community of Madrid, Spain",
+    "general manager@Madrid, Community of Madrid, Spain"
+   ],
+   "description": "En iU Talent , creemos que el verdadero éxito nace de la combinación perfecta entre personas felices, talento genuino, compromiso inquebrantable y el poder de la tecnología. En este momento, estamos seleccionando a un/a Cluster General Manager para un cliente del sector de las residencias de estudiantes y el alojamiento flexible . Reportando a la Dirección Regional, gestionarás la operativa de varias residencias, liderarás los equipos locales y asumirás la responsabilidad sobre los resultados financieros y comerciales de los centros. El puesto combina la gestión diaria de las instalaciones con la mejora de la experiencia de los residentes. Tus principales responsabilidades Coordinar la operativa de las residencias, incluidos el mantenimiento, la limpieza, las inspecciones y la preparación de las habitaciones antes de la llegada de nuevos residentes. Garantizar el cumplimiento de los procedimientos de seguridad y salud y de los planes de mantenimiento preventivo. Seleccionar, incorporar y desarrollar a los equipos locales, fijando objetivos y realizando el seguimiento de su desempeño. Gestionar la ocupación de los centros, hacer seguimiento de las reservas y renovaciones y establecer relaciones con universidades y otras entidades locales. Supervisar los resultados financieros de cada centro, analizar las desviaciones mensuales de la cuenta de resultados (P&L) y contribuir a la elaboración de presupuestos y previsiones. Velar por la calidad del servicio e impulsar actividades que contribuyan a la experiencia y al bienestar de los residentes. Qué buscamos Experiencia en operaciones con trato directo con clientes. Experiencia en gestión o supervisión de equipos. Experiencia previa asumiendo la responsabilidad sobre los resultados financieros de una operación o unidad de negocio. Capacidad de organización, orientación comercial y facilidad para gestionar prioridades y resolver imprevistos. Disponibilidad para realizar desplazamientos puntuales. Se valorará la experiencia en el sector inmobiliario residencial . Si te interesa el puesto, envíanos tu CV.",
+   "criteria": {}
+  },
+  {
+   "id": "4500801254",
+   "title": "RevOps (Data & AI Ops)",
+   "company": "JUPUS",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4500801254",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "revenue operations@Madrid, Community of Madrid, Spain"
+   ],
+   "description": "We’re seeking a Revenue Operations Manager with a builder’s mindset to join one of the fastest-growing legal tech companies in Europe as we scale our go-to-market. JUPUS builds the AI that does 80% of the work in law firms: Series A closed, ARR quadrupled in 2025, and more than 2,000 lawyers rely on us every day. This is a hybrid role with classic Revenue Operations at its core: funnel, CRM, reporting and process. What makes it different is that you also build. You’ll automate and enrich wherever it saves our GTM teams time, and use AI where it clearly does the job better. Reporting to the Head of RevOps, you’ll join a two-person RevOps team and own a large part of our commercial operating system across Marketing, Sales and Customer Success. You’ll work closely with GTM leadership, Finance and Product. You’ll also own our central AI platform and the data layer behind it, so teams across JUPUS can build their own workflows with clean data. For a RevOps operator who would rather build the workflow or agent than file a ticket for it, this is an opportunity to take real ownership early, in a small team where your work shows up directly in pipeline and revenue. Your Challenge and Opportunity in This Role You’ll help make revenue at JUPUS scalable, predictable and repeatable. Our GTM teams are growing fast, and in a small RevOps team every process you design and every workflow or agent you build has to hold up without someone watching it. Day to day, that means owning the lead and customer lifecycle, keeping HubSpot data and pipeline clean, building the reports leadership steers by and making attribution reliable. Alongside that, you’ll build the AI backbone of our GTM: a shared context layer across our tools, and AI workflows that are versioned in GitHub so the whole team can reuse them. Expect strong ownership and fast iteration, with a clear bar: if it doesn’t make revenue more predictable or the team faster, it isn’t done. Tasks Revenue Operations: Build AI-first reporting that GTM teams and leadership steer by, from core dashboards to agents that answer pipeline questions on demand, on shared definitions (SQL, SQM, win rate) that don’t drift between tools Turn our GTM data into analysis that answers real business questions: why deals are won or lost, where the funnel leaks and which customers are at risk Model and clean the data behind our reporting so numbers reconcile across HubSpot, product and billing data Run deep dives for GTM leadership, from cohort and conversion analysis to forecasting, and turn findings into concrete recommendations Make data self-serve: help teams answer their own questions with dashboards and AI instead of waiting for a report Turn process changes into systems with Sales, Marketing and CS leaders, document them and make sure they get adopted AI in GTM: GTM Engineering & Automation: Build enrichment and automation workflows (HubSpot workflows, Clay, Zapier, Claude) that take manual work off Marketing, Sales and CS Test new GTM plays, such as signal-based prospecting, as small experiments and measure them against what we do today before anything gets scaled Build and maintain the AI backbone across our GTM tools together with the Head of RevOps: a shared GTM context layer that gives people and AI agents the same view of accounts, deals, calls and product usage Build AI agents that run whole GTM workflows end to end, such as inbound qualification and routing, deal-risk alerts from call, CRM and usage data, and churn and expansion signals for CS Manage our GTM AI assets (prompts, skills, agent setups, scripts) in GitHub so they are versioned, reviewed, tested on real cases and reused across the team Own Activepieces as our central AI platform and the data layer behind it: flows run reliably, are monitored and work with clean data Enable teams across JUPUS to build their own workflows on it, with templates, data connections and a review before anything goes live Be the central contact for security and go",
    "criteria": {}
   },
   {
@@ -2119,7 +2277,8 @@
    "url": "https://www.linkedin.com/jobs/view/4491790617",
    "first_seen": "2026-12-09T18:40:08+00:00",
    "searches": [
-    "business operations@Spain"
+    "business operations@Spain",
+    "strategy and operations@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -2224,7 +2383,8 @@
     "commercial director@Spain",
     "head of revenue operations@Spain",
     "head of monetization@Spain [remote]",
-    "head of growth@Spain [remote]"
+    "head of growth@Spain [remote]",
+    "head of growth@Madrid, Community of Madrid, Spain"
    ],
    "remote": true,
    "description": "¿Tenés experiencia liderando grandes equipos comerciales y transformando procesos de ventas para mejorar su eficiencia y resultados? En Universidad Europea buscamos incorporar un/a Director/a de Operaciones y Optimización Comercial que combine una sólida trayectoria en dirección de ventas con experiencia en transformación comercial, optimización de procesos y digitalización. Buscamos un perfil estratégico, con visión de negocio, capacidad de liderazgo y experiencia impulsando mejoras tangibles en la productividad y los resultados comerciales. ¿Cuál será tu misión? Liderar la estrategia de optimización y transformación de nuestras operaciones comerciales, impulsando la eficiencia de los equipos de ventas, la mejora de la conversión y la evolución de nuestros procesos mediante el uso de datos, tecnología y automatización. ¿Cuáles serán tus principales responsabilidades? - Liderar la optimización de operaciones comerciales de gran dimensión, impulsando mejoras en productividad, eficiencia y resultados. - Diseñar e implementar estrategias de transformación y mejora continua de los procesos de ventas. - Analizar y optimizar el funnel comercial, identificando oportunidades para incrementar la conversión y mejorar la captación. - Impulsar proyectos de digitalización, automatización e inteligencia artificial aplicados a los procesos comerciales. - Definir indicadores de rendimiento (KPIs) y desarrollar modelos de seguimiento que faciliten la toma de decisiones estratégicas. - Identificar oportunidades de mejora en los modelos de gestión comercial, herramientas y metodologías de trabajo. - Colaborar transversalmente con los equipos de Ventas, Marketing, Tecnología y Operaciones para impulsar iniciativas de alto impacto. ¿Qué buscamos? Requisitos imprescindibles: - Experiencia consolidada en posiciones de Dirección Comercial, Dirección de Operaciones Comerciales, Sales Operations o Sales Transformation. - Experiencia demostrable liderando equipos comerciales numerosos, con responsabilidad sobre su gestión, productividad y resultados. - Trayectoria impulsando proyectos de optimización, transformación y mejora de procesos comerciales, con resultados medibles. - Experiencia en entornos comerciales de gran volumen, con foco en captación, conversión y eficiencia operativa. - Nivel de inglés avanzado (C1 o equivalente), con capacidad para desenvolverse profesionalmente en entornos internacionales. - Capacidad de interlocución con alta dirección y visión estratégica de negocio. Valoraremos especialmente: - Experiencia en grandes compañías B2C, telecomunicaciones, seguros, banca, servicios o sectores con operaciones comerciales complejas. - Conocimiento de CRM, Salesforce y herramientas de automatización comercial. - Experiencia implantando soluciones de inteligencia artificial, Speech Analytics o analítica avanzada aplicada a ventas. - Experiencia liderando proyectos de transformación comercial en entornos multinacionales. ¿Qué te ofrecemos? - Una posición estratégica con impacto directo en el crecimiento del negocio. - La oportunidad de liderar la transformación y optimización de nuestras operaciones comerciales. - Alta exposición a la dirección y participación en decisiones estratégicas. - Contrato indefinido. - Modelo de teletrabajo. - Seguro médico privado. - Retribución flexible. - Descuentos en formación para vos y tus familiares. - Un entorno dinámico, colaborativo y con oportunidades de desarrollo profesional. Ubicación: Campus de Villaviciosa de Odón, Madrid. Si contás con experiencia liderando grandes equipos de ventas y te apasiona transformar operaciones comerciales para conseguir mejores resultados, queremos conocerte. #SalesLeadership #SalesOperations #CommercialTransformation #SalesOptimization #SalesDirector #DigitalTransformation #Hiring #UE",
@@ -2287,7 +2447,8 @@
     "business unit director@Spain",
     "general manager@Spain",
     "country manager@Spain",
-    "chief operating officer@Spain [remote]"
+    "chief operating officer@Spain [remote]",
+    "general manager@Madrid, Community of Madrid, Spain"
    ],
    "description": "Company Description Exyte is dedicated to bringing the future of technology to life and delivers design, engineering, and construction expertise for high-tech industries such as semiconductors, batteries, biopharma, and data centers. Through its global expertise and integrated project delivery capabilities, Exyte supports clients in realizing complex, mission-critical facilities with a strong focus on safety, quality, innovation, and execution excellence. Discover your exciting role As Managing Director Spain, you will have overall responsibility for establishing, leading, and strategically developing Exyte’s business and organization in Spain. Based in Madrid, you will define and execute the local business strategy, strengthen Exyte’s market position, and build a sustainable and profitable project pipeline. This is an entrepreneurial leadership role combining business development with full operational, financial, and project-delivery accountability. You will represent Exyte in the Spanish market, develop senior relationships with customers and other relevant stakeholders, and translate market opportunities into profitable growth. You will also build the local leadership and project organization required to support Exyte’s development in Spain. Working closely with regional and global functions, you will ensure that the Spanish business operates in accordance with applicable legal and regulatory requirements as well as Exyte’s governance, EHS, compliance, and financial standards. Explore Your Tasks And Responsibilities Define and execute the strategy and business plan for Spain, identifying relevant market opportunities and translating them into a sustainable and profitable project pipeline. Build Exyte’s market presence by developing senior relationships with customers, investors, developers, authorities, strategic partners, and other stakeholders in Spain. Lead the Spanish business and organization, providing strategic, commercial, operational, and people leadership while ensuring effective implementation of agreed priorities. Assume full financial accountability for the business, including revenue, profitability, P&L, cash flow, budgets, forecasts, commercial performance, and risk management. Oversee project delivery and performance, ensuring that projects are executed in line with agreed safety, quality, cost, schedule, risk, and profitability objectives. Build a capable local organization through effective workforce planning, leadership development, talent management, and close collaboration with regional and global functions, while fulfilling the applicable corporate and statutory responsibilities. Show Your Expertise Extensive senior leadership experience, with 15+ years in the engineering, construction, or EPC market and accountability for business performance, project delivery, and organizational leadership. Proven entrepreneurial and business development capability, with the ability to establish and grow a market presence, develop a qualified opportunity pipeline, and convert opportunities into profitable business. Strong understanding of complex EPC project delivery, including the associated technical, operational, contractual, commercial, and financial risks. Sound commercial and financial acumen, including experience in P&L management, forecasting, cash flow, contract management, project controlling, and risk management. Established leadership and stakeholder management capability, with the ability to build high-performing organizations, develop senior customer relationships, lead negotiations, and operate effectively within an international matrix environment. Relevant academic background, such as a degree in Engineering, Construction Management, Business Administration, or a comparable technical or commercial discipline; an MBA or equivalent advanced management qualification is an advantage. Knowledge of the Spanish market and fluency in Spanish and English are required. Contact You want to be part of the Exyte ",
    "criteria": {},
@@ -2318,7 +2479,8 @@
     "business unit director@Spain",
     "general manager@Spain",
     "country manager@Spain",
-    "VP sales@Spain [remote]"
+    "VP sales@Spain [remote]",
+    "general manager@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -2331,7 +2493,9 @@
    "url": "https://www.linkedin.com/jobs/view/4497992220",
    "first_seen": "2026-12-10T06:50:20+00:00",
    "searches": [
-    "business unit director@Spain"
+    "business unit director@Spain",
+    "strategy and operations@Madrid, Community of Madrid, Spain",
+    "head of operations@Madrid, Community of Madrid, Spain"
    ],
    "description": "AniCura is one of Europe’s leading providers of high-quality veterinary care, offering advanced medical services through a network of hospitals and clinics focused on delivering exceptional patient care, clinical excellence and continuous development. As part of our growth journey, we are looking for an experienced Senior Operations Director to help accelerate sustainable and profitable growth across the Operating Unit by partnering with Area Operations Directors, Central Operations and functional teams to unlock the full potential of our clinics and hospitals. What You'll Do As Senior Operations Director, you will play a key leadership role in translating strategy into measurable business results, supporting growth across priority clinics, increasing capacity utilisation and strengthening leadership capability throughout the Operating Unit. Deliver Growth in Priority Clinics Partner with Area Operations Directors (AODs) to identify and prioritise the most significant growth opportunities. Develop focused operational and commercial growth plans with clear targets, milestones and accountability. Lead performance reviews and support corrective actions where required. Scale successful initiatives and best practices across the wider clinic network. Accelerate Referral and Emergency Growth Optimise referral performance and support referral growth initiatives. Identify barriers across the referral journey and implement solutions to improve conversion and access. Ensure referral best-practice processes are consistently implemented. Work closely with Operations and People & Organisation teams to ensure workforce planning supports growth ambitions. Monitor referral activity, clinical capacity utilisation and business performance. Convert Capacity into Sustainable Growth Improve operational productivity and utilisation of clinical capacity. Connect workforce plans with future growth opportunities. Support recruitment and retention initiatives in partnership with People & Organisation teams. Partner with Client Experience and Marketing teams to translate demand generation into appointments, increased activity and sustainable revenue growth. Develop Operational Leaders Coach Area Operations Directors to identify opportunities, prioritise investments and drive performance. Strengthen commercial thinking and operational decision-making. Support the development of leadership capability and succession planning across the Operating Unit. Create critical development experiences that strengthen the future VP Operations talent pipeline. Remove Barriers to Performance Work with Central Operations and functional teams to identify and resolve operational bottlenecks. Lead high-priority escalations impacting clinic performance. Drive collaboration across Operations, Facilities, P&O, Systems and other support functions. Improve execution speed, prioritisation and organisational effectiveness. Ensure resources are focused on the highest-value growth opportunities. What Success Looks Like Commercial Incremental NSV and profit growth from priority clinic initiatives. Sustainable referral and emergency growth. Realised financial benefits from growth programmes and investments. Operational Increased number of pets served. Improved clinic productivity and capacity utilisation. Strong execution of growth plans and operational priorities. Leadership Stronger growth planning and delivery capability across the AOD population. Enhanced succession pipeline for future VP Operations roles. Increased VP Operations capacity to focus on strategic priorities. Business Impact Faster removal of key operational barriers. Sustained clinical quality, client experience and associate wellbeing alongside business growth. Strong cross-functional collaboration across the Operating Unit. What We're Looking For Experience Proven success delivering profitable growth across a network of clinics, healthcare organisations or other multi-site service businesses. Strong commercial acume",
    "criteria": {}
@@ -2345,7 +2509,9 @@
    "url": "https://www.linkedin.com/jobs/view/4499383364",
    "first_seen": "2026-12-10T06:50:20+00:00",
    "searches": [
-    "business unit director@Spain"
+    "business unit director@Spain",
+    "strategy and operations@Madrid, Community of Madrid, Spain",
+    "head of operations@Madrid, Community of Madrid, Spain"
    ],
    "description": "AniCura is one of Europe’s leading providers of high-quality veterinary care, offering advanced medical services through a network of hospitals and clinics focused on delivering exceptional patient care, clinical excellence and continuous development. As part of our growth journey, we are looking for an experienced Senior Operations Director to help accelerate sustainable and profitable growth across the Operating Unit by partnering with Area Operations Directors, Central Operations and functional teams to unlock the full potential of our clinics and hospitals. What You'll Do As Senior Operations Director, you will play a key leadership role in translating strategy into measurable business results, supporting growth across priority clinics, increasing capacity utilisation and strengthening leadership capability throughout the Operating Unit. Deliver Growth in Priority Clinics Partner with Area Operations Directors (AODs) to identify and prioritise the most significant growth opportunities. Develop focused operational and commercial growth plans with clear targets, milestones and accountability. Lead performance reviews and support corrective actions where required. Scale successful initiatives and best practices across the wider clinic network. Accelerate Referral and Emergency Growth Optimise referral performance and support referral growth initiatives. Identify barriers across the referral journey and implement solutions to improve conversion and access. Ensure referral best-practice processes are consistently implemented. Work closely with Operations and People & Organisation teams to ensure workforce planning supports growth ambitions. Monitor referral activity, clinical capacity utilisation and business performance. Convert Capacity into Sustainable Growth Improve operational productivity and utilisation of clinical capacity. Connect workforce plans with future growth opportunities. Support recruitment and retention initiatives in partnership with People & Organisation teams. Partner with Client Experience and Marketing teams to translate demand generation into appointments, increased activity and sustainable revenue growth. Develop Operational Leaders Coach Area Operations Directors to identify opportunities, prioritise investments and drive performance. Strengthen commercial thinking and operational decision-making. Support the development of leadership capability and succession planning across the Operating Unit. Create critical development experiences that strengthen the future VP Operations talent pipeline. Remove Barriers to Performance Work with Central Operations and functional teams to identify and resolve operational bottlenecks. Lead high-priority escalations impacting clinic performance. Drive collaboration across Operations, Facilities, P&O, Systems and other support functions. Improve execution speed, prioritisation and organisational effectiveness. Ensure resources are focused on the highest-value growth opportunities. What Success Looks Like Commercial Incremental NSV and profit growth from priority clinic initiatives. Sustainable referral and emergency growth. Realised financial benefits from growth programmes and investments. Operational Increased number of pets served. Improved clinic productivity and capacity utilisation. Strong execution of growth plans and operational priorities. Leadership Stronger growth planning and delivery capability across the AOD population. Enhanced succession pipeline for future VP Operations roles. Increased VP Operations capacity to focus on strategic priorities. Business Impact Faster removal of key operational barriers. Sustained clinical quality, client experience and associate wellbeing alongside business growth. Strong cross-functional collaboration across the Operating Unit. What We're Looking For Experience Proven success delivering profitable growth across a network of clinics, healthcare organisations or other multi-site service businesses. Strong commercial acume",
    "criteria": {}
@@ -2388,7 +2554,8 @@
    "first_seen": "2026-12-10T06:50:20+00:00",
    "searches": [
     "growth lead@Spain",
-    "head of growth@Spain [remote]"
+    "head of growth@Spain [remote]",
+    "head of growth@Madrid, Community of Madrid, Spain"
    ],
    "remote": true,
    "description": "Estamos buscando un/a Growth Marketing Lead con visión estratégica para unirse al equipo de Business Development & Marketing de una nueva entidad financiera. En este rol, reportando directamente al CEO, serás la pieza clave para liderar iniciativas de adquisición, optimización del funnel y aceleración del crecimiento de la base de usuarios y negocio digital. Buscamos a un profesional apasionado por el marketing digital, la analítica y la innovación tecnológica, capaz de identificar oportunidades de mercado y diseñar estrategias de alto impacto. Si te entusiasma el reto de escalar un negocio a través de la creatividad, los datos y la inteligencia artificial, esta es tu oportunidad para marcar la diferencia. Responsibilities Estrategia de Growth y adquisición: diseñar e implementar iniciativas para captar nuevos clientes y acelerar el crecimiento de la base de usuarios de la banca digital. Marketing digital y campañas: planificar, ejecutar y optimizar campañas digitales en diferentes canales, identificando las palancas más eficaces para mejorar la adquisición y conversión. Optimización del funnel: analizar el recorrido del cliente desde el primer contacto hasta su conversión y activación, identificando oportunidades para reducir fricciones y mejorar los resultados. Inteligencia artificial aplicada al marketing: identificar oportunidades para incorporar soluciones de IA en la segmentación, personalización, automatización y optimización de campañas. Marketing Technology (MarTech): explorar y utilizar herramientas tecnológicas que permitan optimizar las campañas, automatizar procesos y mejorar la eficiencia de las acciones de marketing. Innovación y desarrollo de negocio: proponer nuevas iniciativas, canales y estrategias que contribuyan a diferenciar la propuesta digital y fortalecer su posicionamiento en el mercado. Position requirements: Formación en Marketing, Marketing Digital, Publicidad, ADE, Comunicación o disciplinas afines. Must-Haves: Experiencia en definir la estrategia en marketing digital, Growth Marketing, adquisición de clientes o gestión de campañas desde cero . Conocimientos de canales digitales y estrategias de captación y conversión. Experiencia en herramientas MarTech, automatización de marketing y/o inteligencia artificial aplicada al negocio. Experiencia en el sector bancario .",
@@ -2496,7 +2663,8 @@
    "url": "https://www.linkedin.com/jobs/view/4499603023",
    "first_seen": "2026-12-10T06:50:20+00:00",
    "searches": [
-    "commercial excellence@Spain"
+    "commercial excellence@Spain",
+    "pricing@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -2590,7 +2758,8 @@
    "url": "https://www.linkedin.com/jobs/view/4491596128",
    "first_seen": "2026-12-10T06:50:20+00:00",
    "searches": [
-    "head of revenue operations@Spain"
+    "head of revenue operations@Spain",
+    "revenue operations@Madrid, Community of Madrid, Spain"
    ],
    "description": "Impulsados por tecnologías y tendencias digitales transformadoras, somos RIB y nos hemos propuesto propulsar el sector y hacer que la ingeniería y la construcción sean más eficientes y sostenibles. Basándonos en una amplia experiencia en el sector y en las mejores prácticas, y con nuestro personal en el centro de todo lo que hacemos, ofrecemos soluciones integrales líderes en el mundo que permiten a nuestro sector construir mejor. Con un firme compromiso con la innovación y la mirada puesta en el futuro, RIB cuenta con más de 2.500 personas con talento que llevan nuestro software a más de 100 países. Somos profesionales experimentados de diferentes culturas y orígenes, y colaboramos estrechamente para proporcionar productos de software transformadores, pensamiento innovador y servicios profesionales a nuestro mercado global. La solidez de nuestros equipos en todo el mundo nos permite realizar inversiones y mejoras en productos sostenibles, para mantener a nuestros clientes en la vanguardia de la tecnología de ingeniería, infraestructuras y construcción. Sabemos que nuestro éxito radica en nuestro personal. Únase a nosotros para formar parte de una fuerza global que utiliza la innovación para mejorar la forma en la que el mundo construye. Más información en RIB Careers. Key Details The most important information about the work model, working hours, and contract Location: Madrid Work model: Hybrid (2–3 days per week in the office) Working hours: Full Time Contract type: Permanent Your Impact In This Role The Most Important Things About Your Team, Your Focus, and Your Impact At RIB, we believe great business decisions start with reliable data, efficient processes, and strong collaboration. By improving CRM adoption, reporting quality, forecasting, and sales processes, you will enable our commercial teams to work smarter, make decisions faster, and focus on delivering value to customers g across the ESAM region, including Spain, Denmark, UKI, and South America. You will work closely with a team of Sales Operations Managers supporting other regions, sharing best practices and driving global standards while addressing regional business needs. Together, you will be part of a broader Global Sales Excellence & Operations team of around 20 professionals dedicated to empowering our commercial organization through data, processes, systems, and operational excellence. Your impact will be visible across the organization, from supporting day to day sales execution to providing the insights that help shape strategic growth decisions across the ESAM region. Division: Global Sales Excellence & Operations You will report to: VP Sales Excellence & Operations Key Responsabilities Salesforce CRM & Sales Technology Serve as the regional Salesforce CRM expert and trusted point of contact for the business. Drive user adoption by ensuring data quality, process consistency, and an intuitive user experience. Collaborate with global teams on enhancements across Salesforce and related tools such as LeanData, Highspot, and Agentforce. Ensure transparency across lead management, customer success activities, renewals, and customer engagement processes. Sales Operations & Commercial Excellence Support the successful execution of global sales processes across all go-to-market functions. Monitor pipeline health, conversion performance, and overall sales effectiveness. Identify opportunities to simplify processes, improve efficiency, and reduce manual work through automation. Forecasting, Analytics & Performance Management Facilitate pipeline reviews and support accurate sales forecasting. Develop and maintain dashboards focused on revenue performance, ACV, win rates, and key commercial KPIs. Turn data into practical recommendations that help improve business outcomes and sales predictability. Incentives & Strategic Execution Support sales compensation processes, commission validation, and quota management. Track regional priorities and strategic growth initiativ",
    "criteria": {}
@@ -2605,7 +2774,9 @@
    "first_seen": "2026-12-10T06:50:20+00:00",
    "searches": [
     "country manager@Spain"
-   ]
+   ],
+   "description": "Who We Are Carbomax is a leading company at the forefront of sustainability and environmental solutions, specializing in the activated carbon market. We provide high quality activated carbon products and services to global corporate clients, delivering solutions across a wide range of industries, including water treatment and purification, air filtration and purification, and food & beverage processes. Our solutions play a vital role in ensuring safe drinking water, managing wastewater, maintaining industrial and commercial air quality, and enhancing the quality of food and beverages through processes such as sugar refining, oil purification, beverage clarification, and alcohol production. By effectively removing contaminants, odors, and impurities, we help clients achieve operational excellence while supporting environmental sustainability. At Carbomax, our mission is to drive innovation, enhance operational efficiency, and contribute to global sustainability efforts. With cutting edge solutions, technical expertise, and an international perspective, we are committed to setting new industry standards and creating long term value for our clients worldwide. We are looking for a Country Manager (Spain, Portugal, Italy, North Africa) to support our commercial strategy, drive regional revenue growth, and nurture key customer relationships. The ideal candidate will ideally bring an existing customer network to help generate early opportunities. Qualifications Proficiency in English (written and spoken); Spanish, Italian, Portuguese, or French is a plus Bachelor’s degree preferred 10+ years of experience in sales or business development, ideally in industrial B2B environments Knowledge or experience in the activated carbon, water treatment, air purification, or food & beverage sectors is a plus Strong interpersonal and communication skills Results-oriented mindset with the ability to meet sales targets Ability to travel within Spain, Portugal, Italy, and North Africa as needed Key Responsibilities Own and execute the sales strategy for activated carbon products across water, air, and food & beverage sectors in Spain, Portugal, Italy, and North Africa Drive revenue growth and lead market expansion initiatives across Spain, Portugal, Italy, and North Africa Manage and strengthen relationships with key customers and strategic partners in Spain, Portugal, Italy, and North Africa Lead negotiations and oversee contract closures for major accounts Identify new sales opportunities and potential partnerships within Spain, Portugal, Italy, and North Africa Monitor market trends, customer needs, and competitor activity across Spain, Portugal, Italy, and North Africa Collaborate with cross-functional teams to support business development initiatives Represent the company at regional events and client meetings",
+   "criteria": {}
   },
   {
    "id": "4498519955",
@@ -2630,9 +2801,12 @@
    "url": "https://www.linkedin.com/jobs/view/4499386488",
    "first_seen": "2026-12-10T08:22:22+00:00",
    "searches": [
-    "senior product manager@Spain [remote]"
+    "senior product manager@Spain [remote]",
+    "product manager@Madrid, Community of Madrid, Spain"
    ],
-   "remote": true
+   "remote": true,
+   "description": "ARIS is the Process Context Platform for Enterprise AI, giving Fortune 500 and G2000 organizations the context needed to deploy agents at scale and unlock measurable new business value. By bringing together process context, governance and operational understanding in a trusted Digital Twin of the organization, ARIS enables enterprises to connect how work is designed with how it actually happens across people, systems, data, rules and controls, improving governance and scaling agentic AI efficiently and cost-effectively. Our ambition is underpinned by the ARIS Way – five behaviors that define how we work, make decisions and create value for our customers: Take Ownership; Move Fast, Learn Fast; Shape the Future, with Confidence; Win Together; and Customer Focus. They create a culture where people are empowered to act, learn quickly, challenge convention and work across boundaries to solve the problems that matter most to our customers. ARIS is recognized by leading industry analysts such as Gartner and Forrester, and in July 2026 was named a Leader in the inaugural Gartner® Magic Quadrant™ for Digital Twin of an Organization Platforms, where it ranked top in two of the four critical capability categories. For more information, visit www.ARIS.com and follow us on LinkedIn. Every great process starts with people. About The Role Enterprises are running a growing number of AI agents and automations across many platforms. To scale them with confidence, they need a single, end-to-end view of what these agents actually do across business processes, how this compares with the intended process, and where value, cost and risk arise. You will shape how ARIS connects with leading agent platforms to bring agent activity into process intelligence. The role combines product management with business development: you define the product, build the platform ecosystem around it and take it to market together with partners. Locations, where we hire for this role: Spain, France or Netherlands . What You'll Do Define & own the partnership and integration strategy for bringing ARIS into the agent, orchestration and automation platforms enterprises use, such as Salesforce Agentforce, ServiceNow, Microsoft Copilot Studio and Fabric, AWS Bedrock / AgentCore, LangChain / LangGraph and n8n. Define & own the partnership and integration strategy for bringing ARIS into the agent, orchestration and automation platforms enterprises use, such as Salesforce Agentforce, ServiceNow, Microsoft Copilot Studio and Fabric, AWS Bedrock / AgentCore, LangChain / LangGraph and n8n. Run a co-innovation program with enterprise customers to validate use cases such as cross-platform agent transparency, conformance with designed processes, and cost and outcome per case – and turn them into product requirements and reusable solution patterns. Track the agentic AI market (agent platforms, AI governance and monitoring, protocols such as MCP and A2A) and turn it into roadmap and partnership decisions. Enable sales, presales and partners with positioning, demos, business cases and reference architectures. What You Bring Track record of building partnerships and ecosystems with hyperscalers or platform vendors, including co-engineering and co-selling, ideally in a market reshaped by AI. 5+ years in technical business development, product management or solution architecture for enterprise software, with recent hands-on experience in AI agent platforms. Experience working with large enterprise customers in regulated industries such as banking, insurance or pharma. Solid technical understanding of agent architectures: tool calling, orchestration, protocols such as MCP, and how agent and enterprise data is stored and accessed. Confidence engaging both technical stakeholders (AI platform and data teams, architects) and business stakeholders (process owners, operations and transformation leaders). Entrepreneurial mindset: comfortable with ambiguity and able to turn early concepts into valid",
+   "criteria": {}
   },
   {
    "id": "4487035120",
@@ -2645,7 +2819,9 @@
    "searches": [
     "senior product manager@Spain [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "Description Amazon Customer Service (CS) is a large and global organization, obsessed with taking care of our customers and delivering reliably fast, convenient, and helpful support when they need it. Whether customers interact with our self-serve solutions or CS Associates, we work hard to make sure they have a delightful experience with us, each and every time. We are looking for a customer-obsessed product leader to join us in the EU Customer Experience Improvement org within Customer Service. You will be a part of the EU team of program managers, product managers, business analysts, and business intelligence engineers who dig deep into customer friction, trace it back to its source, and drive upstream and downstream product and programmatic improvements to improve CX. You and your team will own the roadmap of EU strategic initiatives while also responding to emerging issues that need immediate attention. Key job responsibilities The role requires someone who can use significant expertise and high judgment to distill diverse inputs from large customer segments and stakeholders to set a vision and design the right long-term solutions. You will spend your time analyzing customer friction data to identify the biggest opportunities and building compelling cases for improvements. This means diving deep into significantly complex problems where defects create friction across multiple parts of the customer journey. You will work across multiple organizations and leadership to influence and achieve consensus on priorities. You will partner on product and technology solutions within and outside the Amazon Customer Service org to drive high impact innovation and improvements that can transform the service experience we offer to our customers. You will create mechanisms that make defect elimination sustainable. This includes building dashboards and tools that show customer impact, designing processes that catch problems before they reach customers, and establishing metrics that keep everyone focused on goals. You will be regularly working at both tactical and strategic levels to deliver results. This Is The Right Role For You If You can handle significantly complex problems and efforts, with the ability to see both visible and not-yet-visible risks. You excel at taking complex technical problems and explaining them clearly to drive consensus among stakeholders. You can work strategically to determine where resources are best applied while actively working to remove bottlenecks. You create scalable mechanisms and best practices while effectively influencing and force multiplying across organizations. You have deep customer obsession and can translate that into measurable improvements in customer experience. A day in the life Lead customer experience workstreams by proactively identifying and eliminating sources of friction. Create scalable mechanisms to work across cross-functional teams and drive organizational change. Establish data-driven approaches to detect issues, surface customer pain points and drive upstream action across organizations. Understand how AI is reshaping CX product architectures, product development and customer workflows; apply AI to enable faster learning cycles, accelerate development, make better decisions and unlock new forms of innovation Influence strategic direction, customer adoption decisions, engineering and business approach (internally and externally if applicable), vendors, partners, and organization priorities. Influence senior leaders to prioritize and address systemic customer experience issues through high-quality analytics and communication. Advocate for customers in product, design, and operational decisions across organizations. Deliver measurable outcomes aligned with organizational goals. Write and present clear narratives to drive alignment and decision-making. Coach and develop high-performing teams while creating leadership opportunities. Basic Qualifications High school or equivalent dip",
+   "criteria": {}
   },
   {
    "id": "4500408292",
@@ -2659,7 +2835,9 @@
     "senior product manager@Spain [remote]",
     "product manager@Barcelona, Catalonia, Spain"
    ],
-   "remote": true
+   "remote": true,
+   "description": "Sobre la empresa En Alsina contamos con más de 75 años de experiencia ofreciendo sistemas y soluciones de encofrado para proyectos de construcción en todo el mundo. Tenemos presencia internacional y trabajamos para aportar soluciones seguras, eficientes y adaptadas a las necesidades de cada obra: Encofrados Alsina: alquiler, venta e ingeniería de encofrados Sobre el puesto Buscamos incorporar a un/a Product Manager en nuestra Central para liderar el desarrollo y seguimiento de la línea de productos Alsina Safety , impulsando soluciones competitivas y alineadas con las necesidades del mercado y del negocio, y dando soporte al plan decrecimiento de Alsina Safety en el mundo. Tu misión será impulsar el desarrollo y la evolución de productos de la gama de Alsina Safety, asegurando que las soluciones respondan a las necesidades reales de las obras, cumplan los requerimientos técnicos, normativos y de seguridad, y sean competitivas en términos de ventas y margen. Actuarás como nexo entre el mercado, el equipo comercial, las filiales, los proveedores y las áreas internas implicadas en el ciclo completo del producto, desde su diseño, homologación y fabricación hasta su lanzamiento y seguimiento comercial. Responsabilidades Analizar las necesidades de cada mercado y de los equipos comerciales para trasladarlas a especificaciones técnicas y requerimientos de producto. Coordinar el desarrollo de productos Safety con las distintas áreas implicadas. Acompañar el ciclo completo del producto, desde el diseño y la industrializaciónhasta su lanzamiento comercial. Garantizar que los productos y soluciones cumplan los requerimientos técnicos, deseguridad y prevención aplicables en obra, así como la normativa europea yamericana de referencia. Realizar el seguimiento de proveedores y centros de fabricación nacionales einternacionales, supervisando los procesos de homologación, la negociación decondiciones y el control de calidad, incluyendo visitas y acompañamiento aauditorías en origen. Proporcionar asesoramiento técnico al equipo comercial y facilitar la traducción delas necesidades de obra a soluciones concretas. Realizar el seguimiento de los principales indicadores de la gama, especialmenteventas, rentabilidad y margen. Coordinar proyectos con diferentes filiales y equipos internacionales. Impulsar el cumplimiento de los compromisos y plazos acordados entre las distintasáreas implicadas. Requisitos imprescindibles • Diplomatura o grado en Arquitectura Técnica o Ingeniería. • Mínimo cinco años de experiencia laboral, muy valorado en posiciones relacionadas con seguridad en obra, prevención, desarrollo de producto técnico o gestión de soluciones para construcción. • Nivel alto de inglés (C1). • Disponibilidad para viajar internacionalmente. Se valorará • Formación como Coordinador/a de Seguridad y Salud en obra (muy valorable). • Formación especializada en Prevención de Riesgos Laborales. • Conocimientos de francés y otros idiomas. • Experiencia en sourcing internacional, homologación de proveedores o control de calidad en Asia. • Conocimiento de normativa de protecciones colectivas y marcado CE. Competencias clave • Orientación a resultados • Comunicación e influencia • Negociación • Perseverancia • Capacidad para gestionar prioridades • Visión de negocio Te ofrecemos La oportunidad de proyectar un futuro estable y crecimiento profesional continuo. Apostamos por la innovación y la creatividad en el sector, brindando un entorno dinámico donde tus ideas y talentos puedan ser escuchados. Únete a nosotros y sé parte de un equipo que valora el desarrollo personal y profesional. ¡Tu futuro comienza aquí!",
+   "criteria": {}
   },
   {
    "id": "4500410954",
@@ -2670,7 +2848,8 @@
    "url": "https://www.linkedin.com/jobs/view/4500410954",
    "first_seen": "2026-12-10T08:22:22+00:00",
    "searches": [
-    "senior product manager@Spain [remote]"
+    "senior product manager@Spain [remote]",
+    "product manager@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -2715,7 +2894,8 @@
    "first_seen": "2026-12-10T08:22:22+00:00",
    "searches": [
     "head of product@Spain [remote]",
-    "chief product officer@Spain [remote]"
+    "chief product officer@Spain [remote]",
+    "head of product@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -2729,7 +2909,8 @@
    "first_seen": "2026-12-10T08:22:22+00:00",
    "searches": [
     "head of product@Spain [remote]",
-    "chief product officer@Spain [remote]"
+    "chief product officer@Spain [remote]",
+    "head of product@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -2742,7 +2923,8 @@
    "url": "https://www.linkedin.com/jobs/view/4498317027",
    "first_seen": "2026-12-10T08:22:22+00:00",
    "searches": [
-    "head of product@Spain [remote]"
+    "head of product@Spain [remote]",
+    "head of product@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -2757,7 +2939,9 @@
    "searches": [
     "head of product@Spain [remote]",
     "head of growth@Spain [remote]",
-    "chief product officer@Spain [remote]"
+    "chief product officer@Spain [remote]",
+    "head of product@Madrid, Community of Madrid, Spain",
+    "head of growth@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -2772,7 +2956,8 @@
    "searches": [
     "head of product@Spain [remote]",
     "head of monetization@Spain [remote]",
-    "chief product officer@Spain [remote]"
+    "chief product officer@Spain [remote]",
+    "head of product@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -2785,7 +2970,9 @@
    "url": "https://www.linkedin.com/jobs/view/4500424395",
    "first_seen": "2026-12-10T08:22:22+00:00",
    "searches": [
-    "head of product@Spain [remote]"
+    "head of product@Spain [remote]",
+    "head of product@Madrid, Community of Madrid, Spain",
+    "product manager@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -2846,7 +3033,8 @@
    "url": "https://www.linkedin.com/jobs/view/4500446049",
    "first_seen": "2026-12-10T08:22:22+00:00",
    "searches": [
-    "pricing@Spain [remote]"
+    "pricing@Spain [remote]",
+    "pricing@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -2859,7 +3047,8 @@
    "url": "https://www.linkedin.com/jobs/view/4497977461",
    "first_seen": "2026-12-10T08:22:22+00:00",
    "searches": [
-    "head of growth@Spain [remote]"
+    "head of growth@Spain [remote]",
+    "head of growth@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -2887,7 +3076,8 @@
    "url": "https://www.linkedin.com/jobs/view/4499395856",
    "first_seen": "2026-12-10T08:22:22+00:00",
    "searches": [
-    "growth product manager@Spain [remote]"
+    "growth product manager@Spain [remote]",
+    "product manager@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -3251,6 +3441,102 @@
    "first_seen": "2026-12-10T10:40:15+00:00",
    "searches": [
     "chief of staff@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4491184375",
+   "title": "Product Manager II - Marketplace",
+   "company": "Civitatis",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4491184375",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "product manager@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4498324728",
+   "title": "Post-Sales Product Manager eCommerce",
+   "company": "Grupo IskayPet (Tiendanimal, Kiwoko, Kivet, Clinicanimal)",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4498324728",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "product manager@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4499378621",
+   "title": "Head of Omnichannel Product Suite",
+   "company": "Roche",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4499378621",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "head of growth@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4500297782",
+   "title": "Analista de Demanda- Gestión de Ingresos LR",
+   "company": "Iberia",
+   "location": "Greater Madrid Metropolitan Area",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4500297782",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "pricing@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4499381548",
+   "title": "Head of EvGen, Access, Pricing & Portfolio Insights Product Suite",
+   "company": "Roche",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4499381548",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "pricing@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4482290869",
+   "title": "Consultor/a de Negocio en Sector Bancario | Madrid",
+   "company": "Deloitte",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4482290869",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "strategy and operations@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4498316980",
+   "title": "GERENTE KIWOKO CIUDAD DE LA IMAGEN JORNADA COMPLETA",
+   "company": "Grupo IskayPet (Tiendanimal, Kiwoko, Kivet, Clinicanimal)",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4498316980",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "general manager@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4491578671",
+   "title": "General Manager Academic Accounts Enterprise Solutions International (f/m/d)",
+   "company": "GE HealthCare",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4491578671",
+   "first_seen": "2026-12-10T12:40:16+00:00",
+   "searches": [
+    "general manager@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -5655,7 +5941,8 @@
    "url": "https://www.linkedin.com/jobs/view/4496869554",
    "first_seen": "2026-12-10T08:22:22+00:00",
    "searches": [
-    "senior product manager@Spain [remote]"
+    "senior product manager@Spain [remote]",
+    "product manager@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -5668,7 +5955,8 @@
    "url": "https://www.linkedin.com/jobs/view/4497411399",
    "first_seen": "2026-12-10T08:22:22+00:00",
    "searches": [
-    "senior product manager@Spain [remote]"
+    "senior product manager@Spain [remote]",
+    "product manager@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
