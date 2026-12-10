@@ -1,8 +1,8 @@
 {
  "jobage_days": 3,
  "max_details": 15,
- "title_include": "product|growth|monetiz|monetis|pricing|general manager|\\bgm\\b|country manager|business unit|head of|director|chief|\\bcpo\\b|\\bcoo\\b|strategy|operations|launch|expansion|founding|entrepreneur in residence|\\beir\\b|commercial|gtm|go-to-market|revenue|transformation|excellence|enablement|revops|\\bvp\\b|vice president|\\bcro\\b|\\bcco\\b|sales lead|head of sales|monetisation|unit economics|\\bp&l\\b|business lead|market lead|country lead|regional manager|продукт|директор|руководител|монетизац|ценообраз|коммерческ|операционн|стратеги|развити|gerente|responsable de producto|jefe de producto|estrategia|operaciones|comercial|ingresos|business development|desarrollo de negocio|partnerships?\\b|alliances",
- "title_exclude": "engineer|developer|designer|\\bintern\\b|internship|junior|recruit|talent acquisition|account (manager|director|executive)|sales (rep|representative|manager|executive)|partner sales|\\bsdr\\b|\\bbdr\\b|legal|counsel|juridical|accountant|accounting|payroll|security|devops|scientist|machine learning|support|\\btax\\b|treasury|\\bqa\\b|\\bsre\\b|warehouse|driver|nurse|teacher|tutor|video|editor|communications|\\bpr\\b|analyst|specialist|coordinator|assistant|\\bassociate\\b|solutions|technical|(solutions?|software|cloud|data|security|technical|enterprise|it|network|ai) architect|infrastructure|hardware|data center|datacenter|finance director|controller|people partner|hr business|events?\\b|brand designer|copywriter|writer",
+ "title_include": "product|growth|monetiz|monetis|pricing|general manager|\\bgm\\b|country manager|business unit|head of|director|chief|\\bcpo\\b|\\bcoo\\b|strategy|operations|launch|expansion|founding|entrepreneur in residence|\\beir\\b|commercial|gtm|go-to-market|revenue|transformation|excellence|enablement|revops|\\bvp\\b|vice president|\\bcro\\b|\\bcco\\b|sales lead|head of sales|monetisation|unit economics|\\bp&l\\b|business lead|market lead|country lead|regional manager|продукт|директор|руководител|монетизац|ценообраз|коммерческ|операционн|стратеги|развити|gerente|responsable de producto|jefe de producto|estrategia|operaciones|comercial|ingresos|business development|desarrollo de negocio|partnerships?\\b|alliances|sales|продаж|\\bроп\\b|gtm engineer|go to market|ventas|business development|sales architect",
+ "title_exclude": "(?<!gtm )engineer|developer|designer|\\bintern\\b|internship|junior|recruit|talent acquisition|account (manager|director|executive)|sales (rep|representative|executive)\\b|inside sales|sales development rep|partner sales|\\bsdr\\b|\\bbdr\\b|legal|counsel|juridical|accountant|accounting|payroll|security|devops|scientist|machine learning|support|\\btax\\b|treasury|\\bqa\\b|\\bsre\\b|warehouse|driver|nurse|teacher|tutor|video|editor|communications|\\bpr\\b|analyst|specialist|coordinator|assistant|\\bassociate\\b|solutions|technical|(solutions?|software|cloud|data|security|technical|enterprise|it|network|ai) architect|infrastructure|hardware|data center|datacenter|finance director|controller|people partner|hr business|events?\\b|brand designer|copywriter|writer",
  "searches": [
   {
    "q": "business operations",
@@ -157,6 +157,95 @@
   {
    "q": "growth product manager",
    "l": "Barcelona, Catalonia, Spain"
+  },
+  {
+   "q": "head of sales",
+   "l": "Spain"
+  },
+  {
+   "q": "sales director",
+   "l": "Spain"
+  },
+  {
+   "q": "head of sales",
+   "l": "Madrid, Community of Madrid, Spain"
+  },
+  {
+   "q": "sales director",
+   "l": "Barcelona, Catalonia, Spain"
+  },
+  {
+   "q": "GTM",
+   "l": "Barcelona, Catalonia, Spain"
+  },
+  {
+   "q": "GTM",
+   "l": "Madrid, Community of Madrid, Spain"
+  },
+  {
+   "q": "head of GTM",
+   "l": "Spain",
+   "remote": "remote"
+  },
+  {
+   "q": "GTM engineer",
+   "l": "Spain"
+  },
+  {
+   "q": "sales enablement",
+   "l": "Spain"
+  },
+  {
+   "q": "sales operations",
+   "l": "Spain"
+  },
+  {
+   "q": "head of business development",
+   "l": "Spain"
+  },
+  {
+   "q": "sales strategy",
+   "l": "Spain"
+  },
+  {
+   "q": "head of sales",
+   "l": "Worldwide",
+   "remote": "remote"
+  },
+  {
+   "q": "VP sales",
+   "l": "Worldwide",
+   "remote": "remote"
+  },
+  {
+   "q": "sales director",
+   "l": "Worldwide",
+   "remote": "remote"
+  },
+  {
+   "q": "GTM lead",
+   "l": "Worldwide",
+   "remote": "remote"
+  },
+  {
+   "q": "GTM engineer",
+   "l": "Worldwide",
+   "remote": "remote"
+  },
+  {
+   "q": "head of sales",
+   "l": "European Union",
+   "remote": "remote"
+  },
+  {
+   "q": "sales director",
+   "l": "European Union",
+   "remote": "remote"
+  },
+  {
+   "q": "head of GTM",
+   "l": "European Union",
+   "remote": "remote"
   },
   {
    "q": "head of product",
