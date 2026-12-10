@@ -1,12 +1,11 @@
 {
- "generated_utc": "2026-12-10T12:49:26+00:00",
+ "generated_utc": "2026-12-10T14:40:18+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=head+of+sales&location=Madrid%2C+Community+of+Madrid%2C+Spain&f_TPR=r259200&start=0; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=sales+director&location=Barcelona%2C+Catalonia%2C+Spain&f_TPR=r259200&start=0; saved what was collected",
  "searches_this_run": {
-  "head of sales@Spain": 10,
-  "sales director@Spain": 10
+  "head of sales@Madrid, Community of Madrid, Spain": 10
  },
- "next_search": 36,
+ "next_search": 37,
  "jobs": [
   {
    "id": "4500616524",
@@ -424,7 +423,8 @@
    "url": "https://www.linkedin.com/jobs/view/4498701235",
    "first_seen": "2026-12-10T12:49:26+00:00",
    "searches": [
-    "head of sales@Spain"
+    "head of sales@Spain",
+    "head of sales@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -449,6 +449,30 @@
    "first_seen": "2026-12-10T12:49:26+00:00",
    "searches": [
     "sales director@Spain"
+   ]
+  },
+  {
+   "id": "4498392515",
+   "title": "Jefe nacional de ventas (Adjunto a la dirección comercial)",
+   "company": "Alliance Automotive Group Iberia",
+   "location": "Greater Madrid Metropolitan Area",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4498392515",
+   "first_seen": "2026-12-10T14:40:18+00:00",
+   "searches": [
+    "head of sales@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4484468812",
+   "title": "Head of Sales, Europe",
+   "company": "Fence",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4484468812",
+   "first_seen": "2026-12-10T14:40:18+00:00",
+   "searches": [
+    "head of sales@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -2342,7 +2366,8 @@
    "first_seen": "2026-12-09T18:40:08+00:00",
    "searches": [
     "commercial director@Spain",
-    "sales director@Spain"
+    "sales director@Spain",
+    "head of sales@Madrid, Community of Madrid, Spain"
    ],
    "description": "Compañía multinacional líder en el sector de marketing digital y soluciones tecnológicas, busca Director Comercial para incorporar en su sede principal situada en Madrid. Se requiere: - Al menos 10 años de experiencia en el área comerical, de los cuales al menos 5 años deben ser gestionando equipos comerciales. - Sólida experiencia definiendo e implementando estrategias comerciales alineadas con las necesidades y objetivos de negocio. - Experiencia gestionando presupuestos, cuenta de resultados y rentabilidad del área. - Experiencia negociando y desarrollando acuerdos comerciales. - Muy valorable experiencia en el área de Marketing Digital así como en agencias o consultoras nicho del área. - Excelentes skills de negociación, trabajo en equipo, orientación a resultados y liderazgo. - Nivel de inglés alto. Se ofrece: - Incorporación a compañía líder en su sector en constante crecimiento y evolución. - Posición clave dentro de la organización, siendo parte del Comité de Dirección y gestionando la cuenta de resultados así como los equipos comerciales. - Plan de carrera atractivo. - Paquete salarial (fijo + variable) muy competitivo en función de la experiencia aportada. - Teletrabajo varios días por semana + horario flexible para garantizar una correcta conciliación. - Ubicación en el centro de Madrid. Si crees que puedes encajar, inscríbete o contacta conmigo en carmen.rodriguez@robertwalters.com",
    "criteria": {}
@@ -3184,7 +3209,8 @@
    "first_seen": "2026-12-10T08:43:44+00:00",
    "searches": [
     "VP sales@Spain [remote]",
-    "head of sales@Spain"
+    "head of sales@Spain",
+    "head of sales@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -3198,7 +3224,8 @@
    "first_seen": "2026-12-10T08:43:44+00:00",
    "searches": [
     "VP sales@Spain [remote]",
-    "head of sales@Spain"
+    "head of sales@Spain",
+    "head of sales@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -3211,7 +3238,8 @@
    "url": "https://www.linkedin.com/jobs/view/4491839090",
    "first_seen": "2026-12-10T08:43:44+00:00",
    "searches": [
-    "VP sales@Spain [remote]"
+    "VP sales@Spain [remote]",
+    "head of sales@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -6039,7 +6067,8 @@
    "url": "https://www.linkedin.com/jobs/view/4467092667",
    "first_seen": "2026-12-10T08:43:44+00:00",
    "searches": [
-    "VP sales@Spain [remote]"
+    "VP sales@Spain [remote]",
+    "head of sales@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -6138,6 +6167,18 @@
    "first_seen": "2026-12-10T08:43:44+00:00",
    "searches": [
     "head of product@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4489757453",
+   "title": "Director, Account Executive, SMB | EMEA",
+   "company": "Deel",
+   "location": "Spain",
+   "date": "2026-12-08",
+   "url": "https://www.linkedin.com/jobs/view/4489757453",
+   "first_seen": "2026-12-10T14:40:18+00:00",
+   "searches": [
+    "head of sales@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -6746,7 +6787,8 @@
     "head of growth@Madrid, Community of Madrid, Spain",
     "head of revenue operations@Spain",
     "head of monetization@Spain [remote]",
-    "VP sales@Spain [remote]"
+    "VP sales@Spain [remote]",
+    "head of sales@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
