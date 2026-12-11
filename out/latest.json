@@ -1,12 +1,13 @@
 {
- "generated_utc": "2026-12-11T16:27:34+00:00",
+ "generated_utc": "2026-12-11T18:40:14+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=VP+sales&location=Spain&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=strategy+and+operations&location=Barcelona%2C+Catalonia%2C+Spain&f_TPR=r259200&start=10; saved what was collected",
  "searches_this_run": {
-  "founding team@Spain [remote]": 10,
-  "chief operating officer@Spain [remote]": 10
+  "VP sales@Spain [remote]": 10,
+  "launch manager@Spain [remote]": 10,
+  "product manager@Barcelona, Catalonia, Spain": 20
  },
- "next_search": 20,
+ "next_search": 23,
  "jobs": [
   {
    "id": "4499101867",
@@ -383,7 +384,8 @@
    "first_seen": "2026-12-11T10:40:19+00:00",
    "searches": [
     "fintech product manager@Spain",
-    "growth product manager@Spain [remote]"
+    "growth product manager@Spain [remote]",
+    "product manager@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -496,7 +498,8 @@
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
     "country manager@Spain",
-    "chief operating officer@Spain [remote]"
+    "chief operating officer@Spain [remote]",
+    "strategy and operations@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -509,7 +512,8 @@
    "url": "https://www.linkedin.com/jobs/view/4477458121",
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
-    "senior product manager@Spain [remote]"
+    "senior product manager@Spain [remote]",
+    "product manager@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -684,6 +688,231 @@
    "remote": true
   },
   {
+   "id": "4499124835",
+   "title": "Global Head Of Sales - FoodNexus",
+   "company": "SGS",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499124835",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "VP sales@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501098205",
+   "title": "Head of Sales, Europe",
+   "company": "Hyperscale",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501098205",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "VP sales@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500150186",
+   "title": "VP, Strategic Partnerships (Insurance & Claims)",
+   "company": "Jobgether",
+   "location": "Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500150186",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "VP sales@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4476771284",
+   "title": "Commercial Head - Iberia",
+   "company": "Bimeda",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4476771284",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "VP sales@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4474091062",
+   "title": "Project Delivery Manager",
+   "company": "Allot",
+   "location": "Las Rozas de Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4474091062",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "launch manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501342144",
+   "title": "Project Lead· Programas de Salud en Farmacia",
+   "company": "Ailin.health",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501342144",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "launch manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501348717",
+   "title": "Jefe/a Proyectos",
+   "company": "BETSAIDE SAL",
+   "location": "Elorrio, Basque Country, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501348717",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "launch manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501333218",
+   "title": "Jefe de producto",
+   "company": "Stage Entertainment España",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501333218",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "launch manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499181087",
+   "title": "Project Manager & Strategist DE/FR - Barcelona 40h",
+   "company": "MiiN Korean Cosmetics",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499181087",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "launch manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501385844",
+   "title": "Product Manager",
+   "company": "Rockwell Automation",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501385844",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "product manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4500143206",
+   "title": "Product Manager Filtration – Media filter",
+   "company": "Sulzer",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500143206",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "product manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4501396976",
+   "title": "Technical Product Manager – Industrial AI",
+   "company": "ANYbotics",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501396976",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "product manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4501516046",
+   "title": "Technical Product Manager - Workflow Integration",
+   "company": "ANYbotics",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501516046",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "product manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4467575944",
+   "title": "Senior Product Manager - Expansion",
+   "company": "Preply",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4467575944",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "product manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4499150964",
+   "title": "Product manager clientes asiáticos",
+   "company": "Michael Page",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499150964",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "product manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4499169004",
+   "title": "Product Manager Instrumentación Laboratorio",
+   "company": "Hays",
+   "location": "Vallès Oriental, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499169004",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "product manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4500143497",
+   "title": "Director de operaciones",
+   "company": "Sails uP Recruitment",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500143497",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4484137587",
+   "title": "Global CS Operations Manager",
+   "company": "Docplanner",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4484137587",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
    "id": "4500616524",
    "title": "Chief Operating Officer (COO)",
    "company": "Volaris Group",
@@ -827,8 +1056,10 @@
     "head of sales@Barcelona, Catalonia, Spain",
     "head of sales@Spain",
     "sales director@Barcelona, Catalonia, Spain",
-    "head of business development@Spain"
-   ]
+    "head of business development@Spain",
+    "VP sales@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4498717019",
@@ -942,7 +1173,8 @@
    "first_seen": "2026-12-10T10:40:15+00:00",
    "searches": [
     "growth product manager@Barcelona, Catalonia, Spain",
-    "senior product manager@Spain [remote]"
+    "senior product manager@Spain [remote]",
+    "product manager@Barcelona, Catalonia, Spain"
    ],
    "description": "Barcelona, Spain | Product Management Opportunity MaxIT Consulting – Max Corporate Group is looking for a Senior Product Manager – AI-Powered Marketplace to join a fast-growing European technology company building an AI-powered workforce platform for the healthcare sector. The company's core marketplace enables hospitals and healthcare organizations to cover workforce needs through verified professionals, while AI already supports operational workflows such as matching, shift recommendations, support automation, and candidate interactions. About The Role You will own a core multi-sided marketplace product end to end, working closely with company leadership and the marketplace business team. This is a hands-on product role focused on outcomes rather than delivery management. You will work directly with users and enterprise customers, understand marketplace dynamics in depth, and design product and AI-driven solutions that reduce manual coordination across operational workflows. The ideal candidate has already built and deployed AI agents in real production environments and understands how to use automation responsibly within operational processes. Key Responsibilities Own a core marketplace product end to end, from discovery through launch and iteration. Work directly with healthcare professionals, enterprise customers, and internal operational teams. Analyze supply, demand, liquidity, matching, incentives, and trust across a multi-sided marketplace. Identify operational workflows that can be improved or automated through AI. Design and deploy AI agents that reduce manual coordination and improve marketplace efficiency. Define product priorities based on user behavior, operational data, and measurable business outcomes. Partner closely with engineering, design, operations, and business stakeholders. Conduct direct user research and field visits when needed. Measure product performance and continuously improve marketplace outcomes. Operate with high autonomy in a small, founder-led product organization. Required Qualifications 4+ years of Product Management experience working on marketplaces, platforms, or multi-sided products. Strong understanding of marketplace concepts including supply, demand, liquidity, matching, incentives, and trust. Hands-on experience building and deploying AI agents into real operational workflows. Experience working directly and regularly with users and enterprise customers. Comfort conducting field research and translating operational problems into product solutions. Ability to own outcomes rather than simply manage tickets, roadmaps, or delivery processes. Strong analytical and product judgment. Ability to work effectively in a small, fast-moving organization with significant ownership. Fluent Spanish. Particularly Relevant Experience Marketplaces involving supply-and-demand matching. Workforce, staffing, mobility, delivery, logistics, or similar operational platforms. AI agents used to automate real business processes. Products involving scheduling, matching, incentives, or operational coordination. High-growth technology companies with small product teams. Ideal Candidate Profile This role is best suited to a product leader who wants to stay close to users, data, engineering, and operational reality. You should be comfortable making product decisions directly, testing them with users, and measuring their impact rather than operating primarily as a project coordinator or delivery manager. Practical AI experience is important. The company is specifically looking for someone who has already put AI agents into production workflows and can discuss what worked, what failed, and how human oversight and product safeguards were handled. Compensation Base salary between €70,000 and €100,000 gross annually, depending on experience. Equity participation. Work Arrangement This opportunity is based in Barcelona, Spain . The exact on-site versus hybrid working arrangement is still being confirmed. Candidates sho",
    "criteria": {},
@@ -3220,7 +3452,8 @@
    "url": "https://www.linkedin.com/jobs/view/4496337614",
    "first_seen": "2026-12-11T09:47:25+00:00",
    "searches": [
-    "business operations@Spain"
+    "business operations@Spain",
+    "strategy and operations@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -3236,7 +3469,8 @@
     "business unit director@Spain",
     "head of revenue operations@Spain",
     "head of growth@Spain [remote]",
-    "chief operating officer@Spain [remote]"
+    "chief operating officer@Spain [remote]",
+    "strategy and operations@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -3371,7 +3605,8 @@
    "first_seen": "2026-12-11T10:40:19+00:00",
    "searches": [
     "business unit director@Spain",
-    "head of revenue operations@Spain"
+    "head of revenue operations@Spain",
+    "strategy and operations@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -3431,8 +3666,10 @@
    "url": "https://www.linkedin.com/jobs/view/4499777218",
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
-    "GTM transformation@Spain"
-   ]
+    "GTM transformation@Spain",
+    "launch manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4496592979",
@@ -3505,7 +3742,8 @@
    "url": "https://www.linkedin.com/jobs/view/4361755528",
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
-    "senior product manager@Spain [remote]"
+    "senior product manager@Spain [remote]",
+    "product manager@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -3519,7 +3757,8 @@
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
     "senior product manager@Spain [remote]",
-    "product lead@Spain [remote]"
+    "product lead@Spain [remote]",
+    "product manager@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -3616,6 +3855,69 @@
     "founding team@Spain [remote]"
    ],
    "remote": true
+  },
+  {
+   "id": "4499702979",
+   "title": "VP of Sales",
+   "company": "Maisa",
+   "location": "Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4499702979",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "VP sales@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501044814",
+   "title": "Head of Sales, Europe",
+   "company": "Fence",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4501044814",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "VP sales@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500878088",
+   "title": "Desktop Workstation Lifecycle Manager (LCM) - EMEA Region",
+   "company": "HP",
+   "location": "Sant Cugat del Vallès, Catalonia, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4500878088",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "launch manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4498141909",
+   "title": "Product Manager BCN (Automotive)",
+   "company": "BCNC GROUP",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4498141909",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "product manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4500852797",
+   "title": "Transformation Lead - Spain & Portugal",
+   "company": "Valtera Group Ltd",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4500852797",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
   },
   {
    "id": "4500240915",
@@ -7909,6 +8211,18 @@
     "founding team@Spain [remote]"
    ],
    "remote": true
+  },
+  {
+   "id": "4476189048",
+   "title": "Global Product Manager - Commercial & Public Pools Hydraulics",
+   "company": "Fluidra",
+   "location": "Sant Cugat del Vallès, Catalonia, Spain",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4476189048",
+   "first_seen": "2026-12-11T18:40:14+00:00",
+   "searches": [
+    "product manager@Barcelona, Catalonia, Spain"
+   ]
   },
   {
    "id": "4499016129",
