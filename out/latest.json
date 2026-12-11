@@ -1,14 +1,9 @@
 {
- "generated_utc": "2026-12-11T10:40:19+00:00",
+ "generated_utc": "2026-12-11T12:40:14+00:00",
  "jobage_days": 3,
  "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=commercial+excellence&location=Spain&f_TPR=r259200&start=0; saved what was collected",
- "searches_this_run": {
-  "commercial director@Spain": 20,
-  "business unit director@Spain": 20,
-  "growth lead@Spain": 10,
-  "fintech product manager@Spain": 10
- },
- "next_search": 5,
+ "searches_this_run": {},
+ "next_search": 6,
  "jobs": [
   {
    "id": "4499101867",
