@@ -1,22 +1,12 @@
 {
- "generated_utc": "2026-12-11T14:40:14+00:00",
+ "generated_utc": "2026-12-11T16:27:34+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4501090006; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=VP+sales&location=Spain&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
  "searches_this_run": {
-  "GTM transformation@Spain": 10,
-  "general manager@Spain": 10,
-  "head of revenue operations@Spain": 10,
-  "country manager@Spain": 10,
-  "senior product manager@Spain [remote]": 20,
-  "head of product@Spain [remote]": 10,
-  "product lead@Spain [remote]": 10,
-  "pricing@Spain [remote]": 10,
-  "head of monetization@Spain [remote]": 10,
-  "head of growth@Spain [remote]": 10,
-  "growth product manager@Spain [remote]": 10,
-  "chief product officer@Spain [remote]": 10
+  "founding team@Spain [remote]": 10,
+  "chief operating officer@Spain [remote]": 10
  },
- "next_search": 18,
+ "next_search": 20,
  "jobs": [
   {
    "id": "4499101867",
@@ -32,7 +22,8 @@
     "country manager@Worldwide [remote]",
     "business unit@Worldwide [remote]",
     "business unit director@Spain",
-    "country manager@Spain"
+    "country manager@Spain",
+    "chief operating officer@Spain [remote]"
    ],
    "description": "Ready for a challenge? Then Just Eat Takeaway.com might be the place for you. We’re a leading global online delivery platform, and our vision is to empower everyday convenience. Whether it’s a Friday-night feast, a post-gym poke bowl, or grabbing some groceries, our tech platform connects tens of millions of customers with hundreds of thousands of restaurant, grocery and convenience partners across the globe. About This Role The Managing Director for Spain leads the local market and drives leadership cohesion across a team operating within JET's International Markets grouping, a portfolio of markets across Europe and Israel with a focused operational scope, managed through a shared structure and supported by centrally provided functional capabilities. The role represents Spain internally and translates central strategy and operating frameworks into disciplined local execution with a focus on supply. These are some of the key components to the position: Lead the country management team and set the local execution agenda, ensuring priorities, trade-offs and operating routines are clear across direct reports and dedicated local support functions. Translate central growth, supply, logistics, brand and operational strategies into a coherent local market plan, without owning the central platforms, enterprise data models or global brand equity. Drive local supply priorities, local heroes, commercial execution and key partner relationship management in line with central supply and partner frameworks. Maintain a deep understanding of the full market profit and loss drivers, while owning and optimising the local operational and commercial levers within the market. Represent JET institutionally in the country and co-ordinate local Public Affairs topics within centrally provided strategy and governance. Build a strong local leadership culture, develop local talent and succession, and ensure dotted-line or functionally aligned country team members operate as one market team. Use local market, competitor, customer, partner and courier intelligence to inform central teams, improve playbooks and strengthen the feedback loop between country execution and global capabilities. What will you bring to the team? Demonstrate senior country, market, general management or marketplace leadership experience in a complex, fast-moving operating environment. Minimum double-layer leadership experience. Apply strong commercial and operational judgement across supply, logistics, growth, brand execution, customer experience and local market performance. Lead through a matrix organisation, aligning direct reports and functionally managed local support teams around shared country priorities. Understand profit and loss drivers, operational KPIs and market intelligence to make clear local execution decisions and escalate strategic trade-offs appropriately. Build senior stakeholder trust across COO, Growth, Brand, Finance, HR, Legal, Public Affairs, Product and Data teams. Represent the company credibly with external partners, institutional stakeholders and local ecosystem actors within approved governance. Develop leadership capability, culture and succession while maintaining disciplined execution and accountability. Main KPIs Market performance Order volume and gross transaction value Relative platform share Contribution margin drivers Local execution plan delivery Supply coverage and partner retention Delivery performance Active customer growth Brand health locally Local leadership effectiveness and succession readiness. Team engagement Impact on organisation Drives local market performance by combining disciplined in-market execution, strong local commercial activation and business development with scalable central playbooks and capabilities. Improves consistency and speed of execution across the country by aligning supply, logistics, growth, brand, customer service, finance, HR, analytics and public affairs around a single market agenda. Strengthens JET's com",
    "criteria": {},
@@ -504,8 +495,10 @@
    "url": "https://www.linkedin.com/jobs/view/4499131835",
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
-    "country manager@Spain"
-   ]
+    "country manager@Spain",
+    "chief operating officer@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4477458121",
@@ -622,6 +615,71 @@
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
     "head of growth@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501097297",
+   "title": "Chief Executive Officer",
+   "company": "The Honeycomb Life",
+   "location": "Palma, Balearic Islands, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501097297",
+   "first_seen": "2026-12-11T16:27:34+00:00",
+   "searches": [
+    "founding team@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4485334134",
+   "title": "Senior Product Manager, API & Billing",
+   "company": "Fundraise Up",
+   "location": "Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4485334134",
+   "first_seen": "2026-12-11T16:27:34+00:00",
+   "searches": [
+    "founding team@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500133956",
+   "title": "Founding Growth Marketer - New voice AI Venture",
+   "company": "Aircall",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500133956",
+   "first_seen": "2026-12-11T16:27:34+00:00",
+   "searches": [
+    "founding team@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501325526",
+   "title": "Founding Account Executive",
+   "company": "Galtea",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501325526",
+   "first_seen": "2026-12-11T16:27:34+00:00",
+   "searches": [
+    "founding team@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4456514018",
+   "title": "General Manager, EOR",
+   "company": "Deel",
+   "location": "Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4456514018",
+   "first_seen": "2026-12-11T16:27:34+00:00",
+   "searches": [
+    "chief operating officer@Spain [remote]"
    ],
    "remote": true
   },
@@ -1823,7 +1881,8 @@
     "head of product@European Union [remote]",
     "fintech product manager@Spain",
     "head of product@Spain [remote]",
-    "chief product officer@Spain [remote]"
+    "chief product officer@Spain [remote]",
+    "founding team@Spain [remote]"
    ],
    "remote": true,
    "description": "Join our vibrant fintech startup, Benjamin, backed by top-tier venture capitalists Play Ventures & F4 Fund. We're on the lookout for an experienced and forward-thinking (Insert Job Title) to our team! At Benjamin, we're passionate about rewarding everyday actions through our MoMo’s (Money Moments). Benjamin is a new cash-rewards platform for consumers, merchants and gamers to earn cash, called Benjamin Money Moments, by completing daily tasks, playing casual games, viewing content and ads, and making everyday card purchases with cash back. Key Responsibilities: Own the product strategy. Decide where Benjamin plays and how it wins, and translate that into a company-level roadmap. Make the hard trade-offs. Rank initiatives across Units by their impact on revenue, advertiser ROAS and margin. Lead and level up the Unit Leads and PMs. Coach them to run their Units as businesses: own a metric, form their own view from data, and make decisions without waiting for permission. Stay hands-on. Write or rewrite specs when it matters, push on flows and mechanics with design, and pull your own data before forming an opinion. Build the operating system. Own the product cadence (Weekly Business Review, Product & Design Review, sprint and release rhythm) and make sure every shipped feature is measured, followed up and iterated. Make data self-serve. Ensure anyone on the team gets the same trusted answer to the same question about our metrics. Bridge product, data and engineering. Partner with data science on ranking and optimization, and with engineering on a senior, autonomous team that ships fast. Be the product voice to the CEO and board. Present the plan, report progress against it, and handle challenge with clarity and data rather than defensiveness. Qualifications 8+ years in product, mobile-first , ideally in mobile games, high-engagement consumer apps or ad tech, including 3+ years leading product managers or product teams. A track record of moving business metrics at scale. Not \"we shipped X\" but \"I owned Y, it went from A to B, and here is why.\" Strategic and hands-on in the same week. You can set a company-level direction and still get into the spec, the data and the design file. You have done both recently. Fluency in the numbers. Cohorts, ROAS, ARPU, retention, LTV. You are comfortable in a BI tool or writing SQL, and you use AI to go faster. Deep UA fluency. You understand CPI, payback, ROAS windows, channel mix and user quality from the advertiser's side, and how they shape a marketplace like ours. A people leader who raises the bar. You hire well, coach directly, and build autonomous teams that make decisions without asking for permission. Comfortable with direct, high-challenge founders. You hold your ground with data, align fast once decided, and keep the team focused and calm under pressure. Self-driven and hungry. Nobody hands you a roadmap. Ideal Candidate: Experience on the advertiser side of gaming: UA, performance marketing or a mobile games publisher. Rewards, offerwall or rewarded-play ecosystems. Marketplace or two-sided business experience, including ranking and recommendation systems. Gamification and LiveOps systems. Startup experience through a scale-up phase. Why Join Us? Competitive pay : We offer great salaries and bonuses. Thriving in Hyper-Growth: Immerse yourself in the dynamic environment of a hyper-growth startup, where you'll encounter daily challenges and avenues for professional advancement. Cutting-Edge Collaboration: Engage with innovative technology and join a fast-paced team known for its forward-thinking approach and commitment to innovation. Positive Workplace Culture: Experience a professional yet enjoyable atmosphere, where hard work is valued alongside a sense of humor and camaraderie, fostering a fulfilling work environment. About Benjamin Benjamin is reshaping the future of cash rewards with a simple idea: everyday actions should earn you cash. Whether you’re making a purchase, playing a mob",
@@ -3176,7 +3235,8 @@
     "business operations@Spain",
     "business unit director@Spain",
     "head of revenue operations@Spain",
-    "head of growth@Spain [remote]"
+    "head of growth@Spain [remote]",
+    "chief operating officer@Spain [remote]"
    ],
    "remote": true
   },
@@ -3541,6 +3601,19 @@
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
     "growth product manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4480514435",
+   "title": "ML Researcher",
+   "company": "Fundamental",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4480514435",
+   "first_seen": "2026-12-11T16:27:34+00:00",
+   "searches": [
+    "founding team@Spain [remote]"
    ],
    "remote": true
   },
@@ -7808,6 +7881,32 @@
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
     "product lead@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4490712377",
+   "title": "AI Deployment Strategist",
+   "company": "flyboard",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4490712377",
+   "first_seen": "2026-12-11T16:27:34+00:00",
+   "searches": [
+    "founding team@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500270505",
+   "title": "AI Engineer",
+   "company": "Juryo",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4500270505",
+   "first_seen": "2026-12-11T16:27:34+00:00",
+   "searches": [
+    "founding team@Spain [remote]"
    ],
    "remote": true
   },
