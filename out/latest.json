@@ -1,14 +1,35 @@
 {
- "generated_utc": "2026-12-11T18:40:14+00:00",
+ "generated_utc": "2026-12-12T06:40:16+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=strategy+and+operations&location=Barcelona%2C+Catalonia%2C+Spain&f_TPR=r259200&start=10; saved what was collected",
+ "stopped": "",
  "searches_this_run": {
-  "VP sales@Spain [remote]": 10,
-  "launch manager@Spain [remote]": 10,
-  "product manager@Barcelona, Catalonia, Spain": 20
+  "strategy and operations@Barcelona, Catalonia, Spain": 20,
+  "head of operations@Barcelona, Catalonia, Spain": 10,
+  "head of product@Barcelona, Catalonia, Spain": 10,
+  "head of sales@Barcelona, Catalonia, Spain": 10,
+  "head of growth@Barcelona, Catalonia, Spain": 10,
+  "general manager@Barcelona, Catalonia, Spain": 10,
+  "pricing@Barcelona, Catalonia, Spain": 10,
+  "monetization@Barcelona, Catalonia, Spain": 10,
+  "revenue operations@Barcelona, Catalonia, Spain": 10,
+  "chief of staff@Barcelona, Catalonia, Spain": 10,
+  "growth product manager@Barcelona, Catalonia, Spain": 10,
+  "chief of staff@Spain": 10
  },
- "next_search": 23,
+ "next_search": 35,
  "jobs": [
+  {
+   "id": "4501573152",
+   "title": "Growth Data Scientist",
+   "company": "GamblingCareers.com",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4501573152",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "monetization@Barcelona, Catalonia, Spain"
+   ]
+  },
   {
    "id": "4499101867",
    "title": "Managing Director",
@@ -303,7 +324,8 @@
    "url": "https://www.linkedin.com/jobs/view/4499776586",
    "first_seen": "2026-12-11T10:40:19+00:00",
    "searches": [
-    "commercial director@Spain"
+    "commercial director@Spain",
+    "head of sales@Barcelona, Catalonia, Spain"
    ],
    "description": "Hesperia World is hiring through Hosco in L'Hospitalet de Llobregat. Lidera la estrategia comercial de uno de los hoteles de referencia para eventos y segmento corporativo en BarcelonaEn Hyatt Regency Barcelona Tower, buscamos un/a Director/a Comercial con visión estratégica, capacidad de liderazgo y una sólida orientación a resultados para impulsar el crecimiento de ingresos, fortalecer nuestro posicionamiento en el mercado y liderar la estrategia de ventas de uno de los hoteles más emblemáticos de la ciudad.Esta posición es clave para maximizar el rendimiento comercial en los segmentos Corporate, MICE, Groups, Events y Leisure, trabajando de forma transversal con Revenue Management, Marketing y Operaciones.Si cuentas con experiencia liderando equipos comerciales en hoteles de gran volumen y te apasiona el desarrollo de negocio, queremos conocerte.¿Cuál será tu misión?Diseñar, liderar y ejecutar la estrategia comercial del hotel para maximizar ingresos, market share y rentabilidad, garantizando el cumplimiento de los objetivos de negocio y fortaleciendo la presencia de la marca en mercados nacionales e internacionales.Responsabilidades principalesEstrategia Comercial y Business DevelopmentDiseñar e implementar el Plan Comercial anual alineado con los objetivos estratégicos del hotel.Identificar oportunidades de negocio, nuevos mercados y segmentos de crecimiento.Analizar tendencias de mercado, demanda, competencia y comportamiento del cliente.Desarrollar estrategias comerciales que impulsen ingresos y cuota de mercado.Liderar iniciativas de captación y fidelización de clientes clave.Ventas y Desarrollo de CuentasLiderar la estrategia de ventas nacional e internacional.Gestionar y desarrollar relaciones con cuentas corporativas, agencias, DMCs, OTAs, tour operadores y partners estratégicos.Negociar acuerdos comerciales y contratos con clientes de alto valor.Supervisar el pipeline comercial, conversión de oportunidades y rendimiento del equipo.Impulsar el crecimiento de nuevas cuentas y mercados.MICE, Eventos y GruposDefinir e impulsar la estrategia comercial para Meetings, Incentives, Conferences & Exhibitions (MICE).Potenciar la captación de congresos, convenciones, reuniones y eventos corporativos.Consolidar relaciones con agencias especializadas y organizadores de eventos.Maximizar la comercialización de espacios y salones para eventos.Revenue Management y DistribuciónTrabajar conjuntamente con Revenue Management para optimizar ADR, RevPAR, ocupación y rentabilidad.Participar activamente en la estrategia de pricing y distribución.Analizar el mix de negocio y rentabilidad por segmento y canal.Identificar oportunidades de mejora en canales directos e indirectos.Marketing y PosicionamientoColaborar con Marketing en el desarrollo de campañas comerciales y acciones de generación de demanda.Garantizar la coherencia entre la propuesta de valor, posicionamiento y estrategia comercial.Impulsar la notoriedad de la marca en mercados estratégicos.Liderazgo de EquiposLiderar, desarrollar y motivar al equipo comercial.Definir objetivos, realizar seguimiento de KPIs y promover una cultura de alto rendimiento.Detectar oportunidades de desarrollo y formación del equipo.Favorecer la colaboración entre Ventas, Marketing, Revenue y Operaciones.Análisis y ReportingElaborar forecasts, presupuestos e informes comerciales para la Dirección General.Monitorizar indicadores clave de negocio y rentabilidad.Analizar producción, pickup, pipeline, conversión, market share y evolución de cuentas estratégicas.Apoyar la toma de decisiones mediante análisis de datos y benchmarking.¿Qué buscamos?Requisitos imprescindibles✅ Titulación universitaria en ADE, Turismo, Económicas, Marketing, Ingeniería o similar.✅ Experiencia mínima de 5 años liderando equipos comerciales en hoteles de gran volumen o compañías del sector hospitality.✅ Experiencia demostrable en:Hotel SalesBusiness DevelopmentCorporate SalesMICE SalesRevenue StrategyAccount ManagementHospitality Ma",
    "criteria": {}
@@ -385,9 +407,12 @@
    "searches": [
     "fintech product manager@Spain",
     "growth product manager@Spain [remote]",
-    "product manager@Barcelona, Catalonia, Spain"
+    "product manager@Barcelona, Catalonia, Spain",
+    "growth product manager@Barcelona, Catalonia, Spain"
    ],
-   "remote": true
+   "remote": true,
+   "description": "As a Product Manager at Product Madness, you will bring a passion for gaming and a data-driven approach to creating engaging player experiences and delivering measurable business impact. You will build a deep understanding of player motivations, investigate performance trends, and turn opportunities into well-scoped product initiatives. Collaborating with a cross-functional team, you will guide features and improvements from discovery to release. You will use clear success metrics and structured experimentation to improve user interaction, commitment, and revenue generation. What You Will Do Handle the end-to-end lifecycle of assigned features and product initiatives—from conceptualisation and specification through launch and post-launch optimisation—while contributing to the broader product roadmap. Analyse player behaviour and in-game performance trends to diagnose performance shifts, measure feature health, and inform product decisions. Partner closely with our Player Insights team to conduct player research and UX studies, gathering qualitative findings to uncover friction points and discover new areas for product improvement. Define clear hypotheses and success metrics, design and implement A/B tests, and translate results into actionable iterations that improve engagement, retention, and monetisation. Translate quantitative and qualitative insights into clear product concepts, writing comprehensive PRDs with defined requirements, user flows, and acceptance criteria. Contribute to the balancing and tuning of feature economies, monitoring key economic levers and critical metrics to support healthy player progression and monetisation. Collaborate closely with Design, UX, Engineering, Data Science, and Game Operations to deliver timely, high-quality releases, balancing player value, business impact, and technical effort. Support the day-to-day operations of the live app, monitoring daily health metrics, triaging live issues, and coordinating across teams to ensure a smooth, uninterrupted player experience. Manage backend configurations and live feature rollouts, ensuring accurate setup and smooth deployment. Communicate product specs, priorities, trade-offs, and post-release insights clearly to peers and collaborators, fostering alignment and smooth delivery across the team. What We're Looking For Bachelor’s degree or equivalent practical experience, preferably in science, business, engineering, or an equivalent. Minimum 3 years of experience in product management, with a proven track record of delivering measurable impact in live consumer-facing digital products or services, preferably in free-to-play mobile gaming. Strong analytical and numerical skills, with proficiency in data visualisation tools (e.g., Looker, Tableau) and cohort analysis, alongside an understanding of A/B testing methodologies; basic SQL knowledge is a plus. Solid experience managing features through the full product lifecycle, from gathering player insights and writing detailed requirements through to launch and live optimisation. Demonstrable experience working with game or feature economies, using data and player insights to tune progression, engagement, or monetisation mechanics. Structured and organised thinker, able to break down ambiguous problems into clear, actionable product requirements and priorities. Proactive, evidence-led communicator who collaborates effectively across cross-functional teams to resolve blockers and drive features to completion. Technical comfort working with game configuration tools, understanding system constraints, and partnering with engineers to scope practical solutions. A continuous improvement attitude, with an eagerness to streamline product workflows and experience (or a strong interest in) leveraging AI tools to boost productivity and ways of working (nice to have). This job description may have been reviewed and enhanced using AI-assisted tools to improve clarity, consistency, and inclusivity. All final conte",
+   "criteria": {}
   },
   {
    "id": "4465927006",
@@ -399,7 +424,9 @@
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
     "GTM transformation@Spain"
-   ]
+   ],
+   "description": "Join us in shaping the future of mobility! At Webfleet , we develop solutions that help fleets navigate an increasingly complex regulatory landscape while improving efficiency, reducing risk, and lowering operating costs. We are looking for a B2B Product Marketer to drive the go-to-market strategy, positioning and commercial success of our Compliance and Sustainability solutions portfolio. This role is ideal for someone who is comfortable operating at both strategic and hands-on operational level, and who is naturally curious, analytical, and passionate about understanding how regulatory and industry developments impact fleet operators. Working closely with Product Management, Marketing, Sales, Customer Success, and regional teams, you will identify market opportunities, translate complex regulations and compliance solutions into compelling customer value propositions, and bring innovative solutions to market. Success in this role requires strong product marketing expertise, combined with the ability to critically evaluate evolving legislation, understand customer needs, and recognise where market and regulatory developments create opportunities to deliver customer value and drive business growth. Here is a little taste of the ‘’How-to-sell’’ challenge: Monitor and analyse fleet-related regulations, legislation, and industry developments to identify emerging customer needs, market opportunities, and potential product requirements. Act as the voice of the market by combining regulatory insights, customer feedback, competitive intelligence, and industry trends to influence product and proposition strategy and messaging. Translate complex regulatory requirements and compliance challenges into compelling value propositions, messaging frameworks, customer benefits, and sales narratives. Partner closely with Product Managers, Value Stream Leads, legal experts, regional teams, and commercial stakeholders to align strategy and maximise customer adoption and business impact. Lead go-to-market planning and execution for new products, features, and regulatory-driven initiatives, ensuring impactful launches and effective sales enablement. Manage cross-functional marketing initiatives and asset development projects, ensuring alignment, quality, and on-time delivery. Who are you: University or graduate degree with 5+ years of B2B product marketing experience, ideally in telematics, fleet management, mobility, SaaS, or other regulated industries. Exposure to fleet compliance, transport regulations, fleet safety, or sustainability solutions is highly desirable. Strong analytical and research skills, with a genuine interest in monitoring and assessing legislation, regulatory developments, and industry trends to identify customer challenges, commercial opportunities, and business impact. Ability to translate complex regulatory developments and compliance solutions into compelling customer value propositions and go-to-market strategies, while identifying opportunities to strengthen existing offerings as customer needs and regulations evolve. Excellent communication, stakeholder management, and cross-functional collaboration skills, with the ability to influence and align teams across Product, Sales, Marketing, Customer Success, and regional organisations. Proactive, results-oriented self-starter who thrives in a dynamic environment, combines intellectual curiosity with entrepreneurial thinking, and is passionate about the evolving fleet compliance landscape. Experience using AI tools to accelerate go-to-market activities such as market research, content development, competitive analysis, combined with the ability to critically assess and refine outputs. Full professional fluency in English with excellent written communication and copywriting skills. AI tools can support but we want you to own the persuasive customer-focused messaging and quality. Let’s not forget the good stuff! Working from home up to 3 days a week, 500 euros gross to set up yo",
+   "criteria": {}
   },
   {
    "id": "4497560594",
@@ -411,7 +438,9 @@
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
     "GTM transformation@Spain"
-   ]
+   ],
+   "description": "Additional Locations: United Kingdom-Hemel Hempstead; Germany-Düsseldorf; Italy-Milan; Spain-Madrid Diversity - Innovation - Caring - Global Collaboration - Winning Spirit - High Performance At Boston Scientific, we’ll give you the opportunity to harness all that’s within you by working in teams of diverse and high-performing employees, tackling some of the most important health industry challenges. With access to the latest tools, information and training, we’ll help you in advancing your skills and career. Here, you’ll be supported in progressing – whatever your ambitions. Senior Product Manager, EMEA (Endoscopy, Product Marketing Team - Downstream) THIS ROLE CAN BE BASED IN ITALY, SPAIN, UK, GERMANY This position is responsible for driving the marketing strategy and execution for defined product groups and/or therapy areas within the EMEA Endoscopy portfolio. Working across EMEA, country and global teams, the role translates customer, market and competitive insights into clear marketing strategies, compelling value propositions and effective commercial execution. Responsible for defined product groups and/or therapy areas across EMEA, developing and implementing annual marketing and promotional plans using an omnichannel approach, incorporating customer segmentation, market and competitive insights, and translating franchise and business priorities into clear actions for country marketing and sales teams. Develop clear, differentiated product and therapy-area value propositions, messaging and storylines, translating these into integrated campaigns, sales tools, digital content and educational materials. Co-develop launch plans, sales enablement tools, training, communications and customer-facing campaigns, coordinating effective implementation across EMEA markets. Ensure positioning, competitive messaging and marketing content are consistent, relevant and appropriate across EMEA markets. Stakeholder management and networking with EMEA, country teams, Global Marketing and relevant cross-functional stakeholders. Support local teams with implementation of regional strategies, launches and campaigns, sharing best practices and scaling successful initiatives across markets. Build relationships with relevant customers and opinion leaders to gather insights and support compliant engagement. Track product, launch and campaign performance against agreed objectives, contribute to segmentation, provide analysis and recommendations based on results, market insights and field feedback. Monitor sales performance against plan by country and provide input on local sales strategies and execution. Ensure marketing activities, materials and customer engagement comply with applicable standard operating procedures and Boston Scientific quality and regulatory requirements. Experience and success criteria Experienced in product marketing ideally within medical devices, healthcare Proven ability to develop and execute franchise or portfolio marketing plans, including positioning, product launches, lifecycle initiatives, campaigns and sales enablement. Strong customer, market and commercial orientation, with the analytical ability to translate insights and performance data into clear priorities and recommendations. Effective project leadership, communication, stakeholder management and influencing skills, with experience delivering through cross-functional teams in an international matrix organisation. Relevant academic background in marketing, business, life sciences, healthcare or a related field; fluent English, with an additional European language and Endoscopy experience desirable. Willingness to travel within EMEA as required. Requisition ID: 636737 Boston Scientific transforms lives through innovative medical technologies that improve the health of patients around the world. As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet pat",
+   "criteria": {}
   },
   {
    "id": "4491595942",
@@ -423,7 +452,9 @@
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
     "GTM transformation@Spain"
-   ]
+   ],
+   "description": "Strength in Trust OneTrust’s mission is to enable innovation through the responsible use of data and AI. We believe that ensuring data is trusted shouldn’t slow teams down—it should accelerate what’s possible. This led us to develop the first technology platform for responsible data use in 2016. Today, with AI representing the latest and most impactful expansion of data yet, OneTrust is once again redefining what responsible innovation looks like. OneTrust, the AI‑Ready Governance Platform™, unifies regulatory intelligence, automation, and connected governance workflows so businesses can continue to move at the speed of AI while ensuring good governance to prevent data misuse at scale. Trusted by thousands of organizations worldwide, OneTrust is shaping the future where trusted data becomes a transformative force for business and society. OneTrust, the AI-Ready Governance Platform™, is seeking a Sales Programs Manager to support our International Sales organization across Enterprise (EBU) and Commercial (CBU) segments. You will partner with International Sales Leadership and cross-functional GTM teams to translate organizational priorities into targeted sales programs that simplify seller execution and drive measurable pipeline and revenue outcomes. About OneTrust OneTrust empowers organizations to build trust by helping them responsibly use and protect data and AI across privacy, security, governance, and compliance. About The Role As a Sales Programs Manager, you will serve as a strategic business partner to International Sales Leadership, identifying business opportunities, shaping Joint GTM plans, and developing innovative sales programs against specific pipeline and revenue objectives. You will connect strategy to field execution, bringing together the right stakeholders, insights, resources, and sales activations to drive adoption, accountability, and measurable results across International Enterprise and Commercial teams. What You'll Do Serve as a strategic partner: Partner with International Sales Leadership to understand business priorities, challenges, and opportunities and translate them into focused GTM actions and measurable outcomes. Turn insights into action: Analyze pipeline and sales performance to identify trends, gaps, and opportunities across segments and accounts, determining where targeted sales programs can have the greatest impact. Drive Joint GTM Planning: Orchestrate cross-functional GTM partners around regional business priorities, execution plans, and shared measures of success, translating Sales priorities and business insights into targeted, actionable programs. Develop innovative sales programs: Design targeted programs that turn organizational and global GTM priorities into clear, actionable seller motions, adapting execution to regional, segment, seller, and account needs. Lead end-to-end program execution: Own programs from planning and build through activation, execution, measurement, and optimization, mobilizing cross-functional partners and sellers around the actions and resources required for success. Drive adoption and accountability: Monitor seller execution and program performance, surface gaps and insights, and partner with Sales Leadership and sellers to reinforce agreed actions and drive measurable results. Continuously optimize: Use program performance, seller feedback, and business insights to optimize programs and identify new approaches that improve sales execution and business outcomes. What You'll Bring 3+ years of experience in Sales Programs or a related B2B SaaS sales, GTM, program management, or enablement role. A proven track record of designing and executing programs that deliver measurable business outcomes. Experience partnering with sales leaders and cross-functional GTM teams to translate strategic priorities into effective field execution. Strong analytical skills, with the ability to turn pipeline and performance data into actionable business insights. Strong stakeh",
+   "criteria": {}
   },
   {
    "id": "4501344525",
@@ -436,9 +467,12 @@
    "searches": [
     "GTM transformation@Spain",
     "head of revenue operations@Spain",
-    "head of monetization@Spain [remote]"
+    "head of monetization@Spain [remote]",
+    "chief of staff@Spain"
    ],
-   "remote": true
+   "remote": true,
+   "description": "Buscamos un/a Head of Commercial Operations & Excellence para liderar la transformación y optimización de los procesos comerciales en una organización empresarial en crecimiento. Se trata de una posición transversal y estratégica, con reporte a Dirección de Operaciones, cuyo objetivo será mejorar la eficiencia del modelo operativo, impulsar la colaboración entre áreas y garantizar que las oportunidades de negocio se convierten en resultados. ¿Cuál será tu misión? Diseñar, implantar y evolucionar el modelo de operaciones y excelencia comercial, identificando ineficiencias, optimizando procesos y desarrollando sistemas de gestión que permitan mejorar la productividad, la escalabilidad y los resultados del negocio. ¿Cuáles serán tus principales responsabilidades? Diseñar y optimizar los procesos comerciales end-to-end, desde la identificación de oportunidades hasta su implementación, desarrollo y retención. Identificar cuellos de botella, ineficiencias y puntos de pérdida de negocio, impulsando soluciones que mejoren la eficiencia operativa. Liderar iniciativas de transformación y mejora continua, coordinando a diferentes áreas de la organización. Diseñar e implantar metodologías y sistemas de gestión comercial, indicadores de rendimiento y mecanismos de seguimiento. Desarrollar modelos de análisis y reporting que faciliten la toma de decisiones y permitan anticipar desviaciones y oportunidades. Impulsar la optimización de herramientas y sistemas comerciales, especialmente CRM y procesos de automatización. Definir responsabilidades, mecanismos de coordinación y procedimientos de escalado entre las distintas áreas. Medir el impacto de las iniciativas implantadas y asegurar que las mejoras se mantienen en el tiempo. ¿Qué buscamos? Experiencia consolidada, preferiblemente entre 10 y 15 años, en posiciones de Business Operations, Revenue Operations, Commercial Excellence, Operational Excellence o Business Transformation. Experiencia diseñando e implantando procesos end-to-end en organizaciones complejas. Experiencia liderando proyectos transversales de transformación y mejora de procesos. Conocimiento avanzado de procesos comerciales B2B, gestión de funnel, KPIs, reporting y forecasting. Experiencia trabajando con equipos directivos y coordinando diferentes áreas funcionales. Conocimiento de CRM, valorándose especialmente Salesforce, herramientas de Business Intelligence y automatización. Titulación universitaria, preferiblemente en Ingeniería, ADE, Economía o similar. Nivel avanzado de inglés. ¿Qué competencias buscamos? Pensamiento analítico y estructurado, visión global del negocio, orientación a resultados, capacidad de ejecución, autonomía, iniciativa, influencia y habilidades para resolver problemas complejos. Buscamos una persona con mentalidad transformadora y una elevada orientación a la ejecución, capaz de convertir problemas complejos en soluciones concretas, implantarlas y conseguir mejoras medibles en el negocio. Si te motiva impulsar la transformación de una organización y construir modelos operativos más eficientes y escalables, ¡queremos conocerte! Inscríbete en la oferta o comparte tu candidatura con nosotros.",
+   "criteria": {}
   },
   {
    "id": "4500127526",
@@ -450,7 +484,9 @@
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
     "general manager@Spain"
-   ]
+   ],
+   "description": "¡Únete al equipo AniCura! Abrimos proceso de selección para un/a Gerente de Hospital en el equipo de AniCura Albeitar Hospital Veterinario en Logroño. El propósito del Gerente del Hospital es administrar el hospital garantizando la más alta calidad veterinaria, un servicio al cliente excepcional, un alto nivel de compromiso del equipo y la máxima productividad del centro. El Gerente del Hospital es un líder de primera línea altamente visible y accesible, encargado de administrar las actividades operativas diarias del hospital. Principales Responsabilidades Como miembro del comité de Dirección, responsable de tomar las decisiones requeridas para asegurar el óptimo funcionamiento de la unidad. Responsable de la gestión operativa del centro Responsable del cumplimiento de los objetivos y presupuestos fijados. Gestión de los recursos humanos y materiales. Responsable de la Cuenta de Resultados y del control de gastos del centro. Interlocutor con los proveedores para el aprovisionamiento del centro. Formación y motivación de los equipos a su cargo. Coordinación de los distintos proyectos trasversales en la empresa ya sean veterinarios, estratégicos, informáticos, financieros y marketing. Experiencia, estudios, competencias funcionales y de liderazgo Licenciado o Graduado Superior en Veterinaria, Administración y Dirección de Empresas, Economía o similar. Valorable formación en Economía, gestión de empresas o similar. Experiencia mínima de 3 años en el desarrollo de funciones gerenciales como Gestor de Hospital o Responsable de Departamento del área de Salud Animal y Humana. Experiencia en gestión de equipos de más de 6 personas. Experiencia de gestión en entornos complejos. Nivel de inglés avanzado. (Valorable) Orientación al cliente, al paciente y al equipo. Habilidad para motivar y desarrollar personas. Aptitud para tomar decisiones. Aptitud para la planificación y establecimiento de prioridades. Resolución de conflictos. Entrega de resultados. Integridad y confianza AniCura es uno de los proveedores líderes en Europa de atención veterinaria de alta calidad para animales de compañía. AniCura surgió con la idea de brindar una mejor asistencia veterinaria, aunando recursos, inició su andadura en 2011, fruto de la primera fusión de hospitales veterinarios en los países nórdicos. La visión de AniCura es “dar forma al futuro de la atención veterinaria, juntos”. Alcanzamos nuestra visión al reunir competencias veterinarias líderes y centrarnos en el desarrollo continuo de la calidad y el servicio. AniCura en Iberia cuenta actualmente con 65 centros y un total de más de 1.700 personas que trabajan día a día por mejorar la calidad de vida y la salud de nuestras mascotas.",
+   "criteria": {}
   },
   {
    "id": "4500119820",
@@ -462,7 +498,9 @@
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
     "general manager@Spain"
-   ]
+   ],
+   "description": "¡Únete al equipo AniCura! Abrimos proceso de selección para un/a Gerente de Hospital en el equipo de AniCura Albeitar Hospital Veterinario en Logroño. El propósito del Gerente del Hospital es administrar el hospital garantizando la más alta calidad veterinaria, un servicio al cliente excepcional, un alto nivel de compromiso del equipo y la máxima productividad del centro. El Gerente del Hospital es un líder de primera línea altamente visible y accesible, encargado de administrar las actividades operativas diarias del hospital. Principales Responsabilidades Como miembro del comité de Dirección, responsable de tomar las decisiones requeridas para asegurar el óptimo funcionamiento de la unidad. Responsable de la gestión operativa del centro Responsable del cumplimiento de los objetivos y presupuestos fijados. Gestión de los recursos humanos y materiales. Responsable de la Cuenta de Resultados y del control de gastos del centro. Interlocutor con los proveedores para el aprovisionamiento del centro. Formación y motivación de los equipos a su cargo. Coordinación de los distintos proyectos trasversales en la empresa ya sean veterinarios, estratégicos, informáticos, financieros y marketing. Experiencia, estudios, competencias funcionales y de liderazgo Licenciado o Graduado Superior en Veterinaria, Administración y Dirección de Empresas, Economía o similar. Valorable formación en Economía, gestión de empresas o similar. Experiencia mínima de 3 años en el desarrollo de funciones gerenciales como Gestor de Hospital o Responsable de Departamento del área de Salud Animal y Humana. Experiencia en gestión de equipos de más de 6 personas. Experiencia de gestión en entornos complejos. Nivel de inglés avanzado. (Valorable) Orientación al cliente, al paciente y al equipo. Habilidad para motivar y desarrollar personas. Aptitud para tomar decisiones. Aptitud para la planificación y establecimiento de prioridades. Resolución de conflictos. Entrega de resultados. Integridad y confianza AniCura es uno de los proveedores líderes en Europa de atención veterinaria de alta calidad para animales de compañía. AniCura surgió con la idea de brindar una mejor asistencia veterinaria, aunando recursos, inició su andadura en 2011, fruto de la primera fusión de hospitales veterinarios en los países nórdicos. La visión de AniCura es “dar forma al futuro de la atención veterinaria, juntos”. Alcanzamos nuestra visión al reunir competencias veterinarias líderes y centrarnos en el desarrollo continuo de la calidad y el servicio. AniCura en Iberia cuenta actualmente con 65 centros y un total de más de 1.700 personas que trabajan día a día por mejorar la calidad de vida y la salud de nuestras mascotas.",
+   "criteria": {}
   },
   {
    "id": "4499150243",
@@ -474,7 +512,9 @@
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
     "head of revenue operations@Spain"
-   ]
+   ],
+   "description": "Job Requirements Join us in pioneering breakthroughs in healthcare. For everyone. Everywhere. Sustainably. We are committed to creating an inspiring and caring environment within a global community that celebrates diversity and individuality. We encourage you to step beyond your comfort zone, offering resources and flexibility to foster your professional and personal growth, all while valuing your unique contributions. Head of Channel Operations – Point of Care Diagnostics (f/m/d) In this role, you will lead the global operating framework for the indirect Point of Care business, enabling consistent, effective partner management across markets. You will establish partner frameworks, governance, tools, and improvement programs that strengthen local execution, partner experience, and sustainable commercial performance. You will provide global functional leadership through country commercial leaders and Business Partner Managers, translating global standards into local practice through influence. Country commercial leaders retain accountability for sales results, local commercial execution, and direct management of Business Partner Managers. This position is full-time only. Job locations: Eschborn, Germany Lisbon, Portugal Madrid, Spain Swords, Ireland United Kingdom Job Description Global partner excellence and governance: Design and deploy the International Partnership Excellence Program across the Americas, EMEA, and Asia-Pacific. Establish standards for partner selection, onboarding, development, renewal, and exit with country leaders, Legal, and Compliance. Drive adoption, assess gaps, and agree corrective actions with local leadership. Performance reviews and target setting: Embed effective quarterly business reviews (QBRs), joint business plans, scorecards, and action follow-up. Monitor partner performance, challenge gaps, and support country teams in setting evidence-based targets and improvement plans. Provide commercial leadership with a consolidated view of performance and execution risks. Tools and process standardization: Standardize partner and customer segmentation, opportunity management, partner planning, and central contracting processes. Work with relevant functions to improve CRM adoption, data quality, forecast inputs, and visibility across the indirect business. Partner network development: Evaluate prospective partners with country teams, considering strategic fit, market coverage, capabilities, and operational readiness. Support onboarding and participate in strategic negotiations alongside local leadership and relevant functions, within established approval authorities. Matrix leadership and change management: Equip Business Partner Managers and country teams to apply global frameworks. Build capability with Sales Excellence and Training & Enablement, share effective practices, and drive adoption across markets. Align improvement owners and escalate unresolved execution gaps through the appropriate leadership. Partner Experience And Operational Enablement Voice of the Partner: Establish a global program to capture direct partner feedback through surveys, interviews, and a periodic Partner Advisory Council representing different regions and partner types. Complement Business Partner Manager input with direct insights into satisfaction, ease of doing business, and opportunities for mutual success. Feedback into action: Define partner experience measures, prioritize improvements with accountable functional and country leaders, and track progress. Use the Partner Advisory Council to discuss shared challenges and test improvements. Communicate resulting actions and progress back to partners. Internal Partner Management Hub: Establish and maintain a central internal hub, such as SharePoint, covering onboarding, roles and responsibilities, engagement with Partner Operations, partner management frameworks, and QBR standards and templates. Assign content owners, keep guidance current, and embed its use in local wor",
+   "criteria": {}
   },
   {
    "id": "4500120667",
@@ -485,7 +525,8 @@
    "url": "https://www.linkedin.com/jobs/view/4500120667",
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
-    "country manager@Spain"
+    "country manager@Spain",
+    "head of growth@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -501,7 +542,9 @@
     "chief operating officer@Spain [remote]",
     "strategy and operations@Barcelona, Catalonia, Spain"
    ],
-   "remote": true
+   "remote": true,
+   "description": "About Win Systems Founded in 1996 and headquartered in Barcelona, Win Systems is a global provider of casino management software and gaming technology, and part of Volaris Group. Its flagship WIGOS CMS, launched in 2010, brings together casino operations, player management, loyalty, reporting and business intelligence in a single platform. Win Systems connects more than 100,000 gaming machines across over 600 venues in more than 30 countries, serving approximately 150 operators, from independent venues to large multi property groups. The company has a strong presence in Mexico and Latin America and serves customers in the Caribbean, the United States, Canada and Europe. Position Summary The Chief Operating Officer (COO) is responsible for translating the company’s strategy into disciplined execution across global day-to-day operations. Reporting to the Chief Executive Officer (CEO), the COO leads operational planning, performance management, and cross-functional execution across the company’s technology, service, and delivery environment. This role ensures scalable processes, operational excellence, customer satisfaction, and profitable growth centered on casino management systems and related service operations. The COO is also the company’s AI enabler, leading the adoption of AI across operations and internal functions. Scope and Reporting Reports to: Chief Executive Officer Direct reports (7): Operations Director Key Accounts, Operations Director LATAM & Europe, Operations Director Mexico, Customer Care Director, IT Director, Sales Support & Operations Back Office, Product Compliance Director Footprint: operations and customers in 30+ countries, with major teams in Spain and Mexico Key peers: Technology Director, Product Director, Head of Finance, Chief Compliance Officer & General Counsel, CHRO and the sales team. Key Responsibilities Customer delivery: Own implementation planning, onboarding, go-live and post-go-live support of WIGOS and related systems, with predictable timelines and high system reliability. Customer care and retention: Lead support operations to agreed service levels; drive issue resolution, escalation management and long-term customer retention across markets. Operating rhythm: Establish KPIs, monthly business reviews, planning cycles and cross-functional governance across regions. AI enablement: Lead Win Systems’ AI adoption agenda across operations, customer care and internal functions. Partner with the CEO and functional leaders to identify and prioritize use cases, run pilots, scale what works and track measurable impact on productivity, service quality and margins. Build AI skills across teams and ensure responsible use, data security and regulatory compliance. QSRs and budget: With the CEO and Head of Finance, prepare and present operating performance at Quarterly Strategic Reviews; own operating budgets, cost control and service margin improvement. Process standardization: Standardize processes across regions (implementation methodology, order-to-install, support workflows) while adapting to local regulatory requirements. Warehouse operations and fulfillment: Oversee warehousing, order fulfillment and logistics for hardware and system components, ensuring accurate, on-time delivery to customer sites across all markets. Inventory management and control: Maintain optimal inventory levels through disciplined forecasting, stock controls, cycle counts and supplier coordination, balancing availability for installations and support with working capital efficiency. Product compliance and certification: Set certification and homologation priorities by market in line with installation plans, working closely with Legal & Compliance. Corporate IT, systems and data: Lead internal IT and improve operational systems, dashboards and reporting for visibility and forecasting. AI in operations: Identify and deliver AI use cases with measurable impact on operations and customer support, such as ticket triage, knowle",
+   "criteria": {}
   },
   {
    "id": "4477458121",
@@ -515,7 +558,9 @@
     "senior product manager@Spain [remote]",
     "product manager@Barcelona, Catalonia, Spain"
    ],
-   "remote": true
+   "remote": true,
+   "description": "At Bynder, we don’t just store creative assets; we enable brands to deliver exceptional content experiences that drive business impact. In an era of exploding content volume and complexity, the world’s most iconic brands, including Spotify, Campari, and Lacoste , trust Bynder as their single source of truth for creative content . Our industry-leading DAM platform serves as the strategic engine for brand governance and control. We are leading the shift from management to AI-powered content orchestration . By integrating human-led, customizable AI Agents directly into our enterprise-grade infrastructure, we enable brands to augment their workforce and intelligently automate high-effort workflows without sacrificing brand integrity. We turn creative content into intelligent assets that accelerate personalization and drive measurable business outcomes. Ready to grow your career by helping the world’s leading brands deliver exceptional content experiences? Join our global team of 600+ ‘Byndies’ and help 4,000+ organizations work smarter with their content. Explore this opportunity and apply now to join our team. We’re looking for a Senior Product Manager who can operate beyond a single product area and take ownership of the problems that matter most to our customers and our business. Our scope spans DAM, Content and Brand experiences, increasingly powered by Agentic AI . Your focus will evolve with the opportunities ahead, rather than being defined by one fixed roadmap. This is not an easy role. The problems are complex, the scope will move, and not everything will be clearly defined for you. You’ll need to be comfortable figuring things out, making decisions with imperfect information, bringing people with you, and creating momentum where there isn’t an obvious path forward. This Role Is For Someone Who Thrives in ambiguity and can quickly make sense of complex problem spaces. Can move between domains without needing a perfectly defined roadmap or scope. Takes ownership end-to-end, from identifying the right problem through to measurable impact. Brings clarity and focus, turning complex challenges into simple, useful product experiences. Works naturally across functions and builds strong relationships with Engineering, Design, Research, Commercial, Marketing, Customer Success, and customers. Makes pragmatic decisions, knows when to push and when to simplify, and is comfortable moving fast when needed. Creates leverage beyond their immediate scope, helping turn product strategy into action. Is someone people want to work with: low ego, high ownership, direct, curious, and generous with their thinking. You’ll be a high-impact individual contributor and strategic partner to Product Leadership , stepping into the areas where strong product leadership is needed most. This isn’t a “run one product” role. It’s for a product leader who can see what needs to happen, create clarity, bring people with them, and get it moving. What You’ll Do Partner with the Group Product Manager to translate product strategy into clear priorities, initiatives, and outcomes. Own strategic product initiatives across Content Experiences, core DAM experience, and AI Agents, without being limited to a single product area. Spot opportunities and gaps across the broader product and experience ecosystem and turn them into actionable initiatives. Lead cross-functional teams across Product, Design, Engineering, Marketing, Customer Success, and other functions to deliver meaningful outcomes. Connect the dots across teams and products, helping PMs and teams move forward when work spans multiple areas. Bring a strong customer, brand, and experience lens to product decisions, ensuring the experience is functional, coherent, differentiated, and aligned with our brand. Take ambiguous problems from framing to execution: understand the problem, develop hypotheses, align people, make decisions, and drive progress. Represent the customer and user in strategic conversations and ",
+   "criteria": {}
   },
   {
    "id": "4491613014",
@@ -528,7 +573,9 @@
    "searches": [
     "senior product manager@Spain [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "Descripción 💙 ¡Capitole sigue creciendo - y queremos que formes parte del viaje! Estamos buscando un/a Senior Product Owner con 4 años de experiencia para unirse a nuestro increíble equipo en una empresa referente a nivel internacional dentro de su sector. 🔵 Funciones: Definir y evolucionar iniciativas de producto orientadas a optimizar la experiencia de los usuarios internos y la eficiencia de los procesos. Identificar oportunidades de mejora, analizar necesidades de negocio y coordinar la implementación de soluciones con distintos equipos. 🔵 Requisitos: Experiencia gestionando productos tecnológicos complejos basados en APIs, arquitecturas distribuidas y ecosistemas de integración. Conocimiento sólido de APIs REST, eventos asíncronos, microservicios y patrones de integración entre sistemas. Experiencia definiendo roadmaps de producto, priorizando funcionalidades y traduciendo necesidades de negocio en requisitos técnicos. Capacidad para trabajar de forma estrecha con equipos de ingeniería, arquitectura y plataformas tecnológicas. Conocimiento de métricas de producto, observabilidad, rendimiento, fiabilidad y escalabilidad de soluciones digitales. Experiencia en entornos ágiles y en la gestión de productos con múltiples stakeholders y dependencias técnicas. Valorable experiencia en plataformas API-first, gestión de APIs a gran escala o productos de plataforma interna. 🔵 ¿Qué buscamos en ti? Capacidad para comprender y desenvolverte en contextos tecnológicos de alta complejidad, equilibrando visión estratégica y detalle técnico. Pensamiento analítico y orientación a la resolución de problemas complejos. Habilidades de comunicación para alinear perfiles técnicos y de negocio. Curiosidad tecnológica y capacidad para cuestionar el statu quo impulsando la innovación. Capacidad de influencia y liderazgo sin dependencia jerárquica. 💙 Por qué te encantará trabajar en Capitole En Capitole creemos que las personas son nuestra mayor fortaleza. Por eso ofrecemos: 1.200 €/año para tu desarrollo profesional (formaciones, eventos, certificaciones...) Sesiones de feedback mensual con tu equipo para seguir aprendiendo y creciendo Seguro médico privado 100 % cubierto por Capitole Beneficios Payflow (comida, transporte, guardería) Suscripción a Wellhub Descuentos con grandes marcas a través de Capitole Club 💙 La vida en Capitole Team buildings cada dos meses (¡nuestra summer party y la cena de Navidad son míticas!) Equipo de fútbol, padel y basket patrocinado por Capitole Comunidades tech donde compartir conocimiento forma parte de nuestro ADN Y sobre todo… ¡un EQUIPAZO del que te encantará formar parte! ¿Quieres saber más? capitole-consulting.com Descubre lo que opinan nuestros equipos: Glassdoor Reviews 💌 ¿Listo/a para dar el siguiente paso? Envíanos tu perfil – ¡estamos ansios@s por conocerte! El /la empleado/a cumplirá con las políticas de seguridad de la información: Tendrá acceso a información confidencial relacionada con Capitole y el proyecto en el que trabaje. Debe cumplir con las políticas de seguridad y las políticas internas de la empresa y el cliente. Debe firmar un NDA (Acuerdo de confidencialidad).",
+   "criteria": {}
   },
   {
    "id": "4490701901",
@@ -542,7 +589,9 @@
     "head of product@Spain [remote]",
     "chief product officer@Spain [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "¿Conoces Dogfy Diet? Dogfy Diet es más que una empresa, es un movimiento que nace en 2019 dedicado a transformar la manera en la que cuidamos a nuestros fieles compañeros. Nuestro objetivo es llevar comida natural y cocinada a todos los hogares, mejorando así la alimentación y la calidad de vida de nuestros perros🐶. Embarcamos en esta aventura dispuestos a aportar el máximo valor y, actualmente, con sede en Barcelona, operamos en España, Italia, Francia y Alemania superando los 65M€ de facturación en 2025. En esta trayectoria de crecimiento, el talento es fundamental, convirtiéndose así en uno de nuestros principales pilares. Nuestro equipo es joven, dinámico y comprometido, lo que nos permite adaptarnos a los exigentes ritmos que marca el mercado. Esto nos ha permitido crear una cultura sólida, impulsada por el talento de todas las personas que forman parte de este proyecto. ¡Ya somos 500 empleados y empleadas🚀! ¿Qué buscamos? En Dogfy Diet, estamos buscando a un/a Head of Digital Product para liderar el equipo de Producto en nuestras oficinas de Zona Franca (Barcelona), reportando directamente a la CMO (Chief Marketing Officer). 💼En tu día a día, te encargarás de… Definir, priorizar y gestionar el roadmap de producto basándose en datos, impacto esperado y objetivos estratégicos. Liderar el proceso de Product Discovery, identificando necesidades de los usuarios y transformándolas en iniciativas de alto impacto. Impulsar una cultura de toma de decisiones basada en datos, definiendo métricas, analizando el comportamiento de los usuarios y evaluando el impacto de cada iniciativa. Liderar una cultura de experimentación continua mediante A/B testing, personalización y optimización de la experiencia de usuario. Identificar e implementar oportunidades de Inteligencia Artificial que mejoren la experiencia del cliente, incrementen la productividad o generen eficiencias operativas. Contratar, desarrollar y liderar el equipo de Producto, promoviendo una cultura de ownership, innovación y mejora continua. Garantizar una coordinación excelente entre Producto, Tecnología, Marketing, ATC y el resto de las áreas para asegurar una ejecución eficiente del roadmap. Analizar continuamente tendencias de mercado, competencia y nuevas tecnologías para identificar oportunidades de innovación y mantener una ventaja competitiva. ¿Eres la pieza que nos falta?🎯 Grado en Diseño, desarrollo web/app o similares. Al menos 5 años de experiencia liderando equipos de diseño. Conocimiento de metodologías Agile (Scrum, Kanban o similares). Experiencia trabajando con equipos multidisciplinares de Tecnología, Diseño y Datos. Experiencia en Aplicaciones Móviles. Experiencia con herramientas de analítica de producto (Amplitude, Mixpanel, Appsflyer, GA4 o similares). Liderazgo y desarrollo de equipos. Visión estratégica y orientación a resultados. Enfoque centrado en el cliente. Capacidad para trabajar en equipo Ventajas de formar parte de Dogfy Diet: • Formarás parte de una empresa joven y dinámica en continua expansión, ofreciendo un entorno colaborativo que impulsa el crecimiento profesional. • Participarás en proyectos innovadores, con un alto interés profesional en una empresa líder en el sector. • Tu trabajo tendrá un gran impacto tanto para nuestras mascotas como para el crecimiento de la empresa. • Horario flexible de lunes a jueves de 8:00 a 17:00, viernes de 08:00 a 14:00. • Posibilidad de teletrabajar 2 día a la semana (miércoles y viernes). • Dispondrás de 23 días de vacaciones a tu elección. • Retribución flexible con Payflow: Ticket Restaurante, Guardería y Transporte. • ¡En nuestras oficinas siempre encontrarás una selección de fruta fresca y café! • También tendrás un descuento exclusivo en nuestros productos para ti y tus conocidos. • En la oficina tendrás varios servicios disponibles; parking en las instalaciones (coche, moto, patinete eléctrico y bicicletas), gimnasio, pistas de pádel, vestuarios, fisioterapeuta, sala de lactancia, Smart Point (paq",
+   "criteria": {}
   },
   {
    "id": "4500121302",
@@ -555,7 +604,9 @@
    "searches": [
     "product lead@Spain [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "Desde TECDATA buscamos un/a Data Product Manager / Data & Analytics Lead para liderar la creación y evolución de productos de datos orientados a mejorar la toma de decisiones de negocio. Buscamos un perfil senior con experiencia en Data & Analytics, visión de negocio y capacidad para coordinar proyectos de datos de principio a fin, actuando como nexo entre negocio y tecnología. Responsabilidades: Identificar necesidades de negocio y transformarlas en productos y soluciones basadas en datos. Liderar la definición, desarrollo y evolución de productos de datos y herramientas analíticas. Gestionar requisitos, prioridades, roadmap y backlog de proyectos. Coordinar equipos de negocio, Data y Tecnología para llevar las soluciones a producción. Impulsar iniciativas de analítica avanzada relacionadas con pricing, promociones, ventas y optimización de surtido. Requisitos: Experiencia en Data & Analytics, Data Product Management o gestión de proyectos de datos. Conocimientos de arquitectura, integración y modelado de datos. Experiencia con herramientas BI y plataformas analíticas (Power BI, Looker, BigQuery o similares). Capacidad para traducir necesidades de negocio en soluciones tecnológicas. Experiencia trabajando con diferentes áreas y gestionando proyectos end-to-end. Se valorará: Experiencia en retail, eCommerce, distribución o gran consumo. Experiencia en productos de datos, analítica digital y optimización comercial. Conocimientos de entornos Cloud y herramientas de IA aplicadas a Analytics. Modalidad: Híbrida, con presencialidad aproximada de 1 día a la semana en Madrid y visitas puntuales cuando sea necesario.",
+   "criteria": {}
   },
   {
    "id": "3795113970",
@@ -581,7 +632,9 @@
    "searches": [
     "pricing@Spain [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "Scan Global Logistics es un proveedor global de logística. La logística es donde prosperamos, lo complejo es donde sobresalimos. Está en nuestro ADN. Para nosotros, cada reto es una oportunidad. Hacemos todo lo posible para llevar cualquier cosa a cualquier lugar, ya sea por carretera, ferrocarril, mar, aire o cualquier otro modo de transporte. En resumen: Reto aceptado, problema resuelto. Conoce más de nosotros en: www.scangl.com 🛳🚝🚚🛶 Estamos buscando incorporar un PRICING EXECUTIVE (OCEAN) para nuestras oficinas de Madrid . El equipo al que te unirás funciona bien y el trabajo en equipo y el desarrollo profesional son una prioridad para todos. 💡 Objetivo del puesto: Optimizar la rentabilidad y competitividad de la empresa mediante la elaboración de cotizaciones estratégicas, el análisis de costes y la negociación de tarifas con proveedores logísticos 📃 Las principales funciones del puesto serán: Cotización de ofertas a agentes y oficinas SGL (marítimo) para carga general, DGR/IMO, sobredimensionada, refrigerada... Negociación de precios con proveedores (navieras) para peticiones spot. Seguimiento / report de las cotizaciones efectuadas. ✔ Requisitos mínimos Experiencia mínima de 3 años en inside sales, pricing u operaciones . Inglés nivel alto. Conocimiento en import/export marítima, inside sales y pricing. Manejo de incoterms. Altamente valorable experiencia en procurement marítimo. ✌ ¿Que ofrecemos? Incorporarte a una multinacional en expansión. Contrato indefinido a jornada completa. Retribución flexible. Formación continuada. Ambiente de trabajo joven y dinámico, con énfasis en colaboración y desarrollo profesional. ¡Si tu experiencia encaja, no lo dudes e inscríbete a nuestra oferta de empleo, estamos deseando conocerte y que te unas a nuestro equipo! 👌",
+   "criteria": {}
   },
   {
    "id": "4500141804",
@@ -594,7 +647,9 @@
    "searches": [
     "head of monetization@Spain [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "About the job At HubX we build mobile and web apps, used and loved by millions all around the world. We have a track record of building and growing apps on various verticals that have reached over 600 million users across 6 continents and 190+ countries. We're proud to be Türkiye's first app studio unicorn. We are looking for a Head of Payment to join our team. As a talented Head of Payment you have plenty of opportunities at your fingertips. So, why should HubX be your next move? We offer you an opportunity to make a huge impact in the lives of millions of users through our products, and even the mobile app industry at large in the years to come. Ownership is at the core of how we work. From day one, you're trusted with real responsibility. Together with your team, you're free to choose a direction, experiment boldly, fail fast, learn, and turn the next idea into something even better. We operate through 6 independent studios, each focused on building and scaling its own products with full end-to-end ownership. This studio model empowers small, cross-functional teams to move fast, make decisions autonomously, and turn ideas into global products. Some of your responsibilities • Take full ownership of payment operations and lead the payments team, working closely with senior leadership on payment strategy. • Define and execute the payment strategy to maximize authorization rates and revenue while keeping risk under control: prioritize initiatives by their expected impact, and be clear about what we should not do. • Manage our multi-PSP stack on a payment orchestration platform, including MID structure, routing and fallback logic. • Own recurring billing performance: renewals, retries, CIT/MIT flows and involuntary churn reduction. • Lead payment risk: fraud prevention, chargeback alerts and prevention, representation, and card scheme monitoring programs. • Go deep into payment data to find root causes, and reframe problems when the obvious fix isn't the right one. • Analyze payment data independently and turn insights into action. • Stay hands-on: use AI tools to prototype routing rules, dashboards or agents and move ideas to live quickly, with minimal handoffs. • Set the pace for how the team works with AI: test new tools early, put what works into production within weeks, and retire the manual steps they replace. • Build scalable payment operations powered by automation and AI agents as volume grows. • Negotiate and manage commercial agreements with PSPs, acquirers and other payment partners. • Work closely with Product, Engineering, Finance and Customer Success, aligning early on priorities and trade-offs. What we look for • Merchant-side payments experience at a company accepting payments globally on the web, ideally in consumer subscription apps. • Hands-on experience with at least one of Stripe, Adyen, Checkout.com or Braintree. • Proven experience managing multi-PSP routing and fallback. • Strong background in payment risk: fraud, chargebacks, representation and scheme programs such as VAMP. • Subscription and recurring billing experience (CIT/MIT, renewals, retry logic). • Experience negotiating commercial deals with external partners. • Experience with the US market and local payment methods. • Strong analytical depth: comfortable working directly with payment data and conducting your own analysis to diagnose performance and drive decisions. • A track record of reframing a payments problem in a way that changed the roadmap and moved revenue. • A track record of setting data and quality standards for a team, so decisions are made on numbers everyone trusts. • Experience building payment operations with AI agents and automation. • A hands-on leadership style: you have personally built and shipped tools or improvements, not only overseen them. • Team management experience. • You stay ahead of how payments and AI are evolving, and bring new tools and methods into your team's way of working quickly. • Advanced English. Nice",
+   "criteria": {}
   },
   {
    "id": "4499138665",
@@ -735,7 +790,8 @@
    "url": "https://www.linkedin.com/jobs/view/4476771284",
    "first_seen": "2026-12-11T18:40:14+00:00",
    "searches": [
-    "VP sales@Spain [remote]"
+    "VP sales@Spain [remote]",
+    "head of sales@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -861,7 +917,8 @@
    "url": "https://www.linkedin.com/jobs/view/4467575944",
    "first_seen": "2026-12-11T18:40:14+00:00",
    "searches": [
-    "product manager@Barcelona, Catalonia, Spain"
+    "product manager@Barcelona, Catalonia, Spain",
+    "growth product manager@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -909,7 +966,219 @@
    "url": "https://www.linkedin.com/jobs/view/4484137587",
    "first_seen": "2026-12-11T18:40:14+00:00",
    "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "revenue operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4500516576",
+   "title": "Director, Sales Strategy & Planning",
+   "company": "Autodesk",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500516576",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "head of growth@Barcelona, Catalonia, Spain",
+    "revenue operations@Barcelona, Catalonia, Spain",
+    "chief of staff@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4501540945",
+   "title": "Director of Hotel Operations",
+   "company": "AX Partners",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501540945",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "head of operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4500508232",
+   "title": "Lead Strategy & Finance Analyst (Q-Commerce)",
+   "company": "Glovo",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500508232",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
     "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4501082134",
+   "title": "Plant Manager",
+   "company": "Ball Corporation",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501082134",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "head of operations@Barcelona, Catalonia, Spain",
+    "general manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4500123635",
+   "title": "Director/a XACS – Xarxa de Centres Socioeducatius d’infància en situació de vulnerabilitat",
+   "company": "Fundacio Pere Tarres",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500123635",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "head of operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4492916749",
+   "title": "Director of Product Management - Sage AI Factory",
+   "company": "Sage",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4492916749",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "head of product@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4499178364",
+   "title": "Product Director Martech",
+   "company": "Skyscanner",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499178364",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "head of product@Barcelona, Catalonia, Spain",
+    "pricing@Barcelona, Catalonia, Spain",
+    "growth product manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4500175704",
+   "title": "Sales Director",
+   "company": "Biorce",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500175704",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "head of sales@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4499174474",
+   "title": "Head of Paid Acquisition",
+   "company": "Click&Boat",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499174474",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "head of growth@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4501366704",
+   "title": "Store Manager JOSE LUIS Joyerías",
+   "company": "JOSE LUIS Joyerías",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501366704",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "general manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4499174291",
+   "title": "Store Manager",
+   "company": "System Action",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499174291",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "general manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4501380493",
+   "title": "Air Freight - Pricing & Solutions Coordinator",
+   "company": "Yusen Logistics",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501380493",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "pricing@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4500120338",
+   "title": "Senior Data Analyst (Marketing Analytics) | €65K - €75K",
+   "company": "Joppy",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500120338",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "monetization@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4492417842",
+   "title": "Head of Digital Delivery Office 100% (f/m/d)",
+   "company": "Julius Baer",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4492417842",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "chief of staff@Spain"
+   ]
+  },
+  {
+   "id": "4501354819",
+   "title": "Responsable de Estrategia y Transformación",
+   "company": "GO! People & Talent",
+   "location": "A Coruña, Galicia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501354819",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "chief of staff@Spain"
+   ]
+  },
+  {
+   "id": "4499166738",
+   "title": "Specialist Data Center Program & Performance",
+   "company": "Vodafone España",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499166738",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "chief of staff@Spain"
+   ]
+  },
+  {
+   "id": "4501356188",
+   "title": "Transformation PMO Lead",
+   "company": "Hitachi Energy",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501356188",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "chief of staff@Spain"
    ]
   },
   {
@@ -1291,7 +1560,8 @@
    "searches": [
     "strategy and operations@Madrid, Community of Madrid, Spain",
     "chief of staff@Madrid, Community of Madrid, Spain",
-    "business operations@Spain"
+    "business operations@Spain",
+    "chief of staff@Spain"
    ],
    "description": "The Story So Far: We’re Building a Global Brand in Real Estate Huspy is one of the leading property technology companies in EMEA. Launched in 2020, we now operate in multiple cities across the UAE and Spain, expanding into Saudi Arabia and 3 more European markets by 2026. Today, we own the largest portion of the UAE mortgage market and are one of the fastest-growing players in every European city we’ve entered. We’ve raised over $140 million (Series A and Series B) from the world’s top investors, including Sequoia Capital and Balderton Capital, to reshape the homebuying journey through powerful technology and agent-first tools. We’ve built a SuperApp that empowers real estate agents and mortgage brokers, bringing cutting‑edge technology to one of the world’s most traditional industries. We’re transforming how property transactions happen — faster, smarter, and better for everyone. We’re not slowing down. The question is: will you be part of what’s next? About The Role We are looking for a highly driven Strategy & Operations to report directly to the CEO office and drive impactful actions to improve Huspy’s operational efficiency across Europe. This is a high-impact role at the intersection of strategy, operations, and execution. You will help design the operating model, establish scalable processes, and drive strategic initiatives across different european markets. The Main Event: What You’ll Drive, Build, and Own Reporting to the CEO Office, supporting the definition and execution of the growth strategy across Europe. Design and continuously optimize the operating model to support rapid business growth. Lead and support strategic central initiatives across Europe, driving programmes and initiatives that enable business growth and development.. Support business planning, reporting and P&L tracking to enable data-driven decision-making. Analyze business performance, identify operational bottlenecks, and implement improvement initiatives. Drive cross-functional projects across Sales, Operations, Product, Marketing, and Finance. Take ownership of high-priority strategic initiatives and ensure successful execution from concept to implementation. The Perfect Match: What It Takes to Succeed at Huspy 2–3 years of experience in at least one of the following: top-tier management consulting, fast-growth start-up or investment banking. Comfortable using no-code AI tools to streamline workflows, solve problems, and improve how the team operates. Strong analytical and problem-solving skills with the ability to turn strategy into execution. Experience designing operational processes, operating models or business frameworks. Comfortable working with data and business performance metrics, including revenue and P&L reporting. Excellent stakeholder management and communication skills. Entrepreneurial mindset with a willingness to build processes from scratch in a fast-paced environment. By submitting this application, I agree that my personal data will be collected, processed, and retained by the company solely for the purposes of managing and assessing my candidacy.",
    "criteria": {}
@@ -1306,7 +1576,8 @@
    "first_seen": "2026-12-10T12:40:16+00:00",
    "searches": [
     "strategy and operations@Madrid, Community of Madrid, Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain"
+    "chief of staff@Madrid, Community of Madrid, Spain",
+    "chief of staff@Spain"
    ],
    "description": "Description About our work ICF’s EU Consulting and advisory business works primarily with the European Commission and EU agencies on some of Europe’s biggest public-policy challenges. We combine research, data and economic analysis, policy evaluation and subject-matter expertise to help clients understand what works and make better policy decisions. Our work goes beyond advisory into implementation, technical assistance, training and capacity building, across areas such as climate and energy, health, education and employment, migration, security and social policy. In this role, you’ll connect the people, expertise and operations behind that work, helping our business teams collaborate and support client delivery. The opportunity Enjoy bringing people, information and priorities together? As our Operations & Integration Lead (Director), you’ll turn business priorities into action and help a growing EU Consulting Division collaborate effectively. Reporting directly into and partnering with the Division Lead, plus our three business senior leaders (Cluster Leads), you will own agreed operational and coordination activities, improving resource visibility, knowledge sharing and communications so the Division Lead can focus on strategy, growth, senior client relationships and people. You’ll help shape how the business works as it grows, supporting integration and business change and driving operational excellence. This means bringing teams and processes together, helping colleagues adopt better ways of working and turning improvement ideas into practical results. What You Will Do Keep priorities moving. Own agreed operational activities, coordinate leadership meetings and the governance calendar, track decisions and commitments, and resolve issues or escalate when needed. Turn information into action. Bring together business and operational reporting across clusters, including financial information supplied by Finance, to support planning, performance reviews and informed decisions. Connect skills with delivery needs. Work with Cluster Leads to improve visibility of capacity, expertise and upcoming requirements, identifying constraints and opportunities to share resources as the pipeline develops. Make knowledge easier to use. Coordinate how teams capture and share project experience, methodologies and lessons learned, using Teams, SharePoint and practical digital and AI tools. Draw on colleagues’ expertise rather than produce all technical content yourself. Help colleagues stay connected. Coordinate clear, engaging divisional updates and leadership messages, improving information flow and sharing priorities, opportunities and achievements. Support integration, business change and operational excellence. Help integrate teams and capabilities, simplify processes and reduce duplication. Coordinate agreed improvements, engage colleagues in adopting new ways of working and track progress, recognising different business team needs. You will enable the business, not add another management layer. The Division Lead retains overall business accountability; Cluster Leads retain responsibility for their businesses, people and clients, with Cluster Leads and project teams accountable for delivery, quality and project risk. This role carries no direct business development, account growth or sales targets. What You Will Bring You will have extensive experience in professional services, specifically management consultancy, advisory business or matrix organisation, navigating shared responsibilities and coordinating across consulting business teams. Your background ideally needs be in operational excellence, business operations, project or programme management, ideally within a multidisciplinary professional service’s/management consultancy environment. You will bring structure, build relationships and follow through. Strong organisation: managing competing priorities and coordinating work across teams. Analytical confidence: using operational info",
    "criteria": {}
@@ -2055,7 +2326,8 @@
    "url": "https://www.linkedin.com/jobs/view/4500800962",
    "first_seen": "2026-12-11T06:50:05+00:00",
    "searches": [
-    "chief of staff@Madrid, Community of Madrid, Spain"
+    "chief of staff@Madrid, Community of Madrid, Spain",
+    "chief of staff@Spain"
    ]
   },
   {
@@ -2114,7 +2386,8 @@
     "fintech product manager@Spain",
     "head of product@Spain [remote]",
     "chief product officer@Spain [remote]",
-    "founding team@Spain [remote]"
+    "founding team@Spain [remote]",
+    "head of product@Barcelona, Catalonia, Spain"
    ],
    "remote": true,
    "description": "Join our vibrant fintech startup, Benjamin, backed by top-tier venture capitalists Play Ventures & F4 Fund. We're on the lookout for an experienced and forward-thinking (Insert Job Title) to our team! At Benjamin, we're passionate about rewarding everyday actions through our MoMo’s (Money Moments). Benjamin is a new cash-rewards platform for consumers, merchants and gamers to earn cash, called Benjamin Money Moments, by completing daily tasks, playing casual games, viewing content and ads, and making everyday card purchases with cash back. Key Responsibilities: Own the product strategy. Decide where Benjamin plays and how it wins, and translate that into a company-level roadmap. Make the hard trade-offs. Rank initiatives across Units by their impact on revenue, advertiser ROAS and margin. Lead and level up the Unit Leads and PMs. Coach them to run their Units as businesses: own a metric, form their own view from data, and make decisions without waiting for permission. Stay hands-on. Write or rewrite specs when it matters, push on flows and mechanics with design, and pull your own data before forming an opinion. Build the operating system. Own the product cadence (Weekly Business Review, Product & Design Review, sprint and release rhythm) and make sure every shipped feature is measured, followed up and iterated. Make data self-serve. Ensure anyone on the team gets the same trusted answer to the same question about our metrics. Bridge product, data and engineering. Partner with data science on ranking and optimization, and with engineering on a senior, autonomous team that ships fast. Be the product voice to the CEO and board. Present the plan, report progress against it, and handle challenge with clarity and data rather than defensiveness. Qualifications 8+ years in product, mobile-first , ideally in mobile games, high-engagement consumer apps or ad tech, including 3+ years leading product managers or product teams. A track record of moving business metrics at scale. Not \"we shipped X\" but \"I owned Y, it went from A to B, and here is why.\" Strategic and hands-on in the same week. You can set a company-level direction and still get into the spec, the data and the design file. You have done both recently. Fluency in the numbers. Cohorts, ROAS, ARPU, retention, LTV. You are comfortable in a BI tool or writing SQL, and you use AI to go faster. Deep UA fluency. You understand CPI, payback, ROAS windows, channel mix and user quality from the advertiser's side, and how they shape a marketplace like ours. A people leader who raises the bar. You hire well, coach directly, and build autonomous teams that make decisions without asking for permission. Comfortable with direct, high-challenge founders. You hold your ground with data, align fast once decided, and keep the team focused and calm under pressure. Self-driven and hungry. Nobody hands you a roadmap. Ideal Candidate: Experience on the advertiser side of gaming: UA, performance marketing or a mobile games publisher. Rewards, offerwall or rewarded-play ecosystems. Marketplace or two-sided business experience, including ranking and recommendation systems. Gamification and LiveOps systems. Startup experience through a scale-up phase. Why Join Us? Competitive pay : We offer great salaries and bonuses. Thriving in Hyper-Growth: Immerse yourself in the dynamic environment of a hyper-growth startup, where you'll encounter daily challenges and avenues for professional advancement. Cutting-Edge Collaboration: Engage with innovative technology and join a fast-paced team known for its forward-thinking approach and commitment to innovation. Positive Workplace Culture: Experience a professional yet enjoyable atmosphere, where hard work is valued alongside a sense of humor and camaraderie, fostering a fulfilling work environment. About Benjamin Benjamin is reshaping the future of cash rewards with a simple idea: everyday actions should earn you cash. Whether you’re making a purchase, playing a mob",
@@ -3051,7 +3324,8 @@
    "first_seen": "2026-12-11T09:47:25+00:00",
    "searches": [
     "general manager@European Union [remote]",
-    "general manager@Spain"
+    "general manager@Spain",
+    "general manager@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -3470,7 +3744,9 @@
     "head of revenue operations@Spain",
     "head of growth@Spain [remote]",
     "chief operating officer@Spain [remote]",
-    "strategy and operations@Barcelona, Catalonia, Spain"
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "head of growth@Barcelona, Catalonia, Spain",
+    "general manager@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -3507,7 +3783,8 @@
    "url": "https://www.linkedin.com/jobs/view/4499777317",
    "first_seen": "2026-12-11T10:40:19+00:00",
    "searches": [
-    "commercial director@Spain"
+    "commercial director@Spain",
+    "head of sales@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -3606,7 +3883,12 @@
    "searches": [
     "business unit director@Spain",
     "head of revenue operations@Spain",
-    "strategy and operations@Barcelona, Catalonia, Spain"
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "head of operations@Barcelona, Catalonia, Spain",
+    "head of product@Barcelona, Catalonia, Spain",
+    "head of growth@Barcelona, Catalonia, Spain",
+    "general manager@Barcelona, Catalonia, Spain",
+    "chief of staff@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -3630,7 +3912,8 @@
    "url": "https://www.linkedin.com/jobs/view/4391149594",
    "first_seen": "2026-12-11T10:40:19+00:00",
    "searches": [
-    "growth lead@Spain"
+    "growth lead@Spain",
+    "head of growth@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -3717,7 +4000,9 @@
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
     "head of revenue operations@Spain",
-    "head of monetization@Spain [remote]"
+    "head of monetization@Spain [remote]",
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "revenue operations@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -3730,7 +4015,8 @@
    "url": "https://www.linkedin.com/jobs/view/4497193882",
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
-    "head of revenue operations@Spain"
+    "head of revenue operations@Spain",
+    "revenue operations@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -3743,7 +4029,8 @@
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
     "senior product manager@Spain [remote]",
-    "product manager@Barcelona, Catalonia, Spain"
+    "product manager@Barcelona, Catalonia, Spain",
+    "growth product manager@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -3758,7 +4045,8 @@
    "searches": [
     "senior product manager@Spain [remote]",
     "product lead@Spain [remote]",
-    "product manager@Barcelona, Catalonia, Spain"
+    "product manager@Barcelona, Catalonia, Spain",
+    "growth product manager@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -3772,7 +4060,8 @@
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
     "senior product manager@Spain [remote]",
-    "growth product manager@Spain [remote]"
+    "growth product manager@Spain [remote]",
+    "growth product manager@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -3800,7 +4089,8 @@
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
     "head of product@Spain [remote]",
-    "chief product officer@Spain [remote]"
+    "chief product officer@Spain [remote]",
+    "head of product@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -3813,7 +4103,8 @@
    "url": "https://www.linkedin.com/jobs/view/4499658197",
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
-    "pricing@Spain [remote]"
+    "pricing@Spain [remote]",
+    "pricing@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -3826,7 +4117,8 @@
    "url": "https://www.linkedin.com/jobs/view/4500816363",
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
-    "pricing@Spain [remote]"
+    "pricing@Spain [remote]",
+    "pricing@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -3916,7 +4208,167 @@
    "url": "https://www.linkedin.com/jobs/view/4500852797",
    "first_seen": "2026-12-11T18:40:14+00:00",
    "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "chief of staff@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4465518666",
+   "title": "Director/a de Operaciones en Hotel 5*",
+   "company": "Gamma Recruitment",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4465518666",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "head of operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4500855610",
+   "title": "Responsable de Logística y Mejora Operativa",
+   "company": "Mur&Partners",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4500855610",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
     "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4498789638",
+   "title": "Director, DDIT US&I Business Partner – Region Europe",
+   "company": "Novartis",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4498789638",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "head of product@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4500826717",
+   "title": "🚨 Responsable de tienda – Recambios de automoción",
+   "company": "ASSISTEC RE-EVOLUTION",
+   "location": "Vallès Occidental, Catalonia, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4500826717",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "general manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4499723165",
+   "title": "Store Manager Calvin Klein - Viladecans (New Opening)",
+   "company": "AWWG",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4499723165",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "general manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4500841752",
+   "title": "Dirección de Residencia Tercera Edad",
+   "company": "ADUNAS - Consultants in Executive Search",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4500841752",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "general manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4498764056",
+   "title": "Revenue Manager Hotels & STR",
+   "company": "Olala!",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4498764056",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "pricing@Barcelona, Catalonia, Spain",
+    "monetization@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4498727120",
+   "title": "Data Scientist – Supply Analyst",
+   "company": "Smadex",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4498727120",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "pricing@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4498712768",
+   "title": "Supply Data Scientist Lead",
+   "company": "Smadex",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4498712768",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "pricing@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4484493190",
+   "title": "UA Manager - Socialpoint",
+   "company": "Zynga",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4484493190",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "monetization@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4500692525",
+   "title": "CPQ Business Analyst",
+   "company": "Schneider Electric",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4500692525",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "revenue operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4501353394",
+   "title": "CPQ Business Analyst",
+   "company": "ACCA Careers",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4501353394",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "revenue operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4483896700",
+   "title": "Chief of Staff",
+   "company": "Amenitiz",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4483896700",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "chief of staff@Barcelona, Catalonia, Spain",
+    "chief of staff@Spain"
    ]
   },
   {
@@ -5951,7 +6403,8 @@
     "head of growth@Spain [remote]",
     "head of growth@Barcelona, Catalonia, Spain",
     "sales director@Barcelona, Catalonia, Spain",
-    "head of GTM@Spain [remote]"
+    "head of GTM@Spain [remote]",
+    "head of sales@Barcelona, Catalonia, Spain"
    ],
    "remote": true,
    "description": "Location : Barcelona Salary: Negotiable Start: ASAP Languages: Spanish, English I am looking for a self-driven Director of Sales & Marketing to lead commercial growth of my clients hospitality business. You know the local market inside out, understand every demand segment, and enjoy steering a team toward ambitious targets. About the Role You will own the sales and marketing strategy for the property. Your goal is to maximise revenue across all segments, strengthen our position in the local market, and build lasting relationships with clients, partners, and local businesses. You will lead the sales and marketing team day to day. You will work closely with Operations, Revenue Management, Events, and Finance so that commercial plans are realistic, profitable, and well delivered. What You Will Do Develop and deliver the annual sales and marketing plan, with clear revenue targets for each segment. Lead, coach, and motivate the sales and marketing team, setting priorities and holding people accountable for results. Grow business across MICE, corporate, leisure, groups, weddings and social events, and other relevant segments. Build and maintain a strong network of corporate accounts, agencies, event planners, and local partners. Monitor the local market, competitors, and demand trends, and adapt strategy quickly. Plan and run marketing activity across digital, social media, CRM, PR, partnerships, and local promotion. Work with Revenue Management on pricing, forecasting, and channel mix. Manage the sales and marketing budget and report on performance and return on investment. Represent the hotel at events, trade shows, site visits, and client functions. What We Are Looking For Proven experience in a senior sales and marketing role in hospitality, ideally in a hotel or similar venue. Strong knowledge of the local market and an existing network of corporate and MICE contacts. Experience leading and developing a team. A solid grasp of both sales and marketing, from lead generation and negotiation to brand and digital activity. Familiarity with every key segment: MICE, leisure, corporate, groups, and events. A self-starter who sets their own direction and delivers without close supervision. Flexibility with working hours, including evenings, weekends, and client events when business needs it. Commercial awareness, with confidence working with budgets and performance data. Excellent communication and relationship skills.",
@@ -5974,7 +6427,8 @@
     "head of business development@Spain",
     "sales strategy@Spain",
     "head of sales@Worldwide [remote]",
-    "head of sales@European Union [remote]"
+    "head of sales@European Union [remote]",
+    "head of sales@Barcelona, Catalonia, Spain"
    ],
    "description": "Please note: Experience in rigid packaging is a must-have for this specific role. We are partnering with a multinational company specializing in food packaging (rigid) to recruit a Head of Sales . The successful candidate will lead the sales function, shape commercial strategy, and deliver profitable growth. This role combines team leadership, new business development, and strategic customer management, working closely with cross-functional teams to deliver strong commercial and service performance. Key responsibilities Drive commercial strategy: Translate business objectives into actionable sales plans, delivering revenue, profitability, and sustainable year-over-year growth. Lead and develop the sales team: Coordinate direct reports’ activities, set clear priorities, and coach the team on sales effectiveness. Maintain close communication with senior management to ensure timely and accurate information flow. Accelerate business development: Lead the acquisition of new accounts and expansion of existing business through networking, prospecting, and structured account development. Strengthen customer relationships: Build lasting, trust-based partnerships with key customers and guide the team in managing complex accounts and addressing customer needs. Lead negotiations: Orchestrate commercial negotiations, securing agreements that support the company’s strategic and financial objectives. Monitor market developments: Maintain a detailed understanding of the packaging landscape and the relevance of the company’s portfolio. Track competitor strategies, pricing, and product performance to inform commercial decisions. Manage performance: Review revenue, profitability, working capital, and operational KPIs, leading improvement actions where required. Report business results: Present monthly updates on sales growth, new business opportunities, profitability, and service performance, including on-time, in-full delivery (OTIF) and quality complaint handling. Oversee forecasting and receivables: Ensure accurate sales forecasts to support planning and work with the credit department to manage accounts receivable. Grow the sales pipeline: Embed disciplined pipeline management and effective use of CRM tools to improve opportunity visibility and conversion. Lead cross-functional collaboration: Partner with Innovation, Product Management, Planning, Operations, and Quality to meet customer needs and enhance sales and profitability. Champion continuous improvement: Identify opportunities to improve processes, resource efficiency, quality, and service delivery, supporting business continuity and reducing operational losses. Ensure compliance: Fulfil applicable management system requirements and undertake additional responsibilities consistent with the role. Candidate profile A proven track record in senior B2B sales leadership within packaging, ideally serving food-sector customers. Demonstrated success in developing commercial strategies, delivering profitable growth, and winning new business. Experience leading, coaching, and developing high-performing sales teams. Strong strategic account management and negotiation skills, including experience with complex customers. Commercial and financial acumen, with confidence managing forecasts, margins, working capital, and performance indicators. A structured, data-informed approach to CRM and pipeline management. The ability to build trust with customers and influence stakeholders across functions. A proactive, accountable leadership style and a commitment to continuous improvement. Interested? Apply through LinkedIn to discuss this opportunity with our recruitment team. All applications and conversations will be handled confidentially.",
    "criteria": {},
@@ -7113,7 +7567,8 @@
    "first_seen": "2026-12-10T12:49:26+00:00",
    "searches": [
     "sales director@Spain",
-    "sales director@Barcelona, Catalonia, Spain"
+    "sales director@Barcelona, Catalonia, Spain",
+    "head of sales@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -8225,457 +8680,54 @@
    ]
   },
   {
-   "id": "4499016129",
-   "title": "Strategy & Operations Lead, BioPharmaceuticals Medical",
-   "company": "AstraZeneca",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499016129",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "business operations@Spain",
-    "chief of staff@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Location : Barcelona - Spain (3 days working from the office and 2 days working from home). The Strategy & Operations Lead is a strategic partner to the VP EUCAN and Medical Team, enabling the organization to translate enterprise and Global Medical priorities into an integrated EUCAN Medical Team strategy, portfolio and operating plan. The role brings structure, pace and delivery discipline across a complex global environment, ensuring priorities are clear, decisions are well prepared, resources are aligned, dependencies and risks are actively managed, and measurable outcomes are delivered. The role drives leadership team effectiveness, business planning, portfolio governance, performance and benefits realization, and continuous improvement of the EUCAN Medical Team operating model. It uses data, digital technologies, automation and AI-enabled approaches to improve efficiency, transparency, scalability and organizational impact. Accountabilities Strategic operations, governance and delivery Partner with the VPEUCAN Medical Team to translate enterprise and Global Medical priorities into an integrated EUCAN Medical Team strategy, portfolio and operating plan, ensuring alignment across capabilities, workstreams and stakeholders. Maintain an integrated portfolio view of EUCAN Medical Team priorities, milestones, interdependencies, resource requirements, risks and value delivery, enabling effective prioritization and timely leadership intervention. Drive disciplined execution across leadership forums, strategic initiatives and priority workstreams, ensuring decisions are prepared, actions are tracked, dependencies are managed and progress is visible. Identify risks, unblock issues and escalate with clear options and recommendations to support timely leadership decisions and delivery of results. Business planning, performance and resource management Lead the integrated EUCAN Medical Team business-planning cycle, including portfolio prioritization, financial submissions, resource planning, budget tracking, forecasting, purchase order management and performance reporting, in partnership with the EUCAN Regional Team, Finance and relevant cross-functional partners. Prepare concise, data-led portfolio updates, scorecards and decision materials that communicate progress, outcomes, benefits, risks, dependencies, trade-offs and required leadership actions. Process improvement and digital enablement Support implementation and continuous evolution of the EUCAN Medical Team operating model, including clarification of accountabilities, decision rights, governance, interfaces and ways of working across global, regional, local and enterprise partners. Identify and implement opportunities to simplify, standardize and improve business processes, ways of working and team interfaces to increase quality, pace, transparency and scalability. Use digital technologies, data, automation and AI-enabled approaches where appropriate to improve planning, tracking, reporting, knowledge management and stakeholder engagement. Lead the operational change and adoption required to embed improved operating models, tools and processes, ensuring solutions are practical, sustainable and integrated into day-to-day ways of working. Leadership effectiveness and communications Shape focused leadership agendas, governance forums, business reviews and communication cadences so senior leaders spend time on the right priorities and decisions. Develop executive-ready narratives, briefings and organizational communications that connect EUCAN Medical Team strategy with practical execution across global, regional and local stakeholders. Coordinate leadership team effectiveness, talent reviews, and culture activities in partnership with the EUCAN Regional Team and HR, ensuring agreed actions are integrated into the overall operating plan and followed through. AZ framework and regulatory expectations Conduct all activities in line with AstraZeneca values, the Code of Conduct and rele",
-   "criteria": {}
-  },
-  {
-   "id": "4499849734",
-   "title": "Sales Planning & Strategy",
-   "company": "Alan",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499849734",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "revenue operations@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain",
-    "commercial excellence@Spain"
-   ],
-   "description": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way. So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience. We are on an incredible journey to build a global leading company, with a unique culture . We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR. Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond. 🧩 Context of the role You will be part of the Business Strategy & Operations (BSO) team, whose goal is to Define an ambitious strategy to achieve our business objectives and translate this into an actionable plan Monitor and explain our performance towards our business objectives Enable our Sales and Account Management teams to achieve these business objectives and become the most effective commercial teams in the tech industry (i.e., Sales and AM effectiveness, tools, analytics and training) Across all these areas we work very closely with the Senior Leadership, the Sales, Account Management and Go-to-Market teams. The scope is Global (France, Belgium, Spain and Canada for the time being). 🎯 Your mission You will be owning medium to large scale/complexity projects (depending on your skills and experience) on the Business Planning and Strategy area. These would include: Business Strategy Work closely with senior business leaders (Business leads, Insurance Lead, Marketing lead, CFO, CEO, etc.) to define Alan’s business plan Frame business and resource allocation decisions (e.g. where to accelerate/slow down in terms of segments or products, where to deploy sales and marketing resources, how to optimize for short vs. long term, what are is the impact on metrics such as payback, LTV, CAC) Propose adjustments to the plan on a quarterly basis and support Board preparation Sales & Account Manager Planning Translate the plan into actionable sales & Account Management objectives , ensuring their quality, scalability and accuracy Build & improve the infrastructure to track these targets (dashboard, models) hand in hand with the data team Performance monitoring & Steering Lead or support strategic explorations (e.g. new segment, new distribution models) to frame strategic decisions Monitor closely results and execution to gather learnings and adjust where necessary, sharing key learnings with the community and the company on a monthly basis Work on transversal topics that allow us to gain insights & better steer the team performance (competition analysis, implementation & monitoring of pricing strategies, ...) 🧐 Skills we are looking for We look above all for exceptional people motivated and committed in building one of the most effective Strategy and Planning team. At least 4 years of experience within either: Business strategy, sales strategy & operations, revenue operations or business finance/ strategic finance departments in a B2B company (preferably) Management consulting, investment banking or private equity Critical thinking and problem solving skills: Ability to deal effectively with ambiguity, bringing structure to ambiguous areas of opportunity Deep analytical rigour, bringing clarity on complex topics through deep insights Great Excel skills and moderate SQL knowledge. Experience with AI tools and building moderate to ",
-   "criteria": {}
-  },
-  {
-   "id": "4490149410",
-   "title": "Service Operations Analyst",
-   "company": "TheFork",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4490149410",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4498698847",
-   "title": "Product Strategy and Ops",
-   "company": "Huspy",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4498698847",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain"
-   ],
-   "description": "The Story So Far: We’re Building a Global Brand in Real Estate Huspy is one of the leading property technology companies in EMEA. Launched in 2020, we now operate in multiple cities across the UAE and Spain, expanding into Saudi Arabia and 3 more European markets by 2026. Today, we own the largest portion of the UAE mortgage market and are one of the fastest-growing players in every European city we’ve entered. We’ve raised over $140 million (Series A and Series B) from the world’s top investors, including Sequoia Capital and Balderton Capital, to reshape the homebuying journey through powerful technology and agent-first tools. We’ve built a SuperApp that empowers real estate agents and mortgage brokers, bringing cutting‑edge technology to one of the world’s most traditional industries. We’re transforming how property transactions happen — faster, smarter, and better for everyone. We’re not slowing down. The question is: will you be part of what’s next? The Main Event: What You’ll Drive, Build, and Own At Huspy, we’re looking for a proactive and results-driven Product Ops professional to join our team. This is a key role supporting the Product team to drive impactful initiatives that support our rapid growth and ensure our customers have the best possible experience.Collaborate with Product Teams to define and execute on a high-impact roadmap aligned with company goals. Build and optimize scalable processes that support Huspy’s hyper-growth and operational efficiency. Identify key product, operational, and growth opportunities to drive innovation and improvement. Search for new features and improvements to enhance the customer experience and ensure seamless product journeys. Manage critical vendor relationships and develop performance tracking systems to measure success and identify areas for improvement. The Perfect Match: What It Takes to Succeed at Huspy 2+ years of experience in a fast-paced environment A solid track record of taking ownership and leading complex projects end to end The skill to break complex problems into smaller ones To enjoy working with data An interest in the real estate industry The Edge: What Will Make You Stand Out Experience in Proptech STEM degree from a top university Strong attention to detail with a proven ability to juggle multiple tasks and manage competing priorities Genuine passion for Huspy’s mission and a drive to thrive in a technology-driven culture, with a strong desire to grow and learn! By submitting this application, I agree that my personal data will be collected, processed, and retained by the company solely for the purposes of managing and assessing my candidacy.",
-   "criteria": {}
-  },
-  {
-   "id": "4499847835",
-   "title": "Senior Revenue Ops",
-   "company": "Alan",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499847835",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "revenue operations@Barcelona, Catalonia, Spain",
-    "GTM transformation@Spain",
-    "sales operations@Spain"
-   ],
-   "description": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way. So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience. We are on an incredible journey to build a global leading company, with a unique culture . We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR. Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond. ⭐️ The Senior Revenue Operations job Our Business Strategy & Operations team runs the most critical, strategic, and data-driven projects at Alan. It sits at the intersection of Sales, Product, and Finance, and covers four core areas: sales strategy and planning, sales effectiveness, sales enablement, and business segment leadership. You'll be joining the Sales Effectiveness team , whose mission is to make our sales organization run at its best across France, Belgium, Spain, and Canada. This team is a key lever on one of the company's most watched metrics: our customer acquisition cost. Why is this role interesting? High-impact scope : You'll work across the full sales organization, from Account Executives to BDRs, Account Management, and Customer Success Managers. Real ownership : You'll own initiatives end to end, from strategy and design to execution and adoption, not just delivery. Builder's playground : You'll have access to a modern stack, combining low-code tools, AI (Dust, Claude), Salesforce, and SQL, to ship things fast and at scale. Tangible results : Recent examples from our roadmap include fully automating slide deck generation for Sales (saving 1,000+ hours per year) and building an AI-powered outbound machine reaching a 15% discovery rate. What will you do with us? You'll own effectiveness initiatives end to end, setting the roadmap, designing the solution, building it, driving execution, and managing change across the organization. You'll spend meaningful time in the field to spot gaps in our sales process, then design smarter workflows by eliminating steps and increasing automation. You'll evaluate new tools and technologies, run tests, and roll out what works. You'll mostly work with low-code tools (like Zapier or n8n), AI, Salesforce, SQL via Metabase, and whatever else the job calls for. Enablement is a key part of the role: you'll shadow, train, measure adoption, and iterate until change sticks. Learn more about the exciting challenges tackled by the team by reading this article about Carlos Targhetta's role at Alan 👀 ⭐ Is it you we're looking for? You'll be a great fit for the Revenue Operations team at Alan if you: Have at least 5 years of experience in RevOps / Sales Ops / Sales Effectiveness , several of them spent hands-on building the sales machine. You own initiatives end-to-end (scope, design, build, measure); Demonstrate strong ownership and project management skills, and are comfortable running initiatives; Have a builder mindset and love being hands-on; Are confident with change management , including shadowing, training, measuring adoption, and iterating; Can write and own SQL queries yourself (joins, basic data modeling), not just read them. Have proven experience with low-code tools and integrations (e.g. Clay, Make, Zapier, or equivalent) to build scalable workflows Have configured Sale",
-   "criteria": {}
-  },
-  {
-   "id": "4491174024",
-   "title": "Europe Operational Excellence Lead",
-   "company": "Smith+Nephew",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4491174024",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Life. Unlimited. At Smith+Nephew we design and manufacture technology that takes the limits off living. Are you ready to shape how operational excellence comes to life across Europe? Based in Barcelona with a hybrid working model, this role offers the opportunity to influence Supply Chain transformation, strengthen continuous improvement capabilities and work across regional and functional teams to deliver meaningful improvements in service, cost and cash. What will you be doing? As our Europe Operational Excellence Lead, you will work closely with the Operational Excellence Leader to build the governance, roadmap and capabilities that accelerate transformation across our operations. You will help bring our Continuous Improvement Our Way to Win approach to life through tier meetings, project governance, business control centres and standardised metrics. You will collaborate across global, regional, functional and commercial teams, as well as with external partners, to identify opportunities and share best practices across logistics, warehousing, transportation and customer services. You will support Lean capability building, the Supply Chain Academy, A3 problem solving and Kaizen activities, while helping to optimise our European network, improve margins and capital efficiency, and deliver against financial and inventory targets. What will you need to be successful? Success in this role means combining strong operational expertise with a continuous improvement mindset. You will be comfortable turning data into action, partnering across different teams and coaching others to solve problems using structured Lean methodologies. A degree in Industrial, Mechanical or Manufacturing Engineering, or an equivalent qualification. 5 to 8 years of experience in operations, ideally within Supply Chain, with APICS or Lean certification preferred. Strong experience in process improvement and Lean methodologies, including approaches such as DMAIC, PDCA, A3 problem solving, VSM, standard work and visual management. Strong business acumen and the ability to identify improvement opportunities that contribute to financial performance Excellent stakeholder management and influencing skills, with the confidence to engage, challenge and build alignment with stakeholders at different levels across the organisation. Fluent English and Spanish are required. Experience within the MedTech, medical device or wider healthcare industry would be highly desirable. The role requires up to 25% travel. The anticipated base compensation range for this position is €64,500 to €96,750 annually. The actual base pay offered to the successful candidate will be based on objective, job-related factors including (but not limited to) relevant skills, qualifications, and experience, scope and responsibilities of the role, geographic location, and internal equity considerations. Compensation decisions are made using consistent and gender-neutral criteria, in line with applicable pay transparency laws. This role has been evaluated within our internal job architecture and mapped to a defined pay band to ensure consistency and fairness. You. Unlimited. We believe in creating the greatest good for society. Our Strongest investments are in our people and patients we serve. Inclusion and Belonging: Committed to Welcoming, Celebrating and Thriving on Inclusion and Belonging, Learn more about our Employee Inclusion Groups on our website (www.smith-nephew.com) Your Future: Generous annual bonus and pension Schemes, Save As You Earn share options. Work/Life Balance: Flexible Vacation and Time Off, Paid Holidays and Paid Volunteering Hours, so we can give back to our communities! Your Wellbeing: Private Health and Dental plans, Healthcare Cash Plans, Income Protection, Life Assurance and much more. Flexibility: Hybrid Working Model (For most professional roles). Training: Hands-On, Team-Customised, Mentorship. Extra Perks: Discounts on Gyms and fitness clubs, Salary Sacrifice Bicycle a",
-   "criteria": {}
-  },
-  {
-   "id": "4500022609",
-   "title": "Lead, Technology Strategy & Execution",
-   "company": "N26",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4500022609",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain"
-   ],
-   "description": "About The Opportunity We are looking for a Tech Strategy & Execution Lead to act as a high-impact strategic partner to our technology leadership, in the CTO reporting line (~650 FTE). This is not an administrative role or a slide deck-building factory—it is an operational and strategic mandate designed to lead Technology transformations across the bank, with a high level of agency. You will drive change of our tech organization through three interconnected pillars: 1. Run the Big Ticket technology Initiatives for the MT CTO: Structure, prioritize, and govern our most critical Tech transformations —bridging foundational upgrades with flagship customer-facing product streams—to ensure full visibility, strategic alignment, and execution accountability. 2. Shape the Tech Outlook & Strategy: build our foundational engineering and R&D work into a cohesive Technology Vision alongside the CTO and Management Team, communicating key Technology transformations into a clear strategic direction within and outside the company. 3. Drive Executive Alignment & Communication: Translate strategy and portfolio progress into clear narratives—leading our Quarterly Tech Review (QTR) and representing the Tech pillar in the Product Growth Committee to align senior Product and Business leaders, the Supervisory Board, and investors. In short: you turn complex technical execution into a clear strategic vision, and ensure the entire leadership team & their organisations move behind it. What You’ll Be Doing Owning the Technology project Portfolio & Governance: Structure, prioritize, and drive our cross-functional Tech Portfolio for 650+ engineers & 60+ teams. You will take ownership & execution of our critical programs and ensure they are tightly aligned with Product streams. Leading the Quarterly Tech Review (QTR) & PGC Cadence: Build and run the newly established Quarterly Tech Review—our counterpart to the bank’s Quarterly Business Review. You will prepare and represent the Tech Pillar in the Product Growth Committee alongside executive leadership, ensuring visibility, prioritization, and accountability across all \"Tech for Tech\" and cross-functional initiatives. Shaping the Tech Strategy & Vision: Partner directly with the CTO and Management Team (MT CTO) to author, maintain, and evolve our quarterly Technology Outlook roadmap. You will translate deep engineering concepts into strategic narratives for internal teams and stakeholders across the organization such as Management Board, Supervisory Board, Investors. Challenging & Unblocking Execution: Act with mandate to challenge Engineering Directors and senior Tech initiative owners on timelines, dependencies, and commitments. You will identify bottlenecks early, align conflicting priorities between Product, Business and Engineering, and drive delivery across teams. Executive Communication & Information: Master technical roadmaps and architectural dependencies into executive-ready insights that drive decision-making across all our offices. What You’ll Need Experience: Strong foundation in operating in high-velocity environments—ideally a mix of strategy consulting and growth tech/fintech Analytical Skills: Proven ability to take ambiguous, complex organizational challenges, structure them from first principles, and drive them to execution. Executive Presence & Stakeholder Influence: Ability of influencing, challenging, and aligning with technology & business leaders without relying solely on formal line authority. Interest in Technology (Not Necessarily a Developer): You don’t need to be a software engineer, but you have curiosity in technology and the curiosity to quickly grasp AI related technology, system designs, data platforms, and cloud engineering at a conceptual level. Exceptional Communication: Outstanding written and verbal communication skills, with an eye for clarity, structure, and visual presentation. Mobility: Willingness to travel occasionally between our core locations (Berlin and Barcel",
-   "criteria": {}
-  },
-  {
-   "id": "4500028996",
-   "title": "ACES Manager, ACES",
+   "id": "4483174308",
+   "title": "Senior Program Manager - Business Strategy, Amazon Maintenance Operation Center (AMOC)",
    "company": "Amazon",
    "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4500028996",
-   "first_seen": "2026-12-08T18:47:21+00:00",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4483174308",
+   "first_seen": "2026-12-12T06:40:16+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "chief of staff@Barcelona, Catalonia, Spain",
+    "chief of staff@Spain"
+   ]
+  },
+  {
+   "id": "4498547372",
+   "title": "Sr. Supply Chain Program Manager, Global Procurement Launch and Expansion",
+   "company": "Amazon",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4498547372",
+   "first_seen": "2026-12-12T06:40:16+00:00",
    "searches": [
     "strategy and operations@Barcelona, Catalonia, Spain"
    ]
   },
   {
-   "id": "4490166780",
-   "title": "Chief Operating Officer (COO)",
-   "company": "Excelia",
-   "location": "Pozuelo de Alarcón, Community of Madrid, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4490166780",
-   "first_seen": "2026-12-08T18:47:21+00:00",
+   "id": "4500415863",
+   "title": "Performance Marketing Specialist, Spain & Portugal",
+   "company": "Younited",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4500415863",
+   "first_seen": "2026-12-12T06:40:16+00:00",
    "searches": [
-    "business operations@Spain",
-    "head of operations@Madrid, Community of Madrid, Spain",
-    "general manager@Madrid, Community of Madrid, Spain",
-    "country manager@Spain",
-    "chief operating officer@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4188540610",
-   "title": "Operations Manager (Revenue)",
-   "company": "Revolut",
-   "location": "Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4188540610",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "business operations@Spain",
-    "strategy and operations@Madrid, Community of Madrid, Spain",
-    "revenue operations@Madrid, Community of Madrid, Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain"
+    "monetization@Barcelona, Catalonia, Spain"
    ]
   },
   {
-   "id": "4498698174",
-   "title": "Senior Operations Manager",
-   "company": "Jobgether",
-   "location": "Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4498698174",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "business operations@Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4483230726",
-   "title": "Area Manager Castilla y León",
-   "company": "Audika Centros Auditivos",
-   "location": "Burgos, Castilla and Leon, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4483230726",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "business operations@Spain"
-   ]
-  },
-  {
-   "id": "4490908756",
-   "title": "Business Development Manager - Food Certification services",
-   "company": "QIMA",
-   "location": "Almería, Andalusia, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4490908756",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "expansion manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4498699466",
-   "title": "Regional Sales Manager Europe - F/H",
-   "company": "Rcr Executive",
-   "location": "Marseille, Provence-Alpes-Côte d'Azur, France",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4498699466",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "expansion manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4490913382",
-   "title": "Business Development Manager - Food Certification services",
-   "company": "QIMA",
-   "location": "Seville, Andalusia, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4490913382",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "expansion manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4499866161",
-   "title": "Business Development Manager - Aesthetics",
-   "company": "Evolve",
-   "location": "Dublin, County Dublin, Ireland",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499866161",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "expansion manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4499834143",
-   "title": "Business Development Manager",
-   "company": "Boelen Adviesgroep | Recruitment en Executive Search",
-   "location": "Velp, Gelderland, Netherlands",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499834143",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "expansion manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4499814824",
-   "title": "Business Development Manager - ComparaJa",
-   "company": "ComparaJá.pt",
-   "location": "Lisboa, Lisbon, Portugal",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499814824",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "expansion manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4483568063",
-   "title": "Digital Market Activation Manager",
-   "company": "HSBC",
-   "location": "Cracow Metropolitan Area",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4483568063",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "launch manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4499838036",
-   "title": "IT Project Manager",
-   "company": "Go4Mobility",
-   "location": "Lisboa, Lisbon, Portugal",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499838036",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "launch manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4476321219",
-   "title": "Delivery and Release Manager F/H",
-   "company": "MBDA",
-   "location": "Le Plessis-Robinson, Île-de-France, France",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4476321219",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "launch manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4475569545",
-   "title": "Performance Marketing Manager",
-   "company": "Moniepoint Group",
-   "location": "Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4475569545",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "growth lead@Spain"
-   ]
-  },
-  {
-   "id": "4500014173",
-   "title": "Community Growth Lead (Developers & Agentic Products)",
-   "company": "Hostinger",
+   "id": "4499380572",
+   "title": "Principal Deal Desk Specialist",
+   "company": "Autodesk",
    "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4500014173",
-   "first_seen": "2026-12-08T18:47:21+00:00",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4499380572",
+   "first_seen": "2026-12-12T06:40:16+00:00",
    "searches": [
-    "growth lead@Spain",
-    "head of growth@Barcelona, Catalonia, Spain",
-    "GTM@Barcelona, Catalonia, Spain"
+    "revenue operations@Barcelona, Catalonia, Spain"
    ]
-  },
-  {
-   "id": "4481481479",
-   "title": "Manager Marketing CEG",
-   "company": "Centro de Estudios Garrigues",
-   "location": "Villaviciosa de Odón, Community of Madrid, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4481481479",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "growth lead@Spain",
-    "head of growth@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4499473742",
-   "title": "Head of Digital",
-   "company": "HOFF",
-   "location": "Elche, Valencian Community, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499473742",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "growth lead@Spain",
-    "head of monetization@Spain [remote]",
-    "head of growth@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4497406834",
-   "title": "GTM Design Manager",
-   "company": "VOIS",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4497406834",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "growth lead@Spain",
-    "GTM transformation@Spain",
-    "GTM@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4497427979",
-   "title": "Founder’s Associate - CEO Office (m/f/d)",
-   "company": "Geniefy",
-   "location": "Munich, Bavaria, Germany",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4497427979",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "entrepreneur in residence@European Union"
-   ]
-  },
-  {
-   "id": "4496889139",
-   "title": "Entrepreneur in Residence - Internal Startups",
-   "company": "Wix",
-   "location": "Vilnius, Vilniaus, Lithuania",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4496889139",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "entrepreneur in residence@European Union"
-   ]
-  },
-  {
-   "id": "4499463515",
-   "title": "Datacenter – Entrepreneur in Residence",
-   "company": "Arteus Energy",
-   "location": "Karlsruhe, Baden-Württemberg, Germany",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499463515",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "entrepreneur in residence@European Union"
-   ]
-  },
-  {
-   "id": "4499465550",
-   "title": "Datacenter – Entrepreneur in Residence",
-   "company": "Arteus Energy",
-   "location": "Munich, Bavaria, Germany",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499465550",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "entrepreneur in residence@European Union"
-   ]
-  },
-  {
-   "id": "4499827457",
-   "title": "Entrepreneur in Residence (EIR) - ComparaJa",
-   "company": "ComparaJá.pt",
-   "location": "Lisboa, Lisbon, Portugal",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499827457",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "entrepreneur in residence@European Union"
-   ]
-  },
-  {
-   "id": "4497408690",
-   "title": "Founding Talent Lead",
-   "company": "VOUND",
-   "location": "Berlin, Germany",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4497408690",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "founding team@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4498666630",
-   "title": "Bravi (YC F25) - Founding Forward Deployed Engineer - Paris",
-   "company": "Bravi (YC F25)",
-   "location": "Paris, Île-de-France, France",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4498666630",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "founding team@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4499868098",
-   "title": "Director de ventas",
-   "company": "MABESAL",
-   "location": "Valencian Community, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499868098",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "commercial director@Spain",
-    "head of sales@Spain",
-    "sales director@Spain",
-    "sales strategy@Spain",
-    "sales director@Worldwide [remote]",
-    "sales director@European Union [remote]"
-   ],
-   "remote": true
   },
   {
    "id": "4494659419",
@@ -11161,360 +11213,6 @@
    "remote": true
   },
   {
-   "id": "4435903261",
-   "title": "Patient Support & Commercial Operations Lead",
-   "company": "Neuraxpharm",
-   "location": "Sant Joan Despí, Catalonia, Spain",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4435903261",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "business operations@Spain",
-    "revenue operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4498628582",
-   "title": "TikTok Shop - Business Planning & Operations (BP&O) Manager",
-   "company": "TikTok",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4498628582",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "business operations@Spain",
-    "strategy and operations@Madrid, Community of Madrid, Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4499242889",
-   "title": "Founder's Associate",
-   "company": "Tilda talent",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4499242889",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "business operations@Spain",
-    "founding team@European Union [remote]",
-    "founding team@Worldwide [remote]",
-    "founding team@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4474356096",
-   "title": "Business Development Manager",
-   "company": "Cubic Corporation",
-   "location": "Helsingborg, Skåne County, Sweden",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4474356096",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "expansion manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4496454059",
-   "title": "Business Development Manager Wound Care",
-   "company": "HARTMANN GROUP",
-   "location": "Verona, Veneto, Italy",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4496454059",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "expansion manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4496453921",
-   "title": "ASIA EXPORT MANAGER",
-   "company": "VIDAL ASSOCIATES Consulting & Search",
-   "location": "Greater Bordeaux Metropolitan Area",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4496453921",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "expansion manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4496444570",
-   "title": "Regional Sales Manager",
-   "company": "Europe Polimer",
-   "location": "Bucharest, Romania",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4496444570",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "expansion manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4496474974",
-   "title": "Release Manager",
-   "company": "TARK Games",
-   "location": "Poland",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4496474974",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "launch manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4496490204",
-   "title": "Release Manager",
-   "company": "TARK Games",
-   "location": "Sweden",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4496490204",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "launch manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4498484762",
-   "title": "Launch & Mission Manager - In Orbit Services (F/M)",
-   "company": "Exotrail",
-   "location": "Massy, Île-de-France, France",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4498484762",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "launch manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4488836409",
-   "title": "Senior Launch Manager (f/m/x)",
-   "company": "lemon.markets",
-   "location": "Berlin, Germany",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4488836409",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "launch manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4402246967",
-   "title": "Technical Release Manager",
-   "company": "ICEYE",
-   "location": "Espoo, Uusimaa, Finland",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4402246967",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "launch manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4499267295",
-   "title": "Project Manager - Prediction Markets",
-   "company": "Hacksaw Gaming",
-   "location": "Msida, Malta",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4499267295",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "launch manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4496486322",
-   "title": "Business Manager E-Commerce Espagne H/F",
-   "company": "FitnessBoutique",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4496486322",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "growth lead@Spain",
-    "head of growth@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4495313484",
-   "title": "CRM & Lifecycle Manager",
-   "company": "MET Group",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4495313484",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "growth lead@Spain",
-    "revenue operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4496465472",
-   "title": "Digital Marketing Manager – Performance & E-Commerce (m/f/d)",
-   "company": "Peggell",
-   "location": "Greater Palma de Mallorca Metropolitan Area",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4496465472",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "growth lead@Spain"
-   ]
-  },
-  {
-   "id": "4499276559",
-   "title": "Venture Development – New Verticals (Zero to One) (m/f/d)",
-   "company": "Reonic",
-   "location": "Berlin Metropolitan Area",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4499276559",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "entrepreneur in residence@European Union"
-   ]
-  },
-  {
-   "id": "4498457080",
-   "title": "Mitgründer:in (m/w/d) für die erste kommerzielle Tierblutbank in Deutschland - Studentjob.de",
-   "company": "Jobster",
-   "location": "Göttingen, Lower Saxony, Germany",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4498457080",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "entrepreneur in residence@European Union"
-   ]
-  },
-  {
-   "id": "4496462715",
-   "title": "Chief of Staff to the CEO",
-   "company": "Factorial",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4496462715",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "founding team@European Union [remote]",
-    "chief of staff@Barcelona, Catalonia, Spain",
-    "founding team@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4496445996",
-   "title": "Founding Engineer",
-   "company": "WhyBrilliant",
-   "location": "Eu, Normandy, France",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4496445996",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "founding team@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4499282355",
-   "title": "Chief of Staff",
-   "company": "Remanence",
-   "location": "Paris, Île-de-France, France",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4499282355",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "founding team@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4499266423",
-   "title": "Founders Associate (Co-founder Office)",
-   "company": "Unframe",
-   "location": "Berlin, Berlin, Germany",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4499266423",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "founding team@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4499224635",
-   "title": "DIRECTOR/A COMERCIAL",
-   "company": "MERS Recursos Humanos",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4499224635",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "commercial director@Spain",
-    "head of revenue operations@Spain"
-   ]
-  },
-  {
-   "id": "4498147586",
-   "title": "Director/a de Ventas - Lighting Solutions",
-   "company": "Rebel Talent",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4498147586",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "commercial director@Spain"
-   ]
-  },
-  {
-   "id": "4408427648",
-   "title": "Spain Head of Pricing & Commercial",
-   "company": "KPMG España",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4408427648",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "commercial director@Spain",
-    "pricing@Madrid, Community of Madrid, Spain",
-    "head of revenue operations@Spain",
-    "pricing@Spain [remote]",
-    "head of monetization@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4491295566",
-   "title": "Head of Sales (Spain)",
-   "company": "BauWatch España",
-   "location": "Valencia, Valencian Community, Spain",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4491295566",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "commercial director@Spain",
-    "head of revenue operations@Spain",
-    "VP sales@Spain [remote]",
-    "head of sales@Spain"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4489929160",
-   "title": "Director of New Business and Expansion",
-   "company": "Qida",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4489929160",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "commercial director@Spain",
-    "head of sales@Barcelona, Catalonia, Spain",
-    "head of growth@Barcelona, Catalonia, Spain",
-    "business unit director@Spain",
-    "founding team@Spain [remote]",
-    "head of business development@Spain"
-   ],
-   "remote": true
-  },
-  {
    "id": "4474778550",
    "title": "Head of Sales UK&I",
    "company": "Factorial",
@@ -13158,92 +12856,6 @@
     "GTM engineer@Worldwide [remote]"
    ],
    "remote": true
-  },
-  {
-   "id": "4483174308",
-   "title": "Senior Program Manager - Business Strategy, Amazon Maintenance Operation Center (AMOC)",
-   "company": "Amazon",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-06",
-   "url": "https://www.linkedin.com/jobs/view/4483174308",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "business operations@Spain",
-    "chief of staff@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4498947901",
-   "title": "Software Delivery Manager – Dublin City (3 days onsite per week)",
-   "company": "IT Search",
-   "location": "Dublin, County Dublin, Ireland",
-   "date": "2026-12-06",
-   "url": "https://www.linkedin.com/jobs/view/4498947901",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "launch manager@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4496416565",
-   "title": "Venture Developer (m/f/d)",
-   "company": "EBIT Ventures",
-   "location": "Germany",
-   "date": "2026-12-06",
-   "url": "https://www.linkedin.com/jobs/view/4496416565",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "entrepreneur in residence@European Union"
-   ]
-  },
-  {
-   "id": "4497785142",
-   "title": "AI Co-Founder / CEO (100 % remote) (m/f/d)",
-   "company": "EWOR",
-   "location": "Bordeaux, Nouvelle-Aquitaine, France",
-   "date": "2026-12-06",
-   "url": "https://www.linkedin.com/jobs/view/4497785142",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "entrepreneur in residence@European Union"
-   ]
-  },
-  {
-   "id": "4497776497",
-   "title": "Clean Energy Co-Founder / COO (100 % remote) (m/f/d)",
-   "company": "EWOR",
-   "location": "Espoo, Uusimaa, Finland",
-   "date": "2026-12-06",
-   "url": "https://www.linkedin.com/jobs/view/4497776497",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "entrepreneur in residence@European Union"
-   ]
-  },
-  {
-   "id": "4496191775",
-   "title": "Founding lead Product Designer",
-   "company": "Raison",
-   "location": "Paris, Île-de-France, France",
-   "date": "2026-12-06",
-   "url": "https://www.linkedin.com/jobs/view/4496191775",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "founding team@European Union [remote]"
-   ]
-  },
-  {
-   "id": "4496420234",
-   "title": "Regional Director – Oncology",
-   "company": "GSK",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-06",
-   "url": "https://www.linkedin.com/jobs/view/4496420234",
-   "first_seen": "2026-12-08T18:47:21+00:00",
-   "searches": [
-    "commercial director@Spain"
-   ]
   },
   {
    "id": "4481001134",
