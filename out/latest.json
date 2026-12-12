@@ -1,14 +1,22 @@
 {
- "generated_utc": "2026-12-12T16:17:19+00:00",
+ "generated_utc": "2026-12-12T18:40:14+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=head+of&location=Cyprus&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4476201446; saved what was collected",
  "searches_this_run": {
-  "product manager@Serbia [remote]": 10,
-  "product manager@Cyprus [remote]": 10,
-  "product manager@Uzbekistan [remote]": 3,
-  "head of@Kazakhstan [remote]": 10
+  "head of@Cyprus [remote]": 10,
+  "head of@Armenia [remote]": 2,
+  "business operations@Spain": 20,
+  "commercial director@Spain": 20,
+  "business unit director@Spain": 20,
+  "growth lead@Spain": 10,
+  "fintech product manager@Spain": 10,
+  "commercial excellence@Spain": 10,
+  "GTM transformation@Spain": 10,
+  "general manager@Spain": 10,
+  "head of revenue operations@Spain": 10,
+  "country manager@Spain": 10
  },
- "next_search": 94,
+ "next_search": 10,
  "jobs": [
   {
    "id": "4501573152",
@@ -31,7 +39,8 @@
    "url": "https://www.linkedin.com/jobs/view/4501591689",
    "first_seen": "2026-12-12T08:41:45+00:00",
    "searches": [
-    "sales director@Barcelona, Catalonia, Spain"
+    "sales director@Barcelona, Catalonia, Spain",
+    "commercial director@Spain"
    ],
    "description": "Empresa referente en el sector hábitat en plena fase de expansión precisa incorporar un/a Director/a Comerrcial para el canal Mass Market (GSA/GSB) y eCommerce. Misión del puesto En dependencia de la Dirección General, el/la Director/a Comercial – Mass Market & eCommerce será responsable de liderar el desarrollo y crecimiento rentable de los canales Mass Market y eCommerce, a nivel nacional e internacional , definiendo e implementando la estrategia comercial necesaria para alcanzar los objetivos de negocio de la compañía. Su misión será acelerar el crecimiento de la cartera de clientes , combinando la captación de nuevas cuentas con el desarrollo y fidelización de las existentes, así como la identificación de nuevas oportunidades de negocio y mercados. Será responsable de construir relaciones comerciales de largo plazo y liderar la negociación de acuerdos, condiciones comerciales, surtidos, promociones y planes de crecimiento. Actuará como principal interlocutor/a de la compañía con los clientes estratégicos , asegurando una visión integral de cada cuenta y una coordinación eficaz con las áreas internas de Marketing, Producto, Operaciones, Supply Chain, Customer Service, Finanzas y Calidad. Asimismo, tendrá un papel clave en la definición de la estrategia comercial, el presupuesto y los planes de crecimiento de los canales bajo su responsabilidad , con foco en la consecución sostenible de los objetivos de ventas, margen, rentabilidad, servicio y satisfacción del cliente, contribuyendo activamente a la expansión nacional e internacional y al crecimiento sostenible de la compañía . Responsabilidades y funciones: 1. Desarrollo de negocio Identificar y captar nuevas cuentas estratégicas en los canales Mass Market y eCommerce. Desarrollar oportunidades de negocio y nuevos mercados, tanto a nivel nacional como internacional. Elaborar propuestas comerciales adaptadas a las necesidades y particularidades de cada cliente. Participar en ferias, eventos y otras acciones orientadas a la captación y desarrollo de clientes. Detectar nuevas oportunidades de crecimiento dentro de las cuentas existentes. 2. Gestión de cuentas estratégicas Gestionar de forma integral la relación comercial con las principales cuentas asignadas. Construir relaciones sólidas y de largo plazo con compradores y principales interlocutores. Preparar y realizar presentaciones comerciales y propuestas personalizadas. Negociar contratos, tarifas, condiciones comerciales, plantillas, surtidos y acuerdos promocionales. Realizar un seguimiento continuo de la evolución, necesidades y potencial de cada cliente. Actuar como interlocutor principal entre el cliente y los diferentes departamentos internos. 3. Estrategia de producto, surtido y colecciones Definir y negociar las colecciones y surtidos adaptados a cada cliente y canal. Analizar el potencial y rentabilidad de las diferentes colecciones por cliente. Introducir y posicionar nuevos productos y novedades. Definir la segmentación de novedades, colecciones y referencias según el perfil y estrategia de cada cuenta. Proponer acciones para optimizar el mix de producto y maximizar ventas y margen. 4. Pricing, promociones y rentabilidad Definir precios y condiciones comerciales por cliente en coordinación con Dirección Comercial. Diseñar planes promocionales adaptados al calendario comercial de cada cuenta. Analizar el impacto de promociones, descuentos y condiciones comerciales sobre la rentabilidad. Realizar seguimiento de ventas, margen y rentabilidad por cliente, canal y colección. Proponer medidas correctoras cuando los resultados se desvíen de los objetivos establecidos. 5. Planificación y objetivos comerciales Participar junto con Dirección en la definición del presupuesto anual de ventas. Establecer objetivos comerciales por cliente, zona, canal y red comercial. Elaborar planes de acción para alcanzar los objetivos definidos. Monitorizar periódicamente KPIs comerciales y económicos. Elaborar informes y análisis para Dir",
    "criteria": {}
@@ -134,7 +143,8 @@
    "url": "https://www.linkedin.com/jobs/view/4491927762",
    "first_seen": "2026-12-12T10:54:19+00:00",
    "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
+    "product manager@Madrid, Community of Madrid, Spain",
+    "fintech product manager@Spain"
    ],
    "description": "Description About the Company Ria Money Transfer is a business segment of Euronet Worldwide, Inc. (NASDAQ: EEFT). We make it fast, reliable, and affordable for people to send money abroad. Ria has become one of the largest players in traditional remittances, and now we're focused making online money transfers simple and accessible to everyone. About The Role We're looking for a Product Manager who is data-driven, outcome-focused, and ready to build. You'll help define what we ship, improve our user experience, and make sure the product drives real business impact. You'll work closely with design, engineering, and regional teams to launch features, improve flows, and raise the standard for how people send money internationally. If you care about solving practical problems that matter to millions of people sending money home, we’d love to talk. What You’ll Do Discover Opportunities Use product data, customer input, and market signals to surface opportunities. Translate customer and data insights into problem statements worth solving. Prioritize which problems to solve based on evidence from research and experiments. Drive Execution Write clear specs that enable fast, confident development. Collaborate with Design, Engineering, and QA to ship high-quality features. Maintain momentum by managing trade-offs and removing blockers. Own Outcomes Own a segment of the customer journey across web and mobile. Define success metrics and tie your work directly to them. Push for measurable impact, not just output. Own delivery and results, adjusting your approach based on outcomes and applying learnings to future initiatives. Align Stakeholders Plan for compliance, legal, and operational needs early to move fast without risking quality or user experience. Build alignment by explaining the ‘why’ behind decisions, not just seeking agreement. Work with regional teams to support local needs without compromising on the core experience. Ensure alignment with company strategy while making trade-offs and opportunity costs visible to stakeholders. What We’re Looking For 3+ years of product experience in software, fintech, or online services. Fluent in English, with experience working across time zones and remote teams. Degree in business, design, engineering, or equivalent practical experience. Deep expertise in at least one of: product data, UX design, or web development. Willing to work in a hybrid setup, with at least Tuesday, Wednesday and Thursday in the office. Reside in the city where the position is based or be open to relocating. Authorized to work in the country where this role is based. Proven record of shipping and iterating on impactful products. Strong product sense and understanding of user behavior. Hands-on, with a bias for action and comfortable diving into the details. Able to zoom in and out between strategy and execution. Clear communicator who backs decisions with evidence. Familiar with tools like Segment, Amplitude, Branch, Posthog or Iterable. You regularly explore new apps and often find yourself analyzing what makes them work, or not. Salary & Collective Bargaining Agreement Salary Range: €70,000 – €100,000 gross per annum. Applicable Collective Bargaining Agreement: Convenio Colectivo de Oficinas y Despachos de Madrid . Benefits ━━━━━━━━━━━━━━━━━━━━ ESPP Employee Stock Purchase Plan open to all employees Money transfer discounts Subject to local availability Preferential currency exchange rates Subject to local availability Annual performance rewards Annual bonus and performance incentives Referral bonus Hybrid working model 2 days working from home with flexible schedule Birthday off Enjoy your special day fully Meal allowance Shuttle bus",
    "criteria": {}
@@ -323,7 +333,9 @@
    "searches": [
     "monetization@Worldwide [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "Teamwork makes the stream work. Roku is changing how the world watches TV Roku is the #1 TV streaming platform in the U.S., Canada, and Mexico, and we've set our sights on powering every television in the world. Roku pioneered streaming to the TV. Our mission is to be the TV streaming platform that connects the entire TV ecosystem. We connect consumers to the content they love, enable content publishers to build and monetize large audiences, and provide advertisers unique capabilities to engage consumers. From your first day at Roku, you'll make a valuable - and valued - contribution. We're a fast-growing public company where no one is a bystander. We offer you the opportunity to delight millions of TV streamers around the world while gaining meaningful experience across a variety of disciplines. About the role Roku is seeking a Senior Product Manager to lead exchange optimization initiatives within Roku's advertising platform, driving programmatic CTV innovation at scale. In this role, you will own the strategy and execution for how Roku's exchange delivers optimal outcomes for advertisers, maximizes revenue, and operates efficiently across a real-time bidding environment powered by more than 100 million household devices. You will pioneer projects across traffic shaping, dynamic price floors, deal optimization, and outcome-driven auction mechanics, partnering closely with data science, engineering, and demand partner teams. You will define product requirements, design experimentation frameworks, and translate complex advertiser and marketplace signals into algorithmic improvements that balance yield, latency, and user experience. This is a unique opportunity for a product leader who deeply understands programmatic ad tech ecosystems to shape how Roku collaborates with the world's leading ad tech companies and industry groups such as the IAB Tech Lab. The ideal candidate thrives in technically complex environments, brings a strategic mindset paired with strong execution skills, and is energized by building at the intersection of data, engineering, and advertising. For California Only - The estimated annual base salary for this position is between $167,300 - $307,600. Compensation packages are based on factors unique to each candidate, including but not limited to skill set, certifications, and specific geographical location. This role is eligible for health insurance, equity awards, life insurance, disability benefits, parental leave, wellness benefits, and paid time off. How will I use AI at Roku? At Roku, we don't just use AI, we work with it. AI agents and smart tools help power drafts, analysis, and repetitive workflows, while our people bring direction, judgment, and accountability. We value curious, adaptable builders, who can show how they've used AI, agents, or automation to move faster, improve quality, and scale their impact. Strong candidates know how to frame problems, guide AI-assisted work, check the output, and learn quickly. Above all, they bring curiosity, adaptability, and sound judgment. What you'll be doing Partner with data science and engineering teams to design, test, and maintain algorithms for dynamic price floor optimization using real-time signals such as demand density, device and content context, seasonality, and competing bid landscape to maximize auction outcomes Develop traffic shaping strategies that route and pace bid requests across supply paths, SSPs, DSPs, and inventory tiers to balance latency, timeout rates, and win-rate economics within CTV's unique ad pod and long-form video environment Build and iterate on auction mechanics including pricing dynamics, pod optimization, and floor personalization to improve yield Own experimentation execution for pricing and routing changes with clear measurement of impact on fill rate, CPM, latency, revenue, and user experience Analyze the impact of various bid request signals on advertiser and exchange outcomes Model and forecast supply and demand ela",
+   "criteria": {}
   },
   {
    "id": "4500552094",
@@ -336,7 +348,9 @@
    "searches": [
     "chief product officer@Worldwide [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "Chief Product Officer – Qasa About Qasa Qasa is a fast-growing scale-up transforming the rental housing market across the Nordics. Since launching in 2014, we’ve been focused on making renting easier, safer, and more accessible for both landlords and tenants. What started as a small startup is now the leading rental platform in Sweden - and we’re just getting started. We’re expanding across the Nordics with a highly skilled, driven team passionate about building a product that makes a real difference in people’s lives. Qasa is owned by Vend but run independently, with our own offices and a warm, entrepreneurial culture where there's room to move fast. We’re a product driven company and an interest in AI and innovation runs high across the organization. To reinforce this we regularly run internal hackathons and other cross-team events where anyone, whatever their role, can explore new ideas and turn them into real product improvements. The Role As CPO, you'll lead the product organisation and set the direction for how Qasa evolves as a product. You'll report to the CEO, work closely with the CTO, and be part of the leadership team. This role is for someone who wants to set the vision and strategy, then drive the teams towards concrete milestones, including rolling up your sleeves on the operational side when needed. What You'll Do Lead and develop the product organisation, including the Product Managers who run our cross-functional teams, as well as design, in close collaboration with Tech and Data Own the product strategy, balancing one shared global core product with adaptations for the needs of Sweden, Norway and Finland Drive product development in step with new opportunities in AI and automation, such as smarter self-service, support built directly into the product, and future experiences that meet users’ evolving expectations Build effective ways of working, manage interfaces and remove obstacles so the teams can deliver Collaborate closely with the local market organisations Communicate vision and direction so the whole company understands it and feels part of reaching our goals together Carry and strengthen Qasa's culture: initiative, creativity and close collaboration Who You Are You've been a CPO, or a senior product leader in a similar role, at a fast-growing tech company, and you thrive in a scale-up environment. You're entrepreneurial, driven, and want to help shape the company's next chapter. We believe you bring: Experience of independently defining and owning a product strategy at scale-up stage Proven product methodology and experience building and leading product organisations, ideally with both Product Managers and design Strong operational ability: you create ways of working, orchestrate across teams and step in hands-on when needed A forward-leaning approach to AI and automation, and the ability to lead the organisation through change Experience managing different stakeholder relationships, such as local markets Clear leadership and the ability to inspire through vision and storytelling Nice to have Experience from marketplaces, consumer products or international expansion Experience scaling a shared product across multiple markets What We Offer True ownership – a key role in the leadership team of a profitable, growing company Meaningful impact – a big mandate to shape the product organisation and Qasa's direction in the Nordics A great place to build – an entrepreneurial culture with short decision paths and engaged colleagues Competitive terms Workplace – Qasa's office in Stockholm, where the leadership team is expected to be on site around four days a week Recruitment Partner Qasa is partnering with Safemind on this search. Apply via the link in the ad. Questions about the role are answered by Bertil Englund at Safemind: bertil.englund@safemind.se . We review applications on a rolling basis, so apply today.",
+   "criteria": {}
   },
   {
    "id": "4501596298",
@@ -350,7 +364,9 @@
     "chief operating officer@Worldwide [remote]",
     "founding team@Worldwide [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "Company Description Toolkit For Founders is a free, curated vendor recommendation platform that helps small and medium business founders discover and connect with relevant service providers. Founded in 2026, the platform offers affiliate discounts, special offers, and tailored support across key operational areas such as payroll, employer of record, fund administration, SOC 2, online banking, and international hiring. By simplifying vendor selection, Toolkit For Founders enables founders to focus on building and scaling their businesses. The organization is committed to delivering practical, founder-friendly solutions and building long-term relationships with its community. Role Description The Chief Operating Officer (COO) is a full-time, hybrid role based in Los Angeles, CA, with flexibility for partial work-from-home. The COO will oversee day-to-day operations, ensuring operational excellence across vendor partnerships, product workflows, and internal processes. This role will collaborate closely with the founder and leadership team to define business plans, set operational goals, and track performance metrics. The COO will manage budgeting and resource allocation, support financial planning, and help build scalable systems and processes as the platform grows. Responsibilities include leading cross-functional teams, analyzing operational data, improving efficiency, and maintaining strong relationships with key external partners to support sustainable growth. Qualifications Strong Operations Management skills, including experience designing and improving processes and managing cross-functional workflows. Proficiency in Business Planning, with the ability to develop strategic plans, set priorities, and translate vision into executable roadmaps. Demonstrated Analytical Skills, including comfort with data analysis, performance metrics, and decision-making based on quantitative and qualitative insights. Solid Finance and Budgeting capabilities, including experience in financial planning, cost management, and resource allocation. Proven leadership experience in a startup or high-growth environment, with the ability to build, mentor, and support diverse teams. Excellent communication and stakeholder management skills, with the ability to work closely with founders, partners, and vendors. Bachelor’s degree in Business, Finance, Operations, or a related field; advanced degree (MBA or similar) is a plus. Experience in B2B platforms, marketplaces, or professional services ecosystems is highly beneficial.",
+   "criteria": {}
   },
   {
    "id": "4501514423",
@@ -363,7 +379,9 @@
    "searches": [
     "chief operating officer@Worldwide [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "Executive leadership role with strategic impact across Europe Drive operational excellence and transformation About Our Client Our client is an international insurance company operating across Europe. As part of its continued growth and development, the organisation is looking to appoint a Chief Operating Officer to join its executive leadership team Job Description Strategic Leadership & Business Performance Partner with the Executive Committee to define and execute strategic priorities. Develop and implement the operational strategy to enhance efficiency, scalability, and business performance. Support long-term growth by aligning operational capabilities with business objectives. Monitor operational performance through KPIs, budgets, forecasts, and service-level metrics. Operations, Transformation & Technology Lead operational excellence and continuous improvement initiatives across the organization. Oversee technology, business transformation, and change management programmes. Drive automation, process optimization, and operational effectiveness. Ensure the operating model remains fit for purpose in a dynamic and evolving market environment. Risk, Governance & Operational Resilience Ensure robust governance, operational controls, and risk management frameworks are in place. Oversee business continuity, disaster recovery, operational resilience, and crisis management capabilities. Assess the impact of regulatory developments on the operational model and drive appropriate actions. Ensure compliance with applicable regulatory and governance requirements. Stakeholder & Supplier Management Build strong relationships with internal and external stakeholders across multiple jurisdictions. Oversee key operational suppliers and outsourced service providers. Represent the organization with industry bodies, regulators, and external partners where appropriate. Promote a culture of collaboration, accountability, and high performance. The Successful Applicant Significant senior leadership experience within insurance, financial services, or another highly regulated industry. Proven experience leading large-scale operational, technology, and transformation initiatives. Strong understanding of operational risk, governance, compliance, and resilience frameworks. Experience operating in complex, multi-jurisdictional environments. Excellent stakeholder management and influencing skills at executive and board level. Strong commercial acumen and strategic thinking capability. Demonstrated success in leading teams through change and transformation. Ability to balance strategic vision with operational execution. What's on Offer A highly visible executive leadership role within a leading international insurance organization. The opportunity to shape operational strategy and transformation across a European platform. Significant exposure to senior stakeholders and strategic decision-making. A competitive executive compensation package. Quote job ref: JN-022026-6944055",
+   "criteria": {}
   },
   {
    "id": "4499525083",
@@ -376,7 +394,9 @@
    "searches": [
     "country manager@Worldwide [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "We're Here to Move the World Forward. A unique opportunity to lead a global leader's business in Argentina and Latin America, with full P&L responsibility and a clear mandate to grow. About Valmont Valmont Industries, Inc. (NYSE: VMI) is a global leader headquartered in Omaha, Nebraska, with USD 4.1 billion in net sales (FY2025), business in more than 100 countries and more than 11,000 employees. Through its Agriculture segment, Valmont manufactures and distributes mechanized irrigation equipment and parts, and is a global leader in precision irrigation. Having pioneered center pivot irrigation in 1954, its equipment is recognized as the most trusted in the industry, helping farmers conserve water and improve productivity. With more than 30 years of presence in Argentina, Valmont is a leading provider of mechanized irrigation solutions in the country, supported by a nationwide network of official dealers. The position The General Manager will lead Valmont's irrigation business in Argentina and Latin America, with full P&L responsibility and accountability for profitable growth across the region: Argentina, Bolivia, Chile, Dominican Republic, Ecuador, Guatemala, Nicaragua, Paraguay, Uruguay and Venezuela. The role reports to Valmont's global Agriculture leadership and leads a team of approximately 40 people in Argentina and a regional sales organization in LATAM. Key responsibilities Own the regional P&L and develop and execute the business plan and annual budget for Argentina and LATAM, balancing growth, profitability and return on investment. Define and implement commercial strategies across the region, identifying new opportunities and achieving sales and margin targets. Lead the Argentine operation and develop the LATAM sales organization, building and managing the dealer and distributor network across the region. Oversee supply chain, inventory, order fulfillment and installation, coordinating with corporate and regional teams. Ensure effective financial management, reporting and internal controls, in line with corporate guidelines and Valmont's Code of Business Conduct. Strengthen the sales, parts and service organization to deliver responsive customer support and protect the brand's reputation. Attract, retain and develop talent, ensuring a safe and healthy working environment. The candidate At least 5–7 years of leadership experience and a proven track record in commercial leadership within agribusiness (seeds, crop protection, fertilizers). This is mandatory. Demonstrated results growing a business, with P&L or business-unit responsibility. General Manager or country-head experience is a strong plus. Experience in a lean subsidiary or mid-sized company, close to day-to-day operations, customers and dealers. Experience leading teams of 20+ people, including managers as direct reports. Commercial experience across Latin American countries or with dealer and distributor networks is highly valued. Degree in Agronomy, Agricultural Engineering or a related field; MBA is a plus. Fluent English is mandatory. Hands-on builder mindset, with strong field presence and the ability to work within a global corporate framework. Residence within commuting distance of General Rodríguez and availability to travel across the region and to headquarters. Apply through LinkedIn. All applications will be handled in strict confidence.",
+   "criteria": {}
   },
   {
    "id": "4499559152",
@@ -389,7 +409,9 @@
    "searches": [
     "chief revenue officer@Worldwide [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "About The Role Our client is a B2B SaaS business that builds workflow software for engineering and environmental teams across Australia and North America. They’re looking for a Chief Revenue Officer to own revenue growth across new customer acquisition, retention and account expansion. You’ll set the go-to-market strategy with the leadership team, personally lead priority enterprise deals and build the commercial team and processes needed for the next stage of growth. What You’ll Do Own the revenue plan and forecast, with accountability for annual recurring revenue (ARR), pipeline, conversion and retention. Grow the North American business and identify related industries where the platform can solve similar customer problems. Lead complex enterprise deals from discovery and trials through procurement, negotiation and close. Align Sales, Marketing and Customer Success around acquisition, onboarding, renewals and account expansion. Refine pricing and packaging with Product and Finance, using insights from deals won and lost. Scale outbound sales, paid marketing and inbound demand. Build partner, affiliate and customer referral programs. Build and coach a commercial team that uses AI in its day-to-day work, and partner with Product to shape how AI supports customers. What You’ll Bring Senior B2B SaaS revenue leadership with direct accountability for commercial targets. A track record of scaling a vertical SaaS or vertical AI business from $5 million to $50 million in ARR within the past five years. Experience selling across multiple markets, including a strong record of closing complex enterprise software deals. Experience setting pricing and packaging, entering new verticals and building direct and partner-led sales channels. Sound judgement on where to hire and where AI can help the commercial team scale. Experience selling to engineering, construction, infrastructure or environmental customers is highly regarded. Apply with your CV or email bini.james@talentinternational.com Please include a brief overview of the ARR growth you directly led, the markets you covered and your role in scaling the commercial team.",
+   "criteria": {}
   },
   {
    "id": "4483020891",
@@ -572,6 +594,191 @@
     "head of@Kazakhstan [remote]"
    ],
    "remote": true
+  },
+  {
+   "id": "4491972479",
+   "title": "Líder de Almacén",
+   "company": "PepsiCo",
+   "location": "Pereira, Risaralda, Colombia",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4491972479",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "head of@Armenia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499171754",
+   "title": "Gerente",
+   "company": "H4Clinic",
+   "location": "Greater Logroño Metropolitan Area",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4499171754",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "business operations@Spain",
+    "business unit director@Spain",
+    "general manager@Spain"
+   ]
+  },
+  {
+   "id": "4492850679",
+   "title": "Director of Sales",
+   "company": "Amenitiz",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4492850679",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4500559751",
+   "title": "Vice President/Director - Quality Strategy - CPG",
+   "company": "Veeva Systems",
+   "location": "Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4500559751",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4477655179",
+   "title": "Executive Director of Clinical Business Development - Strategic Accounts",
+   "company": "Syneos Health Commercial Solutions",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4477655179",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4477204542",
+   "title": "Director, Head of Office Principal Delivery - Madrid",
+   "company": "Turner & Townsend",
+   "location": "Greater Madrid Metropolitan Area",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4477204542",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "business unit director@Spain"
+   ]
+  },
+  {
+   "id": "4499575208",
+   "title": "Director/a General",
+   "company": "EGA CONSULTORES",
+   "location": "Vigo, Galicia, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4499575208",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "business unit director@Spain",
+    "general manager@Spain",
+    "country manager@Spain"
+   ]
+  },
+  {
+   "id": "4483488027",
+   "title": "Growth Strategy Manager - Mandarin speaker",
+   "company": "Fever",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4483488027",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "growth lead@Spain"
+   ]
+  },
+  {
+   "id": "4491955046",
+   "title": "Growth Strategy France Manager",
+   "company": "Fever",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4491955046",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "growth lead@Spain"
+   ]
+  },
+  {
+   "id": "4491964646",
+   "title": "Product Manager - Brokerage Platform (Backend Services)",
+   "company": "DKB Code Factory GmbH",
+   "location": "Valencia, Valencian Community, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4491964646",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "fintech product manager@Spain"
+   ]
+  },
+  {
+   "id": "4483080156",
+   "title": "Cards & Payments Product Innovation Specialist - Openbank",
+   "company": "Openbank España",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4483080156",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "fintech product manager@Spain"
+   ]
+  },
+  {
+   "id": "4484897080",
+   "title": "Senior Product Manager, In-Person Giving",
+   "company": "Fundraise Up",
+   "location": "Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4484897080",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "fintech product manager@Spain"
+   ]
+  },
+  {
+   "id": "4492595994",
+   "title": "Commercial Analytics & Insights Senior Analyst",
+   "company": "Zimmer Biomet",
+   "location": "Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4492595994",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4474452323",
+   "title": "Revenue Operations",
+   "company": "Fever",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4474452323",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4477678192",
+   "title": "AWS GTM & Partnerships Manager",
+   "company": "Automat-it",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4477678192",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "GTM transformation@Spain"
+   ]
   },
   {
    "id": "4499101867",
@@ -1022,7 +1229,9 @@
     "strategy and operations@Madrid, Community of Madrid, Spain",
     "head of operations@Madrid, Community of Madrid, Spain",
     "revenue operations@Madrid, Community of Madrid, Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain"
+    "chief of staff@Madrid, Community of Madrid, Spain",
+    "business operations@Spain",
+    "commercial excellence@Spain"
    ],
    "remote": true,
    "description": "Buscamos un/a Head of Commercial Operations & Excellence para liderar la transformación y optimización de los procesos comerciales en una organización empresarial en crecimiento. Se trata de una posición transversal y estratégica, con reporte a Dirección de Operaciones, cuyo objetivo será mejorar la eficiencia del modelo operativo, impulsar la colaboración entre áreas y garantizar que las oportunidades de negocio se convierten en resultados. ¿Cuál será tu misión? Diseñar, implantar y evolucionar el modelo de operaciones y excelencia comercial, identificando ineficiencias, optimizando procesos y desarrollando sistemas de gestión que permitan mejorar la productividad, la escalabilidad y los resultados del negocio. ¿Cuáles serán tus principales responsabilidades? Diseñar y optimizar los procesos comerciales end-to-end, desde la identificación de oportunidades hasta su implementación, desarrollo y retención. Identificar cuellos de botella, ineficiencias y puntos de pérdida de negocio, impulsando soluciones que mejoren la eficiencia operativa. Liderar iniciativas de transformación y mejora continua, coordinando a diferentes áreas de la organización. Diseñar e implantar metodologías y sistemas de gestión comercial, indicadores de rendimiento y mecanismos de seguimiento. Desarrollar modelos de análisis y reporting que faciliten la toma de decisiones y permitan anticipar desviaciones y oportunidades. Impulsar la optimización de herramientas y sistemas comerciales, especialmente CRM y procesos de automatización. Definir responsabilidades, mecanismos de coordinación y procedimientos de escalado entre las distintas áreas. Medir el impacto de las iniciativas implantadas y asegurar que las mejoras se mantienen en el tiempo. ¿Qué buscamos? Experiencia consolidada, preferiblemente entre 10 y 15 años, en posiciones de Business Operations, Revenue Operations, Commercial Excellence, Operational Excellence o Business Transformation. Experiencia diseñando e implantando procesos end-to-end en organizaciones complejas. Experiencia liderando proyectos transversales de transformación y mejora de procesos. Conocimiento avanzado de procesos comerciales B2B, gestión de funnel, KPIs, reporting y forecasting. Experiencia trabajando con equipos directivos y coordinando diferentes áreas funcionales. Conocimiento de CRM, valorándose especialmente Salesforce, herramientas de Business Intelligence y automatización. Titulación universitaria, preferiblemente en Ingeniería, ADE, Economía o similar. Nivel avanzado de inglés. ¿Qué competencias buscamos? Pensamiento analítico y estructurado, visión global del negocio, orientación a resultados, capacidad de ejecución, autonomía, iniciativa, influencia y habilidades para resolver problemas complejos. Buscamos una persona con mentalidad transformadora y una elevada orientación a la ejecución, capaz de convertir problemas complejos en soluciones concretas, implantarlas y conseguir mejoras medibles en el negocio. Si te motiva impulsar la transformación de una organización y construir modelos operativos más eficientes y escalables, ¡queremos conocerte! Inscríbete en la oferta o comparte tu candidatura con nosotros.",
@@ -1067,7 +1276,8 @@
    "searches": [
     "head of revenue operations@Spain",
     "strategy and operations@Madrid, Community of Madrid, Spain",
-    "head of operations@Madrid, Community of Madrid, Spain"
+    "head of operations@Madrid, Community of Madrid, Spain",
+    "business operations@Spain"
    ],
    "description": "Job Requirements Join us in pioneering breakthroughs in healthcare. For everyone. Everywhere. Sustainably. We are committed to creating an inspiring and caring environment within a global community that celebrates diversity and individuality. We encourage you to step beyond your comfort zone, offering resources and flexibility to foster your professional and personal growth, all while valuing your unique contributions. Head of Channel Operations – Point of Care Diagnostics (f/m/d) In this role, you will lead the global operating framework for the indirect Point of Care business, enabling consistent, effective partner management across markets. You will establish partner frameworks, governance, tools, and improvement programs that strengthen local execution, partner experience, and sustainable commercial performance. You will provide global functional leadership through country commercial leaders and Business Partner Managers, translating global standards into local practice through influence. Country commercial leaders retain accountability for sales results, local commercial execution, and direct management of Business Partner Managers. This position is full-time only. Job locations: Eschborn, Germany Lisbon, Portugal Madrid, Spain Swords, Ireland United Kingdom Job Description Global partner excellence and governance: Design and deploy the International Partnership Excellence Program across the Americas, EMEA, and Asia-Pacific. Establish standards for partner selection, onboarding, development, renewal, and exit with country leaders, Legal, and Compliance. Drive adoption, assess gaps, and agree corrective actions with local leadership. Performance reviews and target setting: Embed effective quarterly business reviews (QBRs), joint business plans, scorecards, and action follow-up. Monitor partner performance, challenge gaps, and support country teams in setting evidence-based targets and improvement plans. Provide commercial leadership with a consolidated view of performance and execution risks. Tools and process standardization: Standardize partner and customer segmentation, opportunity management, partner planning, and central contracting processes. Work with relevant functions to improve CRM adoption, data quality, forecast inputs, and visibility across the indirect business. Partner network development: Evaluate prospective partners with country teams, considering strategic fit, market coverage, capabilities, and operational readiness. Support onboarding and participate in strategic negotiations alongside local leadership and relevant functions, within established approval authorities. Matrix leadership and change management: Equip Business Partner Managers and country teams to apply global frameworks. Build capability with Sales Excellence and Training & Enablement, share effective practices, and drive adoption across markets. Align improvement owners and escalate unresolved execution gaps through the appropriate leadership. Partner Experience And Operational Enablement Voice of the Partner: Establish a global program to capture direct partner feedback through surveys, interviews, and a periodic Partner Advisory Council representing different regions and partner types. Complement Business Partner Manager input with direct insights into satisfaction, ease of doing business, and opportunities for mutual success. Feedback into action: Define partner experience measures, prioritize improvements with accountable functional and country leaders, and track progress. Use the Partner Advisory Council to discuss shared challenges and test improvements. Communicate resulting actions and progress back to partners. Internal Partner Management Hub: Establish and maintain a central internal hub, such as SharePoint, covering onboarding, roles and responsibilities, engagement with Partner Operations, partner management frameworks, and QBR standards and templates. Assign content owners, keep guidance current, and embed its use in local wor",
    "criteria": {}
@@ -1098,7 +1308,8 @@
    "searches": [
     "country manager@Spain",
     "chief operating officer@Spain [remote]",
-    "strategy and operations@Barcelona, Catalonia, Spain"
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "business operations@Spain"
    ],
    "remote": true,
    "description": "About Win Systems Founded in 1996 and headquartered in Barcelona, Win Systems is a global provider of casino management software and gaming technology, and part of Volaris Group. Its flagship WIGOS CMS, launched in 2010, brings together casino operations, player management, loyalty, reporting and business intelligence in a single platform. Win Systems connects more than 100,000 gaming machines across over 600 venues in more than 30 countries, serving approximately 150 operators, from independent venues to large multi property groups. The company has a strong presence in Mexico and Latin America and serves customers in the Caribbean, the United States, Canada and Europe. Position Summary The Chief Operating Officer (COO) is responsible for translating the company’s strategy into disciplined execution across global day-to-day operations. Reporting to the Chief Executive Officer (CEO), the COO leads operational planning, performance management, and cross-functional execution across the company’s technology, service, and delivery environment. This role ensures scalable processes, operational excellence, customer satisfaction, and profitable growth centered on casino management systems and related service operations. The COO is also the company’s AI enabler, leading the adoption of AI across operations and internal functions. Scope and Reporting Reports to: Chief Executive Officer Direct reports (7): Operations Director Key Accounts, Operations Director LATAM & Europe, Operations Director Mexico, Customer Care Director, IT Director, Sales Support & Operations Back Office, Product Compliance Director Footprint: operations and customers in 30+ countries, with major teams in Spain and Mexico Key peers: Technology Director, Product Director, Head of Finance, Chief Compliance Officer & General Counsel, CHRO and the sales team. Key Responsibilities Customer delivery: Own implementation planning, onboarding, go-live and post-go-live support of WIGOS and related systems, with predictable timelines and high system reliability. Customer care and retention: Lead support operations to agreed service levels; drive issue resolution, escalation management and long-term customer retention across markets. Operating rhythm: Establish KPIs, monthly business reviews, planning cycles and cross-functional governance across regions. AI enablement: Lead Win Systems’ AI adoption agenda across operations, customer care and internal functions. Partner with the CEO and functional leaders to identify and prioritize use cases, run pilots, scale what works and track measurable impact on productivity, service quality and margins. Build AI skills across teams and ensure responsible use, data security and regulatory compliance. QSRs and budget: With the CEO and Head of Finance, prepare and present operating performance at Quarterly Strategic Reviews; own operating budgets, cost control and service margin improvement. Process standardization: Standardize processes across regions (implementation methodology, order-to-install, support workflows) while adapting to local regulatory requirements. Warehouse operations and fulfillment: Oversee warehousing, order fulfillment and logistics for hardware and system components, ensuring accurate, on-time delivery to customer sites across all markets. Inventory management and control: Maintain optimal inventory levels through disciplined forecasting, stock controls, cycle counts and supplier coordination, balancing availability for installations and support with working capital efficiency. Product compliance and certification: Set certification and homologation priorities by market in line with installation plans, working closely with Legal & Compliance. Corporate IT, systems and data: Lead internal IT and improve operational systems, dashboards and reporting for visibility and forecasting. AI in operations: Identify and deliver AI use cases with measurable impact on operations and customer support, such as ticket triage, knowle",
@@ -1175,7 +1386,8 @@
    "url": "https://www.linkedin.com/jobs/view/3795113970",
    "first_seen": "2026-12-11T14:40:14+00:00",
    "searches": [
-    "product lead@Spain [remote]"
+    "product lead@Spain [remote]",
+    "fintech product manager@Spain"
    ],
    "remote": true
   },
@@ -1266,7 +1478,8 @@
    "searches": [
     "founding team@Spain [remote]",
     "product manager@Madrid, Community of Madrid, Spain",
-    "senior product manager@European Union [remote]"
+    "senior product manager@European Union [remote]",
+    "fintech product manager@Spain"
    ],
    "remote": true,
    "description": "About Fundraise Up We’re Fundraise Up - a global fundraising platform built to make donating to nonprofits fast, seamless, and accessible to all. Every month, our technology powers tens of millions of dollars in donations across the globe. We focus on innovation that directly impacts results: faster load times, higher conversion rates, global payment support, and accessibility-first design. Our platform is trusted by many of the world’s leading nonprofits, including UNICEF, the Alzheimer’s Association, and a wide range of global NGOs. With a 4.9/5 rating across top software review platforms, we’re recognized not just for our impact - but for the quality of the product we deliver. About The Role The largest nonprofits don’t just use Fundraise Up anymore. They build on it. Enterprise customers connect us to their CRMs, data warehouses, mobile apps and in-house tools. Canvassing vendors, F2F agencies, P2P and OEM partners process donations through our API, and donation volume through it has grown roughly 5x in a year. You’ll own this surface end to end. You’ll set the API strategy, then relaunch and scale the API so every new product ships with it from day one. You’ll also expand the payment methods donors can use around the world. This is a technical role with a business goal: a strong API is a direct path to more money reaching the causes our customers serve. Key Responsibilities Own the API strategy and roadmap end to end. This covers the Public API, webhooks and events, the P2P API, write and bulk operations, versioning, limits, idempotency and key security. Turn the integration needs of enterprise customers and key partners into platform capabilities that work for every customer, not one-off customizations. Build the Partner API Program from scratch, including onboarding, access, documentation and success metrics. Also own the no-code and data connectors partners rely on: Zapier, Make.com, n8n and data warehouse exports. Drive API parity by partnering with New Products teams, so P2P, Tap to Donate, Gift Cart and every future launch ship with API and event support at launch. Act as the product counterpart for enterprise customers and the go-to-market team on integrations, through discovery calls, technical requirements and Customer Advisory Board sessions. Own developer experience (portal, docs, SDKs, observability) and the metrics behind it: donation volume through the API, active integrations, time to first successful call and webhook delivery rate. Expand how and where donors can pay, as a smaller, adjacent scope. This includes local payment methods and geographic coverage, recurring payment retries, payment infrastructure, DAF giving and compliance. Use AI as a default tool, not an experimental one. At Fundraise Up, we expect every team member to actively use AI in their day-to-day work. That means finding where AI can change the shape of problems in API and platform product work, from research and specs to prototypes and data analysis, and growing your fluency as the tools evolve. Skills And Qualifications 5+ years in Product Management in B2B SaaS, with at least 2 years owning a public API, an integrations platform or a payments product. Hands-on technical fluency with REST, OpenAPI, webhooks, OAuth and API keys. You read API docs and make test calls yourself. A track record with enterprise customers and technology partners, turning the requirements of a specific integration into platform capabilities. Comfort working with go-to-market teams and running customer interviews. You bring technical depth and business judgment together. Daily use of AI tools such as Claude, ChatGPT or Cursor for research, specs, prototypes and data analysis. Languages: Fluent Russian (required, as you’ll be working in a Russian-speaking team) and English at C1 level, both written and spoken. Nice to Have Payments experience, such as Stripe, local payment methods or recurring billing. You’ll Thrive Here If You… Get excited by an under-built pr",
@@ -1312,7 +1525,9 @@
    "first_seen": "2026-12-11T16:27:34+00:00",
    "searches": [
     "chief operating officer@Spain [remote]",
-    "general manager@Madrid, Community of Madrid, Spain"
+    "general manager@Madrid, Community of Madrid, Spain",
+    "general manager@Spain",
+    "country manager@Spain"
    ],
    "remote": true,
    "description": "Who We Are Is What We Do. Deel is the all-in-one payroll and HR platform for global teams. Our vision is to unlock global opportunity for every person, team, and business. Built for the way the world works today, Deel combines HRIS, payroll, compliance, benefits, performance, and equipment management into one seamless platform. With AI-powered tools and a fully owned payroll infrastructure, Deel supports every worker type in 150+ countries—helping businesses scale smarter, faster, and more compliantly. Among the largest globally distributed companies in the world, our team of 7,000 spans more than 100 countries, speaks 74 languages, and brings a connected and dynamic culture that drives continuous learning and innovation for our customers. Why should you be part of our success story? As the fastest-growing Software as a Service (SaaS) company in history, Deel is transforming how global talent connects with world-class companies – breaking down borders that have traditionally limited both hiring and career opportunities. We're not just building software; we're creating the infrastructure for the future of work, enabling a more diverse and inclusive global economy. In 2024 alone, we paid $11.2 billion to workers in nearly 100 currencies and provided healthcare and benefits to workers in 109 countries—ensuring people get paid and protected, no matter where they are. Our momentum is reflected in our achievements and customer satisfaction: CNBC Disruptor 50, Forbes Cloud 100, Deloitte Fast 500, and repeated recognition on Y Combinator's top companies list – all while maintaining a 4.83 average rating from 15,000 reviews across G2, Trustpilot, Captera, Apple and Google. Your experience at Deel will be a career accelerator. At the forefront of the global work revolution, you'll tackle complex challenges that impact millions of people's working lives. With our momentum—backed by a $17.3 billion valuation and $1 B in Annual Recurring Revenue (ARR) in just over five years—you'll drive meaningful impact while building expertise that makes you a sought-after leader in the transformation of global work. Deel is the global leader in workforce solutions, enabling companies to hire, pay, and manage talent anywhere in the world. Our platform powers global teams across 150+ countries, helping organizations scale faster while navigating the complexities of compliance, payroll, and workforce management. As Deel continues to scale rapidly, Employer of Record (EOR) has become the largest and most foundational business within the company, representing roughly one-third of our total revenue and serving as the engine behind Deel’s global expansion platform. We are seeking a General Manager to lead the EOR business end-to-end. This leader will own the strategy, growth trajectory, and operational excellence of our largest business unit, ensuring it continues to scale globally while expanding into new verticals and industries. The Opportunity EOR sits at the center of Deel’s mission: enabling companies to build global teams without friction. The business is already operating at a significant scale and continues to grow rapidly.This role will own the EOR P&L and growth strategy, with a mandate to accelerate expansion while evolving the product and operational model to support increasingly complex global use cases. A key focus will be verticalizing the people offering, tailoring EOR solutions for industries with unique regulatory, operational, and workforce requirements—such as shipping, mining, entertainment, and other complex global sectors. The General Manager will work cross-functionally across product, engineering, legal, operations, finance, and go-to-market teams to drive growth, product innovation, and operational scalability. This is a hands-on leadership role for a business builder who can operate at both the strategic and operational levels—setting direction while rolling up their sleeves to drive execution. What You’ll Do Own the EOR business e",
@@ -1551,7 +1766,9 @@
    "url": "https://www.linkedin.com/jobs/view/4500143497",
    "first_seen": "2026-12-11T18:40:14+00:00",
    "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain"
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "business operations@Spain",
+    "business unit director@Spain"
    ]
   },
   {
@@ -1582,7 +1799,11 @@
     "chief of staff@Barcelona, Catalonia, Spain",
     "GTM@Barcelona, Catalonia, Spain",
     "head of GTM@Spain [remote]",
-    "sales strategy@Spain"
+    "sales strategy@Spain",
+    "commercial director@Spain",
+    "commercial excellence@Spain",
+    "GTM transformation@Spain",
+    "head of revenue operations@Spain"
    ],
    "remote": true
   },
@@ -1674,7 +1895,8 @@
    "searches": [
     "head of sales@Barcelona, Catalonia, Spain",
     "sales director@Spain",
-    "sales director@Barcelona, Catalonia, Spain"
+    "sales director@Barcelona, Catalonia, Spain",
+    "commercial director@Spain"
    ]
   },
   {
@@ -1842,7 +2064,8 @@
     "head of sales@Madrid, Community of Madrid, Spain",
     "sales strategy@Spain",
     "sales director@Worldwide [remote]",
-    "sales director@European Union [remote]"
+    "sales director@European Union [remote]",
+    "commercial director@Spain"
    ],
    "remote": true
   },
@@ -1903,7 +2126,8 @@
    "url": "https://www.linkedin.com/jobs/view/4501378788",
    "first_seen": "2026-12-12T08:41:45+00:00",
    "searches": [
-    "GTM@Madrid, Community of Madrid, Spain"
+    "GTM@Madrid, Community of Madrid, Spain",
+    "GTM transformation@Spain"
    ]
   },
   {
@@ -1915,7 +2139,8 @@
    "url": "https://www.linkedin.com/jobs/view/4500155655",
    "first_seen": "2026-12-12T08:41:45+00:00",
    "searches": [
-    "head of GTM@Spain [remote]"
+    "head of GTM@Spain [remote]",
+    "country manager@Spain"
    ],
    "remote": true
   },
@@ -2050,7 +2275,8 @@
    "first_seen": "2026-12-12T10:11:12+00:00",
    "searches": [
     "sales operations@Spain",
-    "sales strategy@Spain"
+    "sales strategy@Spain",
+    "commercial excellence@Spain"
    ]
   },
   {
@@ -2074,7 +2300,9 @@
    "url": "https://www.linkedin.com/jobs/view/4501361346",
    "first_seen": "2026-12-12T10:11:12+00:00",
    "searches": [
-    "head of business development@Spain"
+    "head of business development@Spain",
+    "commercial director@Spain",
+    "business unit director@Spain"
    ]
   },
   {
@@ -2353,7 +2581,8 @@
    "url": "https://www.linkedin.com/jobs/view/4482539171",
    "first_seen": "2026-12-12T10:54:19+00:00",
    "searches": [
-    "head of product@Madrid, Community of Madrid, Spain"
+    "head of product@Madrid, Community of Madrid, Spain",
+    "fintech product manager@Spain"
    ]
   },
   {
@@ -2425,7 +2654,8 @@
    "url": "https://www.linkedin.com/jobs/view/4500158387",
    "first_seen": "2026-12-12T10:54:19+00:00",
    "searches": [
-    "head of growth@Madrid, Community of Madrid, Spain"
+    "head of growth@Madrid, Community of Madrid, Spain",
+    "head of revenue operations@Spain"
    ]
   },
   {
@@ -2475,7 +2705,10 @@
    "searches": [
     "strategy and operations@Madrid, Community of Madrid, Spain",
     "revenue operations@Madrid, Community of Madrid, Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain"
+    "chief of staff@Madrid, Community of Madrid, Spain",
+    "commercial excellence@Spain",
+    "GTM transformation@Spain",
+    "head of revenue operations@Spain"
    ]
   },
   {
@@ -2487,7 +2720,8 @@
    "url": "https://www.linkedin.com/jobs/view/4457223595",
    "first_seen": "2026-12-12T10:54:19+00:00",
    "searches": [
-    "strategy and operations@Madrid, Community of Madrid, Spain"
+    "strategy and operations@Madrid, Community of Madrid, Spain",
+    "business operations@Spain"
    ]
   },
   {
@@ -2523,7 +2757,8 @@
    "url": "https://www.linkedin.com/jobs/view/4499167212",
    "first_seen": "2026-12-12T10:54:19+00:00",
    "searches": [
-    "head of operations@Madrid, Community of Madrid, Spain"
+    "head of operations@Madrid, Community of Madrid, Spain",
+    "business unit director@Spain"
    ]
   },
   {
@@ -3571,6 +3806,216 @@
    "remote": true
   },
   {
+   "id": "4499186534",
+   "title": "Head of Strategic Finance",
+   "company": "GR8_TECH",
+   "location": "Cyprus",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499186534",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "head of@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4483020813",
+   "title": "Supply Chain & Logistics Director - Oceanic",
+   "company": "V.Group",
+   "location": "Limassol, Limassol, Cyprus",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4483020813",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "head of@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500145817",
+   "title": "Head of Payment",
+   "company": "HubX",
+   "location": "Cyprus",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500145817",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "head of@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4489446252",
+   "title": "Head of Pedagogy",
+   "company": "Akelius Languages GmbH",
+   "location": "Nicosia, Cyprus",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4489446252",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "head of@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499121447",
+   "title": "Audit Director, Nicosia",
+   "company": "Citius Trust Limited",
+   "location": "Nicosia, Cyprus",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499121447",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "head of@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500506677",
+   "title": "Area Operation Manager (A Madrid, Spagna)",
+   "company": "Keen",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500506677",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4483880856",
+   "title": "Process Operations Manager (AI Automation)",
+   "company": "Revolut",
+   "location": "Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4483880856",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4499150874",
+   "title": "Director/a de Congresos y Healthcare",
+   "company": "Viajes El Corte Ingles",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499150874",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "commercial director@Spain",
+    "business unit director@Spain"
+   ]
+  },
+  {
+   "id": "4457112387",
+   "title": "Director/a de Grandes Cuentas y Delivery | Administración General del Estado",
+   "company": "Babel",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4457112387",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4499154285",
+   "title": "Delegado Off Street Levante",
+   "company": "Telpark",
+   "location": "Valencia, Valencian Community, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499154285",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "business unit director@Spain"
+   ]
+  },
+  {
+   "id": "4499159222",
+   "title": "Digital Marketing Manager",
+   "company": "CIRSA",
+   "location": "Terrassa, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499159222",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "growth lead@Spain"
+   ]
+  },
+  {
+   "id": "4487905741",
+   "title": "Growth Marketing Manager",
+   "company": "Smartness",
+   "location": "Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4487905741",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "growth lead@Spain"
+   ]
+  },
+  {
+   "id": "4474081592",
+   "title": "Revenue Growth & Category Manager",
+   "company": "Beiersdorf",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4474081592",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4474820353",
+   "title": "Sales Analyst",
+   "company": "Proclinic Group",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4474820353",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4486949278",
+   "title": "Senior Commercial Insights & Analytics Manager",
+   "company": "Confidential Jobs",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4486949278",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4499164791",
+   "title": "Gerente de Hospital - AniCura Albeitar (Logroño)",
+   "company": "AniCura",
+   "location": "Logroño, Autonomía de La Rioja, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499164791",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "general manager@Spain"
+   ]
+  },
+  {
+   "id": "4499185082",
+   "title": "Country Manager Italia",
+   "company": "GRUPO MARCO",
+   "location": "Zaragoza, Aragon, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499185082",
+   "first_seen": "2026-12-12T18:40:14+00:00",
+   "searches": [
+    "country manager@Spain"
+   ]
+  },
+  {
    "id": "4500616524",
    "title": "Chief Operating Officer (COO)",
    "company": "Volaris Group",
@@ -3920,7 +4365,8 @@
    "searches": [
     "head of growth@Madrid, Community of Madrid, Spain",
     "business unit director@Spain",
-    "general manager@Madrid, Community of Madrid, Spain"
+    "general manager@Madrid, Community of Madrid, Spain",
+    "country manager@Spain"
    ],
    "description": "T‑Systems is part of the Deutsche Telekom Group, with around 30.000 employees worldwide. We create technology with purpose to generate a positive impact on society. We are looking for curious talent, eager to learn, take on challenges, and contribute ideas that transform our customers’ experience. We trust people: we offer autonomy, continuous support, and a collaborative environment where you can grow without limits. We are one global team, guided by respect, integrity, and a passion for doing better every day. Job Description Role purpose Take end-to-end ownership for the regional implementation, launch, commercialization, operation and scale-up of the Hyperscaler Cloud Platform in Iberia, always in close coordination with TCP Central and within the global platform architecture, standards and governance. The role connects platform strategy, technology, operations, commercial execution and ecosystem development to establish a scalable and profitable cloud business, while ensuring alignment with Iberian market requirements, regulatory obligations and customer demand. Mission and scope The Head of Hyperscaler Platform Iberia acts as the regional platform business owner and is accountable for coordinating BUILD, LAUNCH, MIGRATE, RUN, SELL and SCALE in Iberia jointly with TCP Central. The role owns the Iberia business case, regional requirements, implementation roadmap, operating model, workload migration pipeline, go-to-market and ecosystem, within the global platform architecture, standards, roadmap and governance owned by TCP Central. The role has decision authority within the agreed regional scope and jointly manages or escalates global dependencies that affect time-to-market, compliance, customer commitments or profitability. Key responsibilities 1. Business leadership Define and execute the regional business strategy in alignment with global strategy, market trends and growth objectives. Manage the regional business performance end to end, including OE, revenue, profitability, EBITDA, efficiency and achievement of agreed targets. Prepare and maintain the business plan, budget, forecasts and scenarios; analyze variances and agree corrective actions. Manage the regional portfolio of services and offerings, prioritizing initiatives according to customer value, commercial potential, delivery capacity and profitability. Support Sales and Presales on strategic opportunities, proposals and negotiations; contribute to key deals and ensure that offerings align with the portfolio and delivery model. Oversee performance governance through KPIs, regular reviews and follow-up forums; report results, risks and decisions required to stakeholders. Coordinate with Delivery, Operations, Finance, Workforce/People, Sales, Solutions and other units on capacity, skills, resource allocation and execution quality. Drive operating-model transformation, automation, efficiency and continuous improvement, tracking benefits and dependencies. Own and coordinate with TCP Central the end-to-end Iberia platform implementation roadmap, milestones, critical path, investments, dependencies and launch-readiness criteria, including joint Go/No-Go governance in accordance with the agreed global and regional decision rights. Own the platform business case and cloud unit economics, including consumption, committed spend, utilization, revenue, gross margin, cost-to-serve, profitability and FinOps optimization. Translate commercial pipeline and workload forecasts into platform capacity, infrastructure, skills and investment requirements, managing demand, capacity and consumption ramp-up. Build and manage the Iberia customer and workload migration pipeline, prioritizing workloads by technical fit, regulatory requirements, strategic relevance, consumption potential and profitability. Define and operationalize the Iberia platform operating model, including RACI, service management, SRE and operations interfaces, support model, escalation paths, lifecycle governance and",
    "criteria": {}
@@ -3938,7 +4384,8 @@
     "general manager@Madrid, Community of Madrid, Spain",
     "chief of staff@Madrid, Community of Madrid, Spain",
     "business unit director@Spain",
-    "associate general manager@Spain"
+    "associate general manager@Spain",
+    "head of revenue operations@Spain"
    ],
    "description": "Job Description Role purpose Take end-to-end ownership for the regional implementation, launch, commercialization, operation and scale-up of the Hyperscaler Cloud Platform in Iberia, always in close coordination with TCP Central and within the global platform architecture, standards and governance. The role connects platform strategy, technology, operations, commercial execution and ecosystem development to establish a scalable and profitable cloud business, while ensuring alignment with Iberian market requirements, regulatory obligations and customer demand. Mission and scope The Head of Hyperscaler Platform Iberia acts as the regional platform business owner and is accountable for coordinating BUILD, LAUNCH, MIGRATE, RUN, SELL and SCALE in Iberia jointly with TCP Central. The role owns the Iberia business case, regional requirements, implementation roadmap, operating model, workload migration pipeline, go-to-market and ecosystem, within the global platform architecture, standards, roadmap and governance owned by TCP Central. The role has decision authority within the agreed regional scope and jointly manages or escalates global dependencies that affect time-to-market, compliance, customer commitments or profitability. Key responsibilities Business leadership Define and execute the regional business strategy in alignment with global strategy, market trends and growth objectives. Manage the regional business performance end to end, including OE, revenue, profitability, EBITDA, efficiency and achievement of agreed targets. Prepare and maintain the business plan, budget, forecasts and scenarios; analyze variances and agree corrective actions. Manage the regional portfolio of services and offerings, prioritizing initiatives according to customer value, commercial potential, delivery capacity and profitability. Support Sales and Presales on strategic opportunities, proposals and negotiations; contribute to key deals and ensure that offerings align with the portfolio and delivery model. Oversee performance governance through KPIs, regular reviews and follow-up forums; report results, risks and decisions required to stakeholders. Coordinate with Delivery, Operations, Finance, Workforce/People, Sales, Solutions and other units on capacity, skills, resource allocation and execution quality. Drive operating-model transformation, automation, efficiency and continuous improvement, tracking benefits and dependencies. Own and coordinate with TCP Central the end-to-end Iberia platform implementation roadmap, milestones, critical path, investments, dependencies and launch-readiness criteria, including joint Go/No-Go governance in accordance with the agreed global and regional decision rights. Own the platform business case and cloud unit economics, including consumption, committed spend, utilization, revenue, gross margin, cost-to-serve, profitability and FinOps optimization. Translate commercial pipeline and workload forecasts into platform capacity, infrastructure, skills and investment requirements, managing demand, capacity and consumption ramp-up. Build and manage the Iberia customer and workload migration pipeline, prioritizing workloads by technical fit, regulatory requirements, strategic relevance, consumption potential and profitability. Define and operationalize the Iberia platform operating model, including RACI, service management, SRE and operations interfaces, support model, escalation paths, lifecycle governance and business continuity. Lead local unit team, and their performance. Product management Define the regional product vision, positioning and value proposition in coordination with global Product Management and commercial and technical teams. Own the definition of Iberian platform requirements and specifications, translating market, customer, regulatory, operational and commercial needs into clear inputs for TCP Central. Lead regional negotiations, localization, implementation and readiness, while TCP Central retains ac",
    "criteria": {}
@@ -3972,7 +4419,8 @@
    "searches": [
     "strategy and operations@Madrid, Community of Madrid, Spain",
     "chief of staff@Madrid, Community of Madrid, Spain",
-    "chief of staff@Spain"
+    "chief of staff@Spain",
+    "business operations@Spain"
    ],
    "description": "Description About our work ICF’s EU Consulting and advisory business works primarily with the European Commission and EU agencies on some of Europe’s biggest public-policy challenges. We combine research, data and economic analysis, policy evaluation and subject-matter expertise to help clients understand what works and make better policy decisions. Our work goes beyond advisory into implementation, technical assistance, training and capacity building, across areas such as climate and energy, health, education and employment, migration, security and social policy. In this role, you’ll connect the people, expertise and operations behind that work, helping our business teams collaborate and support client delivery. The opportunity Enjoy bringing people, information and priorities together? As our Operations & Integration Lead (Director), you’ll turn business priorities into action and help a growing EU Consulting Division collaborate effectively. Reporting directly into and partnering with the Division Lead, plus our three business senior leaders (Cluster Leads), you will own agreed operational and coordination activities, improving resource visibility, knowledge sharing and communications so the Division Lead can focus on strategy, growth, senior client relationships and people. You’ll help shape how the business works as it grows, supporting integration and business change and driving operational excellence. This means bringing teams and processes together, helping colleagues adopt better ways of working and turning improvement ideas into practical results. What You Will Do Keep priorities moving. Own agreed operational activities, coordinate leadership meetings and the governance calendar, track decisions and commitments, and resolve issues or escalate when needed. Turn information into action. Bring together business and operational reporting across clusters, including financial information supplied by Finance, to support planning, performance reviews and informed decisions. Connect skills with delivery needs. Work with Cluster Leads to improve visibility of capacity, expertise and upcoming requirements, identifying constraints and opportunities to share resources as the pipeline develops. Make knowledge easier to use. Coordinate how teams capture and share project experience, methodologies and lessons learned, using Teams, SharePoint and practical digital and AI tools. Draw on colleagues’ expertise rather than produce all technical content yourself. Help colleagues stay connected. Coordinate clear, engaging divisional updates and leadership messages, improving information flow and sharing priorities, opportunities and achievements. Support integration, business change and operational excellence. Help integrate teams and capabilities, simplify processes and reduce duplication. Coordinate agreed improvements, engage colleagues in adopting new ways of working and track progress, recognising different business team needs. You will enable the business, not add another management layer. The Division Lead retains overall business accountability; Cluster Leads retain responsibility for their businesses, people and clients, with Cluster Leads and project teams accountable for delivery, quality and project risk. This role carries no direct business development, account growth or sales targets. What You Will Bring You will have extensive experience in professional services, specifically management consultancy, advisory business or matrix organisation, navigating shared responsibilities and coordinating across consulting business teams. Your background ideally needs be in operational excellence, business operations, project or programme management, ideally within a multidisciplinary professional service’s/management consultancy environment. You will bring structure, build relationships and follow through. Strong organisation: managing competing priorities and coordinating work across teams. Analytical confidence: using operational info",
    "criteria": {}
@@ -4647,7 +5095,8 @@
    "first_seen": "2026-12-11T06:50:05+00:00",
    "searches": [
     "strategy and operations@Madrid, Community of Madrid, Spain",
-    "founder associate@Spain"
+    "founder associate@Spain",
+    "business operations@Spain"
    ]
   },
   {
@@ -6257,7 +6706,8 @@
    "first_seen": "2026-12-11T10:40:19+00:00",
    "searches": [
     "business unit director@Spain",
-    "associate general manager@Spain"
+    "associate general manager@Spain",
+    "business operations@Spain"
    ]
   },
   {
@@ -7155,537 +7605,41 @@
    "remote": true
   },
   {
-   "id": "4491844191",
-   "title": "Data Platform Product Manager",
-   "company": "Pollard Digital Solutions",
-   "location": "Belgrade, Serbia",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4491844191",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Serbia [remote]"
-   ],
-   "remote": true,
-   "description": "We’re looking for a detailed-orientated individual to join our growing Pollard Digital Solutions team as a Data Platform Product Manager . This is an exciting opportunity to lead the development of our cloud native data platform and analytics products. Reporting to the Senior Product Manager, this role will be responsible for defining and executing the product roadmap, gathering customer feedback, and working closely with engineering and data analytics teams to bring products to the Global market. Who We Are Pollard Digital Solutions - Europe is a full-solution supplier of lottery management and iLottery technology for lottery markets. We’re a division of Pollard Banknote Ltd - a leading partner to 60 lotteries worldwide, known for high quality instant ticket products, licensed games, retail merchandising solutions, and innovation. Established in 1907 and headquartered in Winnipeg, Canada, Pollard Banknote is publicly traded on the Toronto Stock Exchange (PBL). Our objective is to deliver the most innovative solutions that will render industry-leading returns to good causes in an ethically responsible way. We pride ourselves on a collaborative and inclusive workplace - where creativity, team spirit, and respect are core to how we work. What We Offer (Benefits may vary depending on the location,Serbia or Iceland) A truly collaborative and supportive working environment Modern office space with on-site parking Private health insurance Coverage for medical treatments outside of Serbia Learning and development budget Profit sharing – every role plays a part in our success Budget for sports activities Team-building and social activities Employee referral bonuses Hybrid work environment Additional employee perks What You’ll Do Oversee and be accountable for highly functional data platform designs which meet detailed reporting requirements as well as analytical resources supporting products being developed in both Europe and North America Work with internal and external customers and stakeholders to understand business requirements, gather feedback, identify and document objectives, and success measures Define and execute the product roadmap for all Pollard data platforms and analytics products. Own and manage the product backlog and prioritize development activities based on business requirements. Advocate for the data platform team within product and engineering, actively collaborating with other teams to ensure there is alignment with the company’s product strategy. Advocate for the data platform team within product and engineering, actively collaborating with other teams to ensure there is alignment with the company’s product strategy. Advocate for the data platform team within product and engineering, actively collaborating with other teams to ensure there is alignment with the company’s product strategy. Communicate data needs to internal and external stakeholders and work closely with cross functional teams to guide delivery. Work with project managers to ensure timelines and deliverables are clearly articulated and met. Who You Are A highly motivated self-starter with superb verbal and written communication skills A creative go-getter who dives in, takes the initiative and sees projects through to completion An analytical thinker who collects and analyzes data & insights to make sound decisions A team player with the ability to build and maintain relationships at all levels of the organization A detail-oriented professional with the ability to prioritize tasks and remain organized in a fast-paced environment What You'll Need A minimum of 3 years of experience as a Product Manager (or in a similar product-focused role), with proven experience owning or shaping the direction of a data platform or data product within a data engineering environment Strong technical background and understanding of data platform and analytics technologies Familiarity with coding languages specific to data engineering such as Python, Javascript, etc",
-   "criteria": {}
-  },
-  {
-   "id": "4497996403",
-   "title": "Product Manager (AI Platform) – Mid-Level",
-   "company": "Paychex",
-   "location": "Belgrade, Serbia",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4497996403",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Serbia [remote]"
-   ],
-   "remote": true,
-   "description": "Paychex is reimagining how businesses manage their workforce by bringing payroll, HR, benefits, and advisory services together into a single connected HCM platform. As Paychex and Paycor come together, we're combining innovative technology, data-driven insights, AI, and human expertise to help organizations work smarter, support their people, and achieve better business outcomes. This is an exciting time to join our team as we continue to invest in innovation, simplify client experiences, and shape the future of work. At Paychex, you'll have the opportunity to grow your career, make a meaningful impact, and be part of something bigger as One Paychex. Overview At Paychex, we are focused on Leaders and the difference our products help them make for their employees. Leaders lives are challenging so we need Product Managers who are curious and excited to work on products that help them get to what is most important, leading their people. The Product Manager plays a critical role in the success of our products by aligning product roadmaps to a Portfolio vision and driving for measurable business results achieved through solving our customer problems with intuitive and simple software solutions. You partner closely with your Product Team and Engineering Team(s) to bring these solutions to the market and maintain relationships with your business partners so they are never surprised by them. You are a natural leader with sincere empathy for the customer and enjoy navigating tough challenges using your keen attention to detail and making decisions that move the needle. As a Product Manager a lot hinges on you—you must be decisive, data-driven, committed and reliable. Responsibilities Working hours: 11h - 19h Serbian time Product Strategy & Discovery Treat internal platform consumers as customers; collect and analyze their feedback to inform capability decisions Identify platform needs from customer-facing product roadmaps and trends Partner with engineering to identify and research new platform opportunities to improve capability and consumer satisfaction Lead problem/solution discovery using consumer insights and outcomes performance Partner with technical and business leaders to translate platform direction into strategy and outcomes Define and maintain a near-to-mid term platform product roadmap for our agent platform or MLOps teams Make independent product and trade‑off decisions, weighing consumer pain-point fixes against strategic platform investments Delivery & Outcomes Define clear success criteria and product KPIs that demonstrate platform adoption, cost, and risk Ensure platform capability milestones are well‑defined, vetted, and delivered when promised Maintain a ready backlog and support continuous delivery Collaborate with engineering/design to shape implementation Communicate strategy, decisions, and risks to stakeholders Qualifications Qualifications 3–5 years in product management/ownership Proven track record of successfully delivering products from conception through launch Experience managing products of mid to high complexity with measurable impact Solid analytical, communication, and stakeholder‑management skills Hands-on Agile/Scrum experience Sufficient understanding of AI and ML concepts to participate in engineering conversations Experience using AI in day-to-day responsibilities Preferred Experience working on platform products Experience evaluating AI Agents Skills Proficient in execution: drive predictable delivery across a complex product area and hold the bar on quality Proficient in technical aptitude and problem definition: credibly challenge engineering trade-offs and turn ambiguous problems into clear ones by separating symptoms from root causes Competent in strategic thinking, decision making, business acumen, and planning: tie roadmap decisions to strategy and customer needs, make sound day-to-day decisions and know when to escalate, prioritize by business impact, and plan releases independently Comp",
-   "criteria": {}
-  },
-  {
-   "id": "4472876229",
-   "title": "AI Product Manager",
-   "company": "Telesign",
-   "location": "Belgrade, Serbia",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4472876229",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Serbia [remote]"
-   ],
-   "remote": true,
-   "description": "An AI Product Manager is a role connecting and intersecting business needs and robust AI and Data Science technologies, responsible for planning, validating and overseeing the implementation of AI products and solutions. This role focuses on guiding AI solutions end-to-end delivery to support business goals by matching relevant AI techniques with real-world business needs and expectations, foster ethical ways of data and AI consumption and application. Key Responsibilities Manage the entire product lifecycle, from planning, via execution, to delivery, upgrades and maintenance of AI-powered solutions and products, ensuring compliance with budget, scope, and project timelines. Manage product roadmap for AI-driven initiatives, prioritizing features where applications of GenAI/agents or other types of ML and DS techniques solve specific real-world business problems and generate tangible business value. Make strategic decisions to balance business goals with technological capabilities. Conduct market and competition analysis to monitor and guide products’ positioning, and to identify opportunities for future AI applications. Act as the bridge layer between Tech AI teams and Business stakeholders. Support cross-disciplinary teams to develop AI applications that meet strategic business objectives. Collaborate with Data Scientists and Engineers to define product specifications, while also working with customer-facing and market-focused teams to ensure the products resonate with the market. Foster strong relationships with key stakeholders and customers to establish continuous feedback loop and corresponding products upgrades flywheel. Ensure AI solutions comply with privacy and ethical standards and industry regulations. Establish guidelines for responsible AI usage, unbiasedness and explainability, as well as data privacy management. Define and implement strategies and best practices for AI models evaluation and testing, and AI systems deployment, monitoring and maintenance. Define AI-specific success metrics (such as false positive rate, precision, recall, latency, etc.) and correlate and track them with/alongside business KPIs. Facilitate creation and maintenance of proper product and tech documentation, specifications, Jira boards, user stories, etc. Contribute to AI Program Management team growth and development (e.g. by participating in hiring process, by developing performance and training plans which are aligned with the company’s objectives and individuals career goals, by guiding the team, etc.). Essential Requirements MSc or PhD degree in Artificial Intelligence, Computer Science, Data Science, Mathematics, Engineering or a related field, or an equivalent work experience blending technical expertise in AI-related domains and skills in product strategy and/or market positioning. 7+ years’ experience as Senior/Principal Data Scientist, Senior/Principal Data/ML/AI Engineer or Data/AI architect. Experience as a Product Manager in a technology-driven field, building and delivering enterprise-grade high performant and scalable on-prem and cloud-based (preferably AWS) data and/or AI solutions is an advantage. Proven track record of managing all aspects of a successful product throughout its lifecycle, while balancing technical constraints with product capabilities and user expectations. Extensive experience in delivery of products based on AI, ML, Data Science and/or Data Engineering applications and knowledge of ML frameworks. Experience with ethical data and AI practices and ensuring compliance with data protection regulations (GDPR, CCPA, etc.). Exposure to security and privacy consideration of deploying services across multiple countries. Proven ability to lead and manage multidisciplinary projects with cross-functional teams. Excellent teamwork skills with an ability to get the work done with minimal supervision. Strong communication skills to effectively collaborate with various stakeholders. Critical thinking and strong pro",
-   "criteria": {}
-  },
-  {
-   "id": "4497991980",
-   "title": "Product Owner - Automotive Embedded Software",
-   "company": "NTT DATA Europe & Latam",
-   "location": "Novi Sad, Vojvodina, Serbia",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4497991980",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Serbia [remote]"
-   ],
-   "remote": true,
-   "description": "Who We Are We don’t just develop embedded software — we engineer intelligence into products. The Embedded Competence Center at NTT DATA Romania brings together experts in embedded systems, firmware development, and hardware–software integration, delivering robust and high-performance solutions for complex, safety-critical environments. With strong expertise in C/C++, AUTOSAR, real-time operating systems, and communication protocols, we design scalable embedded architectures, integrate software seamlessly with hardware, and ensure compliance with industry standards. Across the industries we support — from Automotive and Industrial Automation to Smart Devices and IoT — we transform reliable embedded technology into a foundation for innovative, dependable products. As a Product Owner – Automotive Embedded Software, you will play a key role in driving the development of advanced Instrument Cluster and Digital Cockpit solutions for the automotive industry.You will join a highly challenging and technically demanding project, involving complex embedded software architectures, multiple system interfaces, demanding automotive requirements and close collaboration with cross-functional engineering teams.This position offers the opportunity to work on sophisticated automotive technologies, where strong technical understanding, effective prioritization and the ability to manage complex requirements are essential for successful product delivery.You will act as the bridge between customer stakeholders, System Engineering, Software Development, Architecture, Integration and Testing teams, ensuring that product requirements are clearly understood, properly prioritized and successfully implemented. What You'll Be Doing Own, define and continuously refine the product backlog, ensuring alignment with customer requirements, product objectives and development priorities. Translate complex customer and system requirements into clear user stories, technical requirements and acceptance criteria. Collaborate closely with Software Architects, Embedded Software Developers, System Engineers and Testing teams to ensure a common understanding of product functionality. Drive the prioritization of software features, technical improvements, defect resolution and integration activities. Coordinate technical discussions related to embedded software architecture, system integration and functional dependencies. Participate in Agile ceremonies, including sprint planning, backlog refinement, sprint reviews and retrospectives. Define and communicate clear priorities while balancing customer expectations, technical constraints, quality and delivery timelines. Manage dependencies between software components, system interfaces and cross-functional development teams. Support the analysis and clarification of technical requirements, change requests and implementation constraints. Collaborate with testing and validation teams to define acceptance criteria and ensure appropriate verification of delivered functionalities. Monitor development progress, identify potential risks and proactively support the resolution of technical or organizational blockers. Maintain effective communication with internal and external stakeholders, ensuring transparency regarding scope, priorities and delivery status. Contribute to continuous improvement of Agile development processes, product quality and team efficiency. What You'll Bring Along Previous professional experience as a Product Owner, Technical Product Owner, Software Project Lead, System Engineer or similar role within automotive software development. Strong technical background in Automotive Embedded Software, preferably with direct experience in Instrument Clusters, Digital Cockpit or automotive HMI systems. Good understanding of embedded software architectures, software development processes and system integration. Experience working with automotive ECUs and complex software systems. Understanding of Instrument Cluster functional",
-   "criteria": {}
-  },
-  {
-   "id": "4497998826",
-   "title": "Product Owner - Automotive Embedded Software",
-   "company": "NTT DATA Europe & Latam",
-   "location": "Centralna Srbija, Serbia",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4497998826",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Serbia [remote]"
-   ],
-   "remote": true,
-   "description": "Who We Are We don’t just develop embedded software — we engineer intelligence into products. The Embedded Competence Center at NTT DATA Romania brings together experts in embedded systems, firmware development, and hardware–software integration, delivering robust and high-performance solutions for complex, safety-critical environments. With strong expertise in C/C++, AUTOSAR, real-time operating systems, and communication protocols, we design scalable embedded architectures, integrate software seamlessly with hardware, and ensure compliance with industry standards. Across the industries we support — from Automotive and Industrial Automation to Smart Devices and IoT — we transform reliable embedded technology into a foundation for innovative, dependable products. As a Product Owner – Automotive Embedded Software, you will play a key role in driving the development of advanced Instrument Cluster and Digital Cockpit solutions for the automotive industry.You will join a highly challenging and technically demanding project, involving complex embedded software architectures, multiple system interfaces, demanding automotive requirements and close collaboration with cross-functional engineering teams.This position offers the opportunity to work on sophisticated automotive technologies, where strong technical understanding, effective prioritization and the ability to manage complex requirements are essential for successful product delivery.You will act as the bridge between customer stakeholders, System Engineering, Software Development, Architecture, Integration and Testing teams, ensuring that product requirements are clearly understood, properly prioritized and successfully implemented. What You'll Be Doing Own, define and continuously refine the product backlog, ensuring alignment with customer requirements, product objectives and development priorities. Translate complex customer and system requirements into clear user stories, technical requirements and acceptance criteria. Collaborate closely with Software Architects, Embedded Software Developers, System Engineers and Testing teams to ensure a common understanding of product functionality. Drive the prioritization of software features, technical improvements, defect resolution and integration activities. Coordinate technical discussions related to embedded software architecture, system integration and functional dependencies. Participate in Agile ceremonies, including sprint planning, backlog refinement, sprint reviews and retrospectives. Define and communicate clear priorities while balancing customer expectations, technical constraints, quality and delivery timelines. Manage dependencies between software components, system interfaces and cross-functional development teams. Support the analysis and clarification of technical requirements, change requests and implementation constraints. Collaborate with testing and validation teams to define acceptance criteria and ensure appropriate verification of delivered functionalities. Monitor development progress, identify potential risks and proactively support the resolution of technical or organizational blockers. Maintain effective communication with internal and external stakeholders, ensuring transparency regarding scope, priorities and delivery status. Contribute to continuous improvement of Agile development processes, product quality and team efficiency. What You'll Bring Along Previous professional experience as a Product Owner, Technical Product Owner, Software Project Lead, System Engineer or similar role within automotive software development. Strong technical background in Automotive Embedded Software, preferably with direct experience in Instrument Clusters, Digital Cockpit or automotive HMI systems. Good understanding of embedded software architectures, software development processes and system integration. Experience working with automotive ECUs and complex software systems. Understanding of Instrument Cluster functional",
-   "criteria": {}
-  },
-  {
-   "id": "4463537138",
-   "title": "Digital Product Owner (CRM)",
-   "company": "Telesign",
-   "location": "Belgrade, Serbia",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4463537138",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Serbia [remote]"
-   ],
-   "remote": true,
-   "description": "The Digital Product Owner for CRM , reporting to the Head of CRM ecosystem, supports the development, optimization, and adoption of CRM tools (like Salesforce, CLM, marketing automation and other MarkTech solutions). Collaborating with business stakeholders, this role ensures features align with business objectives and deliver value. In this role, you will be responsible for developing, maintaining and executing the product features backlog, working with the Agile methodology and guiding the technical team (Developers, QAs, Business analysts). You will be also responsible for maintaining data quality, enabling user adoption through change management, and handling user administration tasks and system configuration. The Product Owner also assists the Head of CRM ecosystem in defining and executing strategic initiatives and projects. Key Responsibilities Product Roadmap Management Work with Business Stakeholders to capture and refine business requirements related to internal and external customer experience improvements and business evolution Defining the annual delivery roadmap, ensuring its alignment with the CRM strategy defined with his/her N+1 and in accordance with the PXG governance, resource allocation and planning. Translate business requirements into actionable epics/ user stories for implementation by the technical team. Ensure effective collaboration among business analysts, developers, QAs and system admins within the CRM ecosystem team Defining sprint planning and agile team’s work item, taking into account business priorities, resources’ availability and dependencies from other project /activities in the company. Platform Management and Customer Experience Lead agile processes and participating in daily Scrum stand-ups, Sprint planning, user stories reviews, and retrospectives Driving the implementation, optimization and maintenance of the PX Global’s CRM tools Work with Business analysts, IT architects and developers to translate business processes into functional requirements and flows that can be effectively supported in the CRM tools. Ensure the highest level of tools landscape optimizations, by monitoring usage and functionalities of each tool usage in the E2E customer journey managed with the CRM ecosystem and by advising business stakeholders and procurement team when needed. Monitor the health and safety of the CRM tools, ensuring their implementation and usage is in line with the recommendations / rules of IT security Cross-functional Collaboration Participate to cross-departmental projects and workgroups related to their applications, along with identifying opportunities and synergies and validating deliverables to address business needs and to boost the business results. Closely work with other departments like Sales, Business and Customer Operations, Marketing, Finance and Products to ensure alignment between the CRM tools roadmap and activities running in other teams/ departments. Provide recommendations on processes / tools improvements to the stakeholder’s leaders based on performance management and data analytics Data Management and reporting Define and execute activities to ensure the correct data management processes for all data managed within the CRM tools (leads, contacts, opportunities, commercial contracts, campaigns, customer cases, Sales forecast, ..) Develop reports and dahsboards within the CRM tools both for end-users and system administrator usage Work with Sales Operations, Business Operations, Marketing Technology and IT teams to implement reports on CRM tools or via integrations on key CRM metrics (e.g. campaign ROI, lead conversion rates, DM generation, customer churn, customer satisfaction, . ) End-Users Management As the subject matter expert for CRM and Marketing / Sales enablement related tools, promotes and ensures efficient usage of the tools, takes responsibility for process definition, and manages adoption and change management activities Defining and executing communication",
-   "criteria": {}
-  },
-  {
-   "id": "4467430475",
-   "title": "SVP, Product",
-   "company": "Toptal",
-   "location": "Serbia",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4467430475",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Serbia [remote]"
-   ],
-   "remote": true,
-   "description": "About Toptal Toptal is a global network of top talent in business, design, and technology that enables companies to scale their teams, on-demand. With $200+ million in annual revenue and team members based around the globe , Toptal is the world’s largest fully remote workforce. We take the best elements of virtual teams and combine them with a support structure that encourages innovation, social interaction, and fun. We see no borders, move at a fast pace, and are never afraid to break the mold. Position Description: As SVP, Product, you will shape the vision as to where Toptal’s products and platforms go next and then drive the execution to build them. This is the most senior product role in the company. You will report to the Chief Executive Officer, sit on the executive team, and work collaboratively with our Engineering, Design, Finance, Marketing, New Businesses, Professional Services, and Customer leaders. AI is not a line item on your roadmap. It is the roadmap. You should be Toptal’s foremost expert on what AI means for products and platforms. That means real depth in fine-tuning and post-training, agent design and evaluation, and the economics of running models in production, along with the judgment to know which applies to us. Work directly with our AI researchers rather than through them. We expect both the AI agenda and the product strategy to originate with you. We will react to your plan rather than hand you ours. This is a hands-on role. You will write your own specs and pull your own data. When you think an agent could take over a piece of work, you will build a rough version and find out whether it holds up before anyone budgets for it. You will sit in product reviews and say what you actually think. We move fast, and we need Product setting the pace. You will own and set the standards for the hiring bar for the product team, bringing in talent that will advance Toptal to the next level. Your remit runs across the business: the core platform, the talent and client experiences, the internal systems that run it, the products we take to market, and the data and AI platform underneath them. You will work hand in hand with Engineering on the platform all of it runs on, fold acquisitions and new products into the portfolio, and know growth marketing cold, because how a product reaches the market is part of building it. Product is yours to shape at blazing speed: scoping, sizing the teams, planning headcount, and defining the role and the bar for every seat. None of that is beneath the role, and we are not interested in someone who thinks these tasks can be done properly by handing them off to HR. Hiring is the highest-leverage work you do, and we want someone who is visibly excited about landing an A player and treats an open seat as urgent. Your own dedication and hard work will set the tone, and the people you bring in should be inspired to do the best work of their careers on this team. We are looking for the person who will define what an AI-native product organization looks like and then run it successfully. This is a remote position. Resumes and communication must be submitted in English. Responsibilities: The following information is intended to describe the general nature and level of work being performed. It is not intended to be an exhaustive list of all duties, responsibilities, or required skills. AI and agentic product Own Toptal’s AI product strategy: where agents and models belong across the marketplace, the talent and client experiences, our internal systems, and the products we take to market, along with the business outcomes they carry. Decide what we build with AI and what we do not, including build-versus-buy on models and tooling and the packaging and pricing of AI-enabled products. Make AI quality measurable through evals, acceptance bars, and review loops, and partner with Engineering on the platform as its most demanding customer. Rebuild how Product works using AI, raising the output and jud",
-   "criteria": {}
-  },
-  {
-   "id": "4500275102",
-   "title": "Business Analyst",
-   "company": "HiGaming",
+   "id": "4498383665",
+   "title": "Country Manager – Southeast Asia (SEA)",
+   "company": "IronFX",
    "location": "Limassol, Cyprus",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4500275102",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4497950608",
-   "title": "Technical Program Manager - Business Systems",
-   "company": "JetBrains",
-   "location": "Paphos, Cyprus",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4497950608",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4491184269",
-   "title": "Strategy & Operations Manager (Credit)",
-   "company": "Revolut",
-   "location": "Cyprus",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4491184269",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Cyprus [remote]"
-   ],
-   "remote": true,
-   "description": "About Revolut People deserve more from their money. More visibility, more control, and more freedom. Since 2015, Revolut has been on a mission to deliver just that. Our powerhouse of products — including spending, saving, investing, exchanging, travelling, and more — help our 85+ million customers get more from their money every day. As we continue our lightning-fast growth,‌ 2 things are essential to our success: our people and our culture. In recognition of our outstanding employee experience, we've been certified as a Great Place to Work™. So far, we have 15,000+ people working around the world, from our offices and remotely, to help us achieve our mission. And we're looking for more brilliant people. People who love building great products, redefining success, and turning the complexity of a chaotic world into the simplicity of a beautiful solution. About The Role At Revolut, Operations means problem-solving at scale. Our team tackles the company’s toughest challenges with speed, precision, and creativity. They design systems that unlock efficiency and power global growth. We’re looking for a Strategy & Operations Manager to lead high-impact initiatives throughout the business as we continue to expand across the globe. You’ll use insight to solve challenges, scale processes, and deliver better outcomes for our customers. Watch this video from our team members about what goes into being a Strategy & Operations Manager at Revolut. Up to shape what's next in finance? Let's get in touch. What You’ll Be Doing Building and optimising scalable processes to continue our hyper-growth Leading and executing core infrastructure projects end to end Exploring and defining which projects the team should prioritise, and setting a timeline to reach goals quickly Launching credit products in new territories Working on projects to improve the monetisation and retention of existing credit products Searching for new features to provide a seamless customer experience Getting into the detail at an operational level, supporting our Credit team to deliver on objectives What You'll Need At least a 2:1 degree from a top university 4+ years of experience in a fast-paced environment Hands-on coding experience with SQL, Python, or R and to enjoy working with data A solid track record of taking ownership and leading complex projects The ability to break complex problems into smaller ones Natural curiosity and a will to make an impact An interest in the financial industry Building a global financial super app isn’t enough. Our Revoluters are a priority, and that’s why in 2021 we launched our inaugural D&I Framework, designed to help us thrive and grow everyday. We're not just doing this because it's the right thing to do. We’re doing it because we know that seeking out diverse talent and creating an inclusive workplace is the way to create exceptional, innovative products and services for our customers. That’s why we encourage applications from people with diverse backgrounds and experiences to join this multicultural, hard-working team. Important notice for candidates: Job scams are on the rise. Please keep these guidelines in mind when applying for any open roles. Only apply through official Revolut channels. We don’t use any third-party services or platforms for our recruitment. Always double-check the emails you receive. Make sure all communications are being done through official Revolut emails, with an @revolut.com domain. We won't ask for payment or personal financial information during the hiring process. If anyone does ask you for this, it’s a scam. Report it immediately. By submitting this application, I confirm that all the information given by me in this application for employment and any additional documents attached hereto are true to the best of my knowledge and that I have not wilfully suppressed any material fact. I confirm I have disclosed if applicable any previous employment with Revolut. I accept that if any of the information given ",
-   "criteria": {}
-  },
-  {
-   "id": "4499388112",
-   "title": "Executive Chef (familiar with Italian cuisine)",
-   "company": "St. Regis Hotels & Resorts",
-   "location": "Astana, Astana, Kazakhstan",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4499388112",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Kazakhstan [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4497955106",
-   "title": "Head of Payments(Russian Speaking Team)",
-   "company": "NDA",
-   "location": "Limassol, Cyprus",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4497955106",
-   "first_seen": "2026-12-09T18:40:08+00:00",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4498383665",
+   "first_seen": "2026-12-12T18:40:14+00:00",
    "searches": [
     "head of@Cyprus [remote]"
    ],
-   "remote": true,
-   "description": "📍Лимассол, Кипр 🏢Full-time office Задачи: Управление платёжным направлением и развитие команды PSP. Формирование стратегии и roadmap развития платёжной инфраструктуры. Поиск, оценка, подключение и интеграция новых платёжных решений. Обеспечение покрытия платёжными методами на текущих и новых GEO. Управление платёжной маршрутизацией, каскадами и распределением трафика между провайдерами. Анализ эффективности платёжных методов, повышение Approval Rate и конверсии платежей, оптимизация стоимости процессинга. Развитие функциональности Cashier и Back Office для управления платёжными процессами. Развитие платёжной аналитики, отчётности и системы мониторинга. Обеспечение стабильности платёжной инфраструктуры, управление инцидентами и минимизация платёжных рисков. Взаимодействие с платёжными провайдерами, проведение переговоров и оптимизация коммерческих условий. Постановка задач командам разработки, взаимодействие с Product, BI, Finance и Risk & Fraud. Требования: От 3 лет опыта работы с платежами в iGaming. Опыт управления командой или самостоятельного руководства платёжным направлением. Практический опыт работы с платёжными решениями на рынках Tier-1 и/или LATAM. Понимание специфики локальных платёжных методов, провайдеров и процессинга в указанных регионах. Практический опыт интеграции PSP, карточного процессинга и альтернативных платёжных методов (APM). Опыт работы с PaymentIQ (Devcode), Praxis, Payneteasy, PayAdmit или аналогичными платёжными платформами. Глубокое понимание логики платёжных интеграций, маршрутизации, каскадирования и распределения трафика. Опыт работы с платёжной аналитикой и оптимизации ключевых метрик. Понимание технической архитектуры платёжных решений и API-интеграций. Сильные аналитические, управленческие и коммуникационные навыки. Английский язык — от B2. Будет преимуществом: Опыт построения платёжной инфраструктуры с нуля и её масштабирования. Опыт запуска платёжных решений на новых GEO. Опыт работы с собственной iGaming-платформой. Опыт управления платежами нескольких брендов. Наличие собственной сети контактов среди PSP и платёжных партнёров.",
-   "criteria": {}
-  },
-  {
-   "id": "4497991430",
-   "title": "Head of Sales & Marketing (external client vacancy)",
-   "company": "PwC Cyprus",
-   "location": "Limassol, Cyprus",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4497991430",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true,
-   "description": "Head of Sales & Marketing (Ref: 543) Limassol, Cyprus The Client Galatariotis Group, a well-established local Group of Companies, specifically for its project Limassol East - a major development spanning 1,000,000 sqm of land in the area east of Limassol. Responsibilities This senior role combines commercial drive, strategic thinking and hands-on execution. The successful candidate will develop the Sales and Marketing function, build a sales team, lead direct sales, client engagement and integrated marketing for the Company's real estate developments. The successful candidate will make sales team staffing decisions and be accountable for meeting revenue targets. The role covers the full customer journey, from lead generation and conversion to client relationships and sales completion, while raising project visibility and supporting commercial objectives. Main responsibilities include: • Develop and implement integrated sales and marketing strategies for real estate projects and developments, aligned with the Company's commercial objectives • Manage direct sales activity across the Company's developments, responding to enquiries, qualifying prospects and converting leads into clients • Build and maintain strong relationships with prospective and existing clients, ensuring timely, professional follow-up throughout the customer journey • Conduct client meetings, presentations and property viewings, understand client requirements and recommend suitable solutions to support conversion • Coordinate the end-to-end sales process with internal teams and external advisers, progressing qualified opportunities from initial enquiry and negotiation through to completion • Maintain accurate records of leads, client interactions, pipeline activity and sales progress, and provide regular forecasts and updates to management for informed decisions • Support the positioning, branding and key messaging of each real estate development • Coordinate development launches and integrated campaigns across traditional and digital channels, from positioning and lead generation through to execution and ongoing sales support • Manage digital marketing activities, including social media, online advertising, email marketing, website content and campaigns designed to generate qualified leads • Coordinate sales and marketing materials, including brochures, presentations, project collateral, advertisements, signage and creative assets • Manage agencies and suppliers within agreed budgets, timelines and quality standards • Monitor market trends, competitor activity, the sales pipeline, lead conversion and campaign performance, recommending actions to improve commercial results Profile of the ideal candidate • University degree in Marketing, Business Administration , Real Estate or a relevant field • At least 7 years' experience in a role with similar responsibilities, specifically within Real Estate • Proven experience in direct sales, lead conversion, client follow-up and relationship management, ideally involving high-value products or services • Experience managing the full sales process from initial inquiry and qualification through client meetings, negotiation and completion • Strong commercial awareness and negotiation skills, with confidence working towards sales targets • Strong traditional and digital marketing knowledge, with experience developing campaigns that generate quality leads • Good understanding of digital advertising, social media, CRM and sales pipeline tools • Excellent communication, presentation and interpersonal skills, with the ability to build client trust • Proactive and customer-focused, with sound judgement and consistent follow-up • Strong planning and coordination skills, with the ability to manage priorities and stakeholders • Excellent command of English. Knowledge of Greek or Russian will be an advantage. Benefits An attractive remuneration package, according to qualifications and experience. Application deadline: 3 January 2027",
-   "criteria": {}
-  },
-  {
-   "id": "4497934843",
-   "title": "Head of Demand",
-   "company": "Adcash",
-   "location": "Cyprus",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4497934843",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true,
-   "description": "The Head of Demand is responsible for managing the relationship between the Adcash Advertising Network and its affiliates. Day-to-day responsibilities include revenue analysis, report generation, sales support for RFPs, troubleshooting, and communication with the sales team regarding the general status and overall health of the hub. This position is responsible for achieving profitable results through the sales team by fostering team development through motivation, coaching, skills development, and enhancement of product knowledge. This role offers a unique opportunity to take on broader commercial leadership responsibilities. By the end of 2027, the position will evolve into a Head of Sales role, leading both the Advertiser (ADV) and Publisher (PUB) sides of one of Adcash's value streams. What you will do... Drive advertiser acquisition and retention strategies. Closely monitor advertiser churn and identify the reasons behind it. Hold regular (weekly or biweekly) meetings with Advertiser Managers to review performance and goals. Maintain and develop the Key Account Management team by recruiting, selecting, onboarding, and training employees. Identify and develop new key business opportunities and negotiate beneficial deals. Work closely with the Customer Care department to continuously improve processes, increase efficiency, and enhance customer satisfaction. Work closely with the Finance team on billing setup and invoicing. Review and improve policies and oversee the validation of contracts (IOs, agreements, NDAs, etc.) and payment terms. Support the Management team in other related business areas when required (business plans, strategic roadmaps, etc.). Identify opportunities to increase revenue across portfolios and provide recommendations to the COO. Ensure that all teams globally have visibility into pending initiatives and the status of new products. Communicate with the COO to understand the needs of the sales team and identify opportunities to improve communication across teams. Ensure the quality of traffic coming from our advertisers by closely monitoring it in collaboration with the Compliance team and ensuring that our network remains free from fraudulent activities. Collaborate closely and maintain alignment with the Head of Supply to ensure that the guidelines and priorities of both the Demand and Supply teams are followed. Prioritize the most critical IT tasks together with the HOS and the COO. Take part in discussions related to product creation, development, and optimization. Collaborate with other management members and contribute to strategic company matters, tasks, and priorities. The life of an Adcasher includes… A supportive and friendly team where you can collaborate and grow Modern tech and equipment Flexible working conditions with hybrid options A pet-friendly, centrally located office in Tallinn Health and sports compensation Fun and memorable team events Access to an online learning platform for continuous development A shuttle program enabling work from our other offices A seniority program offering additional vacation days The compensation for this role includes a fixed salary of €80000–€95000 gross per year plus commission. About Adcash Adcash is a global online advertising platform with over 15 years of experience in the ad tech industry. We’re a people-first company where long-term growth, stability, and an open-minded culture truly matter. Many of our team members have been with us for 5+ years, reflecting the environment we’ve built together. With teams in Tallinn, Barcelona, and Sofia, we collaborate across cultures while maintaining a supportive and down-to-earth atmosphere. We value ownership, transparency, and continuous improvement in everything we do. Want to see our culture in action? Take a look at our Instagram account and discover what being an Adcasher is all about. #WildAboutAdcash Ready to take the next step in your career? We’d love to hear from you!",
-   "criteria": {}
-  },
-  {
-   "id": "4500445423",
-   "title": "Director mercadeo B2C",
-   "company": "Café Quindío S.A.S",
-   "location": "Armenia, Quindío, Colombia",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4500445423",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Armenia [remote]"
-   ],
-   "remote": true,
-   "description": "¿Tienes la capacidad de convertir una marca en una experiencia que las personas quieran vivir, recordar y repetir? Importante compañía del sector de alimentos y bebidas busca un(a) Director(a) de Mercadeo B2C con visión estratégica, sensibilidad por las tendencias y criterio comercial, para fortalecer la experiencia de marca y potenciar el crecimiento de sus puntos de venta. ¿Cuál será tu reto? Diseñar estrategias que impulsen el tráfico, la conversión y el ticket promedio de las tiendas. Liderar el calendario comercial, visual merchandising, planogramas y experiencias de marca. Gestionar el portafolio de productos, bebidas, pastelería y productos complementarios, buscando rentabilidad y diferenciación. Identificar tendencias de consumo, lifestyle y experiencias premium para convertirlas en oportunidades de negocio. Fortalecer la fidelización, el crecimiento de comunidad y los indicadores de same-store sales. Desarrollar iniciativas que fortalezcan la conexión y experiencia de los consumidores. ¿Qué buscamos en ti? Profesional en Mercadeo, Administración o Ingeniería Industrial. Deseable MBA o posgrado. Más de 5 años liderando estrategias de mercadeo en retail, con experiencia en tiendas físicas propias. Trayectoria en sectores aspiracionales como gastronomía, gourmet, hospitalidad, belleza, bienestar o cuidado personal. Dominio de P&L, márgenes, indicadores comerciales y desarrollo de business cases. Inglés avanzado y capacidad para liderar equipos de manera cercana e inspiradora. 📍 Ubicación: Armenia",
-   "criteria": {}
-  },
-  {
-   "id": "4483708687",
-   "title": "Factory Controller Team Leader",
-   "company": "Hitachi Energy",
-   "location": "Dosquebradas, Risaralda, Colombia",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4483708687",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Armenia [remote]"
-   ],
    "remote": true
   },
   {
-   "id": "4500443410",
-   "title": "Ejecutivo comercial",
-   "company": "Inter Rapidísimo",
-   "location": "Pereira, Risaralda, Colombia",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4500443410",
-   "first_seen": "2026-12-09T18:40:08+00:00",
+   "id": "4498707731",
+   "title": "Head of Growth",
+   "company": "behyve",
+   "location": "Ibiza, Balearic Islands, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4498707731",
+   "first_seen": "2026-12-12T18:40:14+00:00",
    "searches": [
-    "head of@Armenia [remote]"
-   ],
-   "remote": true,
-   "description": "En Pereira, Risaralda estamos buscando un Jefe de Zona Regional el cual va a garantizar el mantenimiento comercial, logístico, administrativo y financiero de los canales de venta y clientes de zona asignada, y la vinculación de aliados y flota vehicular, de acuerdo a los procesos y procedimientos, implementando estrategias de acompañamiento, control y seguimiento que permitan mejorar y mantener la promesa de servicio y los indicadores de cumplimiento y gestión. Lo que harás: ✔ Cumplimiento de objetivos y presupuesta asignado de vinculación y mantenimiento. (Conocer el presupuesto designado para la zona o nodo, conocer los objetivos definidos para los cargos que están bajo su liderazgo, realizar la vinculación de la flota vehicular, agencias o corresponsales para dar cumplimento a la estrategia definida, realizar seguimiento al presupuesto de venta asignado a cada uno de los canales de venta y clientes de la zona, con el fin identificar las desviaciones y reportar al jefe inmediato.) ✔Crecimiento de la marca y continuidad de negocio. (Capacitar permanentemente a los agentes comerciales en aplicativos, actualización de nuevos servicios y herramientas tecnológicas, para que los canales tengan información actualizada y vigente, mantener actualizado a su equipo de trabajo sobre cambios, novedades y afectaciones de la oferta de valor de los servicios, asegurar el cumplimiento de la oferta de valor ofrecida a vehículos, canales y clientes, e informar a su jefe inmediato cuando evidencie incumplimientos, realizar la capacitación de los canales de venta, clientes PAMI, DOMIS y asegurar que el conocimiento adquirido es reflejo de la marca.) ✔ Comercialización del ecosistema de servicios. (Conocer en su totalidad y dar a conocer a su equipo, canales y clientes el portafolio de servicios de la organización, realizar vinculación de canales de distribución, incluyendo la flota vehicular ( carros, motos, bicicletas) como apoyo operativo según necesidad de la organización, identificar las necesidades especificas de los potenciales vehículos a vincular y alinearlas con la oferta de valor que les ofrece la organización.) ✔ Definición y ejecución de planes de trabajo. ✔ Cumplimiento de indicadores de gestión y desempeño. ✔ Mantenimiento de canales de venta. ✔ Seguimiento y mejoras en servicio al cliente. ✔ Asignación, control y seguimiento a herramientas de trabajo para clientes y canales. ✔ Cumplimiento y visibilización de la excelencia operacional. Lo que necesitamos de ti: Tecnólogo en carreras Administrativas, logísticas, Mercadeo, Comerciales, Ingenierías o afines. 1 año de experiencia. Liderando procesos comerciales, administrativos y/o de control. Supervisando y/o acompañando puntos de venta comerciales y/o retail, elaborando y presentando informes de gestión y , cumpliendo indicadores de comerciales y de servicio . Vehículo con documentación al día y licencia vigente Conocimiento Estrategias comerciales: Medio Manejo Indicadores comerciales y de gestión: Alto MS Office: Alto Power BI y analisis de datos: Preferiblemente. Servicio al cliente: Alto. Técnicas de ventas Detalles de la oferta: Salario: $ 2.113.211 + Aux de transporte legal vigente + Rodamiento + $ 1.349.076 + Prestaciones de Ley Tipo de contrato: a termino fijo por 6 meses renovable de acuerdo a desempeño Modalidad: Presencial en Pereira, Risaralda Horarios: Lunes a Sábado (42 horas a la semana)",
-   "criteria": {}
-  },
-  {
-   "id": "4500451179",
-   "title": "Gestor de Marketing",
-   "company": "EVOLVE your English",
-   "location": "Armenia, Quindío, Colombia",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4500451179",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Armenia [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500224716",
-   "title": "Franchise Operations Manager - Spain",
-   "company": "TRIB3 NOTTINGHAM",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4500224716",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "business operations@Spain",
-    "strategy and operations@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Privacy Policy Job Openings Franchise Operations Manager - Spain Operations - Barcelona, Barcelona (Hybrid) Department Operations Employment Type Full-Time Minimum Experience Experienced About Us We are Tribute Brands – a portfolio of fitness and lifestyle concepts built to scale through franchising and tech. Through TRIB3 and PILAT3S, we’re making boutique group exercise more accessible, worldwide. The Role We’re looking for a commercially minded, analytical Franchise Operations Manager (Spain) to drive the performance our franchise network in Spain. You will review each studio’s financial performance and work with franchisees to maximise results, putting improvement plans in place where needed. You will also support new studios through to opening, ensuring each one is commercially ready for launch. The role requires credibility with business owners, strong business acumen and a willingness to travel. Key Responsibilities Analyse studio performance against KPIs, business plans and budgets, identifying deviations and their causes. Work with franchisees to define commercial strategy and improvement, plans and follow up to ensure effective implementation. Guide franchisees to build and manage studio budgets, including team structure, staffing levels and labour costs, tracking actuals against forecast. Act as the primary point of contact for franchisees across all operational matters. Deliver operational and commercial training to new franchisees and studio teams, equipping them to run a successful studio. Oversee the full opening process, from handover through to launch and post-opening support, ensuring each studio is set up for success. Support logistics, procurement and supplier management across the regional network. About You Fluent English and Spanish speaker. 3+ years of management experience in a multi-site, regional or similar role. Strong analytical and commercial skills, with the confidence to interpret studio numbers, P&Ls, business plans and budgets, and turn them into clear actions. Proven ability to work with business owners or franchisees and influence commercial performance. Strategic, organised and able to manage multiple priorities to tight deadlines. Willingness to travel to studios regularly. Exposure to property search and site selection is a plus. Boutique fitness or franchise experience is a plus. Link to This Job Location Barcelona, Barcelona (Hybrid) Department Operations Employment Type Full-Time Minimum Experience Experienced Privacy Policy Terms of Service © BambooHR All rights reserved.",
-   "criteria": {}
-  },
-  {
-   "id": "4500429511",
-   "title": "Responsable Corporativo / Operaciones",
-   "company": "Horizon Talent",
-   "location": "Sant Just Desvern, Catalonia, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4500429511",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "business operations@Spain",
-    "chief operating officer@Spain [remote]",
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "head of operations@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain"
-   ],
-   "description": "¿Quiénes somos? Compañía nativa digital con crecimientos anuales a doble dígito, situada en Sant Just Desvern, desde donde se gestiona la presencia online de diferentes marcas en los principales marketplaces globales, principalmente Amazon tanto vendor como seller, combinando agilidad digital con la solidez de una multinacional. Pertenece a un importante compañía del sector industrial, comprometidos con la innovación y calidad de sus productos con más de 30 años de experiencia. Es líder mundial en la fabricación de aparatos de climatización con presencia en más de 195 países. ¿Qué buscamos? Buscamos un/a Responsable Corporativo / Operaciones, que siendo la mano derecha del CEO de la compañía y del Ecommerce Director del Grupo, coordinará toda la gestión corporativa y operacional de la empresa, abarcando el área corporativa, administración , finanzas, fiscal y HR de la empresa, asegurando que nuestra operación en Amazon y otros marketplaces funcione sin fricciones a nivel administrativo y financiero. Tus principales responsabilidades serán: Gestión Financiera y Contable Supervisión de la contabilidad general y cierres financieros, de la mano del responsable contable Optimización de costes y control de márgenes comerciales en Amazon y otros marketplaces, en apoyo con los Brand Managers Administración y Compliance Coordinación de contratos, facturación y documentación legal. Relación con asesores fiscales y contables externos. Asegurar el cumplimiento de normativas fiscales y mercantiles en España y Europa. Supervisión de auditorías y reporting financiero junto con el Director General Optimización y Automatización Implementación de herramientas que mejoren la eficiencia administrativa y contable. Integración y transmisión de datos financieros de Amazon y marketplaces con el ERP de la empresa Logística y Operaciones Coordinación con el equipo logístico para garantizar la conciliación de stock y pedidos. Supervisión de facturación y liquidaciones en Amazon, evitando bloqueos administrativos. Apoyo a la Dirección General Apoyo al Director General en la elaboración de reportes y presentaciones e información al Consejo de Administración Apoyo en materia institucional y relaciones públicas Requisitos Experiencia previa de 4-6 años en roles similares en la gestión del área administrativa, financiera, de proyectos y/o operaciones de consultoría de negocio, big four, compañía del sector digital y/o retail. Conocimientos avanzados en contabilidad, fiscalidad y finanzas Perfil analítico, organizado y orientado a resultados. Capacidad para optimizar procesos administrativos / financieros. Capacidad para liderar proyectos de forma autónoma. Perfil organizado, proactivo y resolutivo, con visión estratégica. Nivel alto de inglés. ¿Qué ofrecemos? Formar parte de una empresa en pleno crecimiento dentro del grupo, empresa Fortune500 Salario competitivo , acorde a la experiencia y responsabilidades. Posibilidad de trabajo híbrido, compaginando presencial y teletrabajo Participación en la evolución y automatización de procesos administrativos en una de las marcas referentes del sector",
-   "criteria": {},
-   "remote": true
-  },
-  {
-   "id": "4500403731",
-   "title": "Responsable de Operaciones y Gestión",
-   "company": "La Tienda HOME",
-   "location": "Yecla, Región de Murcia, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4500403731",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "business operations@Spain"
-   ],
-   "description": "Sobre nosotros Con más de 20 años en el sector del descanso, la tapicería y el mobiliario de hogar, en La Tienda HOME seguimos trabajando en el desarrollo de nuestro modelo de negocio. Entendemos la relación con los fabricantes como una colaboración estrecha y a largo plazo. Por ello, desde el equipo de Selección de HOME gestionamos de forma directa este proceso para una empresa fabricante de tapicería y descanso ubicada en Yecla (Murcia). La empresa está ampliando y modernizando sus instalaciones productivas. Para organizar este crecimiento de forma estructurada, buscamos incorporar a un/a Responsable de Operaciones y Gestión: un perfil con capacidad analítica, criterio organizativo y soltura con herramientas digitales que trabaje junto a Dirección y Administración para optimizar los procesos, los costes y la operativa diaria. Requisitos Lo que buscamos en ti Formación académica: Grado Universitario en Administración y Dirección de Empresas (ADE), Economía, o Formación Profesional de Grado Superior en Administración y Finanzas / Gestión Industrial. Experiencia profesional: Mínimo de 3 a 5 años en puestos de gestión operativa, administración técnica o control de costes en empresas industriales y de manufactura (muy valorable procedencia del sector del mueble, tapicería, madera o industrias afines). Capacidad para implantar mejoras organizativas y digitales: Experiencia demostrable en identificar cuellos de botella e ineficiencias en papel o manuales, diseñar circuitos sencillos y conseguir que el equipo humano los adopte y utilice en su día a día. Solvencia numérica y análisis de costes: Dominio del cálculo analítico de costes, escandallos, mermas y márgenes, con capacidad para elaborar informes claros que permitan a la Dirección tomar decisiones operativas y comerciales con datos fiables. Dominio de herramientas técnicas: Nivel avanzado de Microsoft Excel (fórmulas complejas, tablas dinámicas y modelización de costes) y manejo fluido de software de gestión de producción y almacén. Autonomía, criterio y empatía: Capacidad para resolver incidencias cotidianas con sentido práctico y mantener un trato constructivo con el personal de taller y administración, colaborando de manera fluida y respetuosa con el equipo de trabajo existente. Te ofrecemos Detalles del puesto Ubicación: Yecla (Murcia) – oficinas técnicas y de fábrica de la empresa contratante. Modalidad de trabajo: Presencial. Tipo de contrato: Contrato indefinido a jornada completa (40 horas semanales). Horario de lunes a viernes intensivo de mañanas. Retribución salarial: Banda salarial bruta anual entre 24.000 € y 27.000 € (fijo). Convenio Colectivo de la Madera de la Región de Murcia. Fecha de incorporación prevista: Enero de 2027. Te ofrecemos Contratación directa e indefinida en la plantilla de una empresa industrial sólida, solvente y en plena fase de crecimiento. Trabajo con impacto directo: Un puesto con responsabilidad real donde las mejoras organizativas y digitales que propongas tendrán una aplicación práctica e inmediata en fábrica y administración. Entorno cercano: Comunicación directa con la Dirección de la fábrica, el equipo de planta y el soporte de las áreas corporativas. Estabilidad laboral: Un proyecto profesional a largo plazo en una empresa consolidada en su sector. Proceso de selección Revisión de candidaturas y CV por parte del equipo corporativo de selección de La Tienda HOME. Contacto telefónico inicial para compartir el contexto del puesto, resolver tus primeras dudas y alinear expectativas. Entrevista de profundización y caso práctico sencillo, enfocados en valorar tu experiencia práctica en gestión, digitalización, resolución de problemas y manejo de costes e indicadores básicos. Entrevista final presencial con la Dirección General de la fábrica. Incorporación prevista en enero de 2027, adaptándonos a los plazos de disponibilidad de la persona seleccionada. Funciones a desempeñar Tu misión Asumir la gestión analítica de costes y gestión, apoyan",
-   "criteria": {}
-  },
-  {
-   "id": "4467247087",
-   "title": "Quick Commerce Senior Planning Manager, EU CO Quick Commerce",
-   "company": "Amazon",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4467247087",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "business operations@Spain"
+    "growth lead@Spain"
    ]
   },
   {
-   "id": "4490864119",
-   "title": "A400M Business Manager",
-   "company": "Airbus Defence and Space",
-   "location": "Getafe, Community of Madrid, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4490864119",
-   "first_seen": "2026-12-09T18:40:08+00:00",
+   "id": "4498395995",
+   "title": "Adjunto/a a Dirección Comercial",
+   "company": "ieteam_",
+   "location": "Tolosa, Basque Country, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4498395995",
+   "first_seen": "2026-12-12T18:40:14+00:00",
    "searches": [
-    "business operations@Spain"
+    "commercial excellence@Spain"
    ]
-  },
-  {
-   "id": "4491790617",
-   "title": "Operations & Transformation Sr Analyst – Fleet After Sales & Services",
-   "company": "Openbank España",
-   "location": "Boadilla del Monte, Community of Madrid, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4491790617",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "business operations@Spain",
-    "strategy and operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4500401991",
-   "title": "DIRECTOR/A COMERCIAL CORPORATIVO/A",
-   "company": "Ayanet Recursos Humanos",
-   "location": "Azagra, Chartered Community of Navarre, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4500401991",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "commercial director@Spain",
-    "business unit director@Spain",
-    "head of sales@Spain",
-    "sales director@Spain",
-    "head of GTM@Spain [remote]",
-    "sales strategy@Spain"
-   ],
-   "description": "¿Quieres llevar la estrategia comercial de un grupo alimentario internacional mano a mano con la Dirección General , con una red de oficinas comerciales en 10 países y la libertad para marcar el rumbo del negocio en todos sus canales? Grupo Virto es una compañía familiar navarra fundada en 1984 y especializada en la producción y distribución de alimentos ultracongelados : verduras, legumbres, mezclas, arroces, y platos preparados con base vegetal, además de una amplia gama ecológica. Con sede central en Azagra (Navarra) , centros de producción próximos a las zonas de cultivo en varios países europeos y un equipo de más de 2.000 personas, el grupo es hoy una de las compañías de referencia en Europa en su sector. Para seguir impulsando su proyecto, busca incorporar a un/a Director/a Comercial Corporativo/a . ¿Qué te aportará esta posición? UNA POSICIÓN DE PRIMER NIVEL: Dependerás directamente de la Dirección General y trabajarás a su lado en las decisiones estratégicas del grupo. Una posición desde la que tendrás una influencia directa en cómo evoluciona la compañía en los próximos años. ESTRATEGIA CON IMPACTO REAL: Tendrás en tus manos la definición de la política comercial nacional e internacional: presupuestos, objetivos, indicadores, seguimiento y rentabilidad . Una posición en la que tus decisiones se ven reflejadas directamente en los resultados del negocio. UN MERCADO APASIONANTE Y GLOBAL: Trabajarás en el mundo de la alimentación saludable, con un producto ligado al campo y a las zonas de cultivo. Estarás presente en ferias internacionales , viajarás y conocerás de primera mano clientes y mercados de distintos países. VISIÓN COMPLETA DE TODOS LOS CANALES: El grupo trabaja con la gran distribución , que tiene un peso importante en su negocio, pero también con hostelería y restauración (foodservice) e industria. Podrás diseñar una estrategia con una visión global de todos ellos. UNA ESTRUCTURA COMERCIAL INTERNACIONAL: Liderarás un equipo de más de 30 personas , entre la sede de Azagra y las oficinas comerciales de Francia, Reino Unido, Alemania y Polonia , y contarás con el respaldo de los departamentos de Marketing, I+D, Calidad, Planificación o Finanzas y de todos los centros del grupo. UN GRUPO SÓLIDO QUE MIRA AL FUTURO: Más de 40 años de trayectoria, la integración de Oerlemans Foods en Países Bajos, un Centro de Innovación propio y una inversión constante en tecnología en sus plantas: bases firmes para un proyecto con mucho recorrido. ¿Qué tendrás que hacer? Tu misión será definir, dirigir y coordinar la política comercial del grupo a nivel nacional e internacional, asegurando el servicio y la satisfacción del cliente, la rentabilidad del negocio y la consecución de los objetivos estratégicos. Dependerás directamente de la Dirección General y, para ello, contarás con un equipo de más de 30 personas entre la sede central y las oficinas comerciales del grupo en Francia, Reino Unido, Alemania y Polonia, con quienes trabajarás codo a codo. Tus funciones principales serán: •Diseñar y desplegar la estrategia comercial y los objetivos anuales del área, alineados con la estrategia corporativa. •Elaborar los presupuestos de venta , trasladar los objetivos al equipo, seguir su grado de cumplimiento y aplicar las medidas correctoras necesarias. •Definir, medir y controlar los indicadores (KPIs) clave para la toma de decisiones, analizando la evolución de las ventas, las desviaciones y la rentabilidad por cliente, canal y mercado. •Dirigir las delegaciones comerciales , implantando procedimientos de trabajo homogéneos y dando apoyo comercial y seguimiento a la actividad con clientes. •Impulsar la mejora de la gestión y los procesos de venta , buscando una forma de trabajar más eficiente y orientada a resultados en toda el área. •Liderar la relación con los clientes clave , visitándolos y garantizando una respuesta ágil a sus necesidades e incidencias. •Supervisar la actividad comercial en su vertiente logística, administrativa y ",
-   "criteria": {},
-   "remote": true
-  },
-  {
-   "id": "4500259007",
-   "title": "Director Comercial",
-   "company": "Robert Walters",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4500259007",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "commercial director@Spain",
-    "sales director@Spain",
-    "head of sales@Madrid, Community of Madrid, Spain"
-   ],
-   "description": "Compañía multinacional líder en el sector de marketing digital y soluciones tecnológicas, busca Director Comercial para incorporar en su sede principal situada en Madrid. Se requiere: - Al menos 10 años de experiencia en el área comerical, de los cuales al menos 5 años deben ser gestionando equipos comerciales. - Sólida experiencia definiendo e implementando estrategias comerciales alineadas con las necesidades y objetivos de negocio. - Experiencia gestionando presupuestos, cuenta de resultados y rentabilidad del área. - Experiencia negociando y desarrollando acuerdos comerciales. - Muy valorable experiencia en el área de Marketing Digital así como en agencias o consultoras nicho del área. - Excelentes skills de negociación, trabajo en equipo, orientación a resultados y liderazgo. - Nivel de inglés alto. Se ofrece: - Incorporación a compañía líder en su sector en constante crecimiento y evolución. - Posición clave dentro de la organización, siendo parte del Comité de Dirección y gestionando la cuenta de resultados así como los equipos comerciales. - Plan de carrera atractivo. - Paquete salarial (fijo + variable) muy competitivo en función de la experiencia aportada. - Teletrabajo varios días por semana + horario flexible para garantizar una correcta conciliación. - Ubicación en el centro de Madrid. Si crees que puedes encajar, inscríbete o contacta conmigo en carmen.rodriguez@robertwalters.com",
-   "criteria": {}
-  },
-  {
-   "id": "4500446274",
-   "title": "Director/a de Desarrollo de Negocio",
-   "company": "Ziorem",
-   "location": "Greater Madrid Metropolitan Area",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4500446274",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "commercial director@Spain",
-    "business unit director@Spain",
-    "sales director@Spain",
-    "head of GTM@Spain [remote]",
-    "head of business development@Spain",
-    "sales strategy@Spain"
-   ],
-   "description": "En Ziorem somos especialistas en Ingeniería y Tecnología . Aportamos talento especializado a través de soluciones flexibles adaptadas a la necesidad de nuestros clientes. Nuestro cliente, empresa tecnológica especializada en el desarrollo y comercialización de productos aeronáuticos de alta tecnología, busca incorporar un/a Director/a de Desarrollo de Negocio . Será responsable de liderar la estrategia y actividad comercial, impulsando el crecimiento y posicionamiento de la empresa a nivel nacional e internacional. FUNCIONES Definir y ejecutar la estrategia comercial internacional, estableciendo prioridades por regiones, líneas de producto y segmentos de clientes, e impulsando el crecimiento en los mercados actuales y nuevos territorios. Desarrollar y consolidar el canal internacional de venta indirecta, identificando, seleccionando y fidelizando fabricantes aeronáuticos (OEM), integradores de sistemas y partners estratégicos, negociando acuerdos y estableciendo planes comerciales conjuntos. Gestionar grandes cuentas y clientes estratégicos, desarrollando relaciones comerciales de alto nivel y liderando oportunidades complejas desde su identificación hasta la negociación y adjudicación de contratos, incluyendo la definición de propuestas económicas y condiciones comerciales. Impulsar el posicionamiento y la comercialización de productos tecnológicos de elevada complejidad, trasladando sus capacidades técnicas a propuestas de valor adaptadas a las necesidades de los clientes. Dirigir los distintos equipos internacionales estableciendo objetivos, responsabilidades y mecanismos de seguimiento del rendimiento comercial. Definir la estrategia de mercado, coordinando acciones de generación de demanda, campañas con partners, materiales comerciales, ferias y demostraciones internacionales. Gestionar los objetivos de facturación, presupuestos comerciales y previsiones de ventas, supervisando los principales indicadores de rendimiento y coordinándose transversalmente con las demás áreas, para alinear las oportunidades comerciales con las capacidades de la compañía y los requisitos aplicables a cada mercado. EXPERIENCIA Experiencia comercial internacional de 7-8 años o más en compañías de diseño y fabricación de productos de alta complejidad tecnológica, con responsabilidades de liderazgo en Ventas, Marketing o Desarrollo de Negocio. Experiencia contrastada en dirección y gestión de equipos comerciales . Visión de producto y experiencia demostrable en la comercialización de productos tecnológicos de alto valor añadido y complejidad técnica . Experiencia en gestión de ciclos de venta complejos B2B o B2G, negociación de propuestas comerciales y desarrollo de oportunidades internacionales. Valorable experiencia en sector Aeronáutica y Defensa. FORMACIÓN Titulación universitaria, preferiblemente en Ingeniería de Telecomunicaciones, Aeronáutica, Aeroespacial, Electrónica o disciplinas técnicas afines. Se valorarán titulaciones complementarias en ADE, Comercio Internacional o similares. IDIOMAS Español: nivel alto (imprescindible) Inglés: nivel alto (imprescindible).",
-   "criteria": {},
-   "remote": true
-  },
-  {
-   "id": "4498302291",
-   "title": "Director/a Comercial Nacional",
-   "company": "Airos Delicatessen",
-   "location": "Martorell, Catalonia, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4498302291",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "commercial director@Spain",
-    "head of sales@Barcelona, Catalonia, Spain",
-    "sales director@Spain",
-    "sales director@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Grupo Airos, empresa especializada en la elaboración de productos sin gluten, está iniciando una nueva etapa de crecimiento y transformación. Recientemente, se ha incorporado un grupo inversor con una meta clara: convertirnos en el productor líder del sector sin gluten . Este nuevo impulso, junto con la incorporación de Esgir al Grupo, abre una etapa de importantes retos y oportunidades. En este contexto, buscamos incorporar talento que quiera formar parte de este proyecto y contribuir a construir el futuro de Grupo Airos. Para ello buscamos a un/a KAM con una trayectoria sólida en cuentas clave de retail que quiera dar el salto a la dirección comercial y liderar ese crecimiento desde primera línea. Como Director/a Comercial, tu misión será abrir nuevo negocio para Airos y Esgir: captar nuevos clientes, canales y oportunidades, llevando personalmente la relación con las cuentas clave de la distribución, y coordinar al equipo de KAM para alcanzar los objetivos de facturación, margen y cuota de mercado del grupo. Es un puesto de dirección muy pegado al cliente y al terreno. Funciones: Captación activa de nuevos clientes y canales: prospección, apertura de puertas y cierre de acuerdos con cadenas de retail y gran distribución. Gestión directa y negociación con las cuentas clave del grupo (referenciaciones, surtido, promociones y planes anuales). Coordinar, motivar y desarrollar al equipo de KAM. Definir y ejecutar, junto con la Dirección General, el plan comercial nacional del grupo. Impulsar la integración y las sinergias comerciales entre Airos y Esgir. Representación de Grupo Airos en ferias, congresos y eventos del sector y networking activo en asociaciones sectoriales para generar nuevas oportunidades de negocio. Requisitos: Experiencia mínima de 5 años como KAM en alimentación / gran consumo, gestionando cuentas clave de retail y gran distribución. Perfil hunter demostrable: historial de apertura de nuevos clientes, nuevas referenciaciones y crecimiento de cuentas. Se valorará conocimiento del canal Horeca y experiencia previa trabajando con distribuidores Horeca, cash & carry, cadenas hoteleras y grupos de restauración. Se valorará experiencia coordinando a otros KAM o liderando proyectos comerciales. No es imprescindible haber dirigido un departamento comercial. Se valorará experiencia coordinando a otros KAM o liderando proyectos comerciales. No es imprescindible haber dirigido un departamento comercial. Estudios universitarios. Grado en Administración y Dirección de Empresas, Marketing, Comercio o equivalentes. Se valorará formación en dirección comercial o MBA. Castellano y catalán. Se valorará inglés de nivel alto. Ofrecemos: La oportunidad de dar el salto a la dirección comercial con el respaldo de un grupo inversor y la ambición de liderar el sector sin gluten. Contratación estable en una empresa en pleno crecimiento. Posibilidades reales de promoción interna y desarrollo profesional. Ambiente de trabajo dinámico y colaborativo, con un equipo comprometido. Ubicación en Martorell (Barcelona).",
-   "criteria": {}
-  },
-  {
-   "id": "4499336457",
-   "title": "CCO Mueble",
-   "company": "W Hunt España",
-   "location": "Alicante, Valencian Community, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4499336457",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "commercial director@Spain",
-    "VP sales@Spain [remote]",
-    "head of sales@Spain",
-    "head of GTM@Spain [remote]",
-    "head of business development@Spain"
-   ],
-   "description": "Director Comercial Internacional Importante empresa internacional especializada en mobiliario , con presencia consolidada en los segmentos residencial premium y hospitality, busca incorporar un/a Director/a Comercial para liderar la profesionalización y el crecimiento de su organización comercial internacional. La posición tendrá un papel clave en la definición y ejecución de la estrategia comercial en Europa, Oriente Medio, África y Asia, reforzando el posicionamiento de la marca en mercados y proyectos de alto valor añadido. Responsabilidades Liderar la actividad comercial internacional y coordinar a los equipos de ventas propios y externos en las zonas asignadas. Definir, junto con Dirección, los objetivos de ventas, presupuestos, previsiones y planes comerciales anuales. Diseñar procesos comerciales, mejorar la calidad del pipeline y asegurar una gestión rigurosa del CRM, los indicadores y el reporting. Desarrollar, acompañar y profesionalizar al equipo comercial, potenciando el talento interno y una cultura de exigencia, colaboración y mejora continua. Gestionar y desarrollar clientes estratégicos, distribuidores y prescriptores, identificando nuevas oportunidades de negocio. Participar en la elaboración, negociación y cierre de propuestas comerciales de alto valor. Impulsar relaciones con arquitectos, interioristas, estudios de diseño, distribuidores premium y clientes del sector hospitality. Trabajar de forma coordinada con Marketing para reforzar el posicionamiento internacional de la marca. Analizar la rentabilidad de operaciones, márgenes, descuentos y evolución de los mercados para priorizar decisiones comerciales. Perfil requerido (H/M/D) Entre 10 y 15 años de experiencia en posiciones comerciales, desarrollo de negocio y negociación. Al menos 5 años liderando equipos comerciales internacionales, con capacidad real de estructurar, coordinar y desarrollar personas. Experiencia en gestión por objetivos, forecast, márgenes, KPIs, CRM y reporting comercial. Perfil estratégico, analítico y orientado a resultados, con capacidad para convertir planes en ejecución. Excelentes habilidades de comunicación, negociación y relaciones institucionales, con una presencia profesional acorde a un entorno premium. Persona autónoma, organizada, digital y adaptable, con mentalidad global y sensibilidad multicultural. Inglés nivel C1 imprescindible. Disponibilidad para viajar aproximadamente entre un 40 % y un 50 % del tiempo. Se valorará positivamente Experiencia en mobiliario premium, diseño contract, interiorismo o proyectos high-end. Conocimiento del canal de prescripción: arquitectos, interioristas y estudios de diseño. Experiencia en venta consultiva, proyectos llave en mano y ciclos de decisión largos. Conocimiento de los mercados de España, Europa, Oriente Medio o África. Experiencia en el segmento hospitality y red de contactos en distribuidores de mobiliario de alta gama. Conocimiento de árabe, especialmente para posiciones orientadas a Oriente Medio. Condiciones Paquete retributivo compuesto por salario fijo y variable, acorde con la experiencia aportada. Gastos de viaje cubiertos. Posición de alto impacto dentro de un proyecto internacional, sólido y en fase de crecimiento.",
-   "criteria": {},
-   "remote": true
-  },
-  {
-   "id": "4499350192",
-   "title": "Director/a de Desarrollo de Negocio CAE",
-   "company": "Grupo Aconser",
-   "location": "Granada, Andalusia, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4499350192",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "commercial director@Spain",
-    "business unit director@Spain",
-    "head of business development@Spain",
-    "sales strategy@Spain"
-   ],
-   "description": "Por qué elegirnos Vivendio Grupo Aconser es una empresa con más de 15 años de trayectoria en el sector de la rehabilitación energética, las reformas integrales y las instalaciones. Tenemos tres delegaciones ubicadas en Granada, Sevilla y Madrid desde donde damos soporte a nuestra área de actuación que es la mitad sur peninsular. Queremos contribuir con la sociedad siendo sostenibles, innovadores y expertos en todo lo que hacemos. Además, pertenece a Grupo Aconser, un grupo diversificado tanto geográfica como funcionalmente con varias líneas de negocio. Buscamos una persona capaz de transformar oportunidades de eficiencia energética en negocio recurrente y rentable, desarrollar alianzas y liderar la actividad comercial a nivel nacional. Qué buscamos Tu misión Reportando a la Dirección General CAE, liderarás el desarrollo del negocio y la estrategia comercial, coordinando los delegados comerciales de las diferentes zonas y trabajando con el resto de departamentos de la empresa. Tu objetivo será generar una cartera diversificada de clientes y colaboradores y convertirla en operaciones viables , con seguimiento del volumen, margen y avance hasta su monetización. Funciones Principales Definir y ejecutar el plan comercial y de desarrollo de negocio CAE junto con la Dirección General. Identificar, proponer y desarrollar canales de captación, alianzas y acuerdos con instaladores, ingenierías, consultoras, entidades financieras y otros colaboradores. Dirigir al equipo comercial territorial, establecer objetivos y acompañar las negociaciones y cierres relevantes. Captar y desarrollar grandes cuentas en los sectores industrial, terciario, residencial, transportes y agropecuario. Evaluar nuevas líneas de negocio junto con el responsable técnico, considerando su viabilidad, rentabilidad y capacidad de ejecución hasta su aprobación por la Dirección General. Preparar y negociar propuestas económicas dentro de los criterios aprobados por Dirección. Coordinar el traspaso de las oportunidades al departamento técnico y realizar seguimiento hasta su cierre comercial. Supervisar el uso del CRM y analizar indicadores de captación, conversión, cartera, ventas y margen. Representar a Vivendio en reuniones con clientes, jornadas técnicas y encuentros sectoriales. Experiencia sólida en desarrollo de negocio o dirección comercial en eficiencia energética, servicios energéticos, instalaciones, ingeniería o ámbitos relacionados. Trayectoria en venta consultiva B2B, negociación de acuerdos y desarrollo de colaboradores. Experiencia coordinando equipos comerciales y gestionando objetivos y previsiones de venta. Capacidad para comprender propuestas técnicas y analizar su impacto económico. Orientación a resultados, criterio para priorizar oportunidades y capacidad de organización y seguimiento. Disponibilidad para desplazamientos a nivel nacional. Valoraremos especialmente el conocimiento del Sistema CAE, la experiencia en empresas de servicios energéticos y una red de contactos en sectores vinculados a inversiones de eficiencia energética. La formación técnica o de gestión empresarial será valorable, junto con la experiencia acreditada. Qué ofrecemos Un papel relevante en el desarrollo de la actividad CAE de Grupo Aconser. Participación directa en la definición de la estrategia comercial y las nuevas líneas de negocio. Colaboración con un equipo técnico especializado. Un proyecto con alcance nacional y relaciones con clientes y colaboradores de distintos sectores.",
-   "criteria": {}
-  },
-  {
-   "id": "4490483510",
-   "title": "DIRECTOR/A DE VENTAS Y OPTIMIZACIÓN COMERCIAL | SALES TRANSFORMATION",
-   "company": "Universidad Europea",
-   "location": "Villaviciosa de Odón, Community of Madrid, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4490483510",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "commercial director@Spain",
-    "head of revenue operations@Spain",
-    "head of monetization@Spain [remote]",
-    "head of growth@Spain [remote]",
-    "head of growth@Madrid, Community of Madrid, Spain",
-    "sales operations@Spain",
-    "sales strategy@Spain",
-    "revenue operations@Madrid, Community of Madrid, Spain"
-   ],
-   "remote": true,
-   "description": "¿Tenés experiencia liderando grandes equipos comerciales y transformando procesos de ventas para mejorar su eficiencia y resultados? En Universidad Europea buscamos incorporar un/a Director/a de Operaciones y Optimización Comercial que combine una sólida trayectoria en dirección de ventas con experiencia en transformación comercial, optimización de procesos y digitalización. Buscamos un perfil estratégico, con visión de negocio, capacidad de liderazgo y experiencia impulsando mejoras tangibles en la productividad y los resultados comerciales. ¿Cuál será tu misión? Liderar la estrategia de optimización y transformación de nuestras operaciones comerciales, impulsando la eficiencia de los equipos de ventas, la mejora de la conversión y la evolución de nuestros procesos mediante el uso de datos, tecnología y automatización. ¿Cuáles serán tus principales responsabilidades? - Liderar la optimización de operaciones comerciales de gran dimensión, impulsando mejoras en productividad, eficiencia y resultados. - Diseñar e implementar estrategias de transformación y mejora continua de los procesos de ventas. - Analizar y optimizar el funnel comercial, identificando oportunidades para incrementar la conversión y mejorar la captación. - Impulsar proyectos de digitalización, automatización e inteligencia artificial aplicados a los procesos comerciales. - Definir indicadores de rendimiento (KPIs) y desarrollar modelos de seguimiento que faciliten la toma de decisiones estratégicas. - Identificar oportunidades de mejora en los modelos de gestión comercial, herramientas y metodologías de trabajo. - Colaborar transversalmente con los equipos de Ventas, Marketing, Tecnología y Operaciones para impulsar iniciativas de alto impacto. ¿Qué buscamos? Requisitos imprescindibles: - Experiencia consolidada en posiciones de Dirección Comercial, Dirección de Operaciones Comerciales, Sales Operations o Sales Transformation. - Experiencia demostrable liderando equipos comerciales numerosos, con responsabilidad sobre su gestión, productividad y resultados. - Trayectoria impulsando proyectos de optimización, transformación y mejora de procesos comerciales, con resultados medibles. - Experiencia en entornos comerciales de gran volumen, con foco en captación, conversión y eficiencia operativa. - Nivel de inglés avanzado (C1 o equivalente), con capacidad para desenvolverse profesionalmente en entornos internacionales. - Capacidad de interlocución con alta dirección y visión estratégica de negocio. Valoraremos especialmente: - Experiencia en grandes compañías B2C, telecomunicaciones, seguros, banca, servicios o sectores con operaciones comerciales complejas. - Conocimiento de CRM, Salesforce y herramientas de automatización comercial. - Experiencia implantando soluciones de inteligencia artificial, Speech Analytics o analítica avanzada aplicada a ventas. - Experiencia liderando proyectos de transformación comercial en entornos multinacionales. ¿Qué te ofrecemos? - Una posición estratégica con impacto directo en el crecimiento del negocio. - La oportunidad de liderar la transformación y optimización de nuestras operaciones comerciales. - Alta exposición a la dirección y participación en decisiones estratégicas. - Contrato indefinido. - Modelo de teletrabajo. - Seguro médico privado. - Retribución flexible. - Descuentos en formación para vos y tus familiares. - Un entorno dinámico, colaborativo y con oportunidades de desarrollo profesional. Ubicación: Campus de Villaviciosa de Odón, Madrid. Si contás con experiencia liderando grandes equipos de ventas y te apasiona transformar operaciones comerciales para conseguir mejores resultados, queremos conocerte. #SalesLeadership #SalesOperations #CommercialTransformation #SalesOptimization #SalesDirector #DigitalTransformation #Hiring #UE",
-   "criteria": {}
-  },
-  {
-   "id": "4486310464",
-   "title": "Director, Site Enablement Solutions",
-   "company": "IQVIA",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4486310464",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "commercial director@Spain",
-    "sales director@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4500410036",
-   "title": "Director of Sales Marketing",
-   "company": "COREcruitment Ltd",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4500410036",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "commercial director@Spain",
-    "head of growth@Spain [remote]",
-    "head of growth@Barcelona, Catalonia, Spain",
-    "sales director@Barcelona, Catalonia, Spain",
-    "head of GTM@Spain [remote]",
-    "head of sales@Barcelona, Catalonia, Spain"
-   ],
-   "remote": true,
-   "description": "Location : Barcelona Salary: Negotiable Start: ASAP Languages: Spanish, English I am looking for a self-driven Director of Sales & Marketing to lead commercial growth of my clients hospitality business. You know the local market inside out, understand every demand segment, and enjoy steering a team toward ambitious targets. About the Role You will own the sales and marketing strategy for the property. Your goal is to maximise revenue across all segments, strengthen our position in the local market, and build lasting relationships with clients, partners, and local businesses. You will lead the sales and marketing team day to day. You will work closely with Operations, Revenue Management, Events, and Finance so that commercial plans are realistic, profitable, and well delivered. What You Will Do Develop and deliver the annual sales and marketing plan, with clear revenue targets for each segment. Lead, coach, and motivate the sales and marketing team, setting priorities and holding people accountable for results. Grow business across MICE, corporate, leisure, groups, weddings and social events, and other relevant segments. Build and maintain a strong network of corporate accounts, agencies, event planners, and local partners. Monitor the local market, competitors, and demand trends, and adapt strategy quickly. Plan and run marketing activity across digital, social media, CRM, PR, partnerships, and local promotion. Work with Revenue Management on pricing, forecasting, and channel mix. Manage the sales and marketing budget and report on performance and return on investment. Represent the hotel at events, trade shows, site visits, and client functions. What We Are Looking For Proven experience in a senior sales and marketing role in hospitality, ideally in a hotel or similar venue. Strong knowledge of the local market and an existing network of corporate and MICE contacts. Experience leading and developing a team. A solid grasp of both sales and marketing, from lead generation and negotiation to brand and digital activity. Familiarity with every key segment: MICE, leisure, corporate, groups, and events. A self-starter who sets their own direction and delivers without close supervision. Flexibility with working hours, including evenings, weekends, and client events when business needs it. Commercial awareness, with confidence working with budgets and performance data. Excellent communication and relationship skills.",
-   "criteria": {}
-  },
-  {
-   "id": "4499330820",
-   "title": "Head of Sales - Rigid Packaging",
-   "company": "W Executive España",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4499330820",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "commercial director@Spain",
-    "VP sales@Spain [remote]",
-    "head of sales@Spain",
-    "sales director@Barcelona, Catalonia, Spain",
-    "head of GTM@Spain [remote]",
-    "head of business development@Spain",
-    "sales strategy@Spain",
-    "head of sales@Worldwide [remote]",
-    "head of sales@European Union [remote]",
-    "head of sales@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Please note: Experience in rigid packaging is a must-have for this specific role. We are partnering with a multinational company specializing in food packaging (rigid) to recruit a Head of Sales . The successful candidate will lead the sales function, shape commercial strategy, and deliver profitable growth. This role combines team leadership, new business development, and strategic customer management, working closely with cross-functional teams to deliver strong commercial and service performance. Key responsibilities Drive commercial strategy: Translate business objectives into actionable sales plans, delivering revenue, profitability, and sustainable year-over-year growth. Lead and develop the sales team: Coordinate direct reports’ activities, set clear priorities, and coach the team on sales effectiveness. Maintain close communication with senior management to ensure timely and accurate information flow. Accelerate business development: Lead the acquisition of new accounts and expansion of existing business through networking, prospecting, and structured account development. Strengthen customer relationships: Build lasting, trust-based partnerships with key customers and guide the team in managing complex accounts and addressing customer needs. Lead negotiations: Orchestrate commercial negotiations, securing agreements that support the company’s strategic and financial objectives. Monitor market developments: Maintain a detailed understanding of the packaging landscape and the relevance of the company’s portfolio. Track competitor strategies, pricing, and product performance to inform commercial decisions. Manage performance: Review revenue, profitability, working capital, and operational KPIs, leading improvement actions where required. Report business results: Present monthly updates on sales growth, new business opportunities, profitability, and service performance, including on-time, in-full delivery (OTIF) and quality complaint handling. Oversee forecasting and receivables: Ensure accurate sales forecasts to support planning and work with the credit department to manage accounts receivable. Grow the sales pipeline: Embed disciplined pipeline management and effective use of CRM tools to improve opportunity visibility and conversion. Lead cross-functional collaboration: Partner with Innovation, Product Management, Planning, Operations, and Quality to meet customer needs and enhance sales and profitability. Champion continuous improvement: Identify opportunities to improve processes, resource efficiency, quality, and service delivery, supporting business continuity and reducing operational losses. Ensure compliance: Fulfil applicable management system requirements and undertake additional responsibilities consistent with the role. Candidate profile A proven track record in senior B2B sales leadership within packaging, ideally serving food-sector customers. Demonstrated success in developing commercial strategies, delivering profitable growth, and winning new business. Experience leading, coaching, and developing high-performing sales teams. Strong strategic account management and negotiation skills, including experience with complex customers. Commercial and financial acumen, with confidence managing forecasts, margins, working capital, and performance indicators. A structured, data-informed approach to CRM and pipeline management. The ability to build trust with customers and influence stakeholders across functions. A proactive, accountable leadership style and a commitment to continuous improvement. Interested? Apply through LinkedIn to discuss this opportunity with our recruitment team. All applications and conversations will be handled confidentially.",
-   "criteria": {},
-   "remote": true
   },
   {
    "id": "4483880104",
@@ -8824,7 +8778,8 @@
    "searches": [
     "sales director@Spain",
     "sales director@Barcelona, Catalonia, Spain",
-    "head of sales@Barcelona, Catalonia, Spain"
+    "head of sales@Barcelona, Catalonia, Spain",
+    "commercial director@Spain"
    ]
   },
   {
@@ -10170,238 +10125,6 @@
    "remote": true
   },
   {
-   "id": "4500010985",
-   "title": "Technical Product Manager",
-   "company": "FIS",
-   "location": "Strovolos, Nicosia, Cyprus",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4500010985",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499885447",
-   "title": "Product Owner - IB",
-   "company": "CFI Financial Group",
-   "location": "Limassol, Cyprus",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499885447",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499849053",
-   "title": "Business Analyst (Contract Position)",
-   "company": "GRS Recruitment",
-   "location": "Nicosia, Cyprus",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499849053",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499823695",
-   "title": "Product Manager",
-   "company": "Sopharma",
-   "location": "Tashkent, Uzbekistan",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499823695",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Uzbekistan [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4483554679",
-   "title": "Key Client Executive Central ASIA",
-   "company": "Dassault Systèmes",
-   "location": "Almaty, Almaty, Kazakhstan",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4483554679",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Kazakhstan [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4491130708",
-   "title": "Head of IFRS 9 Expected Credit Loss & Impairment",
-   "company": "Salmon Group Ltd",
-   "location": "Kazakhstan",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4491130708",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Kazakhstan [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499825761",
-   "title": "财务总监 Finance Director (MNC, budgeting, HK listed)",
-   "company": "Gateway Search",
-   "location": "Almaty, Kazakhstan",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499825761",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Kazakhstan [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4484002857",
-   "title": "Lead Electrical Engineer (KZ nationals)",
-   "company": "Wood",
-   "location": "Atyrau, Atyrau Region, Kazakhstan",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4484002857",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Kazakhstan [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4496833987",
-   "title": "Начальник шахты",
-   "company": "KAZ Minerals",
-   "location": "Şemonaïxa, East Kazakhstan Region, Kazakhstan",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4496833987",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Kazakhstan [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4497458996",
-   "title": "Руководитель выставочных проектов",
-   "company": "United Expo Event",
-   "location": "Astana, Astana, Kazakhstan",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4497458996",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Kazakhstan [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4492389776",
-   "title": "TürkBankası’nda Liderlik Yolculuğuna Katılın",
-   "company": "TürkBankası",
-   "location": "Nicosia, Nicosia, Cyprus",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4492389776",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499487339",
-   "title": "General Manager - Product Engineering",
-   "company": "Pepperstone",
-   "location": "Limassol, Limassol, Cyprus",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499487339",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4491130703",
-   "title": "Head of IFRS 9 Expected Credit Loss & Impairment",
-   "company": "Salmon Group Ltd",
-   "location": "Nicosia, Nicosia, Cyprus",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4491130703",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499011881",
-   "title": "Head of Compliance, Cyprus",
-   "company": "Nuvei",
-   "location": "Nicosia, Nicosia, Cyprus",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499011881",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499855962",
-   "title": "Data Engineering Team Lead",
-   "company": "Travelier",
-   "location": "Armenia Metropolitan Area",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499855962",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Armenia [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4496869603",
-   "title": "Coordinador Transformación de la Operación",
-   "company": "Audifarma S.A",
-   "location": "Pereira, Risaralda, Colombia",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4496869603",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Armenia [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500063168",
-   "title": "Business & Operations Manager",
-   "company": "YOUNG",
-   "location": "Valencian Community, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4500063168",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "business operations@Spain"
-   ]
-  },
-  {
-   "id": "4481817613",
-   "title": "Operations Manager - Core Ops | EMEA",
-   "company": "Deel",
-   "location": "Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4481817613",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "business operations@Spain"
-   ]
-  },
-  {
    "id": "4495979565",
    "title": "Director/a de Delegación – Gipuzkoa",
    "company": "VYNE HR",
@@ -11052,149 +10775,6 @@
    "remote": true
   },
   {
-   "id": "4484061126",
-   "title": "AI Producer",
-   "company": "Playrix",
-   "location": "Serbia",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4484061126",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Serbia [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4498077685",
-   "title": "Software Project Manager",
-   "company": "Quectel",
-   "location": "Belgrade, Serbia",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4498077685",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Serbia [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4490601678",
-   "title": "Lead Product Manager, Platform & Surfaces",
-   "company": "Fundraise Up",
-   "location": "Cyprus",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4490601678",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4490196629",
-   "title": "Head of Product, Exchange-Traded Products",
-   "company": "Tickmill",
-   "location": "Limassol, Cyprus",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4490196629",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4490411641",
-   "title": "Head of Product, Prediction Markets",
-   "company": "Tickmill",
-   "location": "Limassol, Cyprus",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4490411641",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4484048907",
-   "title": "AI Producer",
-   "company": "Playrix",
-   "location": "Cyprus",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4484048907",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "product manager@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4438665533",
-   "title": "Sales Leader Kazakhstan",
-   "company": "Kimberly-Clark",
-   "location": "Almaty, Almaty, Kazakhstan",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4438665533",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Kazakhstan [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4496460730",
-   "title": "Commercial Leader",
-   "company": "ASBIS",
-   "location": "Almaty, Kazakhstan",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4496460730",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Kazakhstan [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4496447234",
-   "title": "VP of CRM",
-   "company": "Soft2Bet",
-   "location": "Limassol, Cyprus",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4496447234",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4498495147",
-   "title": "Head of Compliance Europe",
-   "company": "Capital.com",
-   "location": "Cyprus",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4498495147",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4489446252",
-   "title": "Head of Pedagogy",
-   "company": "Akelius Languages GmbH",
-   "location": "Nicosia, Cyprus",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4489446252",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
    "id": "4492020408",
    "title": "Senior Product Manager ( Anti Money Laundering/Transaction Monitoring)",
    "company": "Ebury",
@@ -11469,19 +11049,6 @@
    "first_seen": "2026-12-10T18:40:16+00:00",
    "searches": [
     "GTM engineer@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4496414584",
-   "title": "Head of IT (Platforms & Infrastructure)",
-   "company": "ASBIS",
-   "location": "Almaty, Kazakhstan",
-   "date": "2026-12-06",
-   "url": "https://www.linkedin.com/jobs/view/4496414584",
-   "first_seen": "2026-12-09T18:40:08+00:00",
-   "searches": [
-    "head of@Kazakhstan [remote]"
    ],
    "remote": true
   },
