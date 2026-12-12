@@ -1,22 +1,20 @@
 {
- "generated_utc": "2026-12-12T08:41:45+00:00",
+ "generated_utc": "2026-12-12T10:11:12+00:00",
  "jobage_days": 3,
- "stopped": "",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=head+of+GTM&location=European+Union&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
  "searches_this_run": {
-  "chief of staff@European Union [remote]": 10,
-  "founder associate@Spain": 10,
-  "associate general manager@Spain": 10,
-  "head of sales@Spain": 10,
-  "sales director@Spain": 10,
-  "head of sales@Madrid, Community of Madrid, Spain": 10,
-  "sales director@Barcelona, Catalonia, Spain": 10,
-  "GTM@Barcelona, Catalonia, Spain": 10,
-  "GTM@Madrid, Community of Madrid, Spain": 10,
-  "head of GTM@Spain [remote]": 10,
-  "GTM engineer@Spain": 10,
-  "sales enablement@Spain": 10
+  "sales operations@Spain": 10,
+  "head of business development@Spain": 10,
+  "sales strategy@Spain": 10,
+  "head of sales@Worldwide [remote]": 10,
+  "VP sales@Worldwide [remote]": 10,
+  "sales director@Worldwide [remote]": 10,
+  "GTM lead@Worldwide [remote]": 10,
+  "GTM engineer@Worldwide [remote]": 10,
+  "head of sales@European Union [remote]": 10,
+  "sales director@European Union [remote]": 10
  },
- "next_search": 47,
+ "next_search": 57,
  "jobs": [
   {
    "id": "4501573152",
@@ -57,6 +55,58 @@
    ],
    "description": "Regional Sales Director Iberica (m/f/d) Focus: Spain, Portugal & South / Latin America Your Mission We are looking for an entrepreneurial and technically skilled Regional Sales Director to drive our business development across the Iberian Peninsula, with a strong focus on Spain and Portugal, as well as selected markets in South and Latin America. In this role, you will be responsible for identifying and acquiring new customers, developing strategic business opportunities and expanding our market position in industrial B2B markets. You combine a strong hunter mentality with technical sales expertise, a hands-on approach and the ability to build long-term relationships with industrial customers, OEMs and manufacturers. Your Responsibilities Actively identify, approach and acquire new customers in Spain and Portugal. Develop and implement sales strategies to expand our business in the Iberian market and selected markets in South and Latin America. Identify new business opportunities and develop strategic partnerships with industrial customers, OEMs and manufacturers. Manage the entire sales process, from initial contact and technical consultation to negotiation and contract closing. Provide technical and commercial advice to customers and develop tailored solutions in cooperation with internal departments. Build and maintain long-term relationships with key accounts and strategic partners. Monitor market developments, identify growth opportunities and analyse competitor activities. Take ownership of sales targets, business development and regular sales reporting. Actively support day-to-day sales operations and take responsibility for operational and administrative tasks whenever required. Your Profile Several years of successful experience in technical B2B sales or industrial sales. Proven track record in new customer acquisition and business development. Experience working with industrial customers, OEMs and international manufacturers. Strong technical understanding and the ability to communicate complex technical solutions. Ideally, experience in one or more of the following industries: Mechanical and plant engineering Railway industry Industrial equipment manufacturers Cold room and refrigeration manufacturers Experience in international sales, ideally including South and Latin American markets. Strong intercultural competencies and confidence in dealing with international business partners. Independent, structured and results-oriented working style. Languages Spanish: Fluent / Native level English: Business fluent Portuguese: Good to fluent, preferably business fluent What We Expect Strong hunter mentality and entrepreneurial mindset. A strong hands-on mentality – willing to get involved personally and lead by example. No task is considered too small: willingness to take on operational, administrative and routine tasks whenever necessary to get the job done. Pragmatic, flexible and solution-oriented approach. Excellent communication, negotiation and closing skills. High customer orientation and relationship-building capabilities. Ability to identify market potential and translate it into measurable business results. Willingness to travel approximately 50%, primarily within Spain and Portugal, as well as to selected international markets in South and Latin America. Application If you are interested in this opportunity, please submit your application including: Your updated CV. Your earliest possible starting date / availability. Your annual gross salary expectations (in EUR). Interested? Are you an ambitious sales professional with a strong technical background, an international mindset and a proven ability to win new business? Do you enjoy taking ownership, getting things done and making things happen rather than just developing strategies? Then we look forward to hearing from you!",
    "criteria": {}
+  },
+  {
+   "id": "4483040016",
+   "title": "Director, Sales, AI",
+   "company": "NiCE",
+   "location": "Tokyo, Japan",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4483040016",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500550771",
+   "title": "Sales Director – Physical AI",
+   "company": "CMC Global Company Limited.",
+   "location": "Hanoi Capital Region",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4500550771",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500546862",
+   "title": "Go To Market Lead",
+   "company": "NETS",
+   "location": "Toa Payoh, Central Singapore Community Development Council, Singapore",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4500546862",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499511948",
+   "title": "海外GTM经理（北美/欧洲）",
+   "company": "深圳市晨北科技有限公司",
+   "location": "Shenzhen, Guangdong, China",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4499511948",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4499101867",
@@ -355,7 +405,8 @@
     "commercial director@Spain",
     "head of sales@Barcelona, Catalonia, Spain",
     "sales director@Spain",
-    "sales director@Barcelona, Catalonia, Spain"
+    "sales director@Barcelona, Catalonia, Spain",
+    "sales strategy@Spain"
    ],
    "description": "Hesperia World is hiring through Hosco in L'Hospitalet de Llobregat. Lidera la estrategia comercial de uno de los hoteles de referencia para eventos y segmento corporativo en BarcelonaEn Hyatt Regency Barcelona Tower, buscamos un/a Director/a Comercial con visión estratégica, capacidad de liderazgo y una sólida orientación a resultados para impulsar el crecimiento de ingresos, fortalecer nuestro posicionamiento en el mercado y liderar la estrategia de ventas de uno de los hoteles más emblemáticos de la ciudad.Esta posición es clave para maximizar el rendimiento comercial en los segmentos Corporate, MICE, Groups, Events y Leisure, trabajando de forma transversal con Revenue Management, Marketing y Operaciones.Si cuentas con experiencia liderando equipos comerciales en hoteles de gran volumen y te apasiona el desarrollo de negocio, queremos conocerte.¿Cuál será tu misión?Diseñar, liderar y ejecutar la estrategia comercial del hotel para maximizar ingresos, market share y rentabilidad, garantizando el cumplimiento de los objetivos de negocio y fortaleciendo la presencia de la marca en mercados nacionales e internacionales.Responsabilidades principalesEstrategia Comercial y Business DevelopmentDiseñar e implementar el Plan Comercial anual alineado con los objetivos estratégicos del hotel.Identificar oportunidades de negocio, nuevos mercados y segmentos de crecimiento.Analizar tendencias de mercado, demanda, competencia y comportamiento del cliente.Desarrollar estrategias comerciales que impulsen ingresos y cuota de mercado.Liderar iniciativas de captación y fidelización de clientes clave.Ventas y Desarrollo de CuentasLiderar la estrategia de ventas nacional e internacional.Gestionar y desarrollar relaciones con cuentas corporativas, agencias, DMCs, OTAs, tour operadores y partners estratégicos.Negociar acuerdos comerciales y contratos con clientes de alto valor.Supervisar el pipeline comercial, conversión de oportunidades y rendimiento del equipo.Impulsar el crecimiento de nuevas cuentas y mercados.MICE, Eventos y GruposDefinir e impulsar la estrategia comercial para Meetings, Incentives, Conferences & Exhibitions (MICE).Potenciar la captación de congresos, convenciones, reuniones y eventos corporativos.Consolidar relaciones con agencias especializadas y organizadores de eventos.Maximizar la comercialización de espacios y salones para eventos.Revenue Management y DistribuciónTrabajar conjuntamente con Revenue Management para optimizar ADR, RevPAR, ocupación y rentabilidad.Participar activamente en la estrategia de pricing y distribución.Analizar el mix de negocio y rentabilidad por segmento y canal.Identificar oportunidades de mejora en canales directos e indirectos.Marketing y PosicionamientoColaborar con Marketing en el desarrollo de campañas comerciales y acciones de generación de demanda.Garantizar la coherencia entre la propuesta de valor, posicionamiento y estrategia comercial.Impulsar la notoriedad de la marca en mercados estratégicos.Liderazgo de EquiposLiderar, desarrollar y motivar al equipo comercial.Definir objetivos, realizar seguimiento de KPIs y promover una cultura de alto rendimiento.Detectar oportunidades de desarrollo y formación del equipo.Favorecer la colaboración entre Ventas, Marketing, Revenue y Operaciones.Análisis y ReportingElaborar forecasts, presupuestos e informes comerciales para la Dirección General.Monitorizar indicadores clave de negocio y rentabilidad.Analizar producción, pickup, pipeline, conversión, market share y evolución de cuentas estratégicas.Apoyar la toma de decisiones mediante análisis de datos y benchmarking.¿Qué buscamos?Requisitos imprescindibles✅ Titulación universitaria en ADE, Turismo, Económicas, Marketing, Ingeniería o similar.✅ Experiencia mínima de 5 años liderando equipos comerciales en hoteles de gran volumen o compañías del sector hospitality.✅ Experiencia demostrable en:Hotel SalesBusiness DevelopmentCorporate SalesMICE SalesRevenue StrategyAccount ManagementHospitality Ma",
    "criteria": {}
@@ -800,7 +851,8 @@
    "first_seen": "2026-12-11T18:40:14+00:00",
    "searches": [
     "VP sales@Spain [remote]",
-    "head of sales@Madrid, Community of Madrid, Spain"
+    "head of sales@Madrid, Community of Madrid, Spain",
+    "head of business development@Spain"
    ],
    "remote": true,
    "description": "We are SGS – the world's leading testing, inspection and certification company. We are recognized as the global benchmark for sustainability, quality and integrity. Our 99,600 employees operate a network of 2,600 offices and laboratories, working together to enable a better, safer and more interconnected world. At SGS, we have an open corporate and international culture. We offer a dynamic work environment in a leading global company. Our high professional standards and our sustainability approach guarantee you a future-oriented work environment. We invest in our employees for the long term and are committed to supporting your development within the company. Our business principles include: Integrity, Health, Safety & Environment, Quality & Professionalism, Respect, Sustainability, and Leadership. Please share your CV in English. Job Description Role purpose: Lead and scale SGS FoodNexus’s global Sales organization to deliver predictable, profitable new-client and recurring-revenue growth. Build a high-performing team and mobilize SGS Business Assurance (BA), Health & Nutrition (H&N), country affiliates and external partners. Personally engage in critical enterprise opportunities and establish differentiated, measurable sales processes for strategic and SME buyers, from prospecting and paid pilots to annual subscriptions. Take over day-to-day sales leadership from the CEO and Revenue Operations. Key Accountabilities: 1. Own the global new-business plan, with quarterly, annual and multi-year client acquisition, subscription and revenue goals by customer segment, geography and sales channel. 2. Lead, recruit, onboard, coach and develop a lean international Sales team; set scorecards, individual development plans and performance expectations; manage sales expenditure within budget. 3. Build a prioritized target-account and stakeholder network, particularly in NAM, Europe and Japan, and represent FoodNexus with senior food-industry executives and commercial partners. 4. Drive complex enterprise sales with global and corporate manufacturers, retailers and food-service groups; personally sponsor key deals. Prioritize larger strategic prospects, especially manufacturers above $2bn revenue. 5. Embed value-led selling: discovery, diagnosis, quantified business case/ROI, deep dives, paid pilots, success criteria, deployment roadmap and annual-contract closure. 6. Scale efficient, low-touch SME sales and repeatable affiliate, referral, reseller and software-partner channels; enable SGS sellers and resolve overlapping account ownership and channel conflicts. 7. Shape segment-specific commercial and pricing approaches with the CEO; manage negotiation, discounting and approvals within delegated authority, protecting profitability and delivery feasibility. 8. Run disciplined weekly pipeline and deal reviews, forecasts, KPI tracking and corrective actions; improve conversion, cycle time, playbooks and sales automation with Revenue Operations. 9. Collaborate with Marketing on qualified demand; Product & Technology on solution fit and market feedback; Account Management on subscription handover; and Finance/Operations on contracting, activation, invoicing and collections. 10. Report sales results and risks to the CEO; develop future capacity based on demonstrated sales productivity and market demand, rather than adding management layers ahead of growth. Relevant KPIs: Purpose: Measures for performance reviews, quarterly/annual scorecards and incentive design. Numeric targets and weights are set separately; first-year goals reflect start date and ramp-up. 1. Signed / booked new business and new ARR: New paid-pilot contract value plus first-year new subscription value, counted once; report signed new ARR separately, excluding renewals and existing-account expansion. 2. New-client acquisition and subscription activation: Distinct new paid-pilot logos and new annual subscription clients, tracked separately by segment, geography and source. Report a",
@@ -817,7 +869,8 @@
    "searches": [
     "VP sales@Spain [remote]",
     "head of sales@Spain",
-    "head of sales@Madrid, Community of Madrid, Spain"
+    "head of sales@Madrid, Community of Madrid, Spain",
+    "head of business development@Spain"
    ],
    "remote": true,
    "description": "Head of Sales Europe Location: London, initially remote, with travel mainly to conferences or Madrid, four days per week in the office, with greater availability to travel. About Fence Fence is building the modern infrastructure for asset-backed finance. We help asset originators and capital providers operate financing facilities through connected data, asset verification, ongoing monitoring, calculations, reporting and automated and instant cash-flow management. Our platform brings these operational workflows together so investors can have maximum transparency and control without burdening asset originators. We provide the flexible, efficient and effective operating system of SPVs so capital, assets and information move instantly, 24/7. The work to be done You will build Fence's European commercial function, understanding originator and capital provider needs, originating your own opportunities initially and driving them through signature and onboarding launched by Operations. Build and manage the Business Development team to ensure a healthy pipeline that fits the planned growth of the company. Build and manage the Account Executive team to ensure we match clients' requirements and needs. Turn stakeholder maps, deal diagnoses, proposals and handoffs into a commercial process your team can repeat. Originate and own the largest relationships in our pipeline. Develop direct relationships with major capital providers and partners. Run opportunity definition with originators and capital providers. Understand the transaction, investor concerns, data sources and dependencies, and where Fence can deliver value. Own proposals, pricing, negotiation and signature of transactions. Work with Product and Operations to meet client needs and requirements. What we expect You can manage a team of 3-5 and coordinate pipeline generation and opportunity closing in parallel. You are curious and can learn product capabilities, partners and clients need fast. You ask useful discovery questions, learn quickly and apply new information to your diagnosis. You can reason through complex financial transactions and explain the tradeoffs clearly. You can personally drive a commercial opportunity, keep it organized and find ways through obstacles. Direct ABF experience and people management are especially valuable, but neither is an absolute requirement. How we work We are an ambitious team building in a complex market. We value direct ownership, clear writing, fast learning, and high precision. We move quickly, but not casually: the work touches financial workflows where correctness matters. Compensation London : £240,000–300,000 OTE plus equity. Target base: £144,000–180,000; target variable: £96,000–120,000. Madrid : €140,000–180,000 OTE plus equity. Target base: €84,000–108,000; target variable: €56,000–72,000. The target mix is 60% base and 40% variable, with uncapped variable compensation and accelerators above quota.",
@@ -1051,7 +1104,8 @@
     "revenue operations@Barcelona, Catalonia, Spain",
     "chief of staff@Barcelona, Catalonia, Spain",
     "GTM@Barcelona, Catalonia, Spain",
-    "head of GTM@Spain [remote]"
+    "head of GTM@Spain [remote]",
+    "sales strategy@Spain"
    ],
    "remote": true
   },
@@ -1303,8 +1357,12 @@
    "searches": [
     "head of sales@Spain",
     "sales director@Spain",
-    "head of sales@Madrid, Community of Madrid, Spain"
-   ]
+    "head of sales@Madrid, Community of Madrid, Spain",
+    "sales strategy@Spain",
+    "sales director@Worldwide [remote]",
+    "sales director@European Union [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4499123891",
@@ -1462,6 +1520,317 @@
    "searches": [
     "sales enablement@Spain"
    ]
+  },
+  {
+   "id": "4501346080",
+   "title": "Sales Operations Specialist - Remote",
+   "company": "Huzzle.com",
+   "location": "Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501346080",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "sales operations@Spain"
+   ]
+  },
+  {
+   "id": "4500147601",
+   "title": "Sales Operations Coordinator",
+   "company": "Jobgether",
+   "location": "Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500147601",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "sales operations@Spain"
+   ]
+  },
+  {
+   "id": "4499170889",
+   "title": "Sales Operations Executive",
+   "company": "TD SYNNEX Spain",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499170889",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "sales operations@Spain"
+   ]
+  },
+  {
+   "id": "4501392013",
+   "title": "Sales Strategy Analyst",
+   "company": "Monex Global",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501392013",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "sales operations@Spain",
+    "sales strategy@Spain"
+   ]
+  },
+  {
+   "id": "4499514335",
+   "title": "Sales Operation Executive",
+   "company": "TD SYNNEX Spain",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499514335",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "sales operations@Spain"
+   ]
+  },
+  {
+   "id": "4501361346",
+   "title": "Director/a División Nacional de Aeropuertos",
+   "company": "Ayesa Engineering",
+   "location": "Seville, Andalusia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501361346",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "head of business development@Spain"
+   ]
+  },
+  {
+   "id": "4500121967",
+   "title": "Head of Sales (m/w/d)",
+   "company": "AVL DiTEST",
+   "location": "Graz, Styria, Austria",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500121967",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]",
+    "head of sales@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500163733",
+   "title": "Head of Group Sales",
+   "company": "MySpeaker Group",
+   "location": "Stockholm, Stockholm County, Sweden",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500163733",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]",
+    "head of sales@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499163507",
+   "title": "Head of B2B - International Sales",
+   "company": "Desenio AB",
+   "location": "Stockholm, Stockholm County, Sweden",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499163507",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]",
+    "head of sales@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501322805",
+   "title": "Head of Field Sales France - GMS / GSB (H/F)",
+   "company": "SAYCO - Cabinet de recrutement",
+   "location": "Marcq-en-Barœul, Hauts-de-France, France",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501322805",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]",
+    "head of sales@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499161689",
+   "title": "Vice President of Sales",
+   "company": "Apex15",
+   "location": "Amsterdam Area",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499161689",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4475783660",
+   "title": "Director of Sales, APJ region",
+   "company": "Ecolab",
+   "location": "Taipei, Taipei City, Taiwan",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4475783660",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4492479497",
+   "title": "Sales Director - Financial Services",
+   "company": "AlphaSense",
+   "location": "Singapore, Singapore",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4492479497",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4484951106",
+   "title": "Sales Director, Biosimilar Department",
+   "company": "Sandoz",
+   "location": "Greater Osaka Area",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4484951106",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500132735",
+   "title": "Global Product Marketing Lead",
+   "company": "Pomelo",
+   "location": "Miami, NM",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500132735",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4494988896",
+   "title": "Go-to-Market Lead (m/w/d)",
+   "company": "SafeNow",
+   "location": "Munich, Bavaria, Germany",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4494988896",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499109541",
+   "title": "Trade Manager - E&I",
+   "company": "Hilti Asia Pacific",
+   "location": "Seoul Incheon Metropolitan Area",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499109541",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4429936966",
+   "title": "Senior Manager Application Marketing – SMPS Business Development",
+   "company": "Infineon Technologies",
+   "location": "Taipei, Taipei City, Taiwan",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4429936966",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4492586180",
+   "title": "Senior Product Marketing Manager - GTM",
+   "company": "Malt",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4492586180",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4492139581",
+   "title": "Go-to-market engineer GroundIQ",
+   "company": "Fugro",
+   "location": "Nootdorp, South Holland, Netherlands",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4492139581",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4421854888",
+   "title": "Member of Technical Staff, Growth Engineering",
+   "company": "GC AI",
+   "location": "Canada",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4421854888",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4485201895",
+   "title": "Staff Demo Engineer",
+   "company": "1Password",
+   "location": "Canada",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4485201895",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501393296",
+   "title": "EMEA-AP Sales Director",
+   "company": "IAMA Risorse Umane",
+   "location": "Milan, Lombardy, Italy",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501393296",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "sales director@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499672643",
+   "title": "Sales Director",
+   "company": "NTT DATA Business Solutions",
+   "location": "Poznań, Wielkopolskie, Poland",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499672643",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "sales director@European Union [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4500616524",
@@ -2429,7 +2798,8 @@
    "url": "https://www.linkedin.com/jobs/view/4499719510",
    "first_seen": "2026-12-10T18:40:16+00:00",
    "searches": [
-    "head of GTM@European Union [remote]"
+    "head of GTM@European Union [remote]",
+    "head of sales@European Union [remote]"
    ],
    "remote": true,
    "description": "Das sind Ihre Aufgaben Strategische und operative Verantwortung für die weltweiten Vertriebsaktivitäten im Bereich Defense Entwicklung und Umsetzung der Defense-Vertriebsstrategie sowie Ableitung von Zielmärkten, Marktprioritäten und strategischen Maßnahmen Steuerung und Priorisierung nationaler und internationaler Defense-Vertriebsvorhaben über den gesamten Akquisitionsprozess Aufbau und Pflege strategischer Beziehungen zu militärischen Bedarfsträgern, Beschaffungsorganisationen, NATO-Stellen, Behörden und Industriepartnern Repräsentation des Liebherr-Werks Ehingen in relevanten Verbänden, Fachgremien und Netzwerken sowie gegenüber politischen und militärischen Stakeholdern Steuerung der weltweiten Vertriebsorganisation bei Defense-Geschäften sowie Weiterentwicklung des Defense-Produktportfolios gemeinsam mit den relevanten Fachbereichen Führung und Weiterentwicklung des Teams Defense Sales sowie Verantwortung für Reporting und Ergebnisziele Das bringen Sie mit Abgeschlossenes Studium im Bereich Wirtschaftsingenieurwesen, Ingenieurwesen, Betriebswirtschaft oder vergleichbare Qualifikation Mehrjährige Erfahrung im internationalen Vertrieb komplexer Investitionsgüter, idealerweise im Sektor Defense Führungserfahrung sowie ausgeprägte strategische und unternehmerische Kompetenz von Vorteil Gutes Verständnis für öffentliche bzw. militärische Beschaffungsprozesse und langfristige Projektgeschäfte von Vorteil Ausgeprägtes technisches Verständnis und die Fähigkeit, technische Lösungen in einen operativen Kundennutzen zu übersetzen Kommunikations- und Verhandlungsstärke sowie überzeugendes und souveränes Auftreten auf Managementebene Hohe Integrität, Verantwortungsbewusstsein und Sensibilität im Umgang mit sicherheitsrelevanten Themen Sehr gute Deutsch- und Englischkenntnisse Bereitschaft zu regelmäßiger internationaler Messe- & Reisetätigkeit Das bieten wir Ihnen Sie sind auf der Suche nach neuen beruflichen Herausforderungen? Die Firmengruppe Liebherr bietet Ihnen als international erfolgreiches Familienunternehmen einen sicheren Arbeitsplatz, eine einzigartige Vielfalt an Aufgaben und spannende Entwicklungsmöglichkeiten. Als Mitarbeiter:in der Liebherr-Werk Ehingen GmbH profitieren Sie zusätzlich von folgenden Benefits: Faire, angemessene Vergütung plus Weihnachts- und Urlaubsgeld sowie weitere Sonderzahlungen Finanzielle Zuwendungen und Sonderurlaubstage für familiäre und betriebliche Anlässe Bezahlung von Fahrtkosten Leasingangebot für Fahrräder Flexible Arbeitszeitmodelle und Möglichkeiten zum Mobilen Arbeiten Unterstützungsangebote für eine ausgeglichene Work-Life-Balance Vorsorge- und Sportangebote zur Förderung der Gesundheit Zahlreiche Angebote zur persönlichen oder beruflichen Weiterentwicklung Modernes Arbeitsumfeld und kollegiales Miteinander mit Gestaltungsfreiraum und Netzwerkmöglichkeiten Betriebliche Altersvorsorge und private Vorsorgemöglichkeiten Betriebsrestaurant mit Speisenangebot aus regionalen Lebensmitteln Werksinterner Betriebsarzt und Betriebssanitäter:innen Werden Sie noch heute Teil unseres starken Teams und lernen Sie die Firmengruppe Liebherr als zuverlässigen Partner kennen. Bitte nutzen Sie ausschließlich die Möglichkeit zur Online-Bewerbung. Bitte beachten Sie, dass Ihre Bewerbung erst nach Ende des Betriebsurlaubs ab dem 7. Januar 2027 bearbeitet werden kann. Vielen Dank für Ihr Verständnis. Haben wir Ihr Interesse geweckt? Dann freuen wir uns über Ihre Online-Bewerbung. Bei Fragen kontaktieren Sie bitte Christian Jörg. One Passion. Many Opportunities. Das Unternehmen Die Liebherr-Werk Ehingen GmbH zählt zu den weltweit führenden Herstellern von Fahrzeugkranen. Das Produktprogramm umfasst Teleskop- und Gittermastkrane auf Mobil- und Raupenfahrwerken mit Traglasten von 35 bis 3.000 Tonnen. Standort Liebherr-Werk Ehingen GmbH Dr.-Hans-Liebherr-Str. 1 89584 Ehingen/Donau Deutschland (DE) Kontakt Christian Jörg +49 7391 502-5656",
@@ -4081,7 +4451,9 @@
     "head of sales@Spain",
     "sales director@Spain",
     "sales director@Barcelona, Catalonia, Spain",
-    "head of GTM@Spain [remote]"
+    "head of GTM@Spain [remote]",
+    "sales strategy@Spain",
+    "sales director@European Union [remote]"
    ],
    "remote": true
   },
@@ -4474,7 +4846,8 @@
    "first_seen": "2026-12-11T18:40:14+00:00",
    "searches": [
     "VP sales@Spain [remote]",
-    "head of sales@Madrid, Community of Madrid, Spain"
+    "head of sales@Madrid, Community of Madrid, Spain",
+    "head of business development@Spain"
    ],
    "remote": true
   },
@@ -4764,6 +5137,84 @@
    "searches": [
     "GTM@Madrid, Community of Madrid, Spain"
    ]
+  },
+  {
+   "id": "4492208867",
+   "title": "Head of Sales (m/f/x) Nordics & UK",
+   "company": "Speira",
+   "location": "Wolverhampton, England, United Kingdom",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4492208867",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499757418",
+   "title": "Vice President of Sales – Carbon Steel Coil",
+   "company": "Hyosung Canada INC",
+   "location": "Toronto, Ontario, Canada",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4499757418",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4498720487",
+   "title": "Sales Director - Scientific Solutions",
+   "company": "Michael Page",
+   "location": "Selangor, Malaysia",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4498720487",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4483689294",
+   "title": "Workstation Relationship Strategy & Route-to-Market Lead",
+   "company": "Lenovo",
+   "location": "Morrisville, NC",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4483689294",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4498763802",
+   "title": "GTM Engineer",
+   "company": "Enumerate",
+   "location": "Tampa, FL",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4498763802",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4486884896",
+   "title": "GTM Engineer",
+   "company": "Poka Inc.",
+   "location": "Toronto, Ontario, Canada",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4486884896",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4500240915",
@@ -9165,6 +9616,71 @@
    "searches": [
     "GTM engineer@Spain"
    ]
+  },
+  {
+   "id": "4499609494",
+   "title": "Vice President, Sales and Business Development",
+   "company": "Conestoga Meats",
+   "location": "Greater Kitchener-Cambridge-Waterloo Metropolitan Area",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4499609494",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4491594006",
+   "title": "Vice President Sales, France",
+   "company": "PTC",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4491594006",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4490957676",
+   "title": "Senior GTM Engineer",
+   "company": "Salesloft",
+   "location": "United States",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4490957676",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4491784564",
+   "title": "Go-to-Market Engineer",
+   "company": "Ontinue",
+   "location": "Zurich, Zurich, Switzerland",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4491784564",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4491778591",
+   "title": "GTM Engineer",
+   "company": "Venn",
+   "location": "New York, NY",
+   "date": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4491778591",
+   "first_seen": "2026-12-12T10:11:12+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4494659419",
