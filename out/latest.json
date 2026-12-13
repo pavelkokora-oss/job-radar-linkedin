@@ -1,15 +1,22 @@
 {
- "generated_utc": "2026-12-13T14:46:23+00:00",
+ "generated_utc": "2026-12-13T16:19:11+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=chief+operating+officer&location=Worldwide&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4495587408; saved what was collected",
  "searches_this_run": {
-  "growth product manager@Worldwide [remote]": 10,
-  "head of growth@Worldwide [remote]": 10,
-  "monetization@Worldwide [remote]": 10,
-  "pricing@Worldwide [remote]": 10,
-  "chief product officer@Worldwide [remote]": 10
+  "chief operating officer@Worldwide [remote]": 10,
+  "general manager@Worldwide [remote]": 10,
+  "country manager@Worldwide [remote]": 10,
+  "chief revenue officer@Worldwide [remote]": 10,
+  "revenue operations@Worldwide [remote]": 10,
+  "chief of staff@Worldwide [remote]": 10,
+  "founding team@Worldwide [remote]": 10,
+  "business unit@Worldwide [remote]": 10,
+  "head of product@European Union [remote]": 10,
+  "senior product manager@European Union [remote]": 20,
+  "head of growth@European Union [remote]": 10,
+  "general manager@European Union [remote]": 10
  },
- "next_search": 75,
+ "next_search": 87,
  "jobs": [
   {
    "id": "4501745608",
@@ -90,7 +97,8 @@
    "url": "https://www.linkedin.com/jobs/view/4499597676",
    "first_seen": "2026-12-13T12:43:05+00:00",
    "searches": [
-    "head of product@Worldwide [remote]"
+    "head of product@Worldwide [remote]",
+    "head of product@European Union [remote]"
    ],
    "remote": true,
    "description": "Help us build the future of public administration! Ayunis is a Munich-based GovTech company trusted by more than 1000 cities, municipalities and districts across the DACH region. With Ayunis Core, we are building an open-source AI platform that automates repetitive administrative work. We use cutting-edge AI and engineering tools to build cutting-edge agentic technology—both for our customers and for our own development workflows. Tasks Your role As Head of Product, you own Ayunis Core: its vision, strategy and roadmap, and the decisions about what we build next. You lead our product team, work closely with Engineering, Sales, Marketing and Customer Success, and make sure we build the products our customers need. Your responsibilities Own the product vision, strategy and roadmap of Ayunis Core. Decide priorities based on customer value, business goals and technical feasibility. Lead and develop the product team across product management and design. Set up and improve how we discover, decide, build and release. Work closely with Engineering to deliver, and with Sales, Marketing and Customer Success to bring the product to market. Talk to customers regularly and turn what you learn into product decisions. Define product metrics and use them to steer the product. Requirements What you bring Several years of product management experience in B2B software, including ownership of a product and its roadmap. Experience leading and developing product managers and designers. Strong prioritization skills and the ability to explain your decisions convincingly. Experience building product processes in a growing company. Enough technical understanding to work as an equal partner with engineers, ideally including AI products. A hands-on attitude: you write specs, talk to users and look at the data yourself. Confident communication in German and English. Experience with platform products, open-source software or the public sector is helpful but not required. Benefits What we offer A competitive salary €2,000 annual personal development budget 30 days of holiday Significant influence over an open-source product and engineering organization Flexible working hours, hybrid work and EU workations Modern Munich office and equipment Regular team events and off-sites Public transport subsidy and Wellpass Interested? We look forward to hearing from you.",
@@ -167,7 +175,9 @@
    "searches": [
     "head of growth@Worldwide [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "At Blue Marble Geographics, we create software that helps people turn complex geographic data into practical insights. Our products, including Global Mapper and Avenza Maps, are used by professionals around the world across industries such as engineering, surveying, energy, mining, forestry, agriculture and government. We’re evolving how we bring our products to market, connect with customers and grow our subscription business. We’re looking for an experienced marketing leader to help shape that next chapter. The Opportunity Build the strategy. Develop the team. Drive measurable growth. As Director of Growth Marketing, you’ll bring together strategic thinking, commercial judgment and hands-on execution. Reporting to the VP of Marketing, you’ll lead our integrated growth marketing function across four key areas: website subscriptions, mobile app subscriptions, direct sales pipeline and partner demand generation. You’ll build and lead a growth marketing team spanning lifecycle marketing and events, supported by external agency partners. You’ll lead acquisition and conversion initiatives and direct internal and agency resources to maximize commercial impact. This is an opportunity for someone who enjoys building, experimenting and solving complex growth challenges while staying close to the programs, data and decisions that drive business results. What You’ll Lead Growth Strategy and Team Leadership Develop and execute an integrated growth strategy across Global Mapper and Avenza Maps, spanning product-led growth (PLG), sales-led growth (SLG), and partner channels. Build, coach and develop the growth marketing team, establishing clear objectives and accountability for commercial outcomes. Prioritize growth initiatives, manage budgets, and lead agency relationships across paid media, organic search, and other specialized growth disciplines, ensuring accountability for execution and measurable commercial outcomes. Customer Acquisition and Conversion Lead multichannel acquisition programs across paid search, paid social, SEO, generative engine optimization (GEO) and account-based marketing (ABM). Drive product-led growth through conversion rate optimization (CRO), trial acquisition, activation, trial-to-paid conversion, and self-service purchasing journeys, partnering with Product and Lifecycle Marketing on instrumentation and rapid experimentation. Partner with Product to develop and execute an Avenza Maps app growth strategy, including app store optimization, acquisition and subscription retention. Evaluate specialist agency capabilities and investment opportunities. Demand Generation and Revenue Growth Own Marketing’s contribution to direct and partner sales pipeline. Develop vertical ABM programs, target-account strategies, partner co-marketing initiatives, and lead-sharing practices in coordination with Sales and Channel teams. Collaborate with Sales, Product Marketing and Channel teams to generate qualified opportunities and accelerate revenue growth. Lifecycle Marketing and Events Guide lifecycle marketing strategies across lead nurturing, onboarding, activation, trial-to-paid conversion, subscription migration, customer expansion and retention. Establish strategic direction and performance expectations for webinars, industry events and field marketing programs. Analytics and Performance Measure growth performance across customer acquisition costs, conversion rates, annual recurring revenue (ARR), qualified pipeline and partner contribution. Partner with Marketing Operations on CRM governance, website and app analytics, attribution, funnel performance, and commercial reporting. Translate customer behavior and performance data into actionable insights, investment decisions and growth opportunities. What You’ll Bring Growth marketing experience: 10+ years of experience in growth marketing, demand generation or performance marketing, with demonstrated ownership of both product-led growth and sales-led B2B pipeline. Experience in",
+   "criteria": {}
   },
   {
    "id": "4501756984",
@@ -194,6 +204,201 @@
     "chief product officer@Worldwide [remote]"
    ],
    "remote": true
+  },
+  {
+   "id": "4501777437",
+   "title": "Group Chief Operating Officer (COO)",
+   "company": "Bilaf Recruitment Solutions",
+   "location": "Jeddah, Makkah, Saudi Arabia",
+   "date": "2026-12-13",
+   "url": "https://www.linkedin.com/jobs/view/4501777437",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "chief operating officer@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "Group Chief Operating Officer (COO)Confidential Executive Search | Saudi ArabiaExclusively Managed by Bilaf Recruitment Solutions About the Opportunity Bilaf Recruitment Solutions is conducting a confidential search on behalf of a prominent Saudi diversified business group with operations across multiple industries and business sectors. As part of its continued growth and organizational development, the group seeks to appoint a highly experienced Group Chief Operating Officer (COO) to lead operational performance, business execution, organizational effectiveness, and strategic transformation initiatives across the group portfolio. Mandatory Requirement To be considered, candidates must demonstrate: Proven experience within a diversified business group, holding company, family conglomerate, or multi-business enterprise . Direct oversight of multiple business units, subsidiaries, divisions, or profit centers. Experience managing senior leadership teams across different industries or business sectors. Strong exposure to corporate governance, strategic planning, operational excellence, and performance management at the group level. Applications that do not clearly demonstrate prior diversified group experience will not be considered. Position Summary The Group COO will serve as a key member of the executive leadership team and will be responsible for driving operational excellence, commercial performance, governance, organizational alignment, and sustainable growth across the group's portfolio of companies. The successful candidate will partner closely with shareholders, board members, and executive leadership to ensure strategic objectives are effectively translated into measurable operational results. Ideal Candidate Profile The successful candidate will likely have gained experience within one or more of the following environments: Diversified family business groups Holding companies Conglomerates Multi-sector organizations Large regional group structures Experience across sectors such as trading, distribution, manufacturing, real estate, technology, retail, industrial, services, hospitality, automotive, or other diversified business environments will be highly advantageous. Experience Requirements 15+ years of progressive leadership experience. Minimum 5 years in a COO, Group COO, Managing Director, CEO, Executive Director, Group General Manager, or equivalent executive-level position. Proven responsibility for P&L performance across multiple business units. Demonstrated success in organizational transformation, growth, restructuring, and operational improvement initiatives. Experience reporting directly to shareholders, boards, or family owners is preferred. Key Competencies Group Leadership Strategic Planning & Execution Operational Excellence Business Transformation Performance Management Corporate Governance Commercial & Financial Acumen P&L Management Change Management Stakeholder Management Organizational Development Leadership & Talent Development Location Jeddah, Kingdom of Saudi Arabia",
+   "criteria": {}
+  },
+  {
+   "id": "4500550814",
+   "title": "Chief Operating Officer",
+   "company": "JiXia Capital",
+   "location": "Singapore",
+   "date": "2026-12-13",
+   "url": "https://www.linkedin.com/jobs/view/4500550814",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "chief operating officer@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "COMPANY DESCRIPTION JiXia Capital is building a new generation of AI-native impact investment management in Singapore, spanning venture capital, private equity and asset management. Our mission is to mobilise global capital, technology and industrial capability against systemic societal challenges, through impact investing, philanthropy, blended finance and responsible AI. The firm was founded by Stan Shih (Founder and Honorary Chairman of Acer Group), Lora Ho (former CFO, Senior Vice President and ESG Committee Chairperson of TSMC) and Vincent Shen (former Managing Director at Merrill Lynch and Executive Director at Morgan Stanley; Oxford University MBA; Member of the Global Leadership Council, Columbia University Sustainable Investing Research Initiative). JiXia Capital's proposed fund management platform is subject to applicable licensing by the Monetary Authority of Singapore. Learn more at www.jixia.capital ROLE DESCRIPTION The Chief Operating Officer is a full-time, on-site leadership role based in Singapore. The COO is the officer responsible for running the platform day to day: operations, risk management, internal controls and regulatory compliance, and will be one of the key officers named in our MAS licence application. Working directly with the CEO and co-founders, the COO will translate strategy into operating plans, manage budgets and resource allocation, build and supervise the operations team, and oversee relationships with private banks' EAM platforms and other service providers. The COO will also help shape the institution's governance. QUALIFICATIONS ▪ Residency in Singapore and the right to work there full-time ▪ At least five years of directly relevant fund or portfolio management experience at a major international financial institution or institutional asset manager ▪ Experience at a multi-family office operating as an External Asset Manager (EAM) on the EAM platforms of top-tier private banks ▪ A record of managing and supervising operations, investment governance, risk, internal controls and compliance ▪ The competence and integrity to meet MAS licensing and fit-and-proper requirements ▪ Financial planning and budgeting skills, with the ability to turn strategy into a monitored operating plan ▪ Proven ability to lead cross-functional teams and to communicate clearly with families, banking partners and regulators ▪ Experience in impact investing, philanthropy, blended finance, catalytic capital or sustainable finance is highly valued ▪ An advanced degree in business, finance or a related field is preferred; equivalent experience will be considered ▪ An entrepreneurial spirit and a commitment to lasting societal impact",
+   "criteria": {}
+  },
+  {
+   "id": "4501771673",
+   "title": "Chief Operating Officer",
+   "company": "Uncommon Elite",
+   "location": "Mobile, AL",
+   "date": "2026-12-13",
+   "url": "https://www.linkedin.com/jobs/view/4501771673",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "chief operating officer@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "Chief Operating Officer (COO) Location: Mobile, AL Compensation: $200,000+ base salary plus performance-based bonus Industry: Commercial Services Travel: Regular travel between Houston and Mobile required The Opportunity A multi-site commercial services company is seeking a Chief Operating Officer to lead day-to-day operations, drive financial performance, and build a scalable operational infrastructure across multiple locations. The ideal candidate is a military veteran who has successfully transitioned into commercial leadership and has demonstrated experience owning a P&L, leading operational teams, and driving measurable business results. This is a hands-on executive leadership role that requires someone equally comfortable developing business strategy, managing financial performance, and working alongside frontline leaders. Key Responsibilities Oversee day-to-day operations across multiple business locations. Own operational and financial performance, including revenue, profitability, labor efficiency, and operating margins. Develop and implement operational systems, processes, and performance metrics. Lead, develop, and hold accountable site-level leadership teams. Establish consistency in operational execution, service delivery, and customer experience across locations. Identify opportunities to improve profitability, productivity, and organizational efficiency. Partner with executive leadership to develop and execute the company's strategic growth initiatives. Build a high-performance culture centered on accountability, ownership, and continuous improvement. Maintain a regular on-site presence in both Houston and Mobile. Required Qualifications Military veteran. Previous direct P&L ownership in a commercial business. Demonstrated post-military operational leadership experience. Experience leading complex teams and managing business performance. Strong financial and business acumen. Ability to translate strategic objectives into tactical execution. Willingness to travel regularly between Houston and Mobile. Preferred Qualifications Previous experience as a COO, President, General Manager, VP of Operations, or equivalent operational leadership role. Multi-site operational leadership experience. Experience in commercial services, industrial services, field services, or another labor-intensive business. Experience implementing operational systems and scaling a business. Experience leading geographically dispersed teams. The Ideal Candidate We are looking for a leader who combines the discipline, accountability, and leadership capabilities developed in the military with proven commercial business experience. Someone who understands how to run a business, not just lead people. A leader who can own the numbers, develop teams, solve operational problems, and move comfortably between the boardroom and the field.",
+   "criteria": {}
+  },
+  {
+   "id": "4412670632",
+   "title": "General Manager, Operations",
+   "company": "DSV - Global Transport and Logistics",
+   "location": "Singapore, Singapore",
+   "date": "2026-12-13",
+   "url": "https://www.linkedin.com/jobs/view/4412670632",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "general manager@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "Job Req Number: 115495 Time Type: Full Time Provide strategic and tactical leadership for one or more major contract logistics sites, ensuring operational excellence, safety compliance, and maximum efficiency. Serve as the primary executive contact for key customer accounts at the site level, driving continuous engagement, SLA adherence, and customer satisfaction. Lead the integration of modern warehouse technologies, including automation, robotics, and advanced Warehouse Management Systems (WMS), to future-proof operations. Cultivate a high-performance culture by driving robust talent development, succession planning, and employee engagement initiatives across large workforces, aligning with local manpower guidelines. Hold full P&L accountability for assigned facilities, aggressively managing cost drivers, resource allocation, and revenue optimization to meet or exceed budgetary targets. Lead and present at Monthly and Quarterly Business Reviews (MBR/QBR) with key clients to discuss performance metrics, value-creation initiatives, and commercial alignment. Champion Continuous Improvement (CIP) and Lean Six Sigma methodologies to identify bottlenecks, eliminate waste, and drive productivity gains. Ensure absolute compliance with Singapore's Workplace Safety and Health (WSH) regulations, Ministry of Manpower (MOM) standards, and corporate governance protocols. DSV – Global transport and logistics Working at DSV means playing in a different league. As a global leader in transport and logistics, we have been on an extraordinary journey of growth. Let’s grow together as we continue to innovate, digitalise and build on our achievements. With close to 150,000 colleagues in over 90 countries, we work every day to offer solid services and meet our customers’ needs and help them achieve their goals. We know that the best way to achieve this is by bringing in new talent, fresh perspectives and ambitious individuals like you. At DSV, performance is in our DNA. We don’t just work – we aim to shape the future of logistics. This ambition fuels a dynamic environment built on collaboration with world-class team players, accountability and action. We value inclusivity, embrace different cultures and respect the dignity and rights of every individual. If you want to make an impact, be trusted by customers and grow your career in a forward-thinking company – this is the place to be. Start here. Go anywhere Visit dsv.com and follow us on LinkedIn and Facebook.",
+   "criteria": {}
+  },
+  {
+   "id": "4499900810",
+   "title": "Country Manager",
+   "company": "Kinetic Business Solutions",
+   "location": "Cairo, Egypt",
+   "date": "2026-12-13",
+   "url": "https://www.linkedin.com/jobs/view/4499900810",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "country manager@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "A leading multinational pharmaceutical company is actively recruiting a Country Manager to be based in Egypt. ***Please take the time to read the job description, you must meet all the criteria set out below for your application to be considered. We do check all applications and suitable candidates will be contacted within 5 working days. If you are not contacted by us within that time, please consider your application unsuccessful on this occasion.*** The main responsibilities will include: Develop and execute business strategies to drive revenue growth, market expansion, and profitability across Egypt and Libya. Oversee and manage day-to-day operations ensuring operational efficiency, business continuity, and compliance with local regulations. Take full ownership of country P&L, budgets, sales targets, financial performance, and cost optimization across both markets. Lead and develop local teams while building strong relationships with key clients, distributors, business partners, and government stakeholders in Egypt and Libya. Identify new business opportunities, monitor market trends and competition, manage country performance against KPIs, and implement initiatives to strengthen the company's regional market position. To be successful you will need to meet the following: Bachelor Degree in Pharmacy or life science 10-15 total years of relevant professional experience in the pharma industry Proven hands-on experience managing business operations and commercial activities in Egypt and Libya. Strong track record in business development, revenue growth, and P&L management. Strong commercial acumen and strategic business planning capabilities. Proven leadership and people management skills. ***We check all applications and suitable candidates will be contacted within 5 working days. If you are not contacted by us within that time, please consider your application unsuccessful on this occasion.***",
+   "criteria": {}
+  },
+  {
+   "id": "4499904400",
+   "title": "Chief Revenue Officer",
+   "company": "Webtronic.io",
+   "location": "Tel Aviv District, Israel",
+   "date": "2026-12-13",
+   "url": "https://www.linkedin.com/jobs/view/4499904400",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "chief revenue officer@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "About the company We are a Tel Aviv-based performance marketing company operating proprietary digital platforms in the US market. As a direct advertiser, we manage large-scale paid media campaigns across multiple B2B and B2C verticals, with a strong focus on lead generation, traffic monetization and strategic partnerships.We are a profitable, growing business with substantial annual revenue and media investment, supported by a lean, high-performing team. The role We are hiring a Chief Revenue Officer to own the money side of the business: who buys our traffic and leads, at what price, and how much each visitor is worth. Reporting directly to the CEO and founder, you will turn our media machine and new verticals into more revenue per click, per lead and per call. This is a senior, hands-on role. You will set the revenue strategy and also sit at the table closing the deals. Full-time, hybrid, Tel Aviv. What you'll own ﻿ • Revenue target and plan. Own the company revenue number, the forecast and the plan to hit it, by vertical and by monetization model. • Advertiser and buyer partnerships. Build, grow and renegotiate relationships with US advertisers, lead buyers, call buyers and affiliate networks. Close new accounts, expand existing ones, protect margins. • Pricing and deal structure. Set and negotiate CPA, CPL, pay-per-call and rev-share terms. Run buyer competition on every lead and call. • Monetizing first-party leads. Build the buyer network and distribution logic (exclusive, shared, ping-post) for the leads we now collect directly through our own questionnaires and panels. • New verticals. Lead the commercial side of every launch: map the buyers, sign the first deals and validate the unit economics before we scale media. • Strategic partnerships. Open new revenue channels with media publishers, comparison and content brands, and platforms that can run our offers on their audiences. • Revenue team. Build and lead account management and business development as we grow. • Working with media. Partner daily with the PPC team so that bidding decisions reflect real payouts, buyer caps and lead quality.",
+   "criteria": {}
+  },
+  {
+   "id": "4467571220",
+   "title": "Chief of Staff (DV QES)",
+   "company": "DV Trading LLC",
+   "location": "Central & Western District, Hong Kong SAR",
+   "date": "2026-12-13",
+   "url": "https://www.linkedin.com/jobs/view/4467571220",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "chief of staff@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "About Us： Founded two decades ago and headquartered in Chicago, the DV Group of financial services firms has grown to more than 600 people across North America, Europe and Asia. Since becoming an independent proprietary trading firm in 2016, DV Trading has scaled rapidly using its own capital, strategies and risk management to provide liquidity to markets worldwide. DV Group affiliates today include two broker-dealers, a cryptocurrency market maker and a growing investment adviser. DV Equities is the group's Asia-Pacific equities and ETF market-making business, with teams across trading, sales, operations, low-latency engineering, software development, hardware and research. The Role： We are looking for a Chief of Staff in Hong Kong. The desk is expanding across markets, products and headcount, and the role exists to help run the business day to day and to own the projects that sit across multiple teams. You will manage the desk's planning and reporting, coordinate with compliance, legal, finance, HR and technology, and take direct responsibility for initiatives such as new market entry, broker onboarding, hiring and infrastructure projects. The role suits someone who has worked close to a trading business, is comfortable with numbers, and is able to get things done across teams they do not manage. Responsibilities： Run the desk's management cadence, including leadership meetings, priority tracking and follow-up on decisions Lead cross-functional projects from start to finish, working with trading, technology, operations, risk, compliance and legal Prepare management reporting desk and DV Group leadership covering P&L, costs, headcount, capital and risk usage, and project status Coordinate headcount planning and recruiting, including pipeline tracking, interview scheduling and onboarding Track budgets, vendor contracts and renewals; prepare business cases for new tools, data and infrastructure spend Support regulatory and licensing work with compliance and legal, including SFC matters and exchange memberships Prepare materials for internal and external meetings and represent the desk where necessary Identify and resolve operational issues across the desk Requirements： 2-5 years of experience in a business management, COO office, strategy or chief of staff role at a trading firm, bank, asset manager, exchange or consulting firm Good understanding of how a trading desk operates, including P&L, risk, technology and the regulatory environment Strong Excel skills; SQL or Python is a plus Experience running several projects at once and working with senior stakeholders Clear written and verbal communication Discretion in handling confidential commercial and personnel information Fluent English and Mandarin Based in Hong Kong or willing to relocate DV is not accepting unsolicited resumes from search firms. Only search firms with valid, written agreements with DV should submit resumes in response to DV's posted positions. All resumes submitted by search firms to DV via e-mail, the Internet, personal delivery, facsimile, or any other method without a valid written agreement shall be deemed the sole property of DV, and no fee will be paid in the event the candidate is hired by DV. DV is proud to be an equal opportunity employer and committed to creating an inclusive environment for all employees.",
+   "criteria": {}
+  },
+  {
+   "id": "4499592978",
+   "title": "Chief of Staff to the CEO (m/w/d)",
+   "company": "qbees GmbH",
+   "location": "Ohlstadt, Bavaria, Germany",
+   "date": "2026-12-13",
+   "url": "https://www.linkedin.com/jobs/view/4499592978",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "chief of staff@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "Die qbees sind ein in 2020 von IT-Spezialisten und Führungskräften gegründetes Unternehmen mit Fokus auf das digitale und regulierte Wertpapier- und Investmentbankgeschäft. Alle Mitarbeiter der qbees zeichnen sich durch ein hohes bankfachliches Know-how, agile Methoden sowie eine umfassende technologische Expertise aus. Unser Pool an Wissen und Menschen wird stetig erweitert durch den Zuwachs von jungen und motivierten Mitarbeitern aus den Bereichen Naturwissenschaften, Technik und Finanzen. Neue frische Ideen und Ansätze, statt \"vor 20 Jahren haben wir das aber so gemacht\". Genau das realisieren wir im Rahmen unserer qCademy Mit unseren individuellen Leistungen bieten wir innovative und nachhaltige Lösungen für die Herausforderungen der regulierten und technologieorientierten Finanzbranche – und das umsetzungsstark und verdammt schnell. Unser Spektrum reicht von der Entwicklung von Finanz-Software, über Managed-Services für Rechenzentren und Cloud sowie Beratungsdienstleistungen für die regulierte IT. Was immer auch ins Wanken gerät: Auf die qbees ist Verlass. Aufgaben Du bereitest Entscheidungen für den CEO vor: Informationen einholen, offene Fragen klären und konkrete Empfehlungen erarbeiten. Du koordinierst sein Postfach, Termine und laufende Anliegen. Du beantwortest Anfragen im vereinbarten Rahmen und ordnest Aufgaben den richtigen Ansprechpartnern zu. Du hältst vereinbarte Maßnahmen, Verantwortlichkeiten und Termine nach. Bei Verzögerungen klärst Du Hindernisse und bringst notwendige Entscheidungen rechtzeitig auf den Tisch. Du führst eigene Projekte zur Weiterentwicklung unserer Organisation und koordinierst die beteiligten Teams. Du organisierst Recruiting- und Onboarding-Abläufe und koordinierst weitere HR-Themen mit Geschäftsführung und Führungskräften. Du bereitest interne Informationen vor und koordinierst Mitarbeiterveranstaltungen sowie Social-Media-Aktivitäten. Du unterstützt organisatorische Veränderungen und die Integration weiterer Unternehmen. Profil Du hast Erfahrung in der Geschäftsführungsunterstützung, Unternehmensorganisation, Projektkoordination oder einer vergleichbaren Funktion. Du kannst aus einer zunächst offenen Aufgabe einen konkreten Plan entwickeln und diesen selbstständig umsetzen. Du kommunizierst klar, fragst verbindlich nach und sprichst Probleme frühzeitig an – auch gegenüber der Geschäftsführung. Du gehst zuverlässig mit vertraulichen Personal-, Unternehmens- und Geschäftsinformationen um. Du arbeitest sicher mit digitalen Büro- und Projektmanagementwerkzeugen und vereinfachst wiederkehrende Abläufe. Du verfügst über sehr gute Deutsch- und gute Englischkenntnisse. Erfahrung im IT- oder Dienstleistungsumfeld ist hilfreich. Wir bieten Direkte Zusammenarbeit mit dem CEO und Einblick in unternehmerische Entscheidungen. Eigene Projekte und klar vereinbarte Entscheidungsbefugnisse. Kurze Abstimmungswege und die Möglichkeit, unsere Organisation aktiv weiterzuentwickeln. Important note Please be advised that a valid work permit for Germany is required for non-EU citizens. Unfortunately, applications without a valid work permit and sufficient German language skills may not be considered. LNKD1_DE",
+   "criteria": {}
+  },
+  {
+   "id": "4484879124",
+   "title": "Senior Product Manager, In-Person Giving",
+   "company": "Fundraise Up",
+   "location": "Serbia",
+   "date": "2026-12-13",
+   "url": "https://www.linkedin.com/jobs/view/4484879124",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "founding team@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "About Fundraise Up We’re Fundraise Up - a global fundraising platform built to make donating to nonprofits fast, seamless, and accessible to all. Every month, our technology powers tens of millions of dollars in donations across the globe. We focus on innovation that directly impacts results: faster load times, higher conversion rates, global payment support, and accessibility-first design. Our platform is trusted by many of the world’s leading nonprofits, including UNICEF, the Alzheimer’s Association, and a wide range of global NGOs. With a 4.9/5 rating across top software review platforms, we’re recognized not just for our impact - but for the quality of the product we deliver. About The Role A donation made at a gala shouldn’t sit in a different system from one made online. In-Person Giving brings Fundraise Up’s fast, connected giving experience into physical fundraising moments, starting with Tap to Donate and Giving Station. As a hands-on Product Manager reporting to the Director of New Products, you’ll decide where the product goes next. That means improving what exists today, and deciding on evidence how far to expand into ticketing, galas, and complex fundraising events. All of it builds on one connected platform rather than another isolated event tool. This is an individual contributor role. It is not a people-management, event-planning, or sales role. Key Responsibilities Own the In-Person Giving product thesis and a sequenced roadmap. Turn customer research, market evidence, and commercial context into clear calls on what to build, integrate, partner on, defer, or leave out. Drive discovery directly with nonprofit fundraising teams, event operators, finance teams, volunteers, donors, and GTM partners. Map full workflows before, during, and after an event, and separate real adoption blockers from expectations set by incumbent event platforms. Own delivery end to end with Engineering, Design, Analytics, Research, and QA. That covers requirements, acceptance criteria, edge cases, state transitions, and decision records, and staying close to QA and post-launch issues. Design for real event conditions: staff-led and self-service flows, mobile and optional hardware, unreliable connectivity, high-volume peaks, and operational recovery. Reuse existing payments, campaign, donor, reporting, CRM, and identity infrastructure wherever possible. Partner with the Peer-to-Peer team so shared capabilities are built once, not twice. Launch through early access programs (EAPs) with clear entry criteria, success measures, and scope. Align Product Marketing, Sales, CSM, Support, Finance, Legal, and Operations on commitments and readiness. Own outcomes after launch. Connect product evidence to adoption, workflow completion, GPV, retention, and operational cost, then make an explicit recommendation: iterate, expand, change direction, partner, or stop. At Fundraise Up, AI is a default tool, not an experimental one. We expect every team member to actively use AI in their day-to-day work, identify where AI can change the shape of problems in their function, and grow their fluency as the tools evolve. In this role, that means using AI for research synthesis, workflow analysis, prototyping, spec quality, and data exploration, without handing over product judgment. Skills And Qualifications 5+ years of hands-on Product Management experience in a software product company, including independent end-to-end ownership of a customer-facing B2B SaaS product area with Engineering and Design. A track record of taking a new product or a meaningful expansion from an ambiguous problem through launch, adoption, and measurable customer and business results. You can explain your own decisions, not only the team’s output. Experience working directly with business customers, Sales, and CSM on enterprise requirements and commercial commitments, while keeping a coherent product direction. Strong judgment in narrowing a large problem space to a focused release usi",
+   "criteria": {}
+  },
+  {
+   "id": "4498298187",
+   "title": "Country Commercial Lead Mozambique",
+   "company": "Bayer",
+   "location": "Maputo, Cidade de Maputo, Mozambique",
+   "date": "2026-12-13",
+   "url": "https://www.linkedin.com/jobs/view/4498298187",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "business unit@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "At Bayer, we believe work should matter. Every day, our teams push toward a future where \"Health for all, Hunger for none\" is within reach, and every role, from the lab to the field to the boardroom, helps us get there. We give people the ownership to shape outcomes, the support to grow through new skills and experiences, and a global community where different perspectives are valued. If you want your work to count and the room to become your best, you'll find it here. We’re changing the way we work at Bayer, for higher productivity, faster innovation, and better results. We call it Dynamic Shared Ownership (DSO). Learn more about what DSO will mean for you in your new role here https://www.bayer.com/en/strategy/strategy Role purpose // As the Country Commercial Lead, this role serves as the commercial driver for the Mozambique business, with a clear mandate to lead the business turnaround and return the Corn business to sustainable, profitable growth. // In a demand-led market, the role must align commercial growth ambition with supply realities. // The role is responsible for reestablishing and strengthening market leadership by orchestrating the end-to-end commercial ecosystem—ensuring the Corn business delivers sustainable top line growth, margin expansion, and improved profitability as part of a broader turnaround and transformation agenda. // The position holder will be responsible for strengthening governance, compliance, and risk management, and rebuilding the commercial organization and capability. Summary Purpose Of The Role // Turnaround leadership // Commercial and channel leadership // Governance and risk discipline // Cross-functional leadership // Change leadership and resilience // This role reports to the Cluster Commercial Lead Africa - Crop Science Key Responsibilities And Tasks // Lead the turnaround of the Mozambique business by restoring profitable growth and commercial discipline. Own the country P&L, including net sales, gross profit, and EBIT, with a strong focus on margin recovery, cost efficiency, and cash generation. // Partner with Finance to implement and enforce a robust credit management framework that enables disciplined, profitable growth. Balance decisive market penetration with the protection of cash flow, active risk mitigation, and reduction of Days Sales Outstanding (DSO) to stabilize and strengthen the business. // Lead business planning and forecasting with a clear turnaround lens—resetting assumptions, reallocating resources, and prioritizing high-impact opportunities. Ensure the commercial roadmap is resilient to market volatility and seed supply constraints, while repositioning the business for sustainable recovery and future growth. // Act as the primary integrator between the unit support squad and field operations to fix execution gaps and remove inefficiencies. Ensure that demand generation and product launches are tightly aligned with supply availability, minimizing market friction and rebuilding customer trust. // Rebuild and deepen strategic relationships with government bodies, industry regulators, and key distribution partners to support the turnaround agenda. Act as the face of the Commercial organization in Mozambique. Key working relations // Internal: Cluster CS Lead- Africa. Sales Effectiveness & Forecasting teams, Customer Marketing, Agronomic Excellence, Regulatory Science, Field Solutions, Finance Business Partners, and Supply Chain leadership. The Unit Support Squad – both Value Proposition and Commercial Operations. Finance and Credit Management. Legal and compliance. // External: Ministry of Agriculture, Seed Certification Institutes, Plant Health and Pesticides Authorities, NGO partners, and local industry associations. Distributors and key channel partners. Major customers and market actors. Relevant regulators and industry stakeholders, and External partners supporting market access or business continuity Experience, Skills And Qualifications // University degr",
+   "criteria": {}
+  },
+  {
+   "id": "4500916415",
+   "title": "Vice President for Management and Operations",
+   "company": "The American University in Cairo",
+   "location": "Cairo, Egypt",
+   "date": "2026-12-13",
+   "url": "https://www.linkedin.com/jobs/view/4500916415",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "business unit@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "Purpose: The Vice President for Management and Operations (VP for M&O) provides executive strategic leadership and is accountable for the University's operational and service infrastructure. This executive role is responsible for overseeing the efficient, safe, and effective delivery of all core campus operations, including buildings and grounds, campus services and security. The position ensures that all buildings meet safety and regulatory standards and leads the division to deliver client-centered service. It will also align with the University Architect for all buildings and renovation projects and off-campus real estate properties. Responsibilities: Executive Strategy and Operational Accountability: Provide executive strategic leadership and assume full operational oversight for all physical and service infrastructure, energy, maintenance, campus services and security, ensuring seamless coordination and performance Facilities, Infrastructure, and Energy Management: Oversee the maintenance, repair, and improvement of the University's physical facilities for all campuses and properties Develop and implement comprehensive maintenance programs for campus buildings, grounds, and infrastructure Ensure utilities and energy solutions meet University needs, track energy performance, usage, and costs, and promote efficiency initiatives where possible Core Campus Services and Client Experience: Lead the delivery of a wide range of essential services, including, but not limited to, landscaping, housekeeping, housing, transportation, events and food services, medical services, travel, and business support Champion a client-centered culture and service-driven approach Strategic Oversight of Security and Safety: Provide strategic leadership and oversight of all campus security and safety programs, encompassing security operations, environmental health and safety, fire safety, and emergency management, and ensuring compliance with regulations and protecting university personnel, assets, and information. Financial Stewardship and Compliance: Develop effective processes to manage all major contracts, budgets, and staffing. Ensure all buildings meet safety and regulatory standards. Oversee the assessment and management of security and environmental, health and safety (EHS) risks, ensuring compliance with all applicable laws and regulations Policy, Performance, and Collaboration: Develop and implement divisional policies and procedures, including a comprehensive standard operating procedure (SOP) handbook Develop and monitor key performance indicators (KPIs) for the different departments Partner with other departments and leadership to address facility-related needs and support operational requirements with a customer service focus Requirements: Minimum Education Requirements: Bachelor's degree in any engineering discipline, master's degree preferred Experience: Minimum 20 years of progressive facility management or operations experience, with a minimum of 10 years in an executive leadership role Strong track records in maintenance and operations are essential Skills: Facilities Management Expertise: Proven executive experience in managing and maintaining large-scale, complex institutional facilities and diverse operational assets Strategic Business Acumen: Ability to align all M&O operational priorities directly with the University's overarching institutional goals and financial strategy Executive Management: Ability to set priorities, monitor progress, track details, and develop or implement strategic action plans to achieve organizational goals, including assessing and resolving complex problem situations Strategic Leadership: Ability to positively influence others, assess situations for importance or risks, and make clear, timely decisions aligned with organizational vision and values Communication: Strong verbal and written communication skills are mandatory for stakeholder engagement and executive reporting Conflict Resolution: High pr",
+   "criteria": {}
+  },
+  {
+   "id": "4499568992",
+   "title": "Senior Product Manager",
+   "company": "Brivo",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "date": "2026-12-13",
+   "url": "https://www.linkedin.com/jobs/view/4499568992",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true,
+   "description": "Location: Amsterdam Description As Senior Product Manager, you will lead product development for high-impact areas of our cloud platform, with a laser focus on intuitive user experiences , customer workflows , and behavioral insight informed by data . You’ll work closely with design, engineering, and customers to create tools that are as usable as they are powerful. This role is ideal for a systems thinker who obsesses over enterprise users’ jobs-to-be-done, maps friction in their workflows, and designs product experiences that reduce cognitive load while delivering clarity and control at scale. Key Responsibilities Lead strategy and execution for user-facing applications within the Eagle Eye platform, shaping how enterprises manage real-time video, automation, and insights across diverse industries. Design intuitive workflows for enterprise users across industries like retail, logistics, and public safety, balancing complexity with clarity. Leverage behavioral insight, customer data, and field research to shape product direction and UX patterns. Collaborate cross-functionally to prototype, build, and ship features that feel simple, even when the systems behind them aren’t. Skills, Knowledge and Expertise What We’re Looking For 5 to 8+ years of product management experience in enterprise SaaS or complex B2B platforms with a strong track record of making data-informed product decisions . Strong foundation in user-centered design principles , information architecture, and UX research methods. Proven ability to design products that align with user intent while simplifying complex, high-stakes workflows. Demonstrated success launching intuitive products in technical, data-heavy, or security-conscious environments. Excellent communication and storytelling skills, you bring clarity to complex decisions and customer needs. Technical fluency, you’re comfortable working with APIs, integrations, and system constraints. Nice to Have Experience with physical security, video surveillance, access control, or real-time video systems. Background in psychology, human-computer interaction (HCI), or behavioral product strategy. Built enterprise UX frameworks or led user journeys in cloud-native platform environments. What can you expect from us? Diverse team with 20+ nationalities 23 paid holidays yearly + Dutch public holidays Compensation for travel expenses from your home to the office; Company equipment for work use; Enrollment in the Eagle Eye Networks B.V. collective pension plan; Drinks & Snacks at the AMS office; Opportunity to take part in Corporate Fitness App challenges; Company swag, business casual scale-up work atmosphere and Friday drinks; Once or twice a year a stunning company day; Flexible work time arrangement. About Brivo Brivo and Eagle Eye Networks have come together to create a category-defining, cloud-first platform at the intersection of AI and the physical world. Our mission is simple and ambitious: to make physical spaces safer, smarter, and more autonomous—from single-site businesses to global enterprises. As the unified global leaders in cloud-based access control and video surveillance, we provide a comprehensive digital foundation for the built environment. By combining Brivo’s pioneering building access platform with Eagle Eye’s AI-powered video management system (VMS), we have created a system of intelligence that protects over 600 million square feet across 90+ countries. Every door, camera, and credential in our ecosystem acts as a real-time sensor, leveraging AI to prevent incidents, improve operations, and enable entirely new workflows across sectors, including commercial real estate, retail, healthcare, education, and critical infrastructure. With a global footprint spanning headquarters in Bethesda, Maryland, and Austin, Texas, and international offices in Amsterdam, London, Bangalore, and Tokyo, we are leveraging our open APIs and cyber-secure cloud infrastructure to reshape the future of physical security",
+   "criteria": {}
+  },
+  {
+   "id": "4500907306",
+   "title": "German Speaking Head of Digital Growth & E-Commerce (Hybrid)",
+   "company": "Ignite",
+   "location": "Waghäusel, Baden-Württemberg, Germany",
+   "date": "2026-12-13",
+   "url": "https://www.linkedin.com/jobs/view/4500907306",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "head of growth@European Union [remote]"
+   ],
+   "remote": true,
+   "description": "Location: Waghäusel, Baden-Württemberg, Germany (hybrid setup: 2 days working from home per week) Position Type: Permanent, full-time Compensation: €80,000 – €120,000 gross annual base salary + 10%–20% performance bonus + growth bonus + company pension plan Travel Requirements: None Language Requirement: Native / C2 German (mandatory) Benefits & Perks: 31 days of annual paid vacation, flexible working hours, opportunity to scale a 7-person team, yearly health vouchers, 25% employee discount on company products, corporate benefits portal access, mental health support, and frequent team events Position Summary We are looking for an ambitious, results-driven Head of Digital Growth & E-Commerce to take complete strategic and operational leadership over our direct-to-consumer (D2C) growth engine. In this executive leadership position, you will hold end-to-end P&L responsibility for driving profitable top-line growth, lifting customer lifetime value (CLV), and scaling our D2C e-commerce business. Leading a skilled group of internal specialists alongside external agency partners, you will unite performance marketing, Shopify storefront optimization, customer retention, and analytics into one cohesive growth machine. This role is built for a pragmatic, hands-on growth leader who pairs strong commercial discipline (unit economics, MER, CAC) with deep technical skill in paid acquisition and conversion optimization—and who thrives inside an owner-led organization marked by flat hierarchies and fast decision-making. Core Responsibilities & Accountabilities Full-Funnel Digital Growth & Performance Marketing Drive profitable new customer acquisition across every key paid and organic digital channel, covering SEA / Google Ads & Shopping, Paid Social, and SEO. Reallocate marketing budgets dynamically based on true economic contribution, while continually testing and evaluating new acquisition channels and international markets for expansion. Build a disciplined experimentation framework across target audiences, offers, ad creatives, and landing pages, anchored in clear hypotheses and thorough post-campaign evaluations. E-Commerce Strategy & Conversion Rate Optimization (CRO) Own and execute the full E-Commerce roadmap, elevating every touchpoint across site navigation, product detail pages (PDPs), merchandising rules, and checkout journeys. Systematically lift conversion rates and average order values through structured A/B testing, funnel diagnostics, behavioral tracking, and ongoing usability improvements. Partner with internal specialists and external technical agencies to scale and evolve our underlying Shopify storefront architecture. Retention, CRM & Marketing Automation Scale CRM, email marketing, and lifecycle automation into core drivers of sustainable, long-term revenue growth. Boost repeat purchase rates, order frequency, and CLV through granular audience segmentation, tailored messaging, and targeted lifecycle flows (onboarding, cross-sell/upsell, win-back). Align top-of-funnel acquisition tightly with long-term customer equity and retention mechanics. Data Infrastructure, Forecasting & Unit Economics Build reliable analytics dashboards, attribution models, and revenue forecasts while safeguarding underlying tracking integrity and data accuracy. Run day-to-day operations around real commercial metrics—Contribution Margin, CAC, MER, ROAS, Payback Period, CVR, AOV, and CLV—looking past surface-level platform numbers. Use modern AI tools and workflow automation to drive measurable gains in output quality and team efficiency across growth operations. Team Leadership & Resource Governance Lead, mentor, and scale a cross-functional specialist team, setting clear objectives, ownership lines, and performance standards. Assess team capabilities, address internal skill gaps, and hold external agencies to high quality benchmarks and measurable ROI. Balance strategic structural leadership with a hands-on willingness to jump into execution whe",
+   "criteria": {}
   },
   {
    "id": "4501573152",
@@ -1672,7 +1877,8 @@
    "url": "https://www.linkedin.com/jobs/view/4485232256",
    "first_seen": "2026-12-13T12:43:05+00:00",
    "searches": [
-    "senior product manager@Worldwide [remote]"
+    "senior product manager@Worldwide [remote]",
+    "senior product manager@European Union [remote]"
    ],
    "remote": true
   },
@@ -1717,7 +1923,9 @@
    "searches": [
     "head of growth@Worldwide [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "We’re looking for experienced marketing leaders in roles such as Head of Marketing, VP of Marketing, Marketing Director, Director of Growth Marketing, or CMO who have built B2B marketing functions, led marketing teams, and owned end-to-end marketing strategy and execution, with a strong focus on SEO, AEO, GEO, demand generation, and growth marketing. Remote (LATAM) · Reports to our Co-CEO About Viva Talent Viva Talent connects US companies with Executive Assistants and Recruiting Coordinators and opens meaningful, career-defining work for talented people across Latin America and South Africa. We're a globally distributed team of 240+ people across 16+ countries and 3 continents, on a mission to expand real opportunity for women in LatAm. Why this role exists Viva’s gearing up for its next growth phase. We need you to build our marketing function from the ground up and improve/accelerate the sustainable pipeline of qualified buyers that drives more revenue. This is a build-and-lead seat: you’ll set the strategy, get it moving yourself, then hire and coach the team that runs it. If getting into the weeds makes you excited, this is your seat. If being a player-coach does not excite you, or being the player until you hire the team to coach, this is not the role for you. What you’ll do Two numbers you'll be measured on: Inbound calls booked and Inbound closed-won deals. Define and lead marketing strategy. Decide where we place our next bets and where we don’t: focus, channel mix, budget allocation, quarterly rocks. ← This is the 1st problem you'll own. Execute the strategy. Once you build the plan and identify the processes, tools, and support needed, make it happen, test fast, and use results to decide what to double down on next. ← This is the 2nd problem you’ll own. Build the team. Hire, develop, and coach the team you need to deliver results (e.g., SEO, content, design, link building, etc), and vendors where/if it makes sense. Connect marketing to business outcomes. Plan OKRs with leadership, define success metrics across the funnel, from first touch to closed-won, and track progress so everyone has a clear view of what it will take to see results. Own our narrative. Shape Viva’s story, messaging, and positioning so the right buyers understand why Viva, why our services, and why now. Drive cross-functional alignment. Work with both Co-CEOs and leaders across Sales, Customer Success, People, and RevOps to keep priorities aligned, keep HubSpot lead reporting accurate, and diagnose funnel issues together. Who you are You’re a hands-on marketing leader who has already solved this challenge elsewhere. 5+ years managing & leading marketing teams end to end, from defining the strategy to driving execution and results. You’ve generated qualified pipeline for B2B companies with $30K+ ACV. You’ve marketed to US executive buyers, ideally C-suite, VP, or Head-level, at tech companies from scale-ups to enterprise. You’ve set, influenced, or carried out SEO strategy measured on leads or pipeline , not just rankings or traffic. You’ve also built or scaled other channels such as paid ads or events, and know how to test your way to what works. Strong working level of English (C1). You keep up in fast-paced conversations with executives, clearly explain your decisions and the reasoning behind them, and negotiate trade-offs and how plans move forward. You think ahead on where search is going : you’ve worked on AEO/GEO or have a clear plan for it. You’ve hired, coached, and developed marketing teams , and managed external vendors and agencies. Why you’ll want this This is a rare seat where you build the function instead of inheriting it. You'll own the number, the playbook, and the team, with a direct line to the founders and real autonomy over how Viva grows. The work you’ll do will be pivotal to Viva’s growth, revenue, and team and will directly impact how we reach our mission of creating 1,000 meaningful career opportunities across Latin Americ",
+   "criteria": {}
   },
   {
    "id": "4493250709",
@@ -1807,6 +2015,201 @@
    "first_seen": "2026-12-13T14:46:23+00:00",
    "searches": [
     "chief product officer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500592072",
+   "title": "Chief Operating Officer - Housing Finance Company",
+   "company": "TRANSEARCH",
+   "location": "Mumbai, Maharashtra, India",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4500592072",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "chief operating officer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501702101",
+   "title": "General Manager",
+   "company": "Ulta Beauty",
+   "location": "Raleigh, NC",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4501702101",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "general manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500591041",
+   "title": "General Manager, APAC",
+   "company": "Infios",
+   "location": "Australia",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4500591041",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "country manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501727359",
+   "title": "Chief of Staff (Remote)",
+   "company": "Crewlia",
+   "location": "Brazil",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4501727359",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "chief of staff@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501702882",
+   "title": "Chief of Staff (Remote)",
+   "company": "Crewlia",
+   "location": "Mexico",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4501702882",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "chief of staff@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4474085349",
+   "title": "Chief of Staff to Antler UK Partners",
+   "company": "Antler",
+   "location": "London, England, United Kingdom",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4474085349",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "chief of staff@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499577161",
+   "title": "Product Owner (Mobile & Web Apps)",
+   "company": "Totayf",
+   "location": "Istanbul, Istanbul, Türkiye",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4499577161",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "founding team@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501742058",
+   "title": "Chief Technology Officer (CTO) & Lead Full Stack Engineer",
+   "company": "Graider",
+   "location": "Greater Orlando",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4501742058",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "founding team@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501570642",
+   "title": "Founding Robotics Engineer",
+   "company": "HFBAC - Hiring For and Building Awesome Companies",
+   "location": "San Francisco Bay Area",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4501570642",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "founding team@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501584325",
+   "title": "Auto Loans Business Head",
+   "company": "East West Banking Corporation",
+   "location": "Taguig, National Capital Region, Philippines",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4501584325",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "business unit@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500549182",
+   "title": "Directeur Régional (H/F)",
+   "company": "Bio C' Bon",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4500549182",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "business unit@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4491936715",
+   "title": "Senior Product Manager – MUM-T & Unmanned Systems (m/w/d)",
+   "company": "HAT.tec",
+   "location": "Neubiberg, Bavaria, Germany",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4491936715",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4492803259",
+   "title": "Senior Product Manager - Developer Experience",
+   "company": "Adyen",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4492803259",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4492591786",
+   "title": "Senior Technical Product Manager - Internal Developer Platform",
+   "company": "Adyen",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4492591786",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499567128",
+   "title": "Head of Growth",
+   "company": "WeFix.Social gUG",
+   "location": "Germany",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4499567128",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "head of growth@European Union [remote]"
    ],
    "remote": true
   },
@@ -2641,7 +3044,8 @@
     "head of sales@Spain",
     "sales director@Barcelona, Catalonia, Spain",
     "head of GTM@Spain [remote]",
-    "sales strategy@Spain"
+    "sales strategy@Spain",
+    "business unit@Worldwide [remote]"
    ],
    "remote": true,
    "description": "Role Overview The Commercial Head – Iberia will initially build the Iberian strategy and organisation for Bimeda to enter Spain and Portugal, and then lead the regional commercial organisation, overseeing a team of Key Account Managers and/or Territory managers / Customer service representatives across the various animal health channels. This role is responsible for shaping the regional commercial strategy, accelerating customer and margin growth and strengthening partnerships across the veterinary industry. The ideal candidate brings proven commercial leadership experience in the Spanish and Portuguese animal health sector, is a proven team leader, and combines this with strong strategic capabilities and a deep understanding of local market dynamics, including regulation, customer behaviour, and channel evolution. Reporting, Location & Scope Reports to: EU Commercial Director Location: Based in Spain, with regular travel across Iberia and periodic travel to Bimeda’s European sites. Portfolio scope: Bimeda’s livestock and equine range Key Responsibilities Team Leadership & Development Build, lead and inspire a team of Key Account and/or Territory Managers to cover the Spanish and Portuguese markets Build capability in key account management and value-based selling Set clear objectives, coach performance, and create a high-performance culture built on accountability and customer focus. Take accountability for ensuring compliance with all relevant veterinary medicines regulations across both markets, working closely with Regulatory Affairs and the Responsible Person. Commercial Strategy Build and own the local commercial strategy, defining long-term direction for growth across our species portfolios. Identify and prioritise high-value opportunities, including new product launches, category expansion, shifts in customer behaviour, and customer group consolidation. Ensure strategic alignment with European and global business priorities. Define and continuously review the route to market. Move quickly to take advantage of fast-moving market opportunities – such as competitor out-of-stock situations, special import opportunities, and short-term supply gaps – to capture volume and grow market share. Monitor the competitive landscape, competitor pricing, and wider market trends, using this insight to anticipate threats and identify new sources of growth. Customer & Market Leadership Oversee relationships with key veterinary corporate groups, buying groups, wholesalers/distributors, and integrators. Support Key Account Managers in developing robust joint business plans that deliver growth, category performance, and compliance. Guide the team through complex price, volume, and contract negotiations, ensuring sustainable long-term partnerships. Oversee all customer contracts and trading agreements being put in place, ensuring terms are clearly documented, commercially sound, and consistently applied across the customer base. Apply robust segmentation across customers to ensure focus remains on highest potential customers and products Performance Management Drive delivery of revenue, margin, and market share targets across Iberia Lead accurate demand and sales forecasting, pipeline management, and performance analysis across product segments. Ensure pricing, promotional execution, and investment decisions maximise profitability and ROI Enable robust gross-to-net (GTN) % evolution and customer-focused rebate management programmes, evolving our go-to-market model where required Ensure all customer rebates, discounts, and promotional offers are monitored, accurately accrued, and fully accounted for, so that the true net cost of trade investment is understood and controlled. Work with Finance to manage customer credit, debtor days, and working capital, ensuring agreed trading terms are adhered to and overdue accounts are actively managed. Cross-Functional Collaboration Work closely with Marketing, Technical teams, Regulatory, Supply Chain, an",
@@ -5731,294 +6135,342 @@
    "remote": true
   },
   {
-   "id": "4497705444",
-   "title": "SAP Market Unit Lead Iberia",
-   "company": "Westernacher Consulting",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4497705444",
-   "first_seen": "2026-12-10T16:15:25+00:00",
+   "id": "4486264540",
+   "title": "Chief Operating Officer F/H",
+   "company": "PERSUADERS RH",
+   "location": "Marseille, Provence-Alpes-Côte d'Azur, France",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4486264540",
+   "first_seen": "2026-12-13T16:19:11+00:00",
    "searches": [
-    "sales director@Barcelona, Catalonia, Spain",
-    "head of sales@Barcelona, Catalonia, Spain",
-    "head of business development@Spain"
-   ]
-  },
-  {
-   "id": "4492060181",
-   "title": "Growth Marketing Manager",
-   "company": "Dandy",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4492060181",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM@Barcelona, Catalonia, Spain",
-    "growth lead@Spain"
+    "chief operating officer@Worldwide [remote]"
    ],
-   "description": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify and modernize every function of the dental practice through technology. As we expand our reach globally, Dandy is building the operating system for dental offices around the world—empowering clinicians and their teams with technology, innovation, and world-class support to achieve more for their practices, their people, and their patients. About The Role We’re looking for a Marketing Manager to act as the strategic marketing lead for the Iberia region, partnering closely with the Regional leadership team to drive market growth, pipeline generation, and customer engagement. In this role, you will translate global positioning and company priorities into effective regional go-to-market strategies tailored to local market dynamics, customer needs, and competitive conditions. You’ll operate as a highly cross-functional marketer with ownership across positioning, demand generation, campaign strategy, local events, and regional execution. You will serve as the voice of the market — helping ensure central marketing efforts are relevant and effective locally while influencing broader strategy through customer and market insights. This role is ideal for a commercially minded marketer who combines strong strategic judgment with hands-on execution and thrives in fast-moving, matrixed organizations. What You'll Do Own Regional Marketing Strategy: Develop and execute the regional marketing strategy to drive awareness, pipeline generation, customer acquisition, and market penetration within your territory. Localize Positioning & Messaging: Adapt global messaging, campaigns, and value propositions to ensure relevance for regional customer segments, market dynamics, and competitive landscapes. Drive Cross-Functional Alignment: Serve as the connective tissue between the regional market and central marketing organization - ensuring global initiatives are effectively localized while regional insights shape broader company strategy. Partner with Regional Sales & Account Management Teams: Develop market-specific enablement materials and highlight local customer proof points to drive customer acquisition & share of wallet expansion. Lead Regional Campaign Planning & Execution: Define regional campaign priorities and partner with central marketing teams to execute integrated programs across paid media, lifecycle marketing, web, content, and outbound channels. Support Regional Events & Field Marketing: Partner with central events teams to plan and execute local marketing events to strengthen brand presence and generate pipeline. Act as the Voice of the Market: Surface regional insights, customer feedback, and competitive intelligence to influence broader marketing strategy, positioning, and campaign development. Execute and Optimize Programs: Partner with central marketing teams to execute high-impact regional marketing campaigns and programs, continuously measuring performance and optimizing for ROI. What We're Looking For 6+ years of experience across demand generation, product marketing, field marketing, or generalist marketing roles Language requirements: Spanish and English required, Catalan preferred English fluency is required for global collaboration Strong commercial acumen and experience aligning marketing strategy to pipeline and revenue outcomes Experience operating cross-functionally in fast-paced, matrixed organizations Ability to balance strategic thinking with hands-on execution Strong communication and stakeholder management skills, including experience partnering with senior sales or regional leadership Experience supporting or executing local events, field marketing initiatives, or customer activations Analytical mindset with experience using performance data to drive optimization and decision-making Proven ability to manage multiple prio",
-   "criteria": {}
+   "remote": true
   },
   {
-   "id": "4500847240",
-   "title": "Digital Marketing & Sales Specialist",
-   "company": "Audax España",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500847240",
-   "first_seen": "2026-12-10T16:15:25+00:00",
+   "id": "4499772335",
+   "title": "Chief Operating Officer",
+   "company": "National Kidney Foundation of Hawai'i",
+   "location": "Honolulu, HI",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499772335",
+   "first_seen": "2026-12-13T16:19:11+00:00",
    "searches": [
-    "GTM@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4483874346",
-   "title": "Product Marketing Manager (Pump Services)",
-   "company": "Sulzer",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4483874346",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM@Madrid, Community of Madrid, Spain"
+    "chief operating officer@Worldwide [remote]"
    ],
-   "description": "Sulzer is a leading engineering company with a proud heritage of innovation. Join our global team to grow your expertise and develop innovative solutions that enable a prosperous and more sustainable society. About The Role At Sulzer, Pump Services plays an important role in helping customers across critical industries improve the reliability, efficiency, sustainability and lifecycle performance of their rotating equipment. We are looking for a Product Marketing Manager (Pump Services) to shape and drive the global marketing strategy for this business. In this highly visible role, you will connect customer and market needs with Sulzer’s extensive service capabilities, translating complex technical solutions into clear, compelling value propositions. You will work closely with global product leaders, sales teams, regional and segment marketing, and technical experts to build differentiated positioning and turn strategy into effective campaigns and content. This is an opportunity for an experienced B2B marketer who combines strategic thinking with hands-on execution. Your work will directly support demand generation, commercial opportunities and Sulzer’s position as a trusted service partner in global pump services markets. What You Will Do Develop and execute the global marketing strategy for Pump Services, aligning marketing priorities with business growth objectives, customer needs and regional opportunities. Define target markets, customer segments, growth opportunities and compelling value propositions that clearly differentiate Sulzer’s Pump Services offering. Plan and deliver integrated global campaigns that generate qualified leads, support pipeline growth and strengthen customer engagement and loyalty. Partner with regional and segment marketing teams to adapt global campaigns for local markets and customer needs. Identify relevant customer stakeholders and campaign targets, supporting sales teams in developing and qualifying commercial opportunities. Create customer-focused content including case studies, solution stories, presentations, videos, webinars, brochures and digital assets. Translate complex technical service capabilities into clear, persuasive customer benefits and business outcomes. Collaborate with Pump Services leadership, sales, service, product management, new equipment marketing and regional teams to support strategic growth initiatives. Support service launches, customer events, strategic initiatives and commercial programs with effective marketing tools and messaging. Track and improve campaign performance using metrics such as lead generation, pipeline contribution and customer engagement. Leverage AI, digital tools and content platforms to improve the efficiency, scalability and effectiveness of marketing content and campaigns. Maintain consistent, technically accurate and brand-aligned marketing materials across global channels. Required What you need to succeed: Bachelor’s degree in Marketing, Business, Engineering or a related field, or equivalent relevant experience. 8+ years of B2B marketing experience, ideally gained in industrial services, engineering, energy, chemicals, technology, pumps or rotating equipment. Demonstrated experience in product marketing and in developing and executing marketing campaigns across multiple markets or regions. Strong demand generation, campaign management and performance-tracking capabilities. Excellent content development, storytelling and copywriting skills, with the ability to turn complex technical subjects into compelling customer-focused narratives. Strong analytical skills and a data-driven approach to measuring and improving marketing effectiveness. Excellent project and stakeholder management skills, with the ability to influence and collaborate effectively without direct authority. Confidence working across sales, product management, engineering, service and marketing functions in an international environment. Strong digital and AI fluency, with an ",
-   "criteria": {}
+   "remote": true
   },
   {
-   "id": "4500822945",
-   "title": "Senior Product Marketing Manager",
-   "company": "Finom",
-   "location": "Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500822945",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM@Madrid, Community of Madrid, Spain",
-    "GTM transformation@Spain"
-   ],
-   "description": "About Finom Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking functions, accounting, financial management, and invoicing into a seamless, mobile-first platform. We recently closed a €115 million Series C equity round (around $133 million), bringing our total funding to approximately $346 million. This significant investment follows a $105 million growth funding round from General Catalyst, a long-term backer since 2021 known for supporting companies like Airbnb, HubSpot, KAYAK, and Stripe. Finom's platform goes beyond traditional banking, offering invoicing and a growing suite of features, including AI-enabled accounting, aiming to simplify financial management for entrepreneurs. We're actively expanding our reach across key EU markets like Germany, France, the Netherlands, Italy, and Spain. At Finom, we’re not just redefining the entrepreneurial experience — we’re empowering our employees to make a real difference. Your work matters, and your impact extends far beyond product metrics. We nurture innovation and an inspiring work environment where bold ideas thrive, prioritizing thorough research, swift implementation of solutions, and ensuring that every effort we make benefits our users, employees, partners, and our business as a whole. Maintaining our start-up spirit, we prioritize thorough research, swift implementation of solutions, and ensuring that every effort we make benefits our users, employees, partners, and, of course, our business. About The Role We’re looking for a Senior Product Marketing Manager to lead go-to-market strategy and execution across Europe for our family of small-business fintech products (credit, accounting, invoicing, etc.). Reporting to the Head of Product & Local Marketing, you’ll define how we position each product, lead launches and drive adoption across markets. You’ll work closely with Product, Analytics, Creative, Brand, Paid and Organic Media, PR and CRM to develop go-to-market plans, then partner with local teams to adapt and execute those plans in each market. What You’ll Do Lead product launches and updates across Europe. Define the audience, customer problem, value proposition and success measures for each launch. Agree with Product and local teams on what needs to be ready, who owns each action and how you’ll measure adoption after launch. Own positioning and messaging. Explain why a small business would choose each product, which problem it solves and how it compares with alternatives. Work with Creative and Localization to give local teams a core message, proof points and examples they can adapt to their market. Understand what drives product growth. Track how customers move from first hearing about a product to trying it, getting value from it and using it again. Compare performance by market, audience and channel to understand where adoption is growing, where it stalls and what might explain the difference. Test what will improve adoption. Turn performance gaps into specific hypotheses. Work with Paid and Organic Media, Creative, CRM and Product to test audiences, messages, channels and onboarding experiences. Define what success looks like before each test, then use the results to decide what to scale, change or stop. Build repeatable partnership and channel programmes. Identify influencers, affiliates and commercial partners who reach the right SMEs. Own the pipeline from sourcing and negotiation through launch and performance review. Give local teams a playbook for replicating programmes that bring in customers who use the product. Bring customer and market evidence into product decisions. Speak with SMEs and local teams to understand why customers choose a product, hesitate to try it or stop using it. Track competing offers and bring specific findings to Product and Engineering so ",
-   "criteria": {}
-  },
-  {
-   "id": "4500839070",
-   "title": "Field Marketing Manager",
-   "company": "Check Point Software",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500839070",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4492016606",
-   "title": "Field Marketing",
-   "company": "Pivotal Partners",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4492016606",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4491317318",
-   "title": "Regional Sales Director- SPG",
-   "company": "IBM",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4491317318",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "head of GTM@Spain [remote]",
-    "sales strategy@Spain",
-    "commercial director@Spain"
-   ],
-   "remote": true,
-   "description": "Introduction At IBM Global Sales, we bring together innovation, collaboration, and expertise to help clients solve their most complex business challenges. Working across industries and geographies, you'll partner with colleagues, clients, and partners to co-create solutions that drive digital transformation and lasting impact.Success in Global Sales is built on curiosity, empathy, and collaboration. You'll connect technical understanding with strong people skills, building trusted relationships and shaping solutions that improve business and society. With world-class onboarding, continuous learning, and a supportive culture, IBM offers the tools and opportunities to grow your career. Join us and be part of a global team that's passionate about driving innovation and making a difference. Your Role And Responsibilities As the Regional Sales Director for Iberia and Greece, you will own the go-to-market strategy for a diverse and rapidly growing Southern European territory. You are a hands-on, visionary sales leader tasked with recruiting, retaining, and developing a high-performing team of Enterprise Account Executives. You will be the driving force behind building a durable pipeline, forging executive relationships, and orchestrating sustainable revenue and consumption growth across Spain, Portugal, and Greece. Operating at the intersection of strategy and execution, you will champion a culture of accountability, collaboration, and customer focus. By partnering cross-functionally with Solutions Engineering, Customer Success, Marketing, and the wider partner ecosystem, you will deliver transformative outcomes for both our customers and the business. Your Impact & Key Responsibilities Strategic Leadership & Territory Go-To-Market Define and execute the regional sales strategy, operating rhythm, and key priorities aligned with our global company goals. Represent the Iberia and Greece field in EMEA and global leadership forums, acting as the voice of your customers and market. Use performance data and customer insights to drive smarter prioritization and enhanced sales productivity. Team Coaching & Excellence Lead, coach, and elevate a team of Enterprise Account Executives, establishing absolute clarity on expectations and execution standards. Guide your team through complex, multi-stakeholder enterprise sales cycles—from initial discovery to closing and post-sale transition. Instill a disciplined use of rigorous sales methodologies (like MEDDPICC), ensuring accurate forecasting and the creation of mutual action plans. Executive Engagement & Ecosystem Synergy Engage directly with C-level stakeholders (CIOs, CTOs, CDOs) to translate complex data strategies into highly measurable business value. Build a productive, pipeline-generating network across the IBM Ecosystem and forge strong alliances with cloud providers and tech partners. Partner closely with Solutions Engineering and Customer Success to ensure technical wins evolve into successful production workloads. Required Technical And Professional Expertise Sales & Leadership Track Record: Significant experience in enterprise technology sales with a proven history of scaling high-performing teams and exceeding targets. Domain Knowledge: Deep understanding of cloud, SaaS, data infrastructure, and usage-led or consumption-based business models. Commercial Acumen: Exceptional commercial judgment, value selling skills, and enterprise deal strategy mastery. Mobility: Willingness to travel extensively across Spain, Portugal, and Greece, and occasionally across EMEA. What Gives You an Edge Familiarity with data streaming, databases, analytics, or open-source technologies. An existing, robust network of senior tech and business leaders across Iberia and Greece. Experience building joint go-to-market motions with hyperscalers and global systems integrators. What Success Looks Like The Iberia & Greece team operates with absolute clarity and a consistent rhythm. Your pipeline is healthy, diver",
-   "criteria": {}
-  },
-  {
-   "id": "4492433046",
-   "title": "Pre-sales Engineer (German speaker)",
-   "company": "OneTrust",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4492433046",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4499696204",
-   "title": "Forward Deployed Engineer - BCN",
-   "company": "Abacum",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4499696204",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4500813148",
-   "title": "Ingeniero Técnico Comercial",
-   "company": "MERYT Catalysts & Innovation",
-   "location": "Cartagena, Región de Murcia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500813148",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ],
-   "description": "INGENIERO TÉCNICO COMERCIAL Cartagena (Murcia) | Jornada completa | Presencial MERYT Catalysts & Innovation busca incorporar un Ingeniero Químico o Licenciado en Química para reforzar su actividad comercial y contribuir al desarrollo de nuevos mercados en España, Portugal y resto de Europa. MERYT es una empresa internacional fundada en 2016, especializada en catalizadores, adsorbentes y materiales avanzados para las industrias química, petroquímica, de refino y procesamiento de gas, con presencia en España, Emiratos Árabes Unidos y China. Principales responsabilidades * Identificación de nuevos clientes y oportunidades de negocio. * Promoción y comercialización de catalizadores, adsorbentes y materiales avanzados. * Desarrollo de relaciones comerciales con clientes industriales. * Preparación y seguimiento de ofertas técnico-comerciales. * Coordinación con el equipo técnico Perfil requerido * Titulación en Ingeniería Química o Química. * Buen nivel de inglés, hablado y escrito. * Capacidad de comunicación, iniciativa y orientación comercial. * Disponibilidad para viajar a nivel nacional e internacional. * Se valorará experiencia previa en el sector químico o industrial. Se ofrece * Incorporación a una empresa con actividad internacional y proyectos de crecimiento. * Formación especializada en catalizadores, adsorbentes y sus aplicaciones industriales. * Desarrollo profesional en un entorno técnico y comercial.",
-   "criteria": {}
-  },
-  {
-   "id": "4492076396",
-   "title": "GTM Enablement Associate",
-   "company": "Pleo",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4492076396",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales enablement@Spain"
-   ]
-  },
-  {
-   "id": "4491863958",
-   "title": "Commercial Training & Education Manager – Iberia",
-   "company": "Smith+Nephew",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4491863958",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales enablement@Spain"
-   ],
-   "description": "Life. Unlimited. At Smith+Nephew we design and manufacture technology that takes the limits off living. This is an exciting opportunity to shape how our Sports Medicine sales teams across Spain and Portugal learn, develop and succeed. As Commercial Training & Education Manager, Iberia, you will bring together strong commercial, clinical and training expertise to build capability across the sales force. The successful candidate must be based in either Barcelona or Madrid . What will you be doing? You will take ownership of training, coaching and certification for our Sports Medicine sales force across Spain and Portugal, covering the Joint Repair, Arthroscopic Enabling Technologies and Sports Medicine Biologics portfolios. The position combines classroom learning with field coaching, helping both new and experienced sales professionals strengthen their product knowledge, clinical understanding, selling skills and territory planning capabilities. Around 80% of your focus will be on training and coaching. You will deliver instructor led courses, virtual learning and individual or small group field coaching across Iberia. You will also manage learning activities through Learning Unlimited and Allego and work closely with Sales Leadership, HR, Marketing and global teams to identify development needs and build effective solutions. You will also collaborate with global and local stakeholders to adapt Sports Medicine learning content for Spain and Portugal, considering the language, regulatory environment and local clinical practices. Ultimately, you will help create a culture of continuous learning that gives our teams the knowledge, skills and confidence to succeed. What will you need to be successful? Success in this role comes from combining credible commercial or training experience with excellent communication and facilitation skills. You will be comfortable working with a broad range of stakeholders and able to turn complex clinical and commercial topics into engaging, practical learning experiences. A Bachelor's degree and at least 5 years of relevant experience in sales, ideally within medical devices, or 5 years of experience within learning and training. Experience within Sports Medicine, Orthopaedics or the wider surgical device sector is strongly preferred. Excellent communication, presentation and facilitation skills, with practical knowledge of adult learning principles and the ability to deliver engaging learning experiences. Strong commercial and clinical understanding, ideally including Sports Medicine products, clinical pathways, surgical procedures, competitive positioning and effective selling techniques. Relevant adult learning, facilitation or Train the Trainer certification is preferred, together with strong problem solving, analytical and stakeholder management skills. Proven experience working with senior stakeholders, with the confidence and communication skills to influence, challenge and build strong relationships across the business. A highly independent and proactive approach, with the ability to take ownership of your area, manage priorities and drive initiatives forward with limited supervision. Fluent Spanish and at least intermediate English, together with excellent presentation, communication and facilitation skills. The anticipated base compensation range for this position is €49,000 - €73,250 annually. The actual base pay offered to the successful candidate will be based on objective, job-related factors including (but not limited to) relevant skills, qualifications, and experience, scope and responsibilities of the role, geographic location, and internal equity considerations. Compensation decisions are made using consistent and gender-neutral criteria, in line with applicable pay transparency laws. This role has been evaluated within our internal job architecture and mapped to a defined pay band to ensure consistency and fairness. You. Unlimited. We believe in creating the greatest good for soci",
-   "criteria": {}
-  },
-  {
-   "id": "4491863959",
-   "title": "Commercial Training & Education Manager – Iberia",
-   "company": "Smith+Nephew",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4491863959",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales enablement@Spain"
-   ],
-   "description": "Life. Unlimited. At Smith+Nephew we design and manufacture technology that takes the limits off living. This is an exciting opportunity to shape how our Sports Medicine sales teams across Spain and Portugal learn, develop and succeed. As Commercial Training & Education Manager, Iberia, you will bring together strong commercial, clinical and training expertise to build capability across the sales force. The successful candidate must be based in either Barcelona or Madrid . What will you be doing? You will take ownership of training, coaching and certification for our Sports Medicine sales force across Spain and Portugal, covering the Joint Repair, Arthroscopic Enabling Technologies and Sports Medicine Biologics portfolios. The position combines classroom learning with field coaching, helping both new and experienced sales professionals strengthen their product knowledge, clinical understanding, selling skills and territory planning capabilities. Around 80% of your focus will be on training and coaching. You will deliver instructor led courses, virtual learning and individual or small group field coaching across Iberia. You will also manage learning activities through Learning Unlimited and Allego and work closely with Sales Leadership, HR, Marketing and global teams to identify development needs and build effective solutions. You will also collaborate with global and local stakeholders to adapt Sports Medicine learning content for Spain and Portugal, considering the language, regulatory environment and local clinical practices. Ultimately, you will help create a culture of continuous learning that gives our teams the knowledge, skills and confidence to succeed. What will you need to be successful? Success in this role comes from combining credible commercial or training experience with excellent communication and facilitation skills. You will be comfortable working with a broad range of stakeholders and able to turn complex clinical and commercial topics into engaging, practical learning experiences. A Bachelor's degree and at least 5 years of relevant experience in sales, ideally within medical devices, or 5 years of experience within learning and training. Experience within Sports Medicine, Orthopaedics or the wider surgical device sector is strongly preferred. Excellent communication, presentation and facilitation skills, with practical knowledge of adult learning principles and the ability to deliver engaging learning experiences. Strong commercial and clinical understanding, ideally including Sports Medicine products, clinical pathways, surgical procedures, competitive positioning and effective selling techniques. Relevant adult learning, facilitation or Train the Trainer certification is preferred, together with strong problem solving, analytical and stakeholder management skills. Proven experience working with senior stakeholders, with the confidence and communication skills to influence, challenge and build strong relationships across the business. A highly independent and proactive approach, with the ability to take ownership of your area, manage priorities and drive initiatives forward with limited supervision. Fluent Spanish and at least intermediate English, together with excellent presentation, communication and facilitation skills. The anticipated base compensation range for this position is €49,000 - €73,250 annually. The actual base pay offered to the successful candidate will be based on objective, job-related factors including (but not limited to) relevant skills, qualifications, and experience, scope and responsibilities of the role, geographic location, and internal equity considerations. Compensation decisions are made using consistent and gender-neutral criteria, in line with applicable pay transparency laws. This role has been evaluated within our internal job architecture and mapped to a defined pay band to ensure consistency and fairness. You. Unlimited. We believe in creating the greatest good for soci",
-   "criteria": {}
-  },
-  {
-   "id": "4491849827",
-   "title": "Global Senior Sales Operations Growth Specialist",
-   "company": "Docplanner",
-   "location": "Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4491849827",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales operations@Spain",
-    "revenue operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4499626880",
-   "title": "Sales Coordinator",
-   "company": "Ingersoll Rand Compressor Systems & Services",
-   "location": "Coslada, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4499626880",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales operations@Spain"
-   ]
-  },
-  {
-   "id": "4476573866",
-   "title": "Head of Sales - Saudi Arabia",
-   "company": "Apex Group Ltd",
-   "location": "Riyadh, Riyadh, Saudi Arabia",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4476573866",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "head of sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "FundRock is a Pan-European leading independent UCITS management company and AIFM (Alternative Investment Fund Manager). Our clients are established blue-chip companies and leaders in their domestic market. We invest in our people, enabling you to develop your skills and build on your experience. If you like the idea of working for an ambitious and growing company, as part of a multicultural team, we are the place for you. Role Overview The Head of Sales – KSA will be responsible for leading and scaling the sales function across the Kingdom of Saudi Arabia. This role will define and execute the country’s sales strategy, drive revenue growth, build strategic client relationships, and develop a high-performing sales organization aligned with the company’s regional and corporate objectives. Key Responsibilities Define and execute the KSA sales strategy in alignment with overall business and regional growth objectives. Own revenue creation responsibility for the KSA market across the prospective and client book, ensuring consistent achievement of sales targets. Identify, develop, and convert new business opportunities across key industry sectors. Lead complex, high-value negotiations and close strategic enterprise-level deals with senior decision-makers. Build and maintain strong, long-term relationships with key clients, partners, and government or semi-government stakeholders where applicable. Establish and scale a high-performing sales team, providing leadership, coaching, and performance management. Collaborate closely with Marketing, Product, Operations, Finance, and Legal teams to ensure seamless deal execution and client onboarding. Monitor market trends, competitor activity, customer needs, and regulatory developments within KSA to inform strategic decisions. Representing the company at key industry events, conferences, and executive-level client engagements within the Kingdom. Develop and present sales forecasts, pipeline reports, and strategic updates to senior leadership on a regular basis. Drive adherence to company policies, governance standards, and ethical sales practices. Qualifications & Experience Bachelor’s degree in business, Marketing, Finance, or a related field (MBA or equivalent is a strong advantage). Minimum 10+ years of experience in sales or commercial leadership, with at least 5 years in a senior leadership role within KSA. Proven track record of building and leading successful sales teams and consistently delivering revenue growth. Strong understanding of the Saudi Arabian market, customer landscape, and business culture. Demonstrated success in closing complex, multi-stakeholder, high-value deals. Exceptional leadership, negotiation, and stakeholder management skills. Excellent communication, presentation, and executive-level influencing abilities. Experience working in regional or multinational organizations is highly desirable. As a vital team member and in return for your expertise, inclusive approach and commitment, we'll provide a favourable salary and the chance to join a passionate and welcoming team. Benefits As a truly global business, we tailor benefits to each location to safeguard our people and respect local cultures and ways of working. Our people are our greatest asset, and we invest in talent development. Join our global network, and you will benefit from education support, sponsorship and in-house training programs. Disclaimer: Unsolicited CVs sent to Apex (Talent Acquisition Team or Hiring Managers) by recruitment agencies will not be accepted for this position. Apex operates a direct sourcing model and where agency assistance is required, the Talent Acquisition team will engage directly with our exclusive recruitment partners.",
-   "criteria": {}
-  },
-  {
-   "id": "4499311746",
-   "title": "Head of Sales",
-   "company": "Aleph (Formerly Red Alpha Cyber)",
+   "id": "4486346675",
+   "title": "Country Manager",
+   "company": "Hoper Recruitment Ltd.",
    "location": "Singapore, Singapore",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4499311746",
-   "first_seen": "2026-12-10T16:15:25+00:00",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4486346675",
+   "first_seen": "2026-12-13T16:19:11+00:00",
    "searches": [
-    "head of sales@Worldwide [remote]"
+    "country manager@Worldwide [remote]"
    ],
-   "remote": true,
-   "description": "Company Description Aleph is a global technology workforce solutions company that helps organizations build the capabilities needed to innovate, scale, and lead, while creating pathways for individuals to grow careers in technology. Formed through the unification of Red Alpha in Singapore and nuKudo in the United States, Aleph brings together shared expertise, resources, and global reach to transform how technology talent is identified, developed, and deployed. The company offers integrated solutions beyond traditional recruitment, including talent assessment, technical development and deployment, in-house talent engines, professional services, AI workforce transformation, agentic solutions, and custom workforce solutions. Aleph’s domain expertise spans artificial intelligence, cybersecurity, cloud and DevOps, software engineering, data engineering, network infrastructure, and emerging technologies, enabling enterprises to close skills gaps and accelerate innovation. With operations in Singapore and the United States and plans for global expansion, Aleph focuses on potential over credentials, offering aptitude-based selection, paid training, mentorship, and structured employment pathways for aspiring technology professionals. Role Description The Head of Sales at Aleph is a full-time, on-site role based in Singapore, responsible for leading the sales function and driving revenue growth across the company’s portfolio of technology workforce solutions. This role oversees sales strategy development, pipeline management, and execution of go-to-market plans targeting enterprise clients and strategic partners in key technology domains. Day-to-day responsibilities include managing and coaching the sales team, setting performance targets, monitoring sales metrics, and ensuring effective account management and relationship building with new and existing clients. The Head of Sales collaborates closely with senior leadership, marketing, and delivery teams to shape customer value propositions, respond to complex RFPs, and design tailored solutions that address clients’ workforce transformation needs. The role also involves forecasting, budgeting, and continuous improvement of sales processes, while representing Aleph at industry events and client meetings to enhance market presence. Qualifications Strong Sales and Sales Management skills, with a track record of achieving revenue targets and leading high-performing sales teams. Proficiency in Account Management, including building long-term client relationships and managing complex enterprise accounts. Demonstrated Analytical Skills to interpret market data, forecast revenue, optimize sales performance, and inform strategic decisions. Experience in Team Management, including coaching, performance evaluation, and developing sales talent in a fast-paced environment. Background in B2B technology, consulting, or workforce solutions, ideally in areas such as AI, cybersecurity, cloud, or digital transformation. Excellent communication, negotiation, and presentation skills, with the ability to engage senior stakeholders and influence decision-making. Ability to work on-site in Singapore and collaborate effectively across global, cross-functional teams.",
-   "criteria": {}
+   "remote": true
   },
   {
-   "id": "4500831804",
-   "title": "Head of Sales",
-   "company": "Salesrecruiters",
-   "location": "Eindhoven Area",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500831804",
-   "first_seen": "2026-12-10T16:15:25+00:00",
+   "id": "4456502399",
+   "title": "General Manager, EOR",
+   "company": "Deel",
+   "location": "United Arab Emirates",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4456502399",
+   "first_seen": "2026-12-13T16:19:11+00:00",
    "searches": [
-    "head of sales@Worldwide [remote]",
-    "head of sales@European Union [remote]"
+    "country manager@Worldwide [remote]"
    ],
-   "remote": true,
-   "description": "De organisatie Voor Salzgitter Mannesmann Staalhandel B.V., onderdeel van het internationale staalconcern Salzgitter AG, zijn wij op zoek naar een Head of Sales. Salzgitter Mannesmann Staalhandel is een voorraadhoudende staalgroothandel met drie vestigingen: Deltastaal en Statendam Steel Plates in Oosterhout en Friesland Staal in Drachten. Met een breed assortiment staalproducten, ruime voorraden en eigen bewerkings- en logistieke diensten is de organisatie al ruim zestig jaar een vaste partner voor de bouw en staalbouw in Nederland en het noorden van België. Onder leiding van een nieuwe directie met energie, drive en ambitie bouwt Salzgitter Mannesmann Staalhandel de komende jaren verder aan één sterke organisatie. Het doel is om de krachten van de drie vestigingen te bundelen, klantrelaties verder uit te bouwen en nog beter in te spelen op veranderende markten en klantbehoeften. Een gezonde financiële basis en een internationaal concern met eigen fabrieken op de achtergrond geven daarvoor alle ruimte. Tegelijkertijd behoudt de Nederlandse organisatie haar eigen karakter. Het Duitse moederbedrijf geeft de directie veel vrijheid, waardoor er ruimte is om commercieel richting te geven, initiatief te nemen en echt impact te maken. Om deze ambities waar te maken, zoeken wij een Head of Sales die mensen verbindt, kansen ziet en een bepalende rol speelt in de verdere commerciële ontwikkeling van Salzgitter Mannesmann Staalhandel. De functie Als Head of Sales word je het commerciële gezicht van de Salzgitter Mannesmann Staalhandel-vestigingen in Oosterhout. Je geeft leiding aan de verkoopteams van Deltastaal en Statendam Steel Plates: ruim twintig ervaren mensen in accountmanagement, buitendienst en commerciële ondersteuning. Je rapporteert direct aan de algemeen directeur en bent haar belangrijkste sparringpartner in alles wat commercieel is. Je begint met luisteren. Je leert de mensen, de klanten en de markt kennen, en ontdekt waar de kracht van beide teams zit. Vanuit dat beeld ontwikkel je samen met de directie een commerciële visie voor de komende jaren, en geef je vorm aan hoe de teams van Deltastaal en Statendam Steel Plates elkaar het beste kunnen versterken. De ruimte om daar je eigen stempel op te drukken is groot. Daarna breng je die visie in de praktijk. Je bouwt verder aan sterk accountmanagement, ziet kansen om bestaande klantrelaties nog meer waarde te geven en zoekt samen met je team nieuwe groeimogelijkheden in de markt. Je investeert in je mensen, geeft ze vertrouwen en verantwoordelijkheid, en zorgt dat ieders talent goed tot zijn recht komt. Je bent een leider die zelf de handen uit de mouwen steekt. Je kent de klanten in de bouw en staalbouw, weet wat er bij hen speelt en bent waar nodig zelf betrokken bij belangrijke klantrelaties. Tegelijk stuur je op data, maak je heldere analyses en presenteer je je plannen met dezelfde overtuiging aan je team als aan de directie. Ook kijk je waar slimmere processen en nieuwe technologie het team nog sterker maken. Na je eerste jaar heb je: een gevalideerd commercieel jaarplan voor Deltastaal en Statendam Steel Plates neergezet, vertaald naar concrete doelstellingen en acties; de nieuwe salesorganisatie neergezet, met een heldere verdeling van accounts en accountmanagement; de sturing op omzet en marge ingericht; een aantoonbaar sterkere klantgerichtheid gerealiseerd, waarbij het team actief inspeelt op klantbehoeften en marktontwikkelingen; een commerciële cultuur opgebouwd waarin eigenaarschap, resultaatgerichtheid, initiatief en samenwerking centraal staan. Dit wordt er van jou gevraagd Je hebt aantoonbaar een commerciële organisatie verder ontwikkeld en kunt laten zien hoe je dat aanpakte en wat het opleverde. Je hebt commerciële managementervaring in of nauw rond de voorraadhoudende industriële of technische groothandel (B2B). Je bent sterk in strategisch accountmanagement, prijsonderhandelingen en commerciële planning. Je combineert daadkracht met mensgerichtheid: je v",
-   "criteria": {}
+   "remote": true
   },
   {
-   "id": "4483884176",
-   "title": "Vice President, Sales",
-   "company": "Octave",
-   "location": "Seoul, Seoul, South Korea",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4483884176",
-   "first_seen": "2026-12-10T16:15:25+00:00",
+   "id": "4500803971",
+   "title": "Chief Revenue Officer",
+   "company": "Pagos Consultants",
+   "location": "EMEA",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500803971",
+   "first_seen": "2026-12-13T16:19:11+00:00",
    "searches": [
-    "VP sales@Worldwide [remote]"
+    "chief revenue officer@Worldwide [remote]"
    ],
-   "remote": true,
-   "description": "About Octave With decades of solid presence in Korea, Octave, formerly known as Intergraph and Hexagon ALI, works with leading companies in critical industries through a team of around 62 people. The company provides mission-critical software that helps organizations make informed decisions at every stage of the asset lifecycle, including Design, Build, Operate, and Protect, where performance, safety, and reliability are non-negotiable and failure is not an option. Turning complex operational data into actionable intelligence, Octave connects expertise, real-world conditions, and enterprise-scale insight to improve performance, resilience, and incident response where it matters most. Octave has more than 7,200 employees in 45 countries. Learn more at octave.com and follow us on LinkedIn. Who we are looking for ? We, Octave, are seeking a dynamic, growth-oriented Vice President of Sales for Korea to lead our sales strategy and drive revenue growth in collaboration with all the go-to-market teams. Reporting to the Senior Vice President APAC (in Australia), you will develop and execute strategies to grow local revenue and deepen relationships with various partners, enterprise-level clients in key verticals. Leading directly a team of around 15 sales employees between account executives and sales managers, including different verticals, the Sales VP will be responsible for the go-to-market strategy, working very close to the marketing, account development representatives, pre-sales, professional services and customer success teams, you will provide hands-on leadership and coaching, enabling the team to achieve ambitious goals. Success in this role requires strong strategic leadership, effective team management, and the ability to navigate complex customer and partner relationships. You must bring business acumen, data-driven decision-making skills, and a collaborative mindset to align with cross-functional stakeholders. Responsibilities Strategic Planning & Execution Develop and execute sales strategies to drive revenue growth. Align global and regional strategies with local market needs. Identify new business opportunities and strategic partnerships. Customer & Partner Management Build strong executive-level relationships with key customers and partners. Drive customer satisfaction and long-term business growth. Sales Leadership & Team Development Lead, coach, and develop a sales team of approximately 15 members. Drive team performance, accountability, and talent development. Financial & Commercial Management Own revenue targets, sales forecasting, and contract negotiations. Drive profitable growth through enterprise software sales, upselling, and cross-selling. Cross-Functional Collaboration Collaborate with internal teams to align strategies, resources, and business objectives. Data-Driven Performance Management Ensure CRM accuracy and effective pipeline management. Monitor KPIs and leverage data to improve sales performance. Education / Qualifications Sales Leadership & Management 10–15+ years of sales leadership experience in a global organization. Proven experience managing country or regional operations and partnering with executive leadership. Strategic & Analytical Skills Strong strategic thinking, analytical, and decision-making skills. Ability to execute global strategies locally and balance short- and long-term goals. Leadership & Collaboration Proven ability to lead, influence, and develop high-performing teams. Strong stakeholder management and cross-functional collaboration skills. Communication & Personal Attributes Excellent communication and interpersonal skills. Proactive, adaptable, and collaborative, with high integrity and sound judgment. Education & Language Bachelor's degree in Business or a related field. Formal leadership training and proficiency in English. Office in Korea Octave 9F YoungPoong Building, #41 Cheonggyecheon-ro, Jongno-gu Seoul, Korea, 03188 Why work for Octave? All in. Always forward. That",
-   "criteria": {}
+   "remote": true
   },
   {
-   "id": "4500828556",
-   "title": "Sales Director",
-   "company": "Hire & wire",
-   "location": "Cairo, Egypt",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500828556",
-   "first_seen": "2026-12-10T16:15:25+00:00",
+   "id": "4501374558",
+   "title": "Chief Revenue Officer",
+   "company": "Storm2",
+   "location": "New York, United States",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501374558",
+   "first_seen": "2026-12-13T16:19:11+00:00",
    "searches": [
-    "sales director@Worldwide [remote]"
+    "chief revenue officer@Worldwide [remote]"
    ],
-   "remote": true,
-   "description": "A leading hospital is looking for an experienced and results-driven Sales Director to lead its sales operations, develop strategic plans, and drive business growth. Job Requirements: - 3–5 years of sales leadership experience in Healthcare / Hospitals. - Proven experience in sales management and team leadership. - Strong strategic planning, negotiation, and communication skills. - Ability to develop sales strategies and achieve business targets. - Excellent leadership and relationship-building skills. - Strong analytical skills with the ability to monitor sales performance and identify growth opportunities. 📩 How to Apply: Send your updated CV to: 📧 omnia@hireandwire.com 📞 01111774342 Please mention Sales Director in the email subject.",
-   "criteria": {}
+   "remote": true
+  },
+  {
+   "id": "4501389204",
+   "title": "Chief Commercial & Corporate Leadership",
+   "company": "OrgScale Recruitment",
+   "location": "Malaysia",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501389204",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "chief revenue officer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501369575",
+   "title": "INTESCIA - Responsable Revenue Operations / Head of RevOps (H/F) - CDI",
+   "company": "Intescia",
+   "location": "Issy-les-Moulineaux, Île-de-France, France",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501369575",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "revenue operations@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501330624",
+   "title": "Revenue Operations Lead (f/m/d)",
+   "company": "MARKT-PILOT",
+   "location": "Stuttgart, Baden-Württemberg, Germany",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501330624",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "revenue operations@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501302983",
+   "title": "Chief of Staff",
+   "company": "Northrop Grumman UK",
+   "location": "London, England, United Kingdom",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501302983",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "chief of staff@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499155715",
+   "title": "Chief of Staff de Presidencia",
+   "company": "Empresa Confidencial",
+   "location": "Bogota, D.C., Capital District, Colombia",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499155715",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "chief of staff@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499169657",
+   "title": "Commercial country Lead",
+   "company": "Vylor",
+   "location": "Bangkok, Bangkok City, Thailand",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499169657",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "business unit@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4491920117",
+   "title": "Sr Product Manager, Moulding Technologi",
+   "company": "the LEGO Group",
+   "location": "Billund, Region of Southern Denmark, Denmark",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4491920117",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500161525",
+   "title": "(Senior) Technical Product Manager - Core developer platform (m/f/x)",
+   "company": "Scalable Capital",
+   "location": "Berlin, Berlin, Germany",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500161525",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500525319",
+   "title": "Senior Product Manager - Virtual Care",
+   "company": "Transcarent",
+   "location": "Prague, Prague, Czechia",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500525319",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501379508",
+   "title": "Senior Product Manager - CISO",
+   "company": "Microsoft",
+   "location": "Dublin, County Dublin, Ireland",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501379508",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499135559",
+   "title": "Senior Product Manager",
+   "company": "Helin",
+   "location": "Rijswijk, South Holland, Netherlands",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499135559",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4484740235",
+   "title": "Senior Director, Demand Generation and Growth",
+   "company": "Aircall",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4484740235",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "head of growth@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4494382348",
+   "title": "Head of Product-Led Growth & Customer Lifecycle",
+   "company": "Frisbii",
+   "location": "Frankfurt Rhine-Main Metropolitan Area",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4494382348",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "head of growth@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500148663",
+   "title": "Head of Pay Per Call",
+   "company": "Jobgether",
+   "location": "Sweden",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500148663",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "head of growth@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501528161",
+   "title": "Store Manager - Købmagergade, Copenhagen (Expression of Interest)",
+   "company": "ALO",
+   "location": "Copenhagen, Capital Region of Denmark, Denmark",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501528161",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "general manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500114993",
+   "title": "Butikschef i Netto - Kongens Lyngby",
+   "company": "Netto, Salling Group",
+   "location": "Kongens Lyngby, Capital Region of Denmark, Denmark",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500114993",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "general manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500144535",
+   "title": "Managing Director, Zeekr Benelux and Country Manager Zeekr Netherlands",
+   "company": "ZEEKR极氪",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500144535",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "general manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4484570574",
+   "title": "Butikschef i Netto - Vejle",
+   "company": "Netto, Salling Group",
+   "location": "Vejle, Region of Southern Denmark, Denmark",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4484570574",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "general manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501509293",
+   "title": "Butikschef till Synsam Älvängen- Nyöppning!",
+   "company": "Synsam Sverige",
+   "location": "Älvängen, Västra Götaland County, Sweden",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501509293",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "general manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4492819083",
+   "title": "Butikschef, 365discount Lyngby Station",
+   "company": "365discount",
+   "location": "Kongens Lyngby, Capital Region of Denmark, Denmark",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4492819083",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "general manager@European Union [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4449387097",
@@ -9365,331 +9817,132 @@
    "remote": true
   },
   {
-   "id": "4497977580",
-   "title": "Director/a Comercial | Workplace Experience & Hospitality",
-   "company": "LHH",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4497977580",
-   "first_seen": "2026-12-10T16:15:25+00:00",
+   "id": "4501031996",
+   "title": "Store Manager",
+   "company": "Staples",
+   "location": "Grosse Pointe Woods, MI",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4501031996",
+   "first_seen": "2026-12-13T16:19:11+00:00",
    "searches": [
-    "sales director@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4500411077",
-   "title": "GTM & Pipeline Growth Manager",
-   "company": "Spacewell",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4500411077",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4499372187",
-   "title": "Business Development Manager (BDM) – Wiz / Cloud Security.",
-   "company": "Devoteam",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4499372187",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4499361289",
-   "title": "Sales Engineer - Valencia",
-   "company": "Festo España",
-   "location": "Valencia, Valencian Community, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4499361289",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4491180992",
-   "title": "BIOGAS SALES AREA MANAGER",
-   "company": "Atlas Copco Group",
-   "location": "Éibar, Basque Country, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4491180992",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4498316712",
-   "title": "Sales Engineer - Valencia",
-   "company": "Festo",
-   "location": "Valencia, Valencian Community, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4498316712",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4497939843",
-   "title": "Value Engineer",
-   "company": "Rubiboo",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4497939843",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4493624736",
-   "title": "Cloud Solutions Architect with German IJ",
-   "company": "TP",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4493624736",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4481820503",
-   "title": "Sales Enablement Manager",
-   "company": "Deel",
-   "location": "Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4481820503",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales enablement@Spain"
-   ]
-  },
-  {
-   "id": "4479405129",
-   "title": "Sales Onboarding Specialist",
-   "company": "Ideals",
-   "location": "Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4479405129",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales enablement@Spain"
-   ]
-  },
-  {
-   "id": "4500263673",
-   "title": "CONNECTIVITY ENABLEMENT MANAGER (m/f/d)",
-   "company": "Electrolux Professional Group",
-   "location": "Greater Madrid Metropolitan Area",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4500263673",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales enablement@Spain"
-   ]
-  },
-  {
-   "id": "4500448938",
-   "title": "Coach Comercial | Entrenador de Equipos de Ventas",
-   "company": "Doyouwin",
-   "location": "Novelda, Valencian Community, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4500448938",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales enablement@Spain"
-   ]
-  },
-  {
-   "id": "4497987391",
-   "title": "SALES SUPPORT & ANALYST",
-   "company": "Grupo Cadarso",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4497987391",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales operations@Spain"
-   ]
-  },
-  {
-   "id": "4497998007",
-   "title": "Especialista en desarrollo de negocios",
-   "company": "Grupo EULEN",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4497998007",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales operations@Spain",
-    "revenue operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4475880776",
-   "title": "Head of Sales - Mining Equipment & Aftermarket Parts",
-   "company": "The Headhunters Recruitment",
-   "location": "Edmonton, Alberta, Canada",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4475880776",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "head of sales@Worldwide [remote]"
+    "general manager@Worldwide [remote]"
    ],
    "remote": true
   },
   {
-   "id": "4497952061",
-   "title": "Country Head of Sales",
-   "company": "SoTalent",
+   "id": "4500865166",
+   "title": "General Manager",
+   "company": "EquipmentShare",
+   "location": "Lake Charles, LA",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4500865166",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "general manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4495826677",
+   "title": "Local Division Manager- Turkiye (B&R)",
+   "company": "ABB",
+   "location": "Istanbul, Türkiye",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4495826677",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "country manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499723174",
+   "title": "Chief of Staff",
+   "company": "BetterWorld Technology | Managed IT & Cybersecurity",
+   "location": "Medellín Metropolitan Area",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4499723174",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "chief of staff@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500859355",
+   "title": "Founder & CEO — Ninemonth",
+   "company": "Founders Factory",
+   "location": "Berlin, Berlin, Germany",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4500859355",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "founding team@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501041312",
+   "title": "Geschäftsführer*in Baugenossenschaft Waidberg",
+   "company": "Baugenossenschaft Waidberg",
+   "location": "Zurich, Zurich, Switzerland",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4501041312",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "business unit@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499752789",
+   "title": "Director de Negocios y Expansión, Business Unit Director | Dirección de negocios",
+   "company": "Universia México",
+   "location": "Miguel Hidalgo, Mexico City, Mexico",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4499752789",
+   "first_seen": "2026-12-13T16:19:11+00:00",
+   "searches": [
+    "business unit@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4487094238",
+   "title": "Senior Product Manager, Core Product - 100% Remote - EMEA",
+   "company": "Hostaway",
    "location": "Brussels, Brussels Region, Belgium",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4497952061",
-   "first_seen": "2026-12-10T16:15:25+00:00",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4487094238",
+   "first_seen": "2026-12-13T16:19:11+00:00",
    "searches": [
-    "head of sales@Worldwide [remote]",
-    "head of sales@European Union [remote]",
-    "head of GTM@European Union [remote]"
+    "senior product manager@European Union [remote]"
    ],
    "remote": true
   },
   {
-   "id": "4475430285",
-   "title": "Head of Sales - Bauzulieferindustrie",
-   "company": "look4U Consulenza Risorse Umane",
-   "location": "Merano, Trentino-Alto Adige, Italy",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4475430285",
-   "first_seen": "2026-12-10T16:15:25+00:00",
+   "id": "4500864509",
+   "title": "Managing Director – Rifiuti Industriali",
+   "company": "Greentalent",
+   "location": "Veneto, Italy",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4500864509",
+   "first_seen": "2026-12-13T16:19:11+00:00",
    "searches": [
-    "head of sales@Worldwide [remote]",
-    "head of sales@European Union [remote]",
-    "head of GTM@European Union [remote]"
+    "general manager@European Union [remote]"
    ],
    "remote": true
   },
   {
-   "id": "4499389666",
-   "title": "VICE PRESIDENT SALES APAC - US MNC garment trims / labels / packaging / fashion accessories (Kwun Tong)",
-   "company": "JPC Corporation",
-   "location": "Kwun Tong District, Hong Kong SAR",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4499389666",
-   "first_seen": "2026-12-10T16:15:25+00:00",
+   "id": "4499707933",
+   "title": "General Manager (m / w / d)",
+   "company": "DO & CO AG",
+   "location": "Vienna, Vienna, Austria",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4499707933",
+   "first_seen": "2026-12-13T16:19:11+00:00",
    "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500455160",
-   "title": "Vice President of Sales",
-   "company": "SnapDragon Associates, LLC",
-   "location": "New York City Metropolitan Area",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4500455160",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4497914155",
-   "title": "Vice President Sale",
-   "company": "Jobot",
-   "location": "Santa Fe Springs, CA",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4497914155",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4481782455",
-   "title": "Vice President, Sales",
-   "company": "GlassRatner Canada",
-   "location": "Richmond Hill, Ontario, Canada",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4481782455",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4494080530",
-   "title": "Vice President of Sales",
-   "company": "HIRECLOUT",
-   "location": "Brooklyn, NY",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4494080530",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4498305461",
-   "title": "Director of Sales",
-   "company": "Delano Dubai",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4498305461",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales director@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499340267",
-   "title": "Sales Director - Emerging markets",
-   "company": "W Executive España",
-   "location": "Dubai, United Arab Emirates",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4499340267",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales director@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499072964",
-   "title": "Sales Director Mexico",
-   "company": "Heartland Food Products Group",
-   "location": "Álvaro Obregón, Mexico City, Mexico",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4499072964",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales director@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4497920109",
-   "title": "区域销售总监（华北区）",
-   "company": "江苏江南生物科技有限公司",
-   "location": "Qingdao, Shandong, China",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4497920109",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales director@Worldwide [remote]"
+    "general manager@European Union [remote]"
    ],
    "remote": true
   },
@@ -10707,136 +10960,6 @@
    "remote": true
   },
   {
-   "id": "4499482109",
-   "title": "Sales Capabilities France",
-   "company": "Costa Crociere S.p.A.",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499482109",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales enablement@Spain"
-   ]
-  },
-  {
-   "id": "4489735857",
-   "title": "Sales Coordinator",
-   "company": "Ingersoll Rand",
-   "location": "Coslada, Community of Madrid, Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4489735857",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales operations@Spain"
-   ]
-  },
-  {
-   "id": "4499876826",
-   "title": "Head of Sales",
-   "company": "Nigel Wright Group",
-   "location": "Copenhagen Metropolitan Area",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499876826",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "head of sales@Worldwide [remote]",
-    "head of sales@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4468773695",
-   "title": "Head of Sales Germany (m/w/d)",
-   "company": "Merz Therapeutics",
-   "location": "Frankfurt, Hesse, Germany",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4468773695",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "head of sales@Worldwide [remote]",
-    "head of sales@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499009172",
-   "title": "Vice President of Sales",
-   "company": "Red Rover Recruitment",
-   "location": "Greater Toronto Area, Canada",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499009172",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4498624607",
-   "title": "Vice President of Sales – Carbon Steel Coil",
-   "company": "Hyosung Canada INC",
-   "location": "Toronto, Ontario, Canada",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4498624607",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499845689",
-   "title": "Vice President of Sales",
-   "company": "Zycus",
-   "location": "Sydney, New South Wales, Australia",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4499845689",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4491508723",
-   "title": "Regional Sales Director",
-   "company": "Aven Hospitality",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4491508723",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales director@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4493660325",
-   "title": "Sales Director",
-   "company": "Circle Logistics, Inc",
-   "location": "Nashville Metropolitan Area",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4493660325",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales director@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4497415470",
-   "title": "Sales Director - Primary/Off-Plan",
-   "company": "A1 Properties",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4497415470",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales director@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
    "id": "4483730889",
    "title": "Sales Director",
    "company": "Circle Logistics, Inc",
@@ -11132,93 +11255,6 @@
    "first_seen": "2026-12-11T09:47:25+00:00",
    "searches": [
     "general manager@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4498650215",
-   "title": "Product Marketing Manager (Youth)",
-   "company": "Revolut",
-   "location": "Spain",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4498650215",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4499411233",
-   "title": "Senior Solution Engineer - Atlassian Ecosystem (German Speaker)",
-   "company": "Appfire",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4499411233",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4498487679",
-   "title": "Pre-Sales Engineer",
-   "company": "Smartcat",
-   "location": "Spain",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4498487679",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4498488526",
-   "title": "Global Sales Enablement Specialist",
-   "company": "Docplanner",
-   "location": "Spain",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4498488526",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales enablement@Spain"
-   ]
-  },
-  {
-   "id": "4499413109",
-   "title": "Head of Sales",
-   "company": "Gleeson Recruitment Group",
-   "location": "Derby, England, United Kingdom",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4499413109",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "head of sales@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4496801037",
-   "title": "Vice President of Sales",
-   "company": "Victoria Newitt Recruitment Inc.",
-   "location": "Vancouver, British Columbia, Canada",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4496801037",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4408948729",
-   "title": "Sales Director",
-   "company": "AIT Worldwide Logistics",
-   "location": "Doral, FL",
-   "date": "2026-12-07",
-   "url": "https://www.linkedin.com/jobs/view/4408948729",
-   "first_seen": "2026-12-10T16:15:25+00:00",
-   "searches": [
-    "sales director@Worldwide [remote]"
    ],
    "remote": true
   },
