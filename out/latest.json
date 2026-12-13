@@ -1,22 +1,22 @@
 {
- "generated_utc": "2026-12-12T18:40:14+00:00",
+ "generated_utc": "2026-12-13T06:40:48+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4476201446; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4495182963; saved what was collected",
  "searches_this_run": {
-  "head of@Cyprus [remote]": 10,
-  "head of@Armenia [remote]": 2,
-  "business operations@Spain": 20,
-  "commercial director@Spain": 20,
-  "business unit director@Spain": 20,
-  "growth lead@Spain": 10,
-  "fintech product manager@Spain": 10,
-  "commercial excellence@Spain": 10,
-  "GTM transformation@Spain": 10,
-  "general manager@Spain": 10,
-  "head of revenue operations@Spain": 10,
-  "country manager@Spain": 10
+  "senior product manager@Spain [remote]": 20,
+  "head of product@Spain [remote]": 10,
+  "product lead@Spain [remote]": 10,
+  "pricing@Spain [remote]": 10,
+  "head of monetization@Spain [remote]": 10,
+  "head of growth@Spain [remote]": 10,
+  "growth product manager@Spain [remote]": 10,
+  "chief product officer@Spain [remote]": 10,
+  "founding team@Spain [remote]": 10,
+  "chief operating officer@Spain [remote]": 10,
+  "VP sales@Spain [remote]": 10,
+  "launch manager@Spain [remote]": 10
  },
- "next_search": 10,
+ "next_search": 22,
  "jobs": [
   {
    "id": "4501573152",
@@ -158,10 +158,12 @@
    "url": "https://www.linkedin.com/jobs/view/4501398920",
    "first_seen": "2026-12-12T10:54:19+00:00",
    "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
+    "product manager@Madrid, Community of Madrid, Spain",
+    "product lead@Spain [remote]"
    ],
    "description": "Acronis is a global leader in cyber protection, delivering AI-powered protection for productive MSPs in a single, natively integrated platform that unifies operations management, cybersecurity, and data protection. Driven by our mission to protect, manage and automate every workload that businesses and lives depend on, we’ve built the industry’s only all-in-one solution. We are looking for a strategic Lead Product Manager to drive the vision and roadmap for our unified cyber console, cyber intelligence, and asset management solutions. The Lead Product Manager will collaborate with cross-functional teams to deliver innovative, customer-focused products and shape the future of cyber protection. What You’ll Do Own the end-to-end product vision, strategy, and roadmap for Acronis' unified console, asset management, policies, agents, dashboards, and reporting capabilities. Define and drive the vision for a centralized Acronis Cyber Console that brings together security, backup, and management workflows into a single, integrated experience. Translate market needs, customer feedback, and competitive insights into clear product requirements, prioritizing capabilities that deliver measurable value to MSPs and enterprise customers. Lead the roadmap for dashboards and reporting across all Acronis services, collaborating closely with Product Management teams across different domains. Shape the asset management experience, ensuring accurate discovery, inventory, visibility, and lifecycle tracking of endpoints across customer environments. Collaborate closely with Engineering, Design, Research, and go-to-market teams to translate product strategy into actionable roadmaps and release plans, ensuring timely, high-quality delivery. Partner with Product Marketing to develop product positioning, messaging, sales enablement materials, and go-to-market activities. Identify and drive cross-product integration opportunities to deliver a consistent and connected customer experience across Acronis solutions. Define and track measurable product outcomes, including adoption, retention, customer satisfaction, and time-to-value, using data and customer insights to continuously improve product performance. Manage and develop a team of Product Managers responsible for the product areas outlined above. What You Bring 5+ years of proven experience in Product Management, preferably within B2B software, cybersecurity, cloud technologies, or SaaS. 5+ years of experience working with cloud technologies and software development, with a solid understanding of modern software architectures. Proficiency in using AI tools to develop product requirements, create prototypes, and contribute to AI-driven product management best practices. Proven experience defining product strategies, managing complex roadmaps, and successfully delivering software products. Strong understanding of cybersecurity, endpoint management, asset management, or IT infrastructure solutions, preferably within the MSP or enterprise market. Experience collaborating on complex, cross-functional projects involving multiple Engineering, Design, and Product Marketing teams. Ability to translate market changes, technical capabilities, and customer requirements into clear product priorities and measurable business outcomes. Strong analytical skills, including experience defining and tracking product performance metrics and using data to guide decisions. Experience managing competing priorities, influencing stakeholders, and driving execution without direct authority. Excellent communication skills, with the ability to articulate a compelling product vision to both technical and business audiences. Strong understanding of customer needs, competitive dynamics, and emerging trends in cybersecurity and IT management. Business-level English proficiency. Please submit your CV in English. Who We Are A Swiss company founded in Singapore in 2003, Acronis offers over twenty years of innovation with 15 offices worldwi",
-   "criteria": {}
+   "criteria": {},
+   "remote": true
   },
   {
    "id": "4491989486",
@@ -172,8 +174,10 @@
    "url": "https://www.linkedin.com/jobs/view/4491989486",
    "first_seen": "2026-12-12T10:54:19+00:00",
    "searches": [
-    "pricing@Madrid, Community of Madrid, Spain"
-   ]
+    "pricing@Madrid, Community of Madrid, Spain",
+    "pricing@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4501599589",
@@ -437,7 +441,9 @@
    "searches": [
     "revenue operations@Worldwide [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "EvenUp is on a mission to close the justice gap using technology and AI. We empower personal injury lawyers and victims to get the justice they deserve. Our products enable law firms to secure faster settlements, higher payouts, and better outcomes for victims injured through no fault of their own in vehicle collisions, accidents, natural disasters, and more. We are one of the fastest-growing vertical SaaS companies in history, and we are just getting started. EvenUp is backed by top VCs, including Bessemer Venture Partners, Bain Capital Ventures, SignalFire, and Lightspeed. We are looking to expand our team with talented, driven, and collaborative individuals who seek to have a lasting impact. Learn more at www.evenuplaw.com. We are looking for a Revenue Operations leader to help scale the operational engine behind EvenUp’s Sales organization. In this role, you’ll partner closely with Sales leadership and the broader Revenue Operations team to design the systems, processes, and insights that power how our teams generate and manage pipeline. This is a highly cross-functional role at the center of EvenUp’s go-to-market organization. You’ll help turn strategy into execution by improving the way our teams work, strengthening our operational infrastructure, and creating better visibility into performance. From redesigning workflows and building reporting frameworks to improving how teams adopt new processes and systems, you’ll play a critical role in helping our Sales organization operate effectively at scale. Title and compensation to be determined based on candidate experience. What you'll do: Own the operational framework across Sales, including workflows, processes, performance management, reporting, and cross-functional handoffs. Identify opportunities to improve how teams operate and move work through the funnel. Map day-to-day workflows, identify friction across processes and systems, and redesign broken workflows. Translate the desired state into clear requirements for GTM Systems and other operational partners. Define the core metrics and reporting frameworks used to manage Sales performance. Build and improve dashboards, scorecards, and inspection mechanisms that give leaders visibility into productivity, pipeline, conversion, and workflow adoption. Establish standards for data quality, process adherence, documentation, and operational health. Partner with GTM Systems and RevOps to ensure Salesforce and other GTM systems accurately support how the business operates. Serve as a strategic operational partner to Sales leadership, translating business goals and performance data into actionable insights and helping leaders make informed decisions around performance, capacity, pipeline, and process. Own the operational side of changes to processes, systems, pricing, packaging, or go-to-market strategy. Partner across teams to ensure changes are implemented effectively and adopted by the field. Partner with Sales leadership to create more consistent onboarding, training, workflows, and ramp experiences that help new hires become productive quickly. What we look for: 10+ years of experience in Revenue Operations, Sales Operations, Sales Strategy & Operations, SDR/BDR Operations, or a related GTM operations function, ideally in a high-growth B2B SaaS environment. Strong Sales expertise: You understand the workflows and operating rhythms of Sales organizations, including pipeline generation, lead management, qualification, routing, handoffs, forecasting, productivity, and funnel conversion. Systems & data fluency: You have deep familiarity with Salesforce and adjacent GTM systems and can connect business requirements, workflows, data, and systems. You can identify system gaps and translate solutions into clear requirements for technical partners. Analytical and operational rigor: You have built reporting frameworks, dashboards, and performance metrics that leaders use to manage their businesses, and you have a strong instinct for ",
+   "criteria": {}
   },
   {
    "id": "4499528302",
@@ -450,7 +456,9 @@
    "searches": [
     "chief of staff@Worldwide [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "该职位来源于猎聘 This role serves as the right-hand to the CEO, supporting project management, operational analysis, and strategic execution. The Chief of Staff will also take the lead in driving key business initiatives, optimizing organizational strategy, and advancing the company’s direction. In addition, this position will play a pivotal role in investor relations (IR), public relations (PR), and government affairs (GA), ensuring alignment between internal operations and external stakeholders. Responsibilities Ensure effective and accurate information flow to the CEO to support informed and timely executive decision-making. Oversee strategic business initiatives from development to execution, in collaboration with senior leadership and department heads. Assist and communicate with executives in decision-making, program management, and initiative implementation. Develop and maintain relationships with investors, ensuring transparent and effective communication regarding company performance and strategic direction. Oversee public relations (PR) activities to enhance the company’s brand image and support business objectives through strategic messaging and media engagement. Manage government affairs (GA), including monitoring policy developments, building relationships with relevant authorities, and ensuring compliance with regulatory requirements. Work closely with cross-functional teams to monitor project progress, promptly identify issues or bottlenecks, and drive resolution. Prepare and facilitate executive meetings, including agenda setting, participant coordination, and material preparation. Lead and support government project applications and related policy engagement activities. Listed responsibilities are an essential, but not exhaustive list, of the usual duties associated with the position. Changes to individual responsibilities may occur due to business needs.",
+   "criteria": {}
   },
   {
    "id": "4477176915",
@@ -463,7 +471,9 @@
    "searches": [
     "senior product manager@European Union [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "About Voodoo Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 800 employees, 7 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Block Jam, alongside popular apps such as BeReal and Wizz. Team The Engineering & Data team builds innovative tech products and platforms to support the impressive growth of their gaming and consumer apps which allow Voodoo to stay at the forefront of the mobile gaming industry. As a Senior Data Product Manager, you will be joining the BI/Prediction Team which is an autonomous squad of around 10 people, delivering best-in-class predictive solutions using Machine Learning algorithms for our growth operations. The team is composed of top-tier data scientists and analysts. Role We are looking for a Senior Data Product Manager who is deeply passionate about machine learning and data-intensive products, leveraging among the largest datasets available in the industry. You will play a crucial role in building ML prediction products for our growth operations while working in direct cooperation with our Prediction Tech Lead. Drive and own product vision, strategy and roadmap, guide feature prioritization and scope. Conduct discovery with growth and other stakeholders (e.g., Gaming) to anticipate business needs and detail the specifications for the tech team. Coordinate new product releases (e.g., prediction for a new app), assess impact and collect users feedback. Address stakeholders questions/feedback, onboard them on the product, perform analysis, and flag key prediction/analytics issues to tech. Collaborate with external partners (e.g., networks, MMM) on prediction projects, and identify new opportunities via benchmarking. Stay updated on privacy topics (e.g., Privacy Sandbox, ATT) through monitoring and testing. Support the tech team by identifying new organizational tools and processes to improve efficiency. Act as the main point of contact for top management on deliveries and decisions Apply analytical thinking to continuously evaluate and improve product performance Profile Extensive proven experience as a Product Manager in the tech industry Data analyst or Data Scientist background is a strong plus Value-driven, data-driven, and open-minded problem solver Great communicator and a team player, who likes to drive results together. You are fluent in English and have a French conversational level. Interest in gaming and mobile apps Benefits Competitive salary upon experience Swile Lunch vouchers Gymlib (100% borne by Voodoo) Premium healthcare coverage SideCare, for your family is 100% borne by Voodoo Child day care facilities (Les Petits Chaperons rouges) Wellness activities in our Paris office Flexible vacation policy Remote days",
+   "criteria": {}
   },
   {
    "id": "4468677059",
@@ -476,7 +486,9 @@
    "searches": [
     "senior product manager@European Union [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "SeLoger Paris About SeLoger SeLoger helps people find a home in France. We have done it for 30 years, and we are now rebuilding the product around mobile, data and AI, with the goal of becoming the most trusted real estate platform in the country and a reference in Europe. Our mission is to unlock everyone's perfect place. We are part of Aviv, Europe's largest real estate tech group, backed by KKR and CPP Investments. Each Aviv country now owns its roadmap and its results, so the decisions that shape SeLoger are made in Paris, by the people who build it. We are a product-led company. Product teams own outcomes, not feature lists. The people closest to the problem make the call, we start from what customers struggle with, and data settles the arguments. We also expect the product to grow the business: the experience itself should acquire, convert and retain customers. About The Supply Domain Supply decides who publishes on SeLoger, what they publish and whether they stay. It is the base of the marketplace: good inventory brings seekers, seekers bring leads, and leads are what professionals pay for. It is also where our commercial relationship with agents, networks and developers is built, and where we compete head to head with other platforms. Supply is much more than listings. It includes how listings reach us from agents' CRMs, the offers professionals buy from us (visibility, branding, productivity tools, seller leads), the tools and interfaces they use every day, how they buy and manage all of it in self-serve, the support they get, and the trust and safety work that keeps the marketplace clean. About The Role You will be a Senior Product Manager in this domain, owning one part of it end to end. Depending on your profile and our priorities, it could be: Ingestion and CRM integrations Products and new offers for professionals Pro tools, including the interfaces we build inside agents' CRMs Self-serve and onboarding Customer experience and support Listing quality, trust and safety You will own one of these, sometimes two. In this role, you will Set the strategy and roadmap for your scope, and answer for the results. Talk regularly to agents, networks, developers and private owners, and bring back problems worth solving. Decide what to build and what to stop. Run experiments, read them honestly, change course when the data says so. Work every day with engineers, designers, data scientists, sales and customer teams, and present to the leadership team on a regular basis. Use AI across the product cycle, from research and specs to prototypes and analysis. Our product and engineering process is built around it, and you will help shape how we do it. Work with product teams across Aviv, and bring back what already works elsewhere in Europe. How You Will Be Measured Depending on your scope: time to site, listing market share by segment and area, listing quality score, share of unhealthy listings (duplicates, outdated, incomplete, fraudulent), agent NPS, ARPA and adoption of new offers, share of purchases made in self-serve, support contacts per customer. You might thrive in this role if you Have 7+ years in product management, with a good part of it on marketplaces, classifieds, B2B SaaS or platforms. Have owned a problem end to end in one of the areas above, and can show what changed because of you. Like talking to customers, including unhappy ones, and are good at it. Are comfortable with data: you define the metrics, set up the experiments and read the results without bending them. Already use AI every day in your work, or want to get fast at it. Prioritise hard, say no with reasons, and write clearly. Speak fluent English and French. Why join us You will work on a platform used by millions of people, in a market where competition is real and a lot of product work is still ahead. You will see how a product-led team works when AI is part of every step, how a country business runs with the autonomy of a local company and the backing",
+   "criteria": {}
   },
   {
    "id": "4499561405",
@@ -502,7 +514,9 @@
    "searches": [
     "senior product manager@European Union [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "About Fundraise Up We’re Fundraise Up - a global fundraising platform built to make donating to nonprofits fast, seamless, and accessible to all. Every month, our technology powers tens of millions of dollars in donations across the globe. We focus on innovation that directly impacts results: faster load times, higher conversion rates, global payment support, and accessibility-first design. Our platform is trusted by many of the world’s leading nonprofits, including UNICEF, the Alzheimer’s Association, and a wide range of global NGOs. With a 4.9/5 rating across top software review platforms, we’re recognized not just for our impact - but for the quality of the product we deliver. About The Role The largest nonprofits don’t just use Fundraise Up anymore. They build on it. Enterprise customers connect us to their CRMs, data warehouses, mobile apps and in-house tools. Canvassing vendors, F2F agencies, P2P and OEM partners process donations through our API, and donation volume through it has grown roughly 5x in a year. You’ll own this surface end to end. You’ll set the API strategy, then relaunch and scale the API so every new product ships with it from day one. You’ll also expand the payment methods donors can use around the world. This is a technical role with a business goal: a strong API is a direct path to more money reaching the causes our customers serve. Key Responsibilities Own the API strategy and roadmap end to end. This covers the Public API, webhooks and events, the P2P API, write and bulk operations, versioning, limits, idempotency and key security. Turn the integration needs of enterprise customers and key partners into platform capabilities that work for every customer, not one-off customizations. Build the Partner API Program from scratch, including onboarding, access, documentation and success metrics. Also own the no-code and data connectors partners rely on: Zapier, Make.com, n8n and data warehouse exports. Drive API parity by partnering with New Products teams, so P2P, Tap to Donate, Gift Cart and every future launch ship with API and event support at launch. Act as the product counterpart for enterprise customers and the go-to-market team on integrations, through discovery calls, technical requirements and Customer Advisory Board sessions. Own developer experience (portal, docs, SDKs, observability) and the metrics behind it: donation volume through the API, active integrations, time to first successful call and webhook delivery rate. Expand how and where donors can pay, as a smaller, adjacent scope. This includes local payment methods and geographic coverage, recurring payment retries, payment infrastructure, DAF giving and compliance. Use AI as a default tool, not an experimental one. At Fundraise Up, we expect every team member to actively use AI in their day-to-day work. That means finding where AI can change the shape of problems in API and platform product work, from research and specs to prototypes and data analysis, and growing your fluency as the tools evolve. Skills And Qualifications 5+ years in Product Management in B2B SaaS, with at least 2 years owning a public API, an integrations platform or a payments product. Hands-on technical fluency with REST, OpenAPI, webhooks, OAuth and API keys. You read API docs and make test calls yourself. A track record with enterprise customers and technology partners, turning the requirements of a specific integration into platform capabilities. Comfort working with go-to-market teams and running customer interviews. You bring technical depth and business judgment together. Daily use of AI tools such as Claude, ChatGPT or Cursor for research, specs, prototypes and data analysis. Languages: Fluent Russian (required, as you’ll be working in a Russian-speaking team) and English at C1 level, both written and spoken. Nice to Have Payments experience, such as Stripe, local payment methods or recurring billing. You’ll Thrive Here If You… Get excited by an under-built pr",
+   "criteria": {}
   },
   {
    "id": "4485210277",
@@ -541,7 +555,9 @@
    "searches": [
     "product manager@Georgia [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "About Fluxx At Fluxx, our mission is to be the leading collaborative grant management platform in our global communities. We build technology that drives positive impact by helping foundations, government agencies, and nonprofits streamline the grantmaking process—making it easier to get funding to the organizations that need it most. For more than 15 years, we’ve helped organizations move away from manual processes and legacy tools to a flexible, AI + data-driven platform that supports the full lifecycle of grantmaking. Today, Fluxx supports a global community of 400+ customers who collectively manage and distribute more than $39B in grants annually. We are a people-first and inclusive workplace committed to continuous learning. We pride ourselves on having a diverse workforce and we do not discriminate against any employee or applicant because of race, creed, color, religion, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition, or any other basis protected by law. We respect the gender, gender identity and gender expression of our applicants and employees. It is our policy to comply with all applicable national, state and local laws pertaining to nondiscrimination and equal opportunity. Senior Product Manager, Grantseeker Fluxx is looking for a strategic, systems-thinking Senior Product Manager to own and evolve our Grantseeker platform. This role is a great fit for someone coming from FinTech. If you've built products that move money securely and compliantly, you'll find a natural home here, helping funds reach the organizations doing mission-driven work. We are looking for people who are curious, tenacious, candid, and have a bias toward action. We welcome diverse perspectives and encourage you to apply if you think you can bring value to our team, even if your experience doesn’t perfectly match the job description. This is a full-time, exempt position open to candidates located along the East Coast, with a preference for candidates based in the New York City area. Candidates outside of New York City must be willing to travel to our Manhattan office for in-person meetings and collaboration as needed. About Fluxx Grantseeker Grantseeker was originally launched by Fluxx in 2017 to help nonprofits manage the grantseeking process—a market traditionally underserved by grants management software. After serving more than 3,000 nonprofits, the platform was strategically divested in 2023, rebuilt as Grantseeker Pro for larger nonprofit and public sector organizations, and re-acquired by Fluxx in November 2025. Today, Grantseeker helps nonprofits, higher education institutions, and government organizations manage grant portfolios, deadlines, budgets, reporting, documents, and compliance in one platform. Combined with Fluxx Grantmaker, it delivers a complete end-to-end solution for organizations that both award and receive grants. The opportunity This role owns Grantseeker's product direction at a genuine inflection point - having been re-acquired by Fluxx. Grantseeker has real traction, a durable data asset, and a newly dedicated product and engineering team — and it also has a two-platform architecture to reconcile, a free-to-paid conversion motion to sharpen, and an unrealized strategic advantage in being the only grantseeker platform owned by a major grantmaker platform. You will be the person who decides what Grantseeker becomes over the next several years. This is a builder's role, not a caretaker's. What You'll Do Own the roadmap. Set and defend a 12–18 month product strategy grounded in customer evidence, funnel data, competitive reality, and commercial goals and keep the org aligned to it. Resolve the platform question. Grantseeker Classic and Pro run in parallel. Own consolidation end to end —feature parity, migration tooling, customer communication, sunset timeline — balancing speed against long-tenured",
+   "criteria": {}
   },
   {
    "id": "4485332233",
@@ -554,7 +570,9 @@
    "searches": [
     "product manager@Serbia [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "About Fundraise Up We’re Fundraise Up - a global fundraising platform built to make donating to nonprofits fast, seamless, and accessible to all. Every month, our technology powers tens of millions of dollars in donations across the globe. We focus on innovation that directly impacts results: faster load times, higher conversion rates, global payment support, and accessibility-first design. Our platform is trusted by many of the world’s leading nonprofits, including UNICEF, the Alzheimer’s Association, and a wide range of global NGOs. With a 4.9/5 rating across top software review platforms, we’re recognized not just for our impact - but for the quality of the product we deliver. About The Role The largest nonprofits don’t just use Fundraise Up anymore. They build on it. Enterprise customers connect us to their CRMs, data warehouses, mobile apps and in-house tools. Canvassing vendors, F2F agencies, P2P and OEM partners process donations through our API, and donation volume through it has grown roughly 5x in a year. You’ll own this surface end to end. You’ll set the API strategy, then relaunch and scale the API so every new product ships with it from day one. You’ll also expand the payment methods donors can use around the world. This is a technical role with a business goal: a strong API is a direct path to more money reaching the causes our customers serve. Key Responsibilities Own the API strategy and roadmap end to end. This covers the Public API, webhooks and events, the P2P API, write and bulk operations, versioning, limits, idempotency and key security. Turn the integration needs of enterprise customers and key partners into platform capabilities that work for every customer, not one-off customizations. Build the Partner API Program from scratch, including onboarding, access, documentation and success metrics. Also own the no-code and data connectors partners rely on: Zapier, Make.com, n8n and data warehouse exports. Drive API parity by partnering with New Products teams, so P2P, Tap to Donate, Gift Cart and every future launch ship with API and event support at launch. Act as the product counterpart for enterprise customers and the go-to-market team on integrations, through discovery calls, technical requirements and Customer Advisory Board sessions. Own developer experience (portal, docs, SDKs, observability) and the metrics behind it: donation volume through the API, active integrations, time to first successful call and webhook delivery rate. Expand how and where donors can pay, as a smaller, adjacent scope. This includes local payment methods and geographic coverage, recurring payment retries, payment infrastructure, DAF giving and compliance. Use AI as a default tool, not an experimental one. At Fundraise Up, we expect every team member to actively use AI in their day-to-day work. That means finding where AI can change the shape of problems in API and platform product work, from research and specs to prototypes and data analysis, and growing your fluency as the tools evolve. Skills And Qualifications 5+ years in Product Management in B2B SaaS, with at least 2 years owning a public API, an integrations platform or a payments product. Hands-on technical fluency with REST, OpenAPI, webhooks, OAuth and API keys. You read API docs and make test calls yourself. A track record with enterprise customers and technology partners, turning the requirements of a specific integration into platform capabilities. Comfort working with go-to-market teams and running customer interviews. You bring technical depth and business judgment together. Daily use of AI tools such as Claude, ChatGPT or Cursor for research, specs, prototypes and data analysis. Languages: Fluent Russian (required, as you’ll be working in a Russian-speaking team) and English at C1 level, both written and spoken. Nice to Have Payments experience, such as Stripe, local payment methods or recurring billing. You’ll Thrive Here If You… Get excited by an under-built pr",
+   "criteria": {}
   },
   {
    "id": "4492588925",
@@ -593,7 +611,9 @@
    "searches": [
     "head of@Kazakhstan [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "Xylem is a Fortune 500 global water solutions company dedicated to advancing sustainable impact and empowering the people who make water work every day. As a leading water technology company with 23,000 employees operating in over 150 countries, Xylem is at the forefront of addressing the world's most critical water challenges. We invite passionate individuals to join our team, dedicated to exceeding customer expectations through innovative and sustainable solutions. Drive business growth in the irrigation sector and large-scale water infrastructure projects across Central Asia, Greece and Israel. Develop strategic partnerships, manage key accounts, and ensure successful execution of projects to meet revenue and market share objectives. Essential Duties/Principal Responsibilities Market Development: Identify and develop new business opportunities in irrigation and large water projects (municipal, agricultural, industrial). Conduct market analysis to understand trends, competitors, and customer needs. Sales & Revenue Growth Achieve sales targets for irrigation systems, pumps, and related solutions. Prepare proposals, quotations, and negotiate contracts. Project Management Support Collaborate with engineering and project teams to ensure timely delivery and compliance with specifications. Stakeholder Engagement Build and maintain strong relationships with government bodies, EPC contractors, consultants, and distributors. Strategic Planning Develop and execute regional business development plans aligned with company objectives. Reporting & Forecasting Provide accurate sales forecasts, pipeline updates, and market intelligence reports. Key Competencies (Job Function specific; simplified list with link to full description by Career Stage in MyHR.) Strategic thinking and market insight. Relationship building and networking. Technical understanding of irrigation and water systems. Self-driven and results oriented. Stakeholder management Key Relationships External: key customers and A partners Internal: WI tech support, CS, AWS BDM Required Qualifications University or College degree (technical or engineering field) 5yrs+ relevant experience (mechanical or rotary equipment) Understanding of the Water segment in terms of administrative departments, roles and responsibilities Water/wastewater pumping and treatment process knowledge Strong contacts with the relevant organizations from segment Fluent in Russian & English Good IT skills (MS Office, Sales Force CRM or equal) Customer-oriented and financial-minded Strong presentation and negotiation skills Team player Competent in problem solving, planning, and decision-making skills, proactive, self-motivated Excellent organizational and follow-up skills Driving license Join the global Xylem team to be a part of innovative technology solutions transforming water usage, conservation, and re-use. Our products impact public utilities, industrial sectors, residential areas, and commercial buildings, with a commitment to providing smart metering, network technologies, and advanced analytics for water, electric, and gas utilities. Partner with us in creating a world where water challenges are met with ingenuity and dedication; where we recognize the power of inclusion and belonging in driving innovation and allowing us to compete more effectively around the world.",
+   "criteria": {}
   },
   {
    "id": "4491972479",
@@ -619,8 +639,12 @@
    "searches": [
     "business operations@Spain",
     "business unit director@Spain",
-    "general manager@Spain"
-   ]
+    "general manager@Spain",
+    "chief operating officer@Spain [remote]"
+   ],
+   "remote": true,
+   "description": "Gerente / Director/a de Gestión | Logroño y Vitoria-Gasteiz Desde H4 Clinic buscamos incorporar a una persona para liderar la gestión de una organización sanitaria privada consolidada, especializada en oftalmología, con actividad en Logroño y Vitoria-Gasteiz. La posición combina dirección empresarial y gestión operativa, en colaboración directa con la propiedad y la Dirección Médica. Su misión será impulsar el desarrollo del proyecto, coordinar los equipos y mejorar la eficiencia de la organización y la experiencia del paciente. Principales responsabilidades Participar en la definición y ejecución de la estrategia y los objetivos de gestión. Coordinar equipos, operaciones y recursos de los centros. Supervisar la gestión económica, el presupuesto y los indicadores de actividad. Impulsar el desarrollo de negocio, la mejora de procesos y la transformación digital. Promover la calidad del servicio y la coordinación con los distintos profesionales. Perfil que buscamos Experiencia relevante en gerencia, dirección de operaciones, gestión de negocio o liderazgo de equipos. Visión empresarial, capacidad de análisis, iniciativa y habilidades de comunicación y negociación. Familiaridad con herramientas digitales; se valorará el uso práctico de IA aplicada a la gestión. Disponibilidad para desarrollar la actividad presencial entre Logroño y Vitoria-Gasteiz. Se valorará la experiencia en el sector sanitario privado y la formación en dirección o gestión, sin que sean imprescindibles. Estamos abiertos a trayectorias de otros sectores con competencias transferibles. Qué ofrecemos Proyecto consolidado, estable y con recorrido profesional a largo plazo. Responsabilidad real, autonomía y colaboración directa con la propiedad y la Dirección Médica. Acompañamiento especializado durante la incorporación y la puesta en marcha del plan de gestión. Retribución inicial: Paquete retributivo competitivo: salario fijo más un variable significativo vinculado a los resultados de gestión. Las condiciones se ajustarán a la experiencia y la valía de la persona seleccionada. Si te interesa liderar un proyecto empresarial en el sector sanitario, queremos conocerte. Inscríbete a través de LinkedIn. Las candidaturas se gestionarán con discreción.",
+   "criteria": {}
   },
   {
    "id": "4492850679",
@@ -632,7 +656,9 @@
    "first_seen": "2026-12-12T18:40:14+00:00",
    "searches": [
     "commercial director@Spain"
-   ]
+   ],
+   "description": "About The Role As Director of Sales , you will be responsible for the commercial performance of Amenitiz across France, Spain, Italy, and Portugal - and the new markets that fall within EMEA as we continue to expand. Reporting directly to the CRO, you will lead a multi-layered sales organisation: Sales Managers and Team Leads, who in turn manage BDRs, SDRs, and Account Executives. This is a senior leadership role with direct impact on revenue, organisational design, and go-to-market execution across our core European markets. Your Missions Lead the Sales Strategy Define and execute the sales strategy across our core European markets in line with company growth objectives. Own revenue forecasting and target-setting - monthly, quarterly, and annually - with full accountability for MRR performance across the region. Develop scalable processes and playbooks that drive consistency and performance across markets. Partner closely with RevOps, Marketing, and Customer Success, bringing market feedback and pipeline insight into shared GTM priorities. Lead the Organisation Build and develop a multi-layered sales organisation, from Sales Managers and Team Leads through to BDRs, SDRs, and Account Executives. Drive hiring, structuring, and development of the commercial leadership layer. Build a high-performance culture grounded in accountability, ownership, and continuous improvement. Serve as the key link between frontline teams and the CRO, translating strategy into execution. Own the Commercial Model Own the commercial engine: allocate budget across markets, channels, and headcount for maximum return, and bring proactive investment cases backed by unit economics. Design team structures, headcount plans, and ramp timelines that maximise return on every euro invested. Drive the revenue outlook for the region: own the assumptions on ASP, channel mix, win rate and pipeline conversion, then lead the initiatives that close any gap to plan. RevOps own the model build. Track and report on key revenue metrics - new MRR, ASP, win rate, pipeline coverage, conversion rates, and rep productivity - to drive decision-making across the organisation. About You 6-7+ years in senior sales leadership within a high-growth SaaS or B2B environment, including experience building and scaling a sales organisation Experience managing multi-layered sales teams - leading through Sales Managers and Team Leads, not just individual contributors. Strong track record in high-volume SMB sales, with experience selling to a similar ICP (independent businesses, hospitality, travel tech, or comparable). Fluent in English and at least one of our core market languages - French, Spanish, Italian, or Portuguese. Comfortable operating within revenue models - you understand unit economics, forecasting, and what it takes to consistently hit recurring revenue targets. Multi-market experience and the ability to lead distributed teams across different cultures and geographies. Proficient with HubSpot or similar CRM. Highly analytical, structured, and execution-focused, with strong communication skills at all levels of the organisation Our offer Competitive salary with performance-based incentives Stock options with a progressive vesting schedule Comprehensive health insurance 25 days of holidays from day one, rising to 28 after your first year and 30 after two years €10 a day for lunch through our virtual canteen, Kombo, every day you work from the office Flexible benefits - save on meals, childcare, transportation, and training with our tailored remuneration options On-demand salary access - no need to wait until the end of the month Any book, purchased for you, plus access to a shared team library An international team of 35+ nationalities based in one of Europe's leading tech hubs",
+   "criteria": {}
   },
   {
    "id": "4500559751",
@@ -644,7 +670,9 @@
    "first_seen": "2026-12-12T18:40:14+00:00",
    "searches": [
     "commercial director@Spain"
-   ]
+   ],
+   "description": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead. At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company – we made history in 2021 by becoming a public benefit corporation (PBC), legally bound to balancing the interests of customers, employees, society, and investors. As a Work Anywhere company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment. Join us in transforming the life sciences industry, committed to making a positive impact on its customers, employees, and communities. The Role Veeva Systems helps organizations in the Consumer Packaged Goods (CPG), Food & Beverage, and Chemicals industries modernize quality management with Veeva QualityOne, our suite of cloud-based quality solutions. We are hiring a Director of Strategy, QualityOne, to accelerate our growth across global accounts in these industries. In this role, you will define and execute our commercial strategy, working closely with sales to develop opportunities, build executive relationships, and win strategic accounts. You will align sales, marketing, product, and services around a clear market vision while personally developing and delivering compelling messaging, equipping sales teams to win, and establishing industry thought leadership. We are seeking a commercially minded leader with deep expertise in quality management and digital transformation, strong market intuition, and relevant experience across our target industries. You should be able to connect customer priorities to the value of our solutions, including emerging AI capabilities, and move comfortably between strategic leadership and hands-on, day-to-day execution. What You’ll Do Market Expansion & Growth Drive Growth: Develop and execute strategies to grow QualityOne across CPG, Food & Beverage, Chemicals, and their supply chains. Lead Commercial Engagements: Work directly with customers and sales teams to develop opportunities, build executive relationships, and win business. Build Thought Leadership: Represent Veeva at conferences and webinars, and create content on quality transformation, including the practical role of AI. Customer Engagement & Deal Strategy Lead Discovery: Run discovery sessions and workshops to uncover customer priorities, quality challenges, and desired outcomes. Deliver Compelling Presentations: Translate QualityOne’s capabilities into clear business value for prospects, customers, and executive stakeholders. Advance Strategic Deals: Help customers build quantified business cases and support sales with deal strategy, pricing, and proposals. Differentiate QualityOne: Analyze competitors and develop positioning and materials that help sales communicate our strengths and win. Cross-Functional Collaboration & Strategy Enable Field Teams: Develop messaging, training, and practical sales tools tailored to our target industries. Support Customer Success: Coordinate across sales, product, and services to support customers from initial engagement through implementation and ongoing adoption. Build Industry Relationships: Engage customers, partners, and industry communities to inform strategy and expand our reach. Requirements Commercial & Industry Experience Commercial Background: 8+ years in enterprise software or technology consulting, with a track record of driving revenue growth and customer adoption. Industry Knowledge: Proven experience with CPG, Food & Beverage, Chemicals, or related supply chain industries. Executive Presence: Ability to engage senior Quality, Operations, and IT leaders in strategic discussions about business priorities and digital transformation. Problem Solving: Ability to und",
+   "criteria": {}
   },
   {
    "id": "4477655179",
@@ -656,7 +684,9 @@
    "first_seen": "2026-12-12T18:40:14+00:00",
    "searches": [
     "commercial director@Spain"
-   ]
+   ],
+   "description": "Description Are you interested in becoming part of the new wave of business development leaders driving major growth here at Syneos Health? We are looking to build a best in class business development team after significant investment. Our range of roles are split between a focus on strategic pharma partners and the core to mid-market targets. If you are currently in a similar role for a major CRO managing multi-million-dollar deals then we are looking to speak with you via our executive search partners, TSP. EXECUTIVE DIRECTOR, BUSINESS DEVELOPMENT (STRATEGIC ACCOUNTS) The Exec Director, Strategic BD is responsible for driving Enterprise-level sales growth through global account strategy, strategic partnerships, and long-term client engagement. This role focuses on identifying and securing high-impact opportunities across the biopharmaceutical landscape by navigating complex procurement environments, leading preferred provider pursuits, negotiating master service agreements (MSAs), and orchestrating cross-functional solution development. With a strong understanding of the clinical development lifecycle and deep relationships within the pharmaceutical industry, the Exec Director, Strategic BD partners closely with internal stakeholders across therapeutic strategy, operations, legal, finance, and delivery to create client-centric growth strategies that support Syneos Health's global objectives. Core Responsibilities Leads global business development efforts across a portfolio of high-value accounts, driving strategic growth and revenue expansion. Identifies, evaluates, and pursues enterprise-level opportunities, including preferred provider arrangements, MSAs, and strategic alliances. Creates and maintains multi-year strategic growth plans for key global clients, aligned with Syneos Health’s commercial objectives. Serves as a strategic advisor and trusted partner to client executives by understanding their business priorities, development pipelines, and partnership expectations. Navigates complex global sourcing and procurement organizations to influence client decision making and streamline contracting processes. Collaborates cross-functionally with therapeutic leads, operations, delivery, and marketing to co-create compelling, client-tailored solutions. Leads and coordinates the development of high-impact proposals, RFP responses, and executive presentations. Maintains up-to-date and accurate records in CRM systems (e.g., Salesforce), including account strategy documentation, contacts, opportunities, and communications. Represents Syneos Health at key industry events, conferences, and client meetings to enhance brand visibility and cultivate new opportunities. Monitors market dynamics and competitor activity to inform strategic pursuits and continuously refine account strategies. Develops and implements an annual sales plan for assigned markets/accounts, including forecasting, objective setting, and quarterly reviews to adjust for evolving needs. Prioritizes accounts and territory focus using data-informed insights on client opportunity and market potential. Creates and executes monthly objectives aligned to the sales plan, effectively managing time and resources to achieve targets. Develops and maintains strategic account plans, proactively identifying client challenges and collaborating with internal teams to deliver solutions. Builds and nurtures strong relationships with key client stakeholders, including decision-makers and influencers, to expand account value. Leads the design and execution of tailored, multi-touchpoint sales strategies based on client needs, market dynamics, and strategic goals. Drives account expansion strategies, including therapeutic alignment, renewals, and next-phase opportunities. Collaborates with cross-functional teams—such as operations, therapeutic strategy, deal strategy, and delivery—to co-create customized, client-focused solutions. Maintains up-to-date records of client activity, pipeline",
+   "criteria": {}
   },
   {
    "id": "4477204542",
@@ -667,8 +697,12 @@
    "url": "https://www.linkedin.com/jobs/view/4477204542",
    "first_seen": "2026-12-12T18:40:14+00:00",
    "searches": [
-    "business unit director@Spain"
-   ]
+    "business unit director@Spain",
+    "chief operating officer@Spain [remote]"
+   ],
+   "remote": true,
+   "description": "​​​Turner & Townsend’s contributions help shape the built environment, impacting and evolving the way people live, work and travel. With a heritage rooted in cost, commercial and project management we have a deep and tacit understanding of capital programmes and apply this expertise to drive industry best practice and innovation. Our Purpose is making the difference: transforming performance for a green, inclusive, and productive world. This Purpose is grounded in the belief that we work in an industry that has the potential to transform lives, whether by helping to tackle the climate agenda or levelling up society through improved infrastructure. We can lead by transforming performance, delivering for our clients at scale and speed, raising standards and making a difference. Globally, we operate 113 offices in 45 countries with over 11,000 colleagues. Job Description We are seeking an exceptional Head of Office Principal Delivery to lead a high-performing business delivering workplace transformation projects across Spain. This is a strategic leadership opportunity for an experienced professional who combines commercial acumen, operational excellence, and inspirational people leadership. As Head of Office Principal Delivery, you will be responsible for a high fee-revenue business , leading an exceptional team and overseeing the successful delivery of office fit-out projects, predominantly under a Design & Build model . Key objectives: Lead and grow a nationally recognised office fit-out delivery business across Spain. Drive business development and identify opportunities to expand client relationships and win new projects. Provide leadership and direction to a well-established team of senior professionals and project delivery experts. Foster a culture of collaboration, accountability, innovation, and growth. Oversee project delivery performance, profitability, client satisfaction, and operational excellence. Act as a trusted advisor to clients and key stakeholders throughout the project lifecycle. Key requirements of the role: The ideal candidate will be responsible for business strategy, identifying opportunities, technical management and the delivery of turnkey projects in this sector, ensuring operational excellence from the preliminary design phase through to the final handover of ‘fit-out’ projects in industrial units and logistics complexes. This role combines client management with technical supervision, acting as the key link between the client’s needs and efficient on-site execution. You will be a strategic and entrepreneurial leader, driven by the ambition to position Turner & Townsend as the leading project management consultancy for office fit-out projects in Spain. Combining a strong commercial mindset with operational excellence, you will be responsible for driving sustainable growth, strengthening market presence, and expanding client relationships within the office fit-out sector, particularly in Design & Build environments. Working within a global organisation, you will balance local market leadership with Turner & Townsend's broader international objectives, ensuring the business continues to deliver exceptional client outcomes, attract top talent, and maintain its reputation as the partner of choice for the most complex and high-profile workplace projects across Spain. Qualifications ✅ 10+ years of experience delivering office fit-out projects, ideally within a Design & Build environment. ✅ Proven experience leading multidisciplinary teams and managing large-scale project delivery operations. ✅ Strong business development mindset, with a demonstrated ability to create opportunities, develop relationships, and win work. ✅ Exceptional leadership skills, enabling teams to perform at their best while preserving and enhancing an established high-performance culture. ✅ Full professional fluency in English and Spanish . ✅ Degree in Architecture, Technical Architecture, Building Engineering or a related construction",
+   "criteria": {}
   },
   {
    "id": "4499575208",
@@ -681,8 +715,12 @@
    "searches": [
     "business unit director@Spain",
     "general manager@Spain",
-    "country manager@Spain"
-   ]
+    "country manager@Spain",
+    "chief operating officer@Spain [remote]"
+   ],
+   "remote": true,
+   "description": "En EGA CONSULTORES estamos seleccionando un/a Director/a General para incorporarse a una organización consolidada, en un proyecto profesional estable que ofrece un importante nivel de responsabilidad y autonomía en la gestión. Buscamos una persona con experiencia en posiciones de responsabilidad, capacidad de análisis y toma de decisiones, habilidades para liderar equipos y una visión global de la gestión, que contribuya al desarrollo de la actividad y a la evolución de la organización. Principales responsabilidades Dirigir, coordinar y supervisar la actividad de la organización, asegurando el cumplimiento de los objetivos establecidos. Supervisar los procesos de gestión y toma de decisiones, garantizando un adecuado análisis, control y seguimiento de la actividad. Identificar y evaluar posibles riesgos, estableciendo criterios y medidas que contribuyan a una gestión rigurosa y eficiente. Velar por la correcta aplicación de los procedimientos internos y el cumplimiento de los requisitos legales y normativos aplicables. Liderar, motivar y desarrollar al equipo de profesionales, fomentando su implicación, autonomía y orientación a resultados. Impulsar iniciativas de mejora y adaptación al cambio, favoreciendo la evolución de los procedimientos, herramientas y formas de trabajo. Realizar el seguimiento de los principales indicadores de actividad, identificando oportunidades de mejora. Mantener y desarrollar relaciones profesionales con los diferentes interlocutores y colaboradores de la organización. de experiencia, competencias y adecuación al puesto. Requisitos Perfil requerido Formación universitaria acorde con las responsabilidades del puesto. Experiencia consolidada en posiciones de responsabilidad y gestión, con capacidad para asumir funciones directivas. Capacidad de análisis y evaluación de riesgos, con criterio y rigor en la toma de decisiones. Conocimiento de los aspectos legales y normativos vinculados a la gestión de organizaciones. Experiencia en liderazgo y desarrollo de equipos. Capacidad de adaptación al cambio, aprendizaje y mejora continua. Habilidades de comunicación, negociación y relación con diferentes interlocutores. Valoraremos especialmente perfiles que combinen solidez técnica, visión estratégica, capacidad de organización, liderazgo cercano y orientación a resultados, con iniciativa y disposición para afrontar nuevos retos. Se ofrece Incorporación a una organización sólida y consolidada. Proyecto profesional estable, con responsabilidad y autonomía en la gestión. Retribución competitiva, con componente fijo y variable vinculado a objetivos. Entorno profesional que favorece el desarrollo y la mejora continua. Ubicación: Vigo. EGA CONSULTORES, empresa comprometida con la igualdad de oportunidades, desarrolla sus procesos de selección atendiendo a criterios objetivos",
+   "criteria": {}
   },
   {
    "id": "4483488027",
@@ -694,7 +732,9 @@
    "first_seen": "2026-12-12T18:40:14+00:00",
    "searches": [
     "growth lead@Spain"
-   ]
+   ],
+   "description": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. Every month, our platform inspires over 300 million people in +55 countries (and counting) to discover unforgettable experiences while also empowering event creators with our data and technology, helping them scale, innovate, and enhance their events to reach new audiences. Our results? We’ve teamed up with major industry leaders like Netflix, F.C. Barcelona, and Primavera Sound, presented international award-winning experiences, and are backed by several leading global investors! Impressive, right? To achieve our mission, we are looking for bar-raisers with a hands-on mindset who are eager to help shape the future of entertainment! Ready to be part of the experience? Now, let’s discuss this role and what you will do to help achieve Fever’s mission. Meet the Team Growth is the team responsible for promoting the Fever business plan across all Markets and ensuring that our Partners perform as expected, helping them grow within Fever. Our decisions are data-driven from the highest to the lowest strategy level, allowing us to fully understand the Fever business model and how we can leverage this to interact with every single team within the company to grow the business in the expected direction. What You´ll Do Enhance the overall company performance across different business units Own full responsibility for the decisions taken by the growth team in your business line Define and establish new growth strategies to improve key business metrics Implement end-to-end solutions and projects with high-impact Work with people and projects across all different markets and teams, in a big international atmosphere (up to 40 countries) Report directly to the global growth direction Who You Are +6 years of experience in an analytics & business role. Proven experience in building trust to effectively lead teams or key projects You have an Engineering bachelor's (Civil, Industrial, Telecommunications, or Aeronautics) or a Maths / Statistics / Data Analytics / Strategy background. Data-driven person who brings numbers to strategic and business decisions Excellent interpersonal skills with the ability to work successfully across many disciplines departments and business cases Native/bilingual level of English; professional working proficiency in Mandarin Chinese strongly preferred (spoken and written) Proactive problem-solver and an opportunities-seeker Prior experience with the Chinese consumer — e.g. marketing, growth, or partnerships exposure to China's digital ecosystem (WeChat, Douyin, Xiaohongshu) Interest in developing your career at Fever and working from Madrid Why You´ll Love It Here Attractive compensation package with room to grow. 40% discount on all Fever events and experiences + free Candlelight voucher. Flexible remuneration with Cobee: meals, transport, training, and nursery support (tax-exempt). Payflow: option to access part of your salary in advance. Taxdown: help optimizing and filing your taxes. You can pay an upgrade to manage the Beckham law with them, among other procedures. Private health & dental insurance with Cigna: 100% covered by Fever. You can also add your family members via flexible remuneration. Wellhub membership for gym and wellness access: 100% covered by Fever up to the Silver plan. Language learning support: English and Spanish lessons. Hybrid work setup: home office friendly with a central Madrid office location. Snacks, drinks, and fresh fruit are always available at the office. Dynamic international team: a young, talented group creating a great work environment. Thank you for considering joining Fever. We cannot wait to learn more about you! If you want to learn more about us: Fever's Blog | Tech.Eu |TechCrunch",
+   "criteria": {}
   },
   {
    "id": "4491955046",
@@ -741,8 +781,11 @@
    "url": "https://www.linkedin.com/jobs/view/4484897080",
    "first_seen": "2026-12-12T18:40:14+00:00",
    "searches": [
-    "fintech product manager@Spain"
-   ]
+    "fintech product manager@Spain",
+    "senior product manager@Spain [remote]",
+    "founding team@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4492595994",
@@ -779,6 +822,165 @@
    "searches": [
     "GTM transformation@Spain"
    ]
+  },
+  {
+   "id": "4457299638",
+   "title": "Senior Product Manager II - Platform",
+   "company": "Deel",
+   "location": "Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4457299638",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "senior product manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4475996370",
+   "title": "Senior Product Manager - Growth",
+   "company": "Preply",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4475996370",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "senior product manager@Spain [remote]",
+    "growth product manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4485214379",
+   "title": "ERP Product Manager",
+   "company": "Sage",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4485214379",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "senior product manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4436655720",
+   "title": "Director, Product Management",
+   "company": "ADP",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4436655720",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "head of product@Spain [remote]",
+    "chief product officer@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4474831368",
+   "title": "Senior Pricing & Commercial Manager - Russian Speaker",
+   "company": "SITA",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4474831368",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "pricing@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4491947264",
+   "title": "France Growth Strategy",
+   "company": "Fever",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4491947264",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "head of monetization@Spain [remote]",
+    "head of growth@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501738217",
+   "title": "Growth Product Manager",
+   "company": "Symmetry",
+   "location": "Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4501738217",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "growth product manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501702763",
+   "title": "Founding Growth Hacker (Madrid)",
+   "company": "Luci",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4501702763",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "founding team@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501727331",
+   "title": "Founding Associate | Business (Madrid)",
+   "company": "Luci",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4501727331",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "founding team@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501378493",
+   "title": "Руководитель",
+   "company": "Brunello by Kats",
+   "location": "Marbella, Andalusia, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4501378493",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "chief operating officer@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4493259321",
+   "title": "General Manager, Communication, Media, Entertainment, and Technology",
+   "company": "Toptal",
+   "location": "Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4493259321",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "VP sales@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501729338",
+   "title": "Project Manager – Healthcare & Pharma",
+   "company": "Ailin.health",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4501729338",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "launch manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4499101867",
@@ -1293,7 +1495,8 @@
    "searches": [
     "country manager@Spain",
     "head of growth@Barcelona, Catalonia, Spain",
-    "head of GTM@Spain [remote]"
+    "head of GTM@Spain [remote]",
+    "VP sales@Spain [remote]"
    ],
    "remote": true
   },
@@ -1479,7 +1682,8 @@
     "founding team@Spain [remote]",
     "product manager@Madrid, Community of Madrid, Spain",
     "senior product manager@European Union [remote]",
-    "fintech product manager@Spain"
+    "fintech product manager@Spain",
+    "senior product manager@Spain [remote]"
    ],
    "remote": true,
    "description": "About Fundraise Up We’re Fundraise Up - a global fundraising platform built to make donating to nonprofits fast, seamless, and accessible to all. Every month, our technology powers tens of millions of dollars in donations across the globe. We focus on innovation that directly impacts results: faster load times, higher conversion rates, global payment support, and accessibility-first design. Our platform is trusted by many of the world’s leading nonprofits, including UNICEF, the Alzheimer’s Association, and a wide range of global NGOs. With a 4.9/5 rating across top software review platforms, we’re recognized not just for our impact - but for the quality of the product we deliver. About The Role The largest nonprofits don’t just use Fundraise Up anymore. They build on it. Enterprise customers connect us to their CRMs, data warehouses, mobile apps and in-house tools. Canvassing vendors, F2F agencies, P2P and OEM partners process donations through our API, and donation volume through it has grown roughly 5x in a year. You’ll own this surface end to end. You’ll set the API strategy, then relaunch and scale the API so every new product ships with it from day one. You’ll also expand the payment methods donors can use around the world. This is a technical role with a business goal: a strong API is a direct path to more money reaching the causes our customers serve. Key Responsibilities Own the API strategy and roadmap end to end. This covers the Public API, webhooks and events, the P2P API, write and bulk operations, versioning, limits, idempotency and key security. Turn the integration needs of enterprise customers and key partners into platform capabilities that work for every customer, not one-off customizations. Build the Partner API Program from scratch, including onboarding, access, documentation and success metrics. Also own the no-code and data connectors partners rely on: Zapier, Make.com, n8n and data warehouse exports. Drive API parity by partnering with New Products teams, so P2P, Tap to Donate, Gift Cart and every future launch ship with API and event support at launch. Act as the product counterpart for enterprise customers and the go-to-market team on integrations, through discovery calls, technical requirements and Customer Advisory Board sessions. Own developer experience (portal, docs, SDKs, observability) and the metrics behind it: donation volume through the API, active integrations, time to first successful call and webhook delivery rate. Expand how and where donors can pay, as a smaller, adjacent scope. This includes local payment methods and geographic coverage, recurring payment retries, payment infrastructure, DAF giving and compliance. Use AI as a default tool, not an experimental one. At Fundraise Up, we expect every team member to actively use AI in their day-to-day work. That means finding where AI can change the shape of problems in API and platform product work, from research and specs to prototypes and data analysis, and growing your fluency as the tools evolve. Skills And Qualifications 5+ years in Product Management in B2B SaaS, with at least 2 years owning a public API, an integrations platform or a payments product. Hands-on technical fluency with REST, OpenAPI, webhooks, OAuth and API keys. You read API docs and make test calls yourself. A track record with enterprise customers and technology partners, turning the requirements of a specific integration into platform capabilities. Comfort working with go-to-market teams and running customer interviews. You bring technical depth and business judgment together. Daily use of AI tools such as Claude, ChatGPT or Cursor for research, specs, prototypes and data analysis. Languages: Fluent Russian (required, as you’ll be working in a Russian-speaking team) and English at C1 level, both written and spoken. Nice to Have Payments experience, such as Stripe, local payment methods or recurring billing. You’ll Thrive Here If You… Get excited by an under-built pr",
@@ -1728,10 +1932,13 @@
    "first_seen": "2026-12-11T18:40:14+00:00",
    "searches": [
     "product manager@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain"
+    "growth product manager@Barcelona, Catalonia, Spain",
+    "senior product manager@Spain [remote]",
+    "growth product manager@Spain [remote]"
    ],
    "description": "We power people’s progress. At Preply, we create life-changing learning experiences. We help people discover the magic of the perfect tutor, build a personalized learning journey, and stay motivated to keep growing. We’ve reached unicorn status with a $150M Series D, accelerating our vision to transform education. Today 150,000+ tutors teach 90+ languages to learners in 180 countries - and we’re only getting started. Our philosophy internally mirrors how we think about our product: human-led and AI-enabled. Our people bring the creativity and judgement to decide which challenges to tackle and what to build, while our AI-native practices help us move faster. Joining Preply means building a platform that connects millions of learners and tutors around the world, so more people can turn learning into progress. Meet the team! As part of Preply's Expansion program, you'll get to do something rare at this stage of a company: launch and scale a brand-new vertical from the ground up. Our mission is to grow Preply beyond core language learning starting with non-language subjects (NLS), which already make up a meaningful share of our business, backed by dedicated product investment that only started this year. You'll double down on that investment, working with a designer, UX research, data science support, and a set of engineers, in a startup-within-a-scaleup: high autonomy, high visibility with leadership, and one of the most exciting 0-to-1 opportunities in the company. What you'll be doing: Take a 0-to-1 product from ambition to reality: own part of the strategy and roadmap for non-language subjects, and help define what Preply becomes beyond language learning. Shape the end-to-end tutor and learner experience for a brand-new vertical, starting from the top of the funnel and building outward. Partner closely with a designer, UX research, data science, and engineering to turn that strategy into shipped product. Stay scrappy, and think beyond your own product surface, across the wider ecosystem, both inside and outside product (marketing, supply, and more). Prioritize among competing opportunities and clearly communicate the reasoning behind the calls you make. Use qualitative and quantitative signals, including experiments, user research, and data, to validate your bets and course-correct. Act as the internal champion for NLS, building the case that Preply can grow a new vertical the way it grew languages, and put your fingerprints on Preply's next chapter. Define success for your area and use it to guide iteration, celebrate wins, and drive learning for what comes next. What you need to succeed: Senior Product Management experience, ideally having built products 0-to-10 and 10-to-100, in a fast-evolving or ambiguous environment. Comfort with a roadmap that will keep evolving; NLS is a young, high-priority bet, not a mature, steady-state product area. Ability to think across the full tutor-learner funnel, not just one part of the product. Strong influence-without-authority: buy-in from supply, product, marketing and leadership without always having formal control over them. A growth mindset paired with real craft: comfortable being driven by data and revenue, while going deep enough to understand the subjects, verticals, and needs behind the numbers. Marketplace experience, ideally having helped take one from immature to mature. Comfortable operating with high visibility and communicating directly with leadership, not just reporting to them. Why you’ll love it at Preply: An open, collaborative, dynamic and diverse culture; A generous monthly allowance for lessons on Preply.com, Learning & Development budget and time off for your self-development; A competitive financial package with equity, leave allowance and health insurance; Not in Barcelona? We offer an attractive relocation package to join us in our Preply Barcelona Hub Access to free mental health support platforms; Access to Gympass-partnered wellness and gym centers throughou",
-   "criteria": {}
+   "criteria": {},
+   "remote": true
   },
   {
    "id": "4499150964",
@@ -1803,7 +2010,8 @@
     "commercial director@Spain",
     "commercial excellence@Spain",
     "GTM transformation@Spain",
-    "head of revenue operations@Spain"
+    "head of revenue operations@Spain",
+    "head of monetization@Spain [remote]"
    ],
    "remote": true
   },
@@ -1867,8 +2075,10 @@
    "url": "https://www.linkedin.com/jobs/view/4492916749",
    "first_seen": "2026-12-12T06:40:16+00:00",
    "searches": [
-    "head of product@Barcelona, Catalonia, Spain"
-   ]
+    "head of product@Barcelona, Catalonia, Spain",
+    "head of product@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4499178364",
@@ -1881,8 +2091,11 @@
    "searches": [
     "head of product@Barcelona, Catalonia, Spain",
     "pricing@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain"
-   ]
+    "growth product manager@Barcelona, Catalonia, Spain",
+    "head of product@Spain [remote]",
+    "chief product officer@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4500175704",
@@ -1908,8 +2121,11 @@
    "url": "https://www.linkedin.com/jobs/view/4499174474",
    "first_seen": "2026-12-12T06:40:16+00:00",
    "searches": [
-    "head of growth@Barcelona, Catalonia, Spain"
-   ]
+    "head of growth@Barcelona, Catalonia, Spain",
+    "head of monetization@Spain [remote]",
+    "head of growth@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4501366704",
@@ -2047,8 +2263,10 @@
    "url": "https://www.linkedin.com/jobs/view/4501324643",
    "first_seen": "2026-12-12T08:41:45+00:00",
    "searches": [
-    "founder associate@Spain"
-   ]
+    "founder associate@Spain",
+    "founding team@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4501348388",
@@ -2140,7 +2358,8 @@
    "first_seen": "2026-12-12T08:41:45+00:00",
    "searches": [
     "head of GTM@Spain [remote]",
-    "country manager@Spain"
+    "country manager@Spain",
+    "VP sales@Spain [remote]"
    ],
    "remote": true
   },
@@ -2582,8 +2801,11 @@
    "first_seen": "2026-12-12T10:54:19+00:00",
    "searches": [
     "head of product@Madrid, Community of Madrid, Spain",
-    "fintech product manager@Spain"
-   ]
+    "fintech product manager@Spain",
+    "head of product@Spain [remote]",
+    "chief product officer@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4500527052",
@@ -2594,8 +2816,10 @@
    "url": "https://www.linkedin.com/jobs/view/4500527052",
    "first_seen": "2026-12-12T10:54:19+00:00",
    "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
+    "product manager@Madrid, Community of Madrid, Spain",
+    "growth product manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4501503411",
@@ -2618,8 +2842,10 @@
    "url": "https://www.linkedin.com/jobs/view/4500153084",
    "first_seen": "2026-12-12T10:54:19+00:00",
    "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
+    "product manager@Madrid, Community of Madrid, Spain",
+    "senior product manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4500132916",
@@ -2642,8 +2868,10 @@
    "url": "https://www.linkedin.com/jobs/view/4499158266",
    "first_seen": "2026-12-12T10:54:19+00:00",
    "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
+    "product manager@Madrid, Community of Madrid, Spain",
+    "product lead@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4500158387",
@@ -2655,8 +2883,11 @@
    "first_seen": "2026-12-12T10:54:19+00:00",
    "searches": [
     "head of growth@Madrid, Community of Madrid, Spain",
-    "head of revenue operations@Spain"
-   ]
+    "head of revenue operations@Spain",
+    "head of monetization@Spain [remote]",
+    "head of growth@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4500521377",
@@ -2667,8 +2898,10 @@
    "url": "https://www.linkedin.com/jobs/view/4500521377",
    "first_seen": "2026-12-12T10:54:19+00:00",
    "searches": [
-    "head of growth@Madrid, Community of Madrid, Spain"
-   ]
+    "head of growth@Madrid, Community of Madrid, Spain",
+    "head of growth@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4474831369",
@@ -2679,8 +2912,10 @@
    "url": "https://www.linkedin.com/jobs/view/4474831369",
    "first_seen": "2026-12-12T10:54:19+00:00",
    "searches": [
-    "pricing@Madrid, Community of Madrid, Spain"
-   ]
+    "pricing@Madrid, Community of Madrid, Spain",
+    "pricing@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4474836061",
@@ -2691,8 +2926,11 @@
    "url": "https://www.linkedin.com/jobs/view/4474836061",
    "first_seen": "2026-12-12T10:54:19+00:00",
    "searches": [
-    "pricing@Madrid, Community of Madrid, Spain"
-   ]
+    "pricing@Madrid, Community of Madrid, Spain",
+    "pricing@Spain [remote]",
+    "head of monetization@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4499181364",
@@ -4016,6 +4254,71 @@
    ]
   },
   {
+   "id": "4499169590",
+   "title": "Team Lead and Digital Product Owner - Workplace and Collaboration Enablement (m/f/d)",
+   "company": "BASF",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499169590",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "product lead@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500181545",
+   "title": "Product Owner",
+   "company": "SCRM - Lidl International Hub",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500181545",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "product lead@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499408614",
+   "title": "EMEA Principal Product Manager, Modern PCI PREP (Based in the UK, Germany, Spain or Italy)",
+   "company": "Boston Scientific",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499408614",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "product lead@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4492707036",
+   "title": "Senior Director Market Development",
+   "company": "Fresenius Medical Care",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4492707036",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "head of growth@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501371194",
+   "title": "DIRECTOR/A DE OPERACIONES ESPAÑA",
+   "company": "Grupo Essentia",
+   "location": "Tarragona, Catalonia, Spain",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501371194",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "chief operating officer@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
    "id": "4500616524",
    "title": "Chief Operating Officer (COO)",
    "company": "Volaris Group",
@@ -5126,10 +5429,12 @@
     "strategy and operations@Madrid, Community of Madrid, Spain",
     "business unit director@Spain",
     "associate general manager@Spain",
-    "head of product@Madrid, Community of Madrid, Spain"
+    "head of product@Madrid, Community of Madrid, Spain",
+    "chief product officer@Spain [remote]"
    ],
    "description": "I. Position Overview Position: Heavy Truck Product Line Operations Director, Europe Business Unit Nationality/Base Location: Madrid, Spain Role Summary: Fully responsible for the product strategy, full lifecycle management, financial performance, and market leadership of the company's heavy truck brand in the European market. Requires exceptional strategic vision, deep industry knowledge, strong business acumen, and leadership to drive product innovation, optimize the product portfolio, increase market share and profitability, and ensure the company's products maintain an absolute leading advantage in Europe—the world's most mature and fiercely competitive market. II. Responsibilities Product Strategy and Planning: Develop and lead the execution of long-term, medium-term, and short-term strategic plans for European heavy truck products. Deeply understand European market trends, including customer needs, regulatory changes, technological evolution, and competitor dynamics. Lead the conceptual definition, business case development, and project initiation of new products to ensure precise positioning that meets the needs of segmented markets. Manage the lifecycle of the existing product portfolio, including upgrade, facelift, and phase-out decisions. Financial and Profitability Management: Take responsibility for the overall financial performance of the European heavy truck product line, including revenue, profit margin, market share, and return on investment (ROI). Lead product pricing strategy, balancing market competitiveness and profitability. Cross-functional Leadership and Collaboration: Work closely with the R&D department to translate market voice into clear technical requirements, and ensure projects are delivered on time, within budget, and to specifications. Develop effective launch strategies, sales policies, and marketing campaigns to ensure successful product commercialization. Collaborate with manufacturing and supply chain departments to align capacity planning with market demand and optimize inventory levels. Partner with the after-sales service department to develop product-related after-sales services, parts, and solutions to enhance customer lifetime value. Market and Customer Insights: Lead market research and competitive analysis, continuously evaluating the competitiveness of the company's products. Regulatory Compliance and Risk Management: Identify and manage potential product-related risks, ensuring all products fully comply with stringent European regulatory requirements. Sales Performance and Channel/Key Account Development: Take direct responsibility for the sales performance of the European heavy truck product line, leading the team to achieve established annual and medium-to-long-term sales targets. Lead the development and management of key channel customers. Formulate and supervise the implementation of channel development strategies. Authorize and incentivize the sales network. III. Qualifications Bachelor's degree or above; 15+ years of experience in commercial vehicles, automotive, or related high-end B2B manufacturing industries, with at least 8 years in senior product management, strategy, or marketing leadership roles. Deep experience in product line management within the heavy truck industry or top brands is highly preferred. Proven experience in managing complex product portfolios and the full product lifecycle (from concept to phase-out). Solid P&L management experience.",
-   "criteria": {}
+   "criteria": {},
+   "remote": true
   },
   {
    "id": "4484143184",
@@ -6764,8 +7069,10 @@
    "first_seen": "2026-12-11T10:40:19+00:00",
    "searches": [
     "business unit director@Spain",
-    "general manager@Madrid, Community of Madrid, Spain"
-   ]
+    "general manager@Madrid, Community of Madrid, Spain",
+    "chief operating officer@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4391149594",
@@ -6789,8 +7096,10 @@
    "url": "https://www.linkedin.com/jobs/view/4500811689",
    "first_seen": "2026-12-11T10:40:19+00:00",
    "searches": [
-    "fintech product manager@Spain"
-   ]
+    "fintech product manager@Spain",
+    "product lead@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4500823004",
@@ -6801,8 +7110,10 @@
    "url": "https://www.linkedin.com/jobs/view/4500823004",
    "first_seen": "2026-12-11T10:40:19+00:00",
    "searches": [
-    "fintech product manager@Spain"
-   ]
+    "fintech product manager@Spain",
+    "product lead@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4499777218",
@@ -7116,8 +7427,10 @@
    "url": "https://www.linkedin.com/jobs/view/4498789638",
    "first_seen": "2026-12-12T06:40:16+00:00",
    "searches": [
-    "head of product@Barcelona, Catalonia, Spain"
-   ]
+    "head of product@Barcelona, Catalonia, Spain",
+    "head of product@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4500826717",
@@ -7626,8 +7939,11 @@
    "url": "https://www.linkedin.com/jobs/view/4498707731",
    "first_seen": "2026-12-12T18:40:14+00:00",
    "searches": [
-    "growth lead@Spain"
-   ]
+    "growth lead@Spain",
+    "head of monetization@Spain [remote]",
+    "head of growth@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4498395995",
@@ -7640,6 +7956,123 @@
    "searches": [
     "commercial excellence@Spain"
    ]
+  },
+  {
+   "id": "4500880817",
+   "title": "Senior Business & Product Development (h/m/x)",
+   "company": "Axpo Iberia",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4500880817",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "senior product manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500828665",
+   "title": "Technical Product Manager / Senior Business Analyst | Agile, Jira & Confluence | Madrid, Spain",
+   "company": "Luxoft",
+   "location": "Greater Madrid Metropolitan Area",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4500828665",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "senior product manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4492058295",
+   "title": "Líder de Servicio EDR/XDR (Product Owner / Service Lead)",
+   "company": "Inetum",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4492058295",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "product lead@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500698709",
+   "title": "Responsable Senior de Revenue Management Alojamientos turísticos",
+   "company": "Hostinn | Gestión de alojamientos turísticos",
+   "location": "Granada, Andalusia, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4500698709",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "pricing@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4498731940",
+   "title": "CTO PYME líder en su sector",
+   "company": "TRANSEARCH",
+   "location": "Greater Madrid Metropolitan Area",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4498731940",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "chief product officer@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4410195757",
+   "title": "Legal Counsel",
+   "company": "HappyRobot",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4410195757",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "founding team@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4483867627",
+   "title": "Program Manager",
+   "company": "Nextpower",
+   "location": "Valencia, Valencian Community, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4483867627",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "launch manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4363217627",
+   "title": "Senior Strategic Partner Manager",
+   "company": "Fever",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4363217627",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "launch manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499764480",
+   "title": "Responsable de Homologación e Implementación de Producto",
+   "company": "NOVOMATIC Spain",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4499764480",
+   "first_seen": "2026-12-13T06:40:48+00:00",
+   "searches": [
+    "launch manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4483880104",
@@ -11928,8 +12361,10 @@
    "url": "https://www.linkedin.com/jobs/view/4492132619",
    "searches": [
     "monetization product manager@European Union [remote]",
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
+    "product manager@Madrid, Community of Madrid, Spain",
+    "growth product manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4497645685",
