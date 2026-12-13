@@ -1,22 +1,15 @@
 {
- "generated_utc": "2026-12-13T12:43:05+00:00",
+ "generated_utc": "2026-12-13T14:46:23+00:00",
  "jobage_days": 3,
- "stopped": "",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=chief+operating+officer&location=Worldwide&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
  "searches_this_run": {
-  "head of product@Madrid, Community of Madrid, Spain": 10,
-  "product manager@Madrid, Community of Madrid, Spain": 20,
-  "head of growth@Madrid, Community of Madrid, Spain": 10,
-  "pricing@Madrid, Community of Madrid, Spain": 10,
-  "strategy and operations@Madrid, Community of Madrid, Spain": 10,
-  "head of operations@Madrid, Community of Madrid, Spain": 10,
-  "revenue operations@Madrid, Community of Madrid, Spain": 10,
-  "general manager@Madrid, Community of Madrid, Spain": 10,
-  "chief of staff@Madrid, Community of Madrid, Spain": 10,
-  "head of product@Worldwide [remote]": 20,
-  "product lead@Worldwide [remote]": 10,
-  "senior product manager@Worldwide [remote]": 20
+  "growth product manager@Worldwide [remote]": 10,
+  "head of growth@Worldwide [remote]": 10,
+  "monetization@Worldwide [remote]": 10,
+  "pricing@Worldwide [remote]": 10,
+  "chief product officer@Worldwide [remote]": 10
  },
- "next_search": 70,
+ "next_search": 75,
  "jobs": [
   {
    "id": "4501745608",
@@ -162,6 +155,45 @@
    "remote": true,
    "description": "About Us At HotDoc, our purpose is to improve the healthcare experience for everyone in Australia, by improving the way patients and doctors communicate. We're passionate about building products that have a real impact on patient health outcomes and delivering services that support the growth and sustainability of Australian healthcare. The role Practice Intelligence is the mission based team responsible for GP SaaS — HotDoc's largest revenue line, and the product practice managers, reception staff and GPs rely on every day to run their practice and engage with their patients. Our mission is to transform how practices operate: modernising GP SaaS, finding where we help clinics grow revenue or save admin time, and harnessing AI to improve the care experience for clinics and patients.. As Senior Product Manager, you'll own discovery, product strategy and the roadmap for Practice Intelligence, with a strong commercial lens. You'll work alongside the team's Product Manager, who owns delivery of validated bets — you decide what the team should build next and why, and they make sure it ships. Why this role matters Decisions on this roadmap directly affect whether clinics stay with HotDoc, how many seats they hold and what they pay. You'll hold the question of what GP SaaS should become, balancing regulatory, partner and keep-the-lights-on work against the growth bets clinics, Sales and Marketing are asking for and your view feeds into HotDoc's product strategy with the CPO. What You'll Do Own the Practice Intelligence product strategy and a validated, sequenced roadmap up to 12 months, and show the trade-offs. Lead the product trio to set the team’s direction, make trade-offs and decide what goes to delivery. Run continuous discovery with practice managers, reception staff, GPs and patients Take ideas from opportunity to build-ready: research, prototyping with Design, scoping with Engineering, PRD and a clear go or no-go. Set baselines and targets for churn, seat growth and ARPU, and show how the roadmap moves them. Lead product input to pricing, packaging and tiers with Sales, Marketing and Finance. Pull and analyse your own data (SQL, Metabase or similar) to size opportunities, set targets and decide what to stop. Shape AI-powered products for clinics — including how output quality is evaluated and what they cost to run. Mentor associate and junior PMs on discovery, research and prioritisation. What You'll Bring Substantial product management experience, mostly in B2B SaaS, including owning a product strategy and multi-quarter roadmap. A track record of scaling and monetising a B2B SaaS product — pricing, trial-to-paid conversion, retention and growing revenue from existing customers. AI or LLM-powered products you've shipped to paying customers, including measuring output quality with evals and forecasting running costs against pricing and margin. Independent discovery in ambiguous problem spaces, turned into build-ready work. Comfort pulling and reviewing data from a BI tool, and using it for strategic and commercial decisions. Experience partnering with Sales and Customer Success, and mentoring other PMs. Clear written communication, and an AI-first way of working with judgement about when AI output is good enough to use. Bonus points Healthcare or health technology experience, ideally primary care or clinic workflows. Regulated workflows such as Medicare billing, patient consent, privacy or health information handling. Clinical experience, or a track record of earning clinicians’ trust in a clinically dominated setting Designing product packaging and tiered pricing. Third-party platform integrations, ideally practice management software such as Best Practice or Medical Director. Why HotDoc Flexibility to work from home and from our Melbourne HQ. Access to our comprehensive Health & Wellbeing Program. A generous Learning and Development budget. Parental leave benefits program, including paid baby sleep school, first aid courses",
    "criteria": {}
+  },
+  {
+   "id": "4500927174",
+   "title": "Director of Growth Marketing",
+   "company": "Blue Marble Geographics",
+   "location": "Hallowell, ME",
+   "date": "2026-12-13",
+   "url": "https://www.linkedin.com/jobs/view/4500927174",
+   "first_seen": "2026-12-13T14:46:23+00:00",
+   "searches": [
+    "head of growth@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501756984",
+   "title": "Pricing Analyst (BPO IS A MUST)",
+   "company": "TP",
+   "location": "Qesm El Maadi, Cairo, Egypt",
+   "date": "2026-12-13",
+   "url": "https://www.linkedin.com/jobs/view/4501756984",
+   "first_seen": "2026-12-13T14:46:23+00:00",
+   "searches": [
+    "pricing@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500916037",
+   "title": "Owner",
+   "company": "PT MEDIKA KARYA AIRLANGGA",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "date": "2026-12-13",
+   "url": "https://www.linkedin.com/jobs/view/4500916037",
+   "first_seen": "2026-12-13T14:46:23+00:00",
+   "searches": [
+    "chief product officer@Worldwide [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4501573152",
@@ -1673,6 +1705,110 @@
    "remote": true,
    "description": "Our Mission At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do the most meaningful work of your career alongside people who are just as passionate as you are, you’re in the right place. Who We Are In order to be the cybersecurity partner of choice, we must trailblaze the path and shape the future of our industry. This is something our employees work at each day and is defined by our values: Disruption, Collaboration, Execution, Integrity, and Inclusion. We weave AI into the fabric of everything we do and use it to augment the impact every individual can have. If you are passionate about solving real-world problems and ideating beside the best and the brightest, we invite you to join us! This role is remote, but distance is no barrier to impact. Our hybrid teams collaborate across geographies to solve big problems, stay close to our customers, and grow together. You will be part of a culture that values trust, accountability, and shared success where your work truly matters. Job Summary About our team: Chronosphere, a Palo Alto Networks company, is the observability platform built for control in the modern, containerized world. Chronosphere empowers customers to focus on the data and insights that matter by reducing complexity, optimizing costs, and remediating issues faster. Chronosphere reduces data volumes and associated costs by 89% on average while saving developers thousands of hours. Recognized as a leader by major analyst firms, Chronosphere is trusted by the world's most innovative brands, including DoorDash, Affirm, and Zillow. About The Role Chronosphere, a Palo Alto Networks company, is looking for a Senior Product Manager to join our team and lead us forward. You’ll operate with one foot in the factory and one foot in the field, bridging between our customers and our engineering team, building feedback loops, and testing hypotheses. You must be comfortable with a deeply technical product that serves a deeply technical audience, driving technical requirements. Along with building great products, you’ll drive the messaging and storytelling for how these products help solve problems for developers, while identifying and leading the team to improvements in usage and adoption. We run two lanes: a validation track to choose and specify what to build, and an agile build track to get it delivered. You’ll be responsible for both. Why this is an exciting time to join us By joining us, you are becoming part of Palo Alto Networks as we rapidly grow and evolve our strategy to expand within and beyond security, anchored by a strong focus on AI. You will be a vital part of the Chronosphere team during a period of accelerated growth, fully backed by the vast resources and support of Palo Alto Networks. At Chronosphere, we handle some of the world's largest Observability workloads. This massive scale makes our platform uniquely and perfectly suited for AI-native organizations dealing with immense data volumes. You’ll be at the epicenter of this next-generation scale, driving innovation where it matters most. Qualifications You will Perform primary research, interviewing end-users and buyers. Present strategies to senior leadership giving direction to complexity and ambiguity Build a researched perspective on current customer and future prospects needs. Deeply understand the competition. Set priorities and shape the roadmap. Work cross functionally to establish key performance metrics and manage to them Communicate priorities and the roadmap, and align the team around them. Convert concepts into buildable projects. Act as product owner for a Scrum team working on observability features. Manage the backlog, groom stories, and break down tasks. Coordinate with GTM teams on positioning and mes",
    "criteria": {}
+  },
+  {
+   "id": "4501722465",
+   "title": "Head of Demand Generation (B2B SaaS)",
+   "company": "Viva Talent",
+   "location": "Mexico",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4501722465",
+   "first_seen": "2026-12-13T14:46:23+00:00",
+   "searches": [
+    "head of growth@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4493250709",
+   "title": "Head of Growth, Tilt Mexico",
+   "company": "Tilt",
+   "location": "Mexico",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4493250709",
+   "first_seen": "2026-12-13T14:46:23+00:00",
+   "searches": [
+    "head of growth@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501723441",
+   "title": "Head of Growth Marketing (Remote)",
+   "company": "Viva Talent",
+   "location": "Mexico",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4501723441",
+   "first_seen": "2026-12-13T14:46:23+00:00",
+   "searches": [
+    "head of growth@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501711415",
+   "title": "VP Business Growth",
+   "company": "profound.me",
+   "location": "Bengaluru, Karnataka, India",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4501711415",
+   "first_seen": "2026-12-13T14:46:23+00:00",
+   "searches": [
+    "head of growth@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4485369538",
+   "title": "Ad Monetisation Analyst",
+   "company": "Tripledot Studios",
+   "location": "Berlin, Berlin, Germany",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4485369538",
+   "first_seen": "2026-12-13T14:46:23+00:00",
+   "searches": [
+    "monetization@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4492959353",
+   "title": "Pricing Analyst",
+   "company": "Norwegian Cruise Line Holdings Ltd.",
+   "location": "Miami, FL",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4492959353",
+   "first_seen": "2026-12-13T14:46:23+00:00",
+   "searches": [
+    "pricing@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499556956",
+   "title": "Chief Product & Technology Officer",
+   "company": "WEFY Group | Groupe EDG",
+   "location": "Greater Paris Metropolitan Region",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4499556956",
+   "first_seen": "2026-12-13T14:46:23+00:00",
+   "searches": [
+    "chief product officer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4492971422",
+   "title": "Chief Product Officer (CPO)",
+   "company": "Dutch Vet",
+   "location": "United States",
+   "date": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4492971422",
+   "first_seen": "2026-12-13T14:46:23+00:00",
+   "searches": [
+    "chief product officer@Worldwide [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4499101867",
@@ -4491,7 +4627,8 @@
    "url": "https://www.linkedin.com/jobs/view/4501394540",
    "first_seen": "2026-12-12T14:52:13+00:00",
    "searches": [
-    "head of growth@European Union [remote]"
+    "head of growth@European Union [remote]",
+    "head of growth@Worldwide [remote]"
    ],
    "remote": true
   },
@@ -5464,82 +5601,134 @@
    "remote": true
   },
   {
-   "id": "4498701235",
-   "title": "Regional Director South Europe - SaaS B2B",
-   "company": "Empresa Confidencial",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4498701235",
-   "first_seen": "2026-12-10T12:49:26+00:00",
+   "id": "4500105849",
+   "title": "Product Manager, Growth",
+   "company": "Voy",
+   "location": "London, England, United Kingdom",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500105849",
+   "first_seen": "2026-12-13T14:46:23+00:00",
    "searches": [
-    "head of sales@Spain",
-    "head of sales@Madrid, Community of Madrid, Spain",
-    "head of GTM@Spain [remote]",
-    "sales strategy@Spain",
-    "head of GTM@European Union [remote]",
-    "commercial director@Spain"
+    "growth product manager@Worldwide [remote]"
    ],
-   "remote": true,
-   "description": "Position Overview We are looking for an experienced and commercially driven Regional Director South Europe to lead, develop and scale the company's sales organisation across the European market. The successful candidate will be responsible for driving sustainable revenue growth across SMB, Mid-Market and Enterprise segments , developing a high-performing sales organisation and ensuring consistent execution of the company's commercial strategy. This is a senior leadership position requiring a strong combination of strategic thinking, hands-on sales leadership, people management and operational excellence. A key priority will be building, coaching and upskilling sales teams, strengthening management capabilities and establishing a scalable sales organisation capable of delivering ambitious growth targets. The ideal candidate will have a proven track record in B2B SaaS environments, managing multi-segment sales organisations and leading teams through growth, transformation and increased commercial complexity. Key Responsibilities Define and execute the European sales strategy, aligned with the company's overall business objectives. Drive revenue growth across SMB, Mid-Market and Enterprise customer segments. Develop segment-specific go-to-market strategies, sales motions and commercial approaches. Identify new market opportunities, expansion potential and opportunities to increase market penetration. Own regional revenue targets, pipeline development, forecasting accuracy and overall sales performance. Lead, manage and develop a geographically distributed European sales organisation. Build, structure and scale sales teams to support the company's growth ambitions. Recruit, retain and develop high-performing sales professionals and sales managers. Establish clear performance expectations, accountability and management standards. Develop a strong second line of leadership, empowering frontline managers to lead and develop their teams effectively. Foster a high-performance culture based on ownership, collaboration, continuous improvement and results. Make sales team development and upskilling a core priority. Implement structured coaching, mentoring and training programmes to improve individual and team performance. Develop sales managers' leadership capabilities, particularly in coaching, performance management, pipeline reviews and team development. Improve sales representatives' capabilities across prospecting, qualification, discovery, value-based selling, negotiation and closing. Candidate Profile 10+ years of experience in B2B sales, preferably within SaaS or technology-driven businesses. Significant experience in senior sales leadership positions, ideally as VP of Sales, Sales Director, Regional VP or equivalent. Proven track record of managing and scaling sales organisations across multiple European markets. Demonstrated success managing sales teams covering SMB, Mid-Market and Enterprise segments. Experience in high-growth environments, ideally within companies undergoing international expansion, organisational scaling or commercial transformation. Strong experience recruiting, developing and managing sales managers and multi-layered sales organisations. Experience managing complex Enterprise sales cycles and high-value B2B contracts. Languages Fluent English and Spanish is essential. Additional European languages are highly desirable.",
-   "criteria": {}
+   "remote": true
   },
   {
-   "id": "4498705345",
-   "title": "Director of Sales",
-   "company": "Jobgether",
-   "location": "Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4498705345",
-   "first_seen": "2026-12-10T12:49:26+00:00",
+   "id": "4501366641",
+   "title": "Senior Product Manager, Growth",
+   "company": "Trustpilot",
+   "location": "London, England, United Kingdom",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4501366641",
+   "first_seen": "2026-12-13T14:46:23+00:00",
    "searches": [
-    "sales director@Spain"
+    "growth product manager@Worldwide [remote]"
    ],
-   "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Director of Sales based in Spain. We are seeking an experienced and commercially driven Director of Sales to lead revenue growth and business development across the European market. In this senior, hands-on role, you will own regional sales strategy, acquire new enterprise and mid-market clients, and strengthen existing strategic relationships. You will play a key role in expanding market presence and driving long-term revenue through technology services, consulting, and cloud-focused solutions. Working closely with marketing, delivery, and leadership teams, you will help shape go-to-market initiatives and translate business opportunities into measurable results. This is an opportunity to combine executive-level relationship building with direct sales execution in a fast-paced, fully remote, globally distributed environment. Accountabilities Own and execute the sales strategy for the European region, aligning commercial activities with broader business growth objectives. Identify, pursue, and secure new enterprise and mid-market clients, managing opportunities from prospecting through to closing. Develop existing customer relationships through upselling, cross-selling, and long-term account development. Build and maintain a strong, high-quality sales pipeline while providing accurate revenue forecasts. Collaborate with marketing, delivery, and senior leadership teams to develop effective go-to-market strategies and compelling client propositions. Represent the organization in client meetings, industry events, and executive-level discussions. Consistently achieve and exceed sales targets, revenue objectives, and regional growth expectations. Requirements At least 8 years of sales experience within technology services, consulting, cloud-focused organizations, or related industries. Demonstrated success in independently closing enterprise deals and expanding strategic client accounts. Strong understanding of technology services, cloud solutions, infrastructure management, and/or digital transformation. Established professional network and strong market presence across Europe. Excellent negotiation, communication, and stakeholder-management skills, with the ability to influence senior executives. Strong commercial judgment, entrepreneurial mindset, and a results-driven approach. Self-motivated, proactive, and comfortable taking ownership in a fast-paced, fully remote, internationally distributed environment. Benefits Competitive compensation package with performance-based incentives. Fully remote working arrangement. Opportunity to contribute directly to the growth and commercial strategy of an expanding global technology services business. Collaboration with talented colleagues across international teams. A working culture that values ownership, collaboration, innovation, and measurable impact. How Jobgether Works We use an AI-powered matching process to ensure your application is reviewed quickly, objectively, and fairly against the role's core requirements. Our system identifies the top-fitting candidates, and this shortlist is then shared directly with the hiring company. The final decision and next steps (interviews, assessments) are managed by their internal team. We appreciate your interest and wish you the best! Why Apply Through Jobgether? Data Privacy Notice: By submitting your application, you acknowledge that Jobgether will process your personal data to evaluate your candidacy and share relevant information with the hiring employer. This processing is based on legitimate interest and pre-contractual measures under applicable data protection laws (including GDPR). You may exercise your rights (access, rectification, erasure, objection) at any time. We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assess",
-   "criteria": {}
+   "remote": true
   },
   {
-   "id": "4498723261",
-   "title": "Director/a Comercial Ciberseguridad",
-   "company": "Hays",
-   "location": "Greater Málaga Metropolitan Area",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4498723261",
-   "first_seen": "2026-12-10T12:49:26+00:00",
+   "id": "4491680829",
+   "title": "Staff Product Manager, Growth",
+   "company": "Airwallex",
+   "location": "San Francisco, CA",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4491680829",
+   "first_seen": "2026-12-13T14:46:23+00:00",
    "searches": [
-    "sales director@Spain",
-    "commercial director@Spain"
+    "growth product manager@Worldwide [remote]"
    ],
-   "description": "🚀 ¡Buscamos Director/a Comercial para el sector de la Ciberseguridad! ¿Tienes experiencia liderando estrategias comerciales, desarrollando negocio y gestionando equipos dentro del sector tecnológico? Buscamos un/a Director/a Comercial para incorporarse a una empresa consolidada de ciberseguridad, ubicada en Málaga, con más de 27 años de trayectoria, soluciones innovadoras y producto propio de ciberseguridad . ¿Qué buscamos? Experiencia consolidada en dirección comercial dentro del sector de ciberseguridad o servicios IT. Experiencia en liderazgo y gestión de equipos comerciales. Capacidad para definir e implementar estrategias de crecimiento y expansión. Sólida red de contactos y conocimiento del mercado empresarial español. Experiencia en negociación y cierre de acuerdos con grandes cuentas. Nivel alto de inglés B2 alto/C1. ¿Qué ofrecemos? Ubicación: Málaga Modalidad: Flexibilidad para perfiles de fuera de Málaga, con trabajo remoto y visitas puntuales a la oficina. Salario fijo competitivo + variable sin techo. Empresa con producto propio de ciberseguridad. Proyecto consolidado en plena expansión. Autonomía, flexibilidad y apoyo de un equipo técnico especializado. ¿Te interesa dar el siguiente paso profesional? ¡Contacta conmigo por privado y hablamos! #DirectorComercial #SalesDirector #Cybersecurity #Ciberseguridad #BusinessDevelopment #RemoteWork #Hiring",
-   "criteria": {}
+   "remote": true
   },
   {
-   "id": "4498392515",
-   "title": "Jefe nacional de ventas (Adjunto a la dirección comercial)",
-   "company": "Alliance Automotive Group Iberia",
-   "location": "Greater Madrid Metropolitan Area",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4498392515",
-   "first_seen": "2026-12-10T14:40:18+00:00",
+   "id": "4499328471",
+   "title": "Head of Growth Marketing",
+   "company": "Euphoric",
+   "location": "London Area, United Kingdom",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499328471",
+   "first_seen": "2026-12-13T14:46:23+00:00",
    "searches": [
-    "head of sales@Madrid, Community of Madrid, Spain"
+    "head of growth@Worldwide [remote]"
    ],
-   "description": "¿Listo para liderar un gran reto profesional? Buscamos a nuestro/a próximo/a jefe/a de Ventas Nacional (Península Ibérica) En NAPA Auto Parts no solo vendemos recambios para el automóvil, sino que acompañamos a los clientes en su camino para alcanzar sus metas. Estamos en pleno crecimiento y buscamos una persona apasionada por la venta, estratégica y con las habilidades sociales adecuadas para apoyar a nuestros managers de zona y sus equipos comerciales en su trabajo diario. Si te motiva el trabajo en equipo, superar objetivos ambiciosos y construir relaciones duraderas con los clientes, este es la oportunidad. ¿Cuál sería tu misión en el equipo? Liderar e inspirar: Dirigir, formar y motivar al equipo de ventas para sacar lo mejor de cada talento. Trabajar en equipo: Apoyar a los managers de las zonas en la operativa de venta diaria dentro de un entorno en constante cambio. Diseñar la estrategia: Definir planes comerciales innovadores, establecer indicadores claros y detectar nuevas oportunidades de negocio en el mercado. Implantación de la estrategia: Ayudar a los Sales Manager de zona en los procesos de puesta en marcha de la estrategia y en las necesidades operativas diarias. Impulsar el cierre: Acompañar al equipo en negociaciones clave y apoyar a los managers de las zonas en cuentas estratégicas. Analizar y optimizar: Hacer seguimiento de métricas en nuestro CRM/PBI para tomar decisiones basadas en datos y mejorar continuamente los procesos. ¿Qué valoramos fuertemente para este puesto? Inglés. Este aspecto es condición necesaria para acceder al puesto. Poder mantener reuniones y participar en proyectos donde el inglés es el idioma de comunicación. Experiencia previa liderando y haciendo crecer equipos comerciales (valorable experiencia en nuestro sector, pero no necesario) Mentalidad orientada a resultados, proactividad y capacidad para convertir retos en oportunidades. Excelentes habilidades de comunicación , negociación y empatía para conectar tanto con el equipo como con los clientes. Manejo fluido de herramientas CRM y análisis de indicadores comerciales. Valores personales como la amabilidad en el trato y la humildad. Compromiso y motivación con el trabajo. Capacidad para trabajar con el resto de las áreas presentando la empatía necesaria cuando se trata de relacionarse con personas. ¿Qué te ofrecemos? Retribución muy competitiva: Salario fijo acorde a tu experiencia + un atractivo plan de comisiones y bonus por objetivos. Herramientas de trabajo: Coche de empresa y recursos coherentes con la función ofertada. Impacto profesional real: Autonomía para implementar tus propias ideas y ver el resultado directo de tu gestión. Crecimiento profesional: Plan de carrera y formación continua dentro de la empresa de recambios de automóvil más importante del mundo, en plena expansión en la península ibérica. NAPA: Tener en tu porfolio de productos la marca privada de recambios más importante del mundo. Cultura de equipo: Un ambiente dinámico, colaborativo y de contacto constante con los managers de las zonas. ¿Aceptas el reto? Queremos conocerte. Envía tu candidatura adjuntando tu CV actualizado, y cuéntanos brevemente las cualidades que desde tu punto de vista serían más interesantes para tu incorporación. Dinos cuál es tu propuesta de valor: aquello por lo que deberíamos tener en cuenta, sin duda, tu candidatura.",
-   "criteria": {}
+   "remote": true
   },
   {
-   "id": "4484468812",
-   "title": "Head of Sales, Europe",
-   "company": "Fence",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4484468812",
-   "first_seen": "2026-12-10T14:40:18+00:00",
+   "id": "4495010391",
+   "title": "Ad Operations Executive, User Acquisition",
+   "company": "Opera",
+   "location": "Singapore, Singapore",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4495010391",
+   "first_seen": "2026-12-13T14:46:23+00:00",
    "searches": [
-    "head of sales@Madrid, Community of Madrid, Spain",
-    "head of business development@Spain"
+    "monetization@Worldwide [remote]"
    ],
-   "description": "Head of Sales Europe Location: London, initially remote, with travel mainly to conferences or Madrid, four days per week in the office, with greater availability to travel. About Fence Fence is building the modern infrastructure for asset-backed finance. We help asset originators and capital providers operate financing facilities through connected data, asset verification, ongoing monitoring, calculations, reporting and automated and instant cash-flow management. Our platform brings these operational workflows together so investors can have maximum transparency and control without burdening asset originators. We provide the flexible, efficient and effective operating system of SPVs so capital, assets and information move instantly, 24/7. The work to be done You will build Fence's European commercial function, understanding originator and capital provider needs, originating your own opportunities initially and driving them through signature and onboarding launched by Operations. Build and manage the Business Development team to ensure a healthy pipeline that fits the planned growth of the company. Build and manage the Account Executive team to ensure we match clients' requirements and needs. Turn stakeholder maps, deal diagnoses, proposals and handoffs into a commercial process your team can repeat. Originate and own the largest relationships in our pipeline. Develop direct relationships with major capital providers and partners. Run opportunity definition with originators and capital providers. Understand the transaction, investor concerns, data sources and dependencies, and where Fence can deliver value. Own proposals, pricing, negotiation and signature of transactions. Work with Product and Operations to meet client needs and requirements. What we expect You can manage a team of 3-5 and coordinate pipeline generation and opportunity closing in parallel. You are curious and can learn product capabilities, partners and clients need fast. You ask useful discovery questions, learn quickly and apply new information to your diagnosis. You can reason through complex financial transactions and explain the tradeoffs clearly. You can personally drive a commercial opportunity, keep it organized and find ways through obstacles. Direct ABF experience and people management are especially valuable, but neither is an absolute requirement. How we work We are an ambitious team building in a complex market. We value direct ownership, clear writing, fast learning, and high precision. We move quickly, but not casually: the work touches financial workflows where correctness matters. Compensation London : £240,000–300,000 OTE plus equity. Target base: £144,000–180,000; target variable: £96,000–120,000. Madrid : €140,000–180,000 OTE plus equity. Target base: €84,000–108,000; target variable: €56,000–72,000. The target mix is 60% base and 40% variable, with uncapped variable compensation and accelerators above quota.",
-   "criteria": {}
+   "remote": true
+  },
+  {
+   "id": "4336577304",
+   "title": "Growth Manager",
+   "company": "Good Job Games",
+   "location": "Istanbul, Türkiye",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4336577304",
+   "first_seen": "2026-12-13T14:46:23+00:00",
+   "searches": [
+    "monetization@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4498382667",
+   "title": "Hà Nội - Junior/Senior UA Marketing (Game Mobile)",
+   "company": "Super Game",
+   "location": "Hanoi, Hanoi, Vietnam",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4498382667",
+   "first_seen": "2026-12-13T14:46:23+00:00",
+   "searches": [
+    "monetization@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499779727",
+   "title": "Pricing Specialist",
+   "company": "Philippine Airlines",
+   "location": "National Capital Region, Philippines",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499779727",
+   "first_seen": "2026-12-13T14:46:23+00:00",
+   "searches": [
+    "pricing@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4484160974",
+   "title": "QR040 - Pricing Analyst",
+   "company": "Cummins Asia Pacific",
+   "location": "Scoresby, Victoria, Australia",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4484160974",
+   "first_seen": "2026-12-13T14:46:23+00:00",
+   "searches": [
+    "pricing@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500526163",
+   "title": "Pricing Analyst - Universal",
+   "company": "AIT Worldwide Logistics",
+   "location": "Humble, TX",
+   "date": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500526163",
+   "first_seen": "2026-12-13T14:46:23+00:00",
+   "searches": [
+    "pricing@Worldwide [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4497705444",
@@ -9150,19 +9339,30 @@
    "remote": true
   },
   {
-   "id": "4500459014",
-   "title": "Director Nacional de Ventas - Visita Médica (Rx)",
-   "company": "HUB BY TOVAR",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4500459014",
-   "first_seen": "2026-12-10T12:49:26+00:00",
+   "id": "4492014837",
+   "title": "Product Manager (Growth and Commons)",
+   "company": "MakeMyTrip",
+   "location": "Gurgaon, Haryana, India",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4492014837",
+   "first_seen": "2026-12-13T14:46:23+00:00",
    "searches": [
-    "sales director@Spain",
-    "sales director@Barcelona, Catalonia, Spain",
-    "head of sales@Barcelona, Catalonia, Spain",
-    "commercial director@Spain"
-   ]
+    "growth product manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4496349822",
+   "title": "TREBEL Music - Chief Product Officer",
+   "company": "Connecticut Innovations",
+   "location": "United States",
+   "date": "2026-12-10",
+   "url": "https://www.linkedin.com/jobs/view/4496349822",
+   "first_seen": "2026-12-13T14:46:23+00:00",
+   "searches": [
+    "chief product officer@Worldwide [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4497977580",
@@ -10505,18 +10705,6 @@
     "general manager@European Union [remote]"
    ],
    "remote": true
-  },
-  {
-   "id": "4489757453",
-   "title": "Director, Account Executive, SMB | EMEA",
-   "company": "Deel",
-   "location": "Spain",
-   "date": "2026-12-08",
-   "url": "https://www.linkedin.com/jobs/view/4489757453",
-   "first_seen": "2026-12-10T14:40:18+00:00",
-   "searches": [
-    "head of sales@Madrid, Community of Madrid, Spain"
-   ]
   },
   {
    "id": "4499482109",
