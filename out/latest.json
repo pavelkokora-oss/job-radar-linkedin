@@ -1,23 +1,26 @@
 {
- "generated_utc": "2026-12-14T18:40:16+00:00",
+ "generated_utc": "2026-12-15T06:42:06+00:00",
  "jobage_days": 3,
- "stopped": "",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=business+operations&location=Spain&f_TPR=r259200&start=10; saved what was collected",
  "searches_this_run": {
-  "business unit@Worldwide [remote]": 10,
-  "head of product@European Union [remote]": 10,
-  "senior product manager@European Union [remote]": 20,
-  "head of growth@European Union [remote]": 10,
-  "general manager@European Union [remote]": 10,
-  "product manager@Kazakhstan [remote]": 5,
-  "product manager@Armenia [remote]": 0,
-  "product manager@Georgia [remote]": 10,
-  "product manager@Serbia [remote]": 10,
-  "product manager@Cyprus [remote]": 9,
-  "product manager@Uzbekistan [remote]": 0,
-  "head of@Kazakhstan [remote]": 10
+  "head of@Cyprus [remote]": 10,
+  "head of@Armenia [remote]": 7
  },
- "next_search": 94,
+ "next_search": 0,
  "jobs": [
+  {
+   "id": "4502629134",
+   "title": "Regente de Farmacia Supernumerario Pereira",
+   "company": "Medipiel",
+   "location": "Pereira, Risaralda, Colombia",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502629134",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "head of@Armenia [remote]"
+   ],
+   "remote": true
+  },
   {
    "id": "4501903465",
    "title": "Product Manager",
@@ -2345,6 +2348,270 @@
    "remote": true
   },
   {
+   "id": "4466214223",
+   "title": "Head of Programmatic",
+   "company": "Soft2Bet",
+   "location": "Limassol, Cyprus",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4466214223",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "head of@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499970265",
+   "title": "Head of Global Marketing",
+   "company": "HR Lab LTD",
+   "location": "Limassol, Cyprus",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4499970265",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "head of@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500976278",
+   "title": "Financial Controller",
+   "company": "Tech Spectrum AI Solutions",
+   "location": "Cyprus",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4500976278",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "head of@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500328272",
+   "title": "Head of Growth",
+   "company": "SerlinoLab",
+   "location": "Cyprus",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4500328272",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "head of@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500982047",
+   "title": "Senior Logistics Manager",
+   "company": "Tech Spectrum AI Solutions",
+   "location": "Cyprus",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4500982047",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "head of@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501980866",
+   "title": "Group Financial Controller",
+   "company": "Axia Search",
+   "location": "Nicosia, Cyprus",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4501980866",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "head of@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4452598341",
+   "title": "Gelirler ve Krediler Sorumlusu",
+   "company": "Concorde Luxury Resort",
+   "location": "İskele Belediyesi, Famagusta, Cyprus",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4452598341",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "head of@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501389280",
+   "title": "HV Electrical Engineering Lead (High Voltage | Electrical Systems | Maintenance & Projects)",
+   "company": "Antal International",
+   "location": "Limassol, Cyprus",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4501389280",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "head of@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500354554",
+   "title": "CAPITAN DE EVENTOS",
+   "company": "GHL",
+   "location": "Pereira, Risaralda, Colombia",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4500354554",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "head of@Armenia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502232745",
+   "title": "Ingeniero Civil de Obra",
+   "company": "SICEM Ingenieros S.A.S.",
+   "location": "Pereira, Risaralda, Colombia",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4502232745",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "head of@Armenia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499999714",
+   "title": "Account Manager de Operaciones de Cobranza",
+   "company": "Organízate",
+   "location": "Pereira, Risaralda, Colombia",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4499999714",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "head of@Armenia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502225048",
+   "title": "Coordinador Comercial de Libranza",
+   "company": "MISSION S.A.S.",
+   "location": "Pereira, Risaralda, Colombia",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4502225048",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "head of@Armenia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4496276922",
+   "title": "Strategy & Operations",
+   "company": "Huspy",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4496276922",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4501997128",
+   "title": "Director/a de Operaciones | Ingeniería Industrial, Logística y Procesos",
+   "company": "Grupo Crit",
+   "location": "Alcantarilla, Región de Murcia, Spain",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4501997128",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4501939048",
+   "title": "Business Operations Manager",
+   "company": "Shenzhen EVAT MASTER Technology Co., Ltd",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4501939048",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4499997473",
+   "title": "Director de Operaciones",
+   "company": "Michael Page",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4499997473",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4501966977",
+   "title": "BUSINESS & OPERATIONS MANAGER",
+   "company": "Solo Talento | RH Soluciones",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4501966977",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4483116710",
+   "title": "Insurance Operations Manager",
+   "company": "InsurCEO",
+   "location": "Greater Palma de Mallorca Metropolitan Area",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4483116710",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4502208235",
+   "title": "Strategic & Organizational Effectivenss Specialist",
+   "company": "Roche",
+   "location": "Sant Cugat del Vallès, Catalonia, Spain",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4502208235",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4502216895",
+   "title": "Supply Chain Manager, ROCaaS Intermodal Strategy",
+   "company": "Amazon",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4502216895",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4499991890",
+   "title": "Hospital Manager: AniCura Valencia Sur",
+   "company": "AniCura",
+   "location": "Silla, Valencian Community, Spain",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4499991890",
+   "first_seen": "2026-12-15T06:42:06+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
    "id": "4501745608",
    "title": "Product Manager",
    "company": "GamblingCareers.com",
@@ -3734,19 +4001,6 @@
     "product manager@Cyprus [remote]"
    ],
    "remote": true
-  },
-  {
-   "id": "4501573152",
-   "title": "Growth Data Scientist",
-   "company": "GamblingCareers.com",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4501573152",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "monetization@Barcelona, Catalonia, Spain",
-    "pricing@Barcelona, Catalonia, Spain"
-   ]
   },
   {
    "id": "4501591689",
@@ -6178,274 +6432,6 @@
     "product manager@Cyprus [remote]"
    ],
    "remote": true
-  },
-  {
-   "id": "4500516576",
-   "title": "Director, Sales Strategy & Planning",
-   "company": "Autodesk",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500516576",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "head of growth@Barcelona, Catalonia, Spain",
-    "revenue operations@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain",
-    "GTM@Barcelona, Catalonia, Spain",
-    "head of GTM@Spain [remote]",
-    "sales strategy@Spain",
-    "commercial director@Spain",
-    "commercial excellence@Spain",
-    "GTM transformation@Spain",
-    "head of revenue operations@Spain",
-    "head of monetization@Spain [remote]",
-    "monetization@Barcelona, Catalonia, Spain",
-    "sales enablement@Spain",
-    "pricing@Barcelona, Catalonia, Spain",
-    "sales director@Barcelona, Catalonia, Spain"
-   ],
-   "remote": true,
-   "description": "Job Requisition ID # 26WD102319 About The Role The Director, Sales Strategy & Planning leads the strategy and planning cycle for the Autodesk’s Global Sales Organization. This is an organizational leader role that translates enterprise and CRO strategy into the multi-year and annual sales plans, coverage models, and investment priorities that drive profitable growth. The Director owns the end-to-end annual sales planning cycle and the sales performance management framework, and serves as a trusted advisor to the RevOps LT, SVP Global Sales and GS Chief of Staff organizations, Sales Finance, FP&A, Industry Strategy, and Sales Leadership. The Director manages through leadership — directing work through Managers/Sr. Managers and deep subject-matter-expert professionals — with responsibility for sizeable divisional strategy impact, contributes significantly to the strategy of the broader Sales function, and leads multi-year financial, operational, and organizational plans across functions. Team & Structure Within Sales Strategy & Excellence, this role leads the Sales Strategy & Planning team for Global Sales and is accountable for its budget, resourcing, staffing, development, and performance. The Director represents Sales Strategy in executive planning forums, sets the operating rhythm for annual and long-range planning, and is the connective tissue between Sales Leadership, GTM stakeholders, Finance, FP&A, and Industry Strategy — ensuring strategic priorities are consistently translated into execution across geographies, segments, and sales motions. Key Responsibilities Strategy & Long-Range Planning. Lead development of the multi-year WWFO growth strategy and long-range plan; provide significant input to CRO-level strategy and translate enterprise vision into actionable tactics, targets, and investment priorities for the sales organization. Annual Sales Planning. Own the end-to-end annual sales planning process — governance, timeline, methodology, and executive decision points — across quota setting, coverage, capacity, territory, and headcount allocation, in partnership with Sales Finance, FP&A, and Sales Operations. Portfolio Integration. Consolidate sales, industry, and GTM strategic plans into a unified, prioritized view of growth opportunities, trade-offs, and resource allocation for CRO/COO leadership review. Sales Performance Management. Define and own the sales productivity and performance framework (productivity-per-head, quota attainment, overlay effectiveness, coverage ratios, pipeline health, conversion) and the executive reporting cadence that drives accountability across roles, geographies, and segments. Executive Insight & Decision Support. Direct scenario modeling and business analysis that quantify the revenue, cost, and capacity impacts of strategic choices; deliver clear, decision-ready recommendations to the RevOps LT, CRO staff, and COO staff. Change Leadership. Identify the need for change in planning approaches, policies, and operating models; design and lead cross-functional initiatives to implement new practices and protocols that improve planning speed, accuracy, and business outcomes. Cross-Functional Partnership. Build and sustain senior relationships across Sales Leadership, Finance, FP&A, Industry Strategy, Marketing, Customer Success, and Sales Operations to align plans, resolve competing priorities, and drive one integrated growth agenda. People Leadership. Lead, develop, and grow a high-performing team of managers and senior strategy and analytics professionals; set direction, manage budget and resources, and build succession and capability for the function. Education and Experience Bachelor’s degree in Business Administration, Finance, Economics, Analytics, or a related field; MBA or equivalent graduate degree strongly preferred. 12+ years of progressive experience in sales strategy, GTM strategy, business planning, corporate finance, sales operations, or management consulting, including 5+ yea",
-   "criteria": {}
-  },
-  {
-   "id": "4501540945",
-   "title": "Director of Hotel Operations",
-   "company": "AX Partners",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501540945",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "head of operations@Barcelona, Catalonia, Spain",
-    "business operations@Spain",
-    "business unit director@Spain"
-   ],
-   "description": "Director/a de Operaciones Hoteleras | AX Partners Sobre AX Partners AX Partners es una firma de inversión especializada en Private Equity Real Estate y Private Credit, con una cartera de hoteles urbanos y vacacionales de alta gama en Europa. Buscamos incorporar un/a Director/a de Operaciones Hoteleras para liderar la gestión operativa de nuestro portfolio hotelero, impulsar su rentabilidad y acompañar el crecimiento de nuestra plataforma. Principales responsabilidades * Liderar y supervisar las operaciones de los hoteles del portfolio. * Seleccionar, contratar y gestionar equipos directivos y operativos. * Implantar sistemas de gestión hotelera, procesos y estándares operativos. * Supervisar revenue management, canales de distribución y estrategias comerciales. * Gestionar presupuestos, costes y KPIs operativos (GOP, EBITDA, RevPAR y ADR). * Coordinar compras, proveedores y servicios externos. * Liderar aperturas, integraciones y reposicionamientos de nuevos establecimientos. * Identificar sinergias y oportunidades de optimización entre hoteles. Perfil requerido * Más de 5 años de experiencia en dirección y operaciones hoteleras, preferiblemente en hoteles de 4 y 5 estrellas. * Experiencia en gestión de equipos, operaciones y rentabilidad hotelera. * Conocimientos sólidos de revenue management, distribución y sistemas hoteleros. * Perfil emprendedor, analítico, autónomo y orientado a resultados. * Inglés y español fluidos. * Disponibilidad para viajar. Se valorará especialmente experiencia en grupos hoteleros, hoteles boutique, lifestyle y luxury, así como en aperturas y gestión de múltiples establecimientos. Qué ofrecemos Una posición estratégica con responsabilidad directa sobre las operaciones de una cartera hotelera en crecimiento, autonomía de gestión, contacto directo con el equipo de inversión y oportunidades de desarrollo profesional.",
-   "criteria": {}
-  },
-  {
-   "id": "4500508232",
-   "title": "Lead Strategy & Finance Analyst (Q-Commerce)",
-   "company": "Glovo",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500508232",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4501082134",
-   "title": "Plant Manager",
-   "company": "Ball Corporation",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501082134",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "head of operations@Barcelona, Catalonia, Spain",
-    "general manager@Barcelona, Catalonia, Spain",
-    "associate general manager@Spain"
-   ]
-  },
-  {
-   "id": "4500123635",
-   "title": "Director/a XACS – Xarxa de Centres Socioeducatius d’infància en situació de vulnerabilitat",
-   "company": "Fundacio Pere Tarres",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500123635",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "head of operations@Barcelona, Catalonia, Spain",
-    "business unit director@Spain",
-    "general manager@Barcelona, Catalonia, Spain"
-   ],
-   "description": "A la Fundació Pere Tarrés cerquem un/a Director/a de la XACS per liderar estratègicament la Xarxa de Centres Socioeducatius (centres propis i adherits), que generi canvis en la vida dels infants i famílies en situació de vulnerabilitat, garantint-ne el posicionament i incidència política , el creixement, la qualitat, la sostenibilitat i l’impacte social. Busquem una persona amb visió estratègica, experiència en direcció i coneixement del tercer sector, i en particular en infància, capaç d’impulsar millores i aliances , representar institucionalment el projecte i assegurar l’alineació de l’activitat amb la missió i els valors de la Fundació. Què faràs? Proposar el pla estratègic i el pla anual de la XACS, i validar-ne el desplegament. Definir els indicadors d'impacte social i avaluar-ne els resultats amb la informació que reportarà la Cap XACS. Definir la comunicació de la XACS i impulsar-ne les campanyes socials conjuntament amb la Direcció de la FPT - Captació Analitzar les necessitats i oportunitats del sector per orientar la innovació i la incidència socioeducativa. Fixar i validar el pressupost de l'àrea. Identificar i impulsar noves oportunitats de finançament públic, coordinant amb les altres seccions de la Fundació la priorització i presentació de projectes a les convocatòries d’ajuts i subvencions Supervisar l'àrea d'administració i projectes (pressupost, convocatòries i justificacions). Governar la relació amb els centres adherits: comissions, òrgans de la Xarxa i Comissió permanent. Definir i impulsar programes transversals de millora pedagògica, organitzativa i de gestió, així com el programa de beques. Fixar els objectius anuals, el calendari, indicadors i el model de funcionament dels centres propis, i validar-ne el pla de formació. Liderar i coordinar l’equip propi de la XACS (Cap XACS, administració i projectes), així com coordinar els professionals dels centres adherits a la Xarxa, garantint l’alineament amb els objectius estratègics, la cohesió i el treball conjunt. Liderar la gestió de persones de l’àrea, definint els criteris d’organització, dimensionament i desenvolupament dels equips, en el marc de les polítiques d’Equips Humans de la Fundació. Participar activament en el Consell de Direcció de la Fundació, contribuint a la presa de decisions estratègiques i garantint la coordinació i el treball transversal amb la resta d’àrees. Representar institucionalment la XACS davant administracions públiques, FEDAIA, xarxes i altres agents. Liderar la incidència política en l'àmbit de la infància i l'adolescència en situació de vulnerabilitat. Impulsar aliances, convenis i oportunitats de col·laboració. Què t’oferim? Formar part del Consell de Direcció d'una entitat referent del tercer sector social i educatiu. Liderar un projecte estratègic amb impacte directe en infants, adolescents i famílies en situació de vulnerabilitat Participar en espais institucionals, xarxes i òrgans de governança vinculats a l'acció social. Un entorn professional compromès amb la qualitat, la innovació i la transformació social Si vols liderar un projecte amb impacte social i contribuir a enfortir una xarxa socioeducativa de referència, t’esperem. Inscriu-te i forma part de la Fundació Pere Tarrés. Requisitos: Titulació universitària en l’àmbit social, educatiu, humanístic, econòmic o de gestió. Valorable formació complementària en direcció d’entitats, gestió d’organitzacions socials, lideratge, polítiques socials, innovació o planificació estratègica. Experiència mínima de 5 anys en direcció, responsabilitat d’àrea o coordinació estratègica. Experiència en lideratge d’equips, planificació estratègica, gestió pressupostària, representació institucional i treball en xarxa. Coneixement del tercer sector, l’acció social, el lleure educatiu i/o l’àmbit de la infància i adolescència en situació de vulnerabilitat. Valorable experiència en projectes d’infància, adolescència, lleure educatiu, acció comunitària o centres socioeducatius. Domini del",
-   "criteria": {}
-  },
-  {
-   "id": "4492916749",
-   "title": "Director of Product Management - Sage AI Factory",
-   "company": "Sage",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4492916749",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "head of product@Barcelona, Catalonia, Spain",
-    "head of product@Spain [remote]",
-    "chief product officer@Spain [remote]"
-   ],
-   "remote": true,
-   "description": "Help shape how AI transforms the work of small businesses, accountants and bookkeepers. As Director of Product Management, Small Business Platform Intelligence & Connectivity , you will own the strategy, roadmap and delivery of shared capabilities that connect trusted data, systems and agents to enable world-class AI-driven experiences across Sage and its ecosystem. We want you to help us see where these technologies can make the biggest difference: saving customers time, helping them grow their businesses, improving their day-to-day work and making their lives easier. You will set a clear direction, make informed investment choices and turn that direction into capabilities and experiences that deliver measurable value. You will lead a dedicated group of Product Managers and Product Owners, partnering with Product Management leaders, Engineers, Architects and UX Designers to deliver reusable platform capabilities. You will balance ambition with practical delivery, customer trust and the cost of operating AI at scale. 💻/🏡 This is a hybrid role working 3 days a week in our Barcelona office. Key accountabilities Set the strategy and direction Own and evolve the product vision, strategy and roadmap for Small Business Platform Intelligence & Connectivity, aligned with Sage’s wider product and business priorities. Identify where Sage should invest, experiment, scale or stop. Make clear choices about the customer problems to solve and the capabilities needed to solve them. Bring an informed perspective on emerging AI technologies, market developments and ecosystem opportunities. Distinguish promising experiments from capabilities ready for dependable use at scale. Connect opportunity with customer value Build a deep understanding of critical Accounting, Payroll and HR journeys, including how accountants and bookkeepers support small businesses. Work with product teams, research and design to identify opportunities to remove repetitive work, improve decisions and help customers complete tasks with confidence. Balance time savings, quality and ease of use with delivery effort and ongoing cost. Choose the appropriate approach for each problem, whether AI, machine learning or established automation. Build intelligence that scales Define the direction for Small Business Platform Intelligence & Connectivity capabilities, enabling teams to build consistent AI experiences using shared capabilities rather than duplicating effort across products. Partner with Architecture and Engineering on the capabilities needed for agents and workflows, customer context, data access, integration, evaluation and monitoring. Make adoption practical through clear onboarding, documentation, integration patterns and a strong developer experience. Understand product team needs and use their feedback to improve the Factory. Work with partner and developer teams to enable appropriate external use of capabilities through secure APIs and tools, including MCP, where this supports the strategy. Own delivery and the economics of AI Translate strategy into a prioritised roadmap with clear customer outcomes, milestones, dependencies and accountable owners. Align shared capability delivery with product launches. Lead decisions on priorities and trade-offs with Product, Architecture and Engineering. Resolve blockers, manage dependencies and communicate mitigation plans when delivery is at risk. Own the product investment case and track operating costs alongside benefits. Assess model and infrastructure choices with technical teams, including build, buy and reuse decisions. Set measurable success criteria before delivery and evaluate results after launch. Track customer adoption, task completion, time saved, quality, reliability and cost per successful task; use the evidence to improve or stop investments. Deliver experiences customers can trust Embed responsible AI, privacy, security and appropriate controls into product decisions, working with Sage’s specialist teams and e",
-   "criteria": {}
-  },
-  {
-   "id": "4499178364",
-   "title": "Product Director Martech",
-   "company": "Skyscanner",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499178364",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "head of product@Barcelona, Catalonia, Spain",
-    "pricing@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain",
-    "head of product@Spain [remote]",
-    "chief product officer@Spain [remote]",
-    "head of growth@Barcelona, Catalonia, Spain"
-   ],
-   "remote": true,
-   "description": "About Skyscanner Everyone loves travelling, but planning is not without its challenges ✈️. That's why we've spent 20 years building tools that turn travel-planning chaos into a breeze. Today, around 160 million travellers count on us every month to skip the whole “47 browser tabs open” phase and find flights, cars, and hotels quickly and easily 💻. Joining Skyscanner means becoming part of a global brand that's striving to become the planet's go-to travel hack accessible for all 🌍. Our vision? To be the world's number one travel ally. (Ambitious? 💪 Yes, but, hey, that's what got us here) About The Role (Hybrid) At Skyscanner, we want to help travellers discover the right trip and build lasting relationships with us. Marketing technology connects the data, tools and experiences that make those relationships possible. As Product Director for Martech, you will set the product vision and investment priorities for the capabilities that help our marketing teams acquire, engage and retain travellers. Your scope will span audience activation, campaign orchestration, lifecycle communications, personalisation and marketing measurement. You will lead and develop product managers, align senior stakeholders around shared outcomes and build a coherent portfolio with Marketing, Engineering and Data. You will balance growth and commercial value with traveller trust and sustainable technology choices. How We Approach Product Management Connect platform investment to measurable traveller and business outcomes. Understand the needs of marketing teams and the travellers they serve. Make clear portfolio choices and explain the trade-offs behind them. Test assumptions early and scale capabilities when the evidence supports it. Build privacy, responsible data use and operational quality into product decisions. What You’ll Be Doing Set the portfolio direction: Define the Martech product strategy and roadmap, turning growth and retention priorities into shared capabilities and clear investment choices. Build a team that grows: Lead, coach and develop product managers, setting expectations and supporting hiring and performance so the team can combine strong discovery with accountable delivery. Connect the marketing ecosystem: Partner with Marketing, Engineering, Data, Analytics and Privacy to improve audience activation, lifecycle journeys and personalisation, and make customer data and tools work together. Make campaigns easier to run and learn from: Reduce fragmentation and help marketing teams launch, adapt and learn more quickly through reliable, reusable capabilities. Measure what matters: Set outcome measures and a learning agenda across growth, retention, campaign lead time, platform adoption and total cost; work with Analytics to distinguish causal impact from attribution signals. Make thoughtful build, buy and partner choices: Guide decisions to build, buy, integrate or retire capabilities, shaping vendor requirements with Procurement and technical partners and managing dependencies and adoption. Build trust into the platform: Bring consent, data quality, privacy and operational reliability into prioritisation so that marketing technology supports growth while earning traveller trust. About You You combine product leadership with a strong understanding of how marketing technology creates value. You can turn competing priorities into a clear strategy and help teams deliver it. Product portfolio leadership: You’ve led a substantial product portfolio in marketing technology, growth platforms or a closely related area, with evidence of measurable commercial impact. Strategic judgement: You can turn growth and retention priorities into a coherent roadmap, make clear trade-offs and explain how investment choices support shared outcomes. People leadership: You’ve hired, coached and managed product managers, setting direction across teams while enabling strong decisions close to the work. Marketing technology expertise: You understand customer data, au",
-   "criteria": {}
-  },
-  {
-   "id": "4500175704",
-   "title": "Sales Director",
-   "company": "Biorce",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500175704",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "head of sales@Barcelona, Catalonia, Spain",
-    "sales director@Spain",
-    "sales director@Barcelona, Catalonia, Spain",
-    "commercial director@Spain",
-    "head of sales@Spain"
-   ],
-   "description": "About The Company Biorce is a pioneering Healthtech company dedicated to revolutionizing drug development through the power of AI. We are passionate about accelerating medical advancements and improving patient outcomes. Our team comprises seasoned clinical research professionals, data scientists, and AI experts, working collaboratively to bridge the gap between cutting-edge technology and real-world clinical needs. With an unwavering commitment to revolutionize healthcare, we envision a world where all patients benefit from accelerated and cost-effective access to treatments. Biorce is poised to redefine the landscape of healthcare, shaping a future where innovation and accessibility converge for the betterment of humanity. About The Role Following our successful expansion into the U.S. and continued growth across Europe, we are seeking a Sales Director to help drive our Commercial function from our Barcelona / Lisbon hub. This person will play a critical role in finding, qualifying and developing sponsor, CRO and pharma accounts that fit what Biorce can deliver, and bringing those opportunities to signature. At this level, this person will set direction for a larger sales organisation, develop its leaders and plan the headcount and territory coverage needed to deliver its goals. Our Commercial team helps pharma, biotech and CROs understand how Aika, Biorce's AI-native clinical development platform, can support their work and builds the customer relationships that bring the platform into use. Who We're Looking For A sales leader with around twelve or more years of experience who has led a larger team or multiple teams and can develop managers as well as sellers. Someone who uses pipeline evidence to make practical choices about coverage, priorities and hiring, and can align teams around a clear plan. Key Responsibilities Owns sales delivery across a larger team or several teams, translating goals into plans for pipeline, forecast and account coverage. Sets headcount, territory and hiring plans across several quarters, and adjusts them as evidence and priorities change. Leads and coaches sales managers, creating clear expectations for team performance and development. Reviews major opportunities and helps managers improve deal strategy, stakeholder plans and negotiation approaches. Builds consistent standards for account qualification, customer discovery, value framing and forecast discipline across teams. Works with Scientific Solutions on scientific claims and promotes careful use of AI tools and customer data across the sales organisation. Requirements Must-haves Around twelve or more years of B2B sales experience, including substantial experience leading larger teams or multiple teams. Experience managing and developing sales managers or senior team leads. A record of planning headcount, territories or account coverage against sales goals. Strong judgement in complex deal strategy, executive engagement, negotiation and forecasting. Fluent written and spoken English, with practical understanding of responsible AI use and data privacy. Nice-to-Haves Experience leading sales teams in healthtech, clinical development, life sciences or enterprise software. Experience building sales operating practices across regions or customer segments. Why Join Us? A dynamic work environment with an international team, where collaboration and diversity thrive. Work alongside top talent, united by a shared purpose and committed to making a real impact. Get equipped with a MacBook and tools to enhance your productivity and work experience. Benefits package designed to support you and your family's overall well-being. Company events to celebrate achievements and enjoy time together. Pet-friendly offices! You'll likely be greeted by a few wagging tails upon arrival. What We Offer Opportunity to shape the future of a fast-growing AI healthtech company entering the U.S. market. Opportunity to grow into broader strategic role as Biorce expands. Hybr",
-   "criteria": {}
-  },
-  {
-   "id": "4499174474",
-   "title": "Head of Paid Acquisition",
-   "company": "Click&Boat",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499174474",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "head of growth@Barcelona, Catalonia, Spain",
-    "head of monetization@Spain [remote]",
-    "head of growth@Spain [remote]"
-   ],
-   "remote": true,
-   "description": "⚓ About Click&Boat Click&Boat is a rental platform product of Boats Group, the fastest-growing digital business in the recreational boating space. We are a talented team of techies, creatives, marketers, closers and customer advocates who spend each day pushing the boundaries of technology to make buying, selling & renting boats easy. Click&Boat is the European leader in boat rentals, with over €170M in annual GMV and a community of 2.4M+ registered users across 150+ countries worldwide. Our marketplace makes boating accessible around the globe, from a day trip to a week-long adventure, while enabling private and professional boat owners to generate additional income through rentals. To fuel our next phase of growth, we're hiring a Head of Paid Acquisition to own and scale our paid marketing strategy, based in our Barcelona office. 🚤 The role We're looking for a Head of Paid Acquisition to join our crew in Barcelona and own the strategy behind how we acquire renters and boat owners at scale, across all our markets. Paid acquisition is a core growth lever for Click&Boat, sitting at the intersection of performance marketing, data, and brand. You'll lead a team of 3, own the paid media P&L, and work in close, day-to-day collaboration with Global Group Head of Performance (based in Miami) to align on global strategy, share learnings across the Group's marketplaces, and make the most of our combined scale. Given the strategic weight of paid acquisition in our growth model, you'll report and present regularly to our Executive Board as well as to Boats Group stakeholders, on performance, strategy, and investment decisions. 🛟 What floats your boat Define and own the paid acquisition strategy (SEA, paid social, display/programmatic, app campaigns) across all markets, to hit revenue, contribution margin, and growth targets. Lead, mentor, and grow a team of 3 Paid Acquisition Managers, setting clear objectives and building a culture of accountability, testing, and continuous improvement. Own the paid media budget and P&L: allocate spend by market and channel, and manage CAC/ROAS targets with rigor. Partner closely with Global Group Head of Performance to align on global media strategy, share best practices across the Group's marketplaces, and coordinate shared vendor relationships (Google, Meta, TikTok, etc.) where relevant. Report to the Executive Board and Boats Group stakeholders on performance and strategy, translating data into clear investment recommendations. Collaborate closely with Product, Tech, and Data teams on tracking, attribution, and landing page optimisation. Identify and test new channels and formats, and assess where AI can improve targeting, bidding, or creative performance. 🧭 What you bring aboard 7+ years of experience in paid acquisition / performance marketing, ideally in a B2C, marketplace, e-commerce, or travel environment. 3+ years of experience managing a team, driving performance through coaching, prioritisation, and clear goal-setting. Deep hands-on expertise across Google Ads, Meta Ads, and programmatic/display, ideally in multi-market, multi-language contexts. Data-obsessed and analytically rigorous: comfortable building and reading dashboards (Tableau or equivalent) and modeling CAC/LTV/ROAS. Comfortable operating in a matrixed, international organisation, collaborating with Group stakeholders across time zones. Excellent communication skills, with the ability to present clearly and confidently to a Board / C-level audience. Full proficiency in English is required. 🌊 Bonus points (great to have, never a dealbreaker) Fluent in Spanish or French. Experience in the travel or marketplace industry. Experience working within a global group structure, balancing local execution with global alignment. 🗺 The hiring journey HR call with our Head of Talent Acquisition Manager interview with our Head of Paid Acquisition (Group) Interview with our CTO Culture fit interview (VP People) / Validation interview (CEO) We ai",
-   "criteria": {}
-  },
-  {
-   "id": "4501366704",
-   "title": "Store Manager JOSE LUIS Joyerías",
-   "company": "JOSE LUIS Joyerías",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501366704",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "general manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4499174291",
-   "title": "Store Manager",
-   "company": "System Action",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499174291",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "general manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4501380493",
-   "title": "Air Freight - Pricing & Solutions Coordinator",
-   "company": "Yusen Logistics",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501380493",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "pricing@Barcelona, Catalonia, Spain",
-    "pricing@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500120338",
-   "title": "Senior Data Analyst (Marketing Analytics) | €65K - €75K",
-   "company": "Joppy",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500120338",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "monetization@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4492417842",
-   "title": "Head of Digital Delivery Office 100% (f/m/d)",
-   "company": "Julius Baer",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4492417842",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "chief of staff@Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain"
-   ],
-   "description": "At Julius Baer, we celebrate and value the individual qualities you bring, enabling you to be impactful, to be entrepreneurial, to be empowered, and to create value beyond wealth. Let’s shape the future of wealth management together. The Digital Delivery Office (DDO) plays a pivotal dual role at the intersection of strategic business management and disciplined project portfolio oversight. You lead a small, high-impact team at the heart of the Digital Delivery organisation. Reporting directly to the Head of Digital Delivery, you act as a strategic partner and operational backbone, ensuring that governance, financial stewardship, and executive communication run seamlessly across a portfolio spanning 6 Agile Release Trains (ART). As leader of the DDO, you ensure structured targeted insights, and proactive coordination to both recurring and ad-hoc demands across the Digital Delivery organisation. YOUR CHALLENGE Demand & Financial Management Ensure timely and accurate view of all strategic initiatives, including milestones, budgets, capacity allocation, and expected benefits Conduct financial health checks applying foresight to identify pattern and propose path to resolution Interface regularly with Journey Leads and RTEs to consolidate progress and identify blockers Portfolio Planning and Reporting Support the strategic planning process together with the leadership team of Digital Delivery Ensure state-of-art project portfolio reporting with clear narrative highlighting achievements, adherence to milestones, trends and emerging risks Prepare the update of the Quarterly Business Review at the bank’s change governance body together with the journey leads Develop tracking and reporting of key adoption metrics beyond strategic reporting towards embedding it closer in operational steering of engagement and change management activities Strategic Business Management Support Prepare, coordinate, and quality-assure all materials for senior executive forums, including but not limited to group wide change governance bodies, project steering committees, strategy sessions and offsites Develop compelling, concise, and visually coherent presentations that distil complex topics into strategic narratives aligned with group priorities Manage action tracking and follow-up workflows to maintain accountability and visibility on top priorities Anticipate upcoming themes, risks, and decisions—proactively gathering input and shaping discussion flow Ownership of ad-hoc projects & task forces Take independent ownership of ad-hoc project assignments, target operating model designs and market analyses and benchmarking Mobilise temporary cross-functional teams when necessary; manage them efficiently from scoping to final recommendation Culture & efficiency enablement Driving digitisation of reporting, automation of routines, and knowledge sharing Identify best practices and continuously improve ways of working to the benefit across Digital Delivery Develop your team and individual employees in a targeted way YOUR PROFILE Qualifications & Experience: Minimum of 8–10 years of experience in financial services, ideally within private banking, asset management, or technology-driven transformations Deep hands-on experience with project and portfolio management tools and methods (Jira, Confluence, ServiceNow, SAFe, PRINCE2/PMBOK) Proven track record in supporting leaders or senior executives with meeting preparations, speechwriting, and briefing materials Bachelor’s or Master’s degree in Business Administration, Finance, Engineering, or a related discipline Fluency in English (mandatory); German highly desirable; additional languages an advantage Strong proficiency in Microsoft Office Suite—with exceptional skills in PowerPoint and Excel (modelling, charting, dashboard design) Core Competencies: Executive presence & discretion: Operates confidently in high-pressure environments with sensitivity to confidentiality and nuance Precision & quality orientation: Delivers ",
-   "criteria": {}
-  },
-  {
-   "id": "4501354819",
-   "title": "Responsable de Estrategia y Transformación",
-   "company": "GO! People & Talent",
-   "location": "A Coruña, Galicia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501354819",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "chief of staff@Spain"
-   ],
-   "description": "Grupo internacional con sede en A Coruña, precisa incorporar un/a Responsable de Estrategia y Transformación en A Coruña/Madrid Reportando al CEO, su misión será impulsar la implantación efectiva de la estrategia corporativa y acompañar a las distintas unidades de negocio en la transformación hacia un modelo centrado en el cliente, orientado a la creación de valor y apoyado en información financiera y operativa fiable. Sus principales funciones serán: Traducir el plan estratégico en planes de acción, hitos y responsabilidades por unidad de negocio y área, realizando el seguimiento de su ejecución y proponiendo medidas correctoras ante posibles desviaciones. Impulsar un modelo cultural y de negocio orientado al cliente, implicando a las direcciones de las distintas unidades y facilitando la adopción sostenida de los cambios acordados. Preparar casos de negocio y argumentarios basados en datos, adaptados a los distintos contextos operativos, legales y culturales de la organización. Definir, junto con IT, Finanzas, Compras y Comercial, las necesidades de información, fuentes, modelos de datos y herramientas necesarias para el análisis del negocio. Establecer criterios homogéneos de cálculo y asegurar la calidad, trazabilidad y disponibilidad de los datos antes de comprometer indicadores y objetivos. Diseñar e implantar, con Finanzas y Control de Gestión, un cuadro de indicadores de rentabilidad y negocio. Fasear la implantación de los indicadores según la madurez y fiabilidad del dato, definiendo una hoja de ruta realista y revisable. Promover el uso de los indicadores en la toma de decisiones comerciales y operativas, vinculándolos a objetivos y planes de acción. Se ofrece Incorporación en empresa consolidada y en fase de expansión. Proyecto dinámico, con filiales a nivel internacional y con posibilidades de desarrollo de carrera profesional. Requisitos mínimos Grado en Ingeniería, preferiblemente en Organización, ADE o titulación afín, con especialización de Postgrado/Máster en Ingeniería de Procesos, MBA, I+D+I, Innovación, Business Analytics, Data o afín. Se valorará marcado perfil tecnológico, actualizado en cuanto a metodologías y herramientas, nuevas tendencias en IA, BI, Big Data, etc. Nivel> B2 de inglés. Con conocimientos de sistemas de información y datos, así como visión financiera. Experiencia >5 años, en consultoría estratégica, transformación, dirección de operaciones o Business Analytics/BI, con exposición a entornos internacionales o multipaís. Debe tener un conocimiento profundo de las tecnologías actuales y emergentes, ser capaz de evaluar y seleccionar las herramientas y soluciones tecnológicas más adecuadas para la empresa, asegurándose de que cumplan con las necesidades de la organización. Experiencia en gestión del cambio y proyectos transversales. Disponibilidad para viajar internacionalmente. Valoramos personas con facilidad para liderar, comunicar y resolver problemas. Con visión transversal del negocio, capacidad de análisis y procesos, habilidades de comunicación y para el desarrollo de equipos, orientación a resultados y al cliente. Habilidades de gestión de proyectos y acompañar a equipos directivos en procesos de transformación.",
-   "criteria": {}
-  },
-  {
-   "id": "4499166738",
-   "title": "Specialist Data Center Program & Performance",
-   "company": "Vodafone España",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499166738",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "chief of staff@Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4501356188",
-   "title": "Transformation PMO Lead",
-   "company": "Hitachi Energy",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501356188",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "chief of staff@Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain"
-   ],
-   "description": "The Opportunity At Hitachi Energy, our purpose is advancing a sustainable energy future for all. We bring power to our homes, schools, hospitals, and factories. Join us and work with fantastic people, while learning and developing yourself on projects that have a real impact to our communities and society. Bring your passion, bring your energy, and be part of a global team that appreciates a simple truth: Diversity + Collaboration = Great Innovation. The High Voltage Products Business is global technology pioneer accelerating a sustainable energy future. It has a global manufacturing footprint on all continents. As Transformation PMO Lead , you will play a pivotal role in turning strategy into execution. You will establish and continuously evolve the company's project management framework for a portfolio of transformational projects, ensuring consistent delivery standards, robust governance, and execution excellence across the organization. This is a highly visible leadership position that offers the opportunity to influence senior stakeholders, drive enterprise-wide change, and create long lasting business impact. Your Responsibilities Lead the Transformation PMO as the central governance and orchestration function for strategic transformation and business improvement initiatives Own and steer the portfolio of transformation projects, ensuring alignment with business strategy, priorities, and value creation objectives Drive portfolio prioritization through business case assessment, investment evaluation, and resource allocation recommendations Establish and continuously enhance the Project Management Framework for transformational projects, including methodologies, governance processes, tools, templates, and standards.Ensure compliance and alignment to global project management processes and guidelines Define and govern stage-gate, approval, and project lifecycle processes to ensure disciplined execution and accountability Provide executive leadership with transparent portfolio reporting, dashboards, KPIs, and actionable insights to support decision-making.Monitor project performance, risks, dependencies, and benefits realization, driving corrective actions where required Lead and develop a pool of direct or indirect reporting project managers, building organizational project management capabilities through coaching, training, and certification programs Create and maintain project knowledge assets, lessons learned, and best-practice repositories to drive continuous improvement and scalability Act as a trusted advisor to senior leadership, fostering a culture of execution excellence, accountability, and successful transformation delivery. Responsible to ensure compliance with applicable external & internal regulations, procedures & guidelines. Your competences Bachelor's or Master's degree in Business Administration, Engineering, Economics, Project Management, or a related field. 10+ years of experience leading complex transformation, business improvement, or strategic project portfolios in a global environment. Proven experience in establishing and leading PMO, Transformation Office or higher level project management function. Strong expertise in project and portfolio management methodologies, governance frameworks, stage-gate processes, and benefits realization. Strong business acumen, analytical and problem-solving skills, with the ability to evaluate business cases, prioritize investments, support executive decision-making, manage multiple priorities, and adapt to organizational change in a fast-paced environment. Professional certification such as PMP, PRINCE2, PMI-PgMP, PMI-PfMP, MSP or equivalent. Fluency in English, both written and spoken. More About Us We believe great work thrives in an environment where people feel genuinely supported and fairly rewarded. Our benefits are designed to create real value for every individual-fueling engagement, performance, and growth. By prioritizing well‑being, we build a workplace ",
-   "criteria": {}
   },
   {
    "id": "4499123928",
@@ -10433,172 +10419,6 @@
    "remote": true
   },
   {
-   "id": "4465518666",
-   "title": "Director/a de Operaciones en Hotel 5*",
-   "company": "Gamma Recruitment",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4465518666",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "head of operations@Barcelona, Catalonia, Spain",
-    "general manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4500855610",
-   "title": "Responsable de Logística y Mejora Operativa",
-   "company": "Mur&Partners",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500855610",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4498789638",
-   "title": "Director, DDIT US&I Business Partner – Region Europe",
-   "company": "Novartis",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4498789638",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "head of product@Barcelona, Catalonia, Spain",
-    "head of product@Spain [remote]",
-    "chief of staff@Barcelona, Catalonia, Spain"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500826717",
-   "title": "🚨 Responsable de tienda – Recambios de automoción",
-   "company": "ASSISTEC RE-EVOLUTION",
-   "location": "Vallès Occidental, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500826717",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "general manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4499723165",
-   "title": "Store Manager Calvin Klein - Viladecans (New Opening)",
-   "company": "AWWG",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4499723165",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "general manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4500841752",
-   "title": "Dirección de Residencia Tercera Edad",
-   "company": "ADUNAS - Consultants in Executive Search",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500841752",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "general manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4498764056",
-   "title": "Revenue Manager Hotels & STR",
-   "company": "Olala!",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4498764056",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "pricing@Barcelona, Catalonia, Spain",
-    "monetization@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4498727120",
-   "title": "Data Scientist – Supply Analyst",
-   "company": "Smadex",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4498727120",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "pricing@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4498712768",
-   "title": "Supply Data Scientist Lead",
-   "company": "Smadex",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4498712768",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "pricing@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4484493190",
-   "title": "UA Manager - Socialpoint",
-   "company": "Zynga",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4484493190",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "monetization@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4500692525",
-   "title": "CPQ Business Analyst",
-   "company": "Schneider Electric",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500692525",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "revenue operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4501353394",
-   "title": "CPQ Business Analyst",
-   "company": "ACCA Careers",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4501353394",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "revenue operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4483896700",
-   "title": "Chief of Staff",
-   "company": "Amenitiz",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4483896700",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "chief of staff@Barcelona, Catalonia, Spain",
-    "chief of staff@Spain",
-    "chief of staff@European Union [remote]",
-    "founder associate@Spain"
-   ],
-   "remote": true
-  },
-  {
    "id": "4498754259",
    "title": "Chief of Staff",
    "company": "Futura",
@@ -11656,56 +11476,6 @@
    "first_seen": "2026-12-13T18:51:10+00:00",
    "searches": [
     "business operations@Spain"
-   ]
-  },
-  {
-   "id": "4483174308",
-   "title": "Senior Program Manager - Business Strategy, Amazon Maintenance Operation Center (AMOC)",
-   "company": "Amazon",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4483174308",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain",
-    "chief of staff@Spain"
-   ]
-  },
-  {
-   "id": "4498547372",
-   "title": "Sr. Supply Chain Program Manager, Global Procurement Launch and Expansion",
-   "company": "Amazon",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4498547372",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4500415863",
-   "title": "Performance Marketing Specialist, Spain & Portugal",
-   "company": "Younited",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4500415863",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "monetization@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4499380572",
-   "title": "Principal Deal Desk Specialist",
-   "company": "Autodesk",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-09",
-   "url": "https://www.linkedin.com/jobs/view/4499380572",
-   "first_seen": "2026-12-12T06:40:16+00:00",
-   "searches": [
-    "revenue operations@Barcelona, Catalonia, Spain"
    ]
   },
   {
