@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-16T06:40:26+00:00",
+ "generated_utc": "2026-12-16T08:40:16+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=product+manager&location=Armenia&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=business+unit+director&location=Spain&f_TPR=r259200&start=0; saved what was collected",
  "searches_this_run": {
-  "country manager@Worldwide [remote]": 10,
-  "chief revenue officer@Worldwide [remote]": 10,
-  "revenue operations@Worldwide [remote]": 10,
-  "chief of staff@Worldwide [remote]": 10,
-  "founding team@Worldwide [remote]": 10,
-  "business unit@Worldwide [remote]": 10,
-  "head of product@European Union [remote]": 10,
-  "senior product manager@European Union [remote]": 20,
-  "head of growth@European Union [remote]": 10,
-  "general manager@European Union [remote]": 10,
-  "product manager@Kazakhstan [remote]": 6
+  "product manager@Armenia [remote]": 0,
+  "product manager@Georgia [remote]": 10,
+  "product manager@Serbia [remote]": 10,
+  "product manager@Cyprus [remote]": 8,
+  "product manager@Uzbekistan [remote]": 0,
+  "head of@Kazakhstan [remote]": 10,
+  "head of@Cyprus [remote]": 10,
+  "head of@Armenia [remote]": 7,
+  "business operations@Spain": 20,
+  "commercial director@Spain": 20
  },
- "next_search": 88,
+ "next_search": 2,
  "jobs": [
   {
    "id": "4501865610",
@@ -208,9 +207,111 @@
    "url": "https://www.linkedin.com/jobs/view/4503042711",
    "first_seen": "2026-12-16T06:40:26+00:00",
    "searches": [
-    "product manager@Kazakhstan [remote]"
+    "product manager@Kazakhstan [remote]",
+    "head of@Kazakhstan [remote]"
    ],
    "remote": true
+  },
+  {
+   "id": "4501859976",
+   "title": "Global Offer Manager for DERMS",
+   "company": "Schneider Electric",
+   "location": "Novi Sad, Vojvodina, Serbia",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501859976",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "product manager@Serbia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501867635",
+   "title": "Global Offer Manager for Gas Management Software (AGMS)",
+   "company": "Schneider Electric",
+   "location": "Novi Sad, Vojvodina, Serbia",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501867635",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "product manager@Serbia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4492380466",
+   "title": "Business Analyst (iGaming)",
+   "company": "Tribe",
+   "location": "Limassol, Cyprus",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4492380466",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "product manager@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501126730",
+   "title": "Affiliate Team Lead / Future Country Manager (Asia) | iGaming",
+   "company": "AzuraInfinity",
+   "location": "Cyprus",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501126730",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "head of@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503038855",
+   "title": "Líder de Proyectos y Expansión Comercial (Caicedonia)",
+   "company": "Electrojaponesa S.A.",
+   "location": "Caicedonia, Valle del Cauca, Colombia",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503038855",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "head of@Armenia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501880771",
+   "title": "Senior Business Programs Manager",
+   "company": "Expedia Group",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501880771",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4466559061",
+   "title": "Business Unit Director – Public Sector, Education & Non-Profit",
+   "company": "Omega CRM, A Dentsu Company",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4466559061",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4501134699",
+   "title": "Director Comercial Wholesale",
+   "company": "HARPER & NEYER",
+   "location": "Málaga, Andalusia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501134699",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
   },
   {
    "id": "4502629134",
@@ -473,7 +574,8 @@
    "first_seen": "2026-12-15T08:40:15+00:00",
    "searches": [
     "country manager@Spain",
-    "head of business development@Spain"
+    "head of business development@Spain",
+    "commercial director@Spain"
    ],
    "description": "En Ziorem somos especialistas en Ingeniería y Tecnología . Aportamos talento especializado a través de soluciones flexibles adaptadas a la necesidad de nuestros clientes. Nuestro cliente, grupo industrial con presencia internacional , busca incorporar un/a Director/a de Unidad de Negocio para liderar un área estratégica, impulsando su crecimiento y posicionamiento dentro del sector Aeronáutica y Defensa. Asumirá la responsabilidad integral del desarrollo del negocio, desde la definición de la estrategia y la apertura de nuevas oportunidades comerciales hasta la captación de grandes programas, la negociación de contratos y la gestión de la rentabilidad de la unidad. La posición estará ubicada en Madrid y es necesario una alta disponibilidad para viajar. FUNCIONES Definir y desarrollar la estrategia de entrada y crecimiento en los mercados de Defensa y Aeroespacial, identificando las capacidades industriales y tecnológicas del grupo con mayor potencial de aplicación en estos sectores. Diseñar el plan de negocio, la estrategia comercial y el posicionamiento competitivo de la nueva unidad, estableciendo objetivos de crecimiento, previsiones de ingresos e inversiones necesarias. Liderar procesos de desarrollo de negocio y captación de grandes programas industriales y tecnológicos, desde la identificación de oportunidades y las solicitudes de oferta hasta la elaboración de propuestas técnico-económicas, negociación y adjudicación de contratos. Impulsar acuerdos de colaboración y alianzas industriales y tecnológicas con socios estratégicos, tanto a nivel nacional como internacional. Mantener interlocución con los principales agentes del ecosistema de Defensa y Aeroespacial. Asegurar la viabilidad técnica, industrial y económica de las oportunidades, coordinándose con los equipos de ingeniería, operaciones y fabricación para garantizar el correcto desarrollo, industrialización y ejecución de los programas. Asumir responsabilidad sobre la cuenta de resultados, supervisando facturación, márgenes, presupuestos, costes, inversiones y rentabilidad de los programas. Coordinación con equipos multidisciplinares y centros internacionales. EXPERIENCIA Más de 10 años de trayectoria profesional en los sectores de Defensa y Aeroespacial. Experiencia en posiciones de dirección de unidad de negocio, desarrollo de negocio estratégico, gestión de grandes cuentas o dirección de programas , con responsabilidad comercial y exposición a la gestión económica del negocio. Experiencia demostrada en captación y negociación de contratos industriales y tecnológicos. Conocimiento de los procesos industriales procesos de desarrollo como validación, industrialización y fabricación de programas complejos. Experiencia en gestión de presupuestos, márgenes y cuentas de resultados, así como en la coordinación de organizaciones industriales internacionales y estructuras matriciales. Valorable participación en creación, desarrollo o crecimiento de unidades de negocio. FORMACIÓN Formación universitaria superior, preferiblemente en Ingeniería Industrial, Electrónica, Telecomunicaciones, Aeronáutica o titulaciones técnicas equivalentes. Valorable MBA o formación complementaria en Dirección de Empresas, Gestión Empresarial o Finanzas. IDIOMAS Inglés: necesario nivel alto profesional. Español: necesario nivel alto profesional.",
    "criteria": {}
@@ -1120,7 +1222,8 @@
    "first_seen": "2026-12-15T14:40:13+00:00",
    "searches": [
     "sales director@Spain",
-    "head of sales@Madrid, Community of Madrid, Spain"
+    "head of sales@Madrid, Community of Madrid, Spain",
+    "commercial director@Spain"
    ],
    "description": "Empresa industrial española en pleno crecimiento desarrollando soluciones para sectores aeroespacial, defensa, energía e industria, requiere incorporar un Director/a Comercial reportando al CEO para impulsar el crecimiento rentable del negocio, abriendo nuevos clientes, desarrollando cuentas existentes y evolucionando el área comercial. ¿Qué harás: Como Director/a Comercial Industria tendrás la oportunidad única de liderar la evolución comercial del negocio industrial desde una perspectiva estratégica. Tu día a día estará marcado por la definición e implementación del plan comercial junto al CEO, identificando segmentos prioritarios y seleccionando clientes con alto potencial. Serás responsable tanto de abrir nuevas cuentas como de consolidar relaciones con clientes existentes mediante planes personalizados. Además, trasladarás las demandas del mercado a los equipos técnicos para desarrollar soluciones adaptadas que aporten valor diferencial. Gestionarás negociaciones complejas orientadas a maximizar rentabilidad y minimizar riesgos contractuales. Estructurarás el área comercial dotándola de objetivos claros y fomentarás el desarrollo profesional del equipo. Representarás a la empresa en eventos sectoriales clave, ampliando redes profesionales e impulsando oportunidades cualificadas. El éxito en este rol requerirá visión estratégica, capacidad analítica y habilidades interpersonales excepcionales para conectar necesidades técnicas con soluciones innovadoras. Definirás junto al CEO el plan estratégico de crecimiento comercial y la propuesta de valor para cada segmento prioritario del negocio industrial. Seleccionarás los mercados y clientes con mayor potencial, alineando las capacidades técnicas de la empresa con las necesidades específicas del sector. Liderarás la captación de nuevas cuentas industriales, gestionando todo el ciclo desde el primer contacto hasta la homologación, adjudicación y suministro recurrente. Trasladarás las necesidades de los clientes colaborando con los departamentos de Ingeniería y Operaciones para desarrollar e industrializar soluciones innovadoras. Acordarás compromisos claros de calidad, plazos y servicio con el COO, asegurando que se cumplan los estándares exigidos por los clientes. Dirigirás negociaciones comerciales complejas aplicando políticas de precios orientadas al valor añadido y rentabilidad, evaluando riesgos contractuales junto al área financiera. Estructurarás el área comercial definiendo responsabilidades claras, objetivos individuales y planes de desarrollo para el equipo. Participarás activamente en ferias sectoriales, asociaciones profesionales y foros relevantes para cultivar relaciones estratégicas con interlocutores clave. Realizarás seguimiento periódico del presupuesto comercial, oportunidades cualificadas, previsiones y resultados para garantizar el cumplimiento de metas acordadas. ¿Qué aportas? Para desempeñar exitosamente el puesto Director/a Comercial Industria se requiere una sólida trayectoria profesional vinculada al ámbito industrial técnico-comercial. Se requiere conocimientos avanzados sobre suministros industriales (deseable componentes eléctricos/electrónicos o sistemas electromecánicos). Experiencia de al menos 8 años dirigiendo equipos comerciales diversos enfrentándote a negociaciones complejas con interlocutores técnicos/directivos. Tu capacidad analítica te permite valorar ofertas considerando margen operativo, riesgos contractuales o plazos financieros; además sabes cuándo renegociar o descartar propuestas según criterios económicos sólidos. Formación universitaria preferentemente ingeniería industrial o equivalente e inglés profesional fluido con disponibilidad para viajar a nivel nacional o internacional. Valorable experiencia adicional en entornos industriales relacionados con automatización o integración electromecánica. Trayectoria consolidada en venta técnica y dirección comercial industrial con resultados demostrables abriendo cuentas nuevas y haciendo",
    "criteria": {}
@@ -1907,7 +2010,8 @@
    "first_seen": "2026-12-15T16:15:17+00:00",
    "searches": [
     "strategy and operations@Madrid, Community of Madrid, Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain"
+    "chief of staff@Madrid, Community of Madrid, Spain",
+    "business operations@Spain"
    ]
   },
   {
@@ -1931,7 +2035,8 @@
    "url": "https://www.linkedin.com/jobs/view/4492625832",
    "first_seen": "2026-12-15T16:15:17+00:00",
    "searches": [
-    "strategy and operations@Madrid, Community of Madrid, Spain"
+    "strategy and operations@Madrid, Community of Madrid, Spain",
+    "business operations@Spain"
    ]
   },
   {
@@ -3355,6 +3460,286 @@
     "product manager@Kazakhstan [remote]"
    ],
    "remote": true
+  },
+  {
+   "id": "4502293763",
+   "title": "Product Manager, Integrated Gateways",
+   "company": "Global Payments Inc.",
+   "location": "Atlanta, GA",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502293763",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "product manager@Georgia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502298813",
+   "title": "Product Manager, Integrated Gateways",
+   "company": "Global Payments Inc.",
+   "location": "Alpharetta, GA",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502298813",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "product manager@Georgia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4497858958",
+   "title": "Senior Product Manager",
+   "company": "TriNet",
+   "location": "Atlanta, GA",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4497858958",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "product manager@Georgia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502671815",
+   "title": "Product Manager - AI Implementations",
+   "company": "Sage",
+   "location": "Atlanta, GA",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502671815",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "product manager@Georgia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501494992",
+   "title": "Senior Product Manager - Flow Studio",
+   "company": "Autodesk",
+   "location": "Georgia, United States",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501494992",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "product manager@Georgia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4495056526",
+   "title": "Senior Product Manager - Payment Success",
+   "company": "Sokin",
+   "location": "Belgrade, Serbia",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4495056526",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "product manager@Serbia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4486074653",
+   "title": "Senior Product Manager - Receive EMEA",
+   "company": "Sokin",
+   "location": "Belgrade, Serbia",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4486074653",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "product manager@Serbia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501488132",
+   "title": "Product Manager – AI, Software Engineering & Cloud Infrastructure",
+   "company": "UltaHost",
+   "location": "Belgrade, Serbia",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501488132",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "product manager@Serbia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4493942694",
+   "title": "Manager, Solutions Analysis",
+   "company": "Clarivate",
+   "location": "Belgrade, Serbia",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4493942694",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "product manager@Serbia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501497811",
+   "title": "Business Process Owner, Partnerships",
+   "company": "Sumsub",
+   "location": "Limassol, Limassol, Cyprus",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501497811",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "product manager@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502710272",
+   "title": "Business Analyst",
+   "company": "PRIMUS Global Solutions (PRIMUS UK & Europe)",
+   "location": "Nicosia, Cyprus",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502710272",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "product manager@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502682627",
+   "title": "Engineering Manager",
+   "company": "Finom",
+   "location": "Cyprus",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502682627",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "product manager@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500734185",
+   "title": "Senior Referral Programme Specialist",
+   "company": "Plum",
+   "location": "Nicosia, Nicosia, Cyprus",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4500734185",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "product manager@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500717316",
+   "title": "Sales Director CSM Caspian",
+   "company": "Veolia | Water Tech",
+   "location": "Almaty, Almaty, Kazakhstan",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4500717316",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "head of@Kazakhstan [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501485791",
+   "title": "Financial Controller",
+   "company": "ICAP People Solutions",
+   "location": "Nicosia, Cyprus",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501485791",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "head of@Cyprus [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4493685137",
+   "title": "LIDER DE PRODUCCION",
+   "company": "Hitachi Energy",
+   "location": "Dosquebradas, Risaralda, Colombia",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4493685137",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "head of@Armenia [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500773606",
+   "title": "Chief of Staff",
+   "company": "Michael Page",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4500773606",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4502788090",
+   "title": "VP of Operations",
+   "company": "Kiss My Apps",
+   "location": "Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502788090",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4501478133",
+   "title": "Asistente de Operaciones",
+   "company": "Fitness Park España",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501478133",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4501457936",
+   "title": "Sales Director",
+   "company": "Clear.",
+   "location": "Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501457936",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4500738474",
+   "title": "Director/a Comercial – Ingeniería y Servicios Industriales",
+   "company": "ISPROX",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4500738474",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4492480643",
+   "title": "Director, Strategy & Planning, Global Sales Go-to-market",
+   "company": "Cisco",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4492480643",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
   },
   {
    "id": "4501903465",
@@ -8406,19 +8791,30 @@
    "remote": true
   },
   {
-   "id": "4501745608",
-   "title": "Product Manager",
-   "company": "GamblingCareers.com",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4501745608",
-   "first_seen": "2026-12-13T07:59:59+00:00",
+   "id": "4502239845",
+   "title": "Consumer Deposits Senior Product Manager",
+   "company": "Truist",
+   "location": "Atlanta, GA",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4502239845",
+   "first_seen": "2026-12-16T08:40:16+00:00",
    "searches": [
-    "product manager@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain"
+    "product manager@Georgia [remote]"
    ],
-   "description": "As a Product Manager at Product Madness, you will bring a passion for gaming and a data-driven approach to creating engaging player experiences and delivering measurable business impact. You will build a deep understanding of player motivations, investigate performance trends, and turn opportunities into well-scoped product initiatives. Collaborating with a cross-functional team, you will guide features and improvements from discovery to release. You will use clear success metrics and structured experimentation to improve user interaction, commitment, and revenue generation. What You Will Do Handle the end-to-end lifecycle of assigned features and product initiatives—from conceptualisation and specification through launch and post-launch optimisation—while contributing to the broader product roadmap. Analyse player behaviour and in-game performance trends to diagnose performance shifts, measure feature health, and inform product decisions. Partner closely with our Player Insights team to conduct player research and UX studies, gathering qualitative findings to uncover friction points and discover new areas for product improvement. Define clear hypotheses and success metrics, design and implement A/B tests, and translate results into actionable iterations that improve engagement, retention, and monetisation. Translate quantitative and qualitative insights into clear product concepts, writing comprehensive PRDs with defined requirements, user flows, and acceptance criteria. Contribute to the balancing and tuning of feature economies, monitoring key economic levers and critical metrics to support healthy player progression and monetisation. Collaborate closely with Design, UX, Engineering, Data Science, and Game Operations to deliver timely, high-quality releases, balancing player value, business impact, and technical effort. Support the day-to-day operations of the live app, monitoring daily health metrics, triaging live issues, and coordinating across teams to ensure a smooth, uninterrupted player experience. Manage backend configurations and live feature rollouts, ensuring accurate setup and smooth deployment. Communicate product specs, priorities, trade-offs, and post-release insights clearly to peers and collaborators, fostering alignment and smooth delivery across the team. What We're Looking For Bachelor’s degree or equivalent practical experience, preferably in science, business, engineering, or an equivalent. Minimum 3 years of experience in product management, with a proven track record of delivering measurable impact in live consumer-facing digital products or services, preferably in free-to-play mobile gaming. Strong analytical and numerical skills, with proficiency in data visualisation tools (e.g., Looker, Tableau) and cohort analysis, alongside an understanding of A/B testing methodologies; basic SQL knowledge is a plus. Solid experience managing features through the full product lifecycle, from gathering player insights and writing detailed requirements through to launch and live optimisation. Demonstrable experience working with game or feature economies, using data and player insights to tune progression, engagement, or monetisation mechanics. Structured and organised thinker, able to break down ambiguous problems into clear, actionable product requirements and priorities. Proactive, evidence-led communicator who collaborates effectively across cross-functional teams to resolve blockers and drive features to completion. Technical comfort working with game configuration tools, understanding system constraints, and partnering with engineers to scope practical solutions. A continuous improvement attitude, with an eagerness to streamline product workflows and experience (or a strong interest in) leveraging AI tools to boost productivity and ways of working (nice to have). This job description may have been reviewed and enhanced using AI-assisted tools to improve clarity, consistency, and inclusivity. All final conte",
-   "criteria": {}
+   "remote": true
+  },
+  {
+   "id": "4501982058",
+   "title": "Chief Financial Officer (CFO) - Ship management company",
+   "company": "AIRecruitment",
+   "location": "Limassol, Cyprus",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4501982058",
+   "first_seen": "2026-12-16T08:40:16+00:00",
+   "searches": [
+    "head of@Cyprus [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4500908603",
@@ -9846,327 +10242,6 @@
    "remote": true
   },
   {
-   "id": "4457299638",
-   "title": "Senior Product Manager II - Platform",
-   "company": "Deel",
-   "location": "Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4457299638",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "senior product manager@Spain [remote]",
-    "product manager@Madrid, Community of Madrid, Spain"
-   ],
-   "remote": true,
-   "description": "Who We Are Is What We Do. Deel is the all-in-one payroll and HR platform for global teams. Our vision is to unlock global opportunity for every person, team, and business. Built for the way the world works today, Deel combines HRIS, payroll, compliance, benefits, performance, and equipment management into one seamless platform. With AI-powered tools and a fully owned payroll infrastructure, Deel supports every worker type in 150+ countries—helping businesses scale smarter, faster, and more compliantly. Among the largest globally distributed companies in the world, our team of 7,000 spans more than 100 countries, speaks 74 languages, and brings a connected and dynamic culture that drives continuous learning and innovation for our customers. Why should you be part of our success story? As the fastest-growing Software as a Service (SaaS) company in history, Deel is transforming how global talent connects with world-class companies – breaking down borders that have traditionally limited both hiring and career opportunities. We're not just building software; we're creating the infrastructure for the future of work, enabling a more diverse and inclusive global economy. In 2024 alone, we paid $11.2 billion to workers in nearly 100 currencies and provided healthcare and benefits to workers in 109 countries—ensuring people get paid and protected, no matter where they are. Our momentum is reflected in our achievements and customer satisfaction: CNBC Disruptor 50, Forbes Cloud 100, Deloitte Fast 500, and repeated recognition on Y Combinator's top companies list – all while maintaining a 4.83 average rating from 15,000 reviews across G2, Trustpilot, Captera, Apple and Google. Your experience at Deel will be a career accelerator. At the forefront of the global work revolution, you'll tackle complex challenges that impact millions of people's working lives. With our momentum—backed by a $17.3 billion valuation and $1 B in Annual Recurring Revenue (ARR) in just over five years—you'll drive meaningful impact while building expertise that makes you a sought-after leader in the transformation of global work. About The Role You'll own the Platform vertical for Deel. This covers identity and access management: authentication, authorization, role-based access control (RBAC), SSO, compliance, and identity verification. This is foundational infrastructure. Everything Deel does depends on it working. You'll need to be experienced in regulated and technical domains, pragmatic, and comfortable making trade-off decisions under pressure. The context Deel operates across 150+ countries with a complex global workforce. Platform layer sits underneath the entire business. You'll work with Compliance, Legal, IT, Access Management, and Data teams. Each has legitimate needs and priorities. Your job is to navigate those constraints and deliver strategies that work. You'll be designing for sophistication; how identity maps across different work contexts and use cases, how verification and compliance requirements translate into product flows and how to scale authentication and authorization across regions with different regulatory frameworks. What you'll do Define and own the roadmap for identity and access management Work across Compliance, Legal, IT, and Data to translate requirements into product decisions Design identity architecture that handles diverse user types and work contexts Develop identity verification and compliance strategies that scale globally Prioritize and manage competing stakeholder requests Own production stability and incident response for identity and access systems Break down complex technical and regulatory requirements into a shippable roadmap What we're looking for Must Have 5+ years of product experience in identity, security, or platform infrastructure Deep technical fluency in IAM, authentication, authorization, or related systems Strong filter for competing priorities. You can synthesize multiple stakeholder needs and come back wit",
-   "criteria": {}
-  },
-  {
-   "id": "4475996370",
-   "title": "Senior Product Manager - Growth",
-   "company": "Preply",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4475996370",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "senior product manager@Spain [remote]",
-    "growth product manager@Spain [remote]",
-    "product manager@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain"
-   ],
-   "remote": true,
-   "description": "We power people’s progress. At Preply, we create life-changing learning experiences. We help people discover the magic of the perfect tutor, build a personalized learning journey, and stay motivated to keep growing. We’ve reached unicorn status with a $150M Series D, accelerating our vision to transform education. Today 150,000+ tutors teach 90+ languages to learners in 180 countries - and we’re only getting started. Our philosophy internally mirrors how we think about our product: human-led and AI-enabled. Our people bring the creativity and judgement to decide which challenges to tackle and what to build, while our AI-native practices help us move faster. Joining Preply means building a platform that connects millions of learners and tutors around the world, so more people can turn learning into progress. Meet the team! As a product team, our goal is to improve the life of our students and our tutors, drive amazing learning outcomes for our learners and enable our tutors to financially thrive through the platform. And we want to do this all while generating business value for Preply so we can help even more people! We strongly believe that we can't achieve business success without our students' and tutors' success. What you’ll be doing: Own the full product lifecycle for a key area of our platform: from discovery and definition to delivery and continuous improvement. You’ll be responsible for ensuring each phase delivers value to both our users and the business. Define and evolve the product strategy, and roadmap: aligning broader business goals, customers, data, and internal stakeholders to set a clear direction and bring teams together to deliver on it. Partner closely with engineering, design, and the business to build and ship high-impact features. You’ll facilitate collaboration across disciplines, ensuring the right problems are solved with scalable, user-centered solutions. Prioritize initiatives effectively: making tough trade-offs, clearly articulate the reasoning behind prioritization, and ensure focus on the highest-leverage opportunities. Leverage qualitative and quantitative insights to inform product decisions: design and interpret experiments, conduct user research, and dig into data to validate hypotheses and identify areas for improvement. Define, track, and communicate product success metrics: using them to guide learning and continuous iteration, celebrate wins and drive learnings for future product improvements. Act as the internal champion for your product area: developing deep subject matter expertise and ensuring visibility and understanding of your product’s impact across the company. Help shape Preply’s growth by owning product challenges that make a difference for learners, tutors, and our business. Our Growth teams include LTV Expansion, focused on helping learners get more value from Preply and keep learning for longer, and Tutor Content, focused on helping learners discover and trust the right tutor through richer content and more personalized experiences. What you need to succeed: Experience in Senior Product Management positions, in rapid-growth or evolving environments, where adaptability and focus are key. Ability working with data and metrics, using analytical thinking to inform decisions and identify opportunities for improvement. Comfortable being hands-on and collaborative, able to contribute directly to product development while also thinking strategically across the product lifecycle. A strong sense of empathy for customers, using deep user understanding to inform and shape product direction. Effective communication and collaboration skills, with the ability to work well across teams and bring people along in the decision-making process. An eye for good design and user experience, and a desire to help create products that are not just functional but genuinely delightful to use. Curiosity about growth challenges across the learner and tutor journey. Experience in marketplaces, subscripti",
-   "criteria": {}
-  },
-  {
-   "id": "4485214379",
-   "title": "ERP Product Manager",
-   "company": "Sage",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4485214379",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "senior product manager@Spain [remote]",
-    "product manager@Barcelona, Catalonia, Spain"
-   ],
-   "remote": true,
-   "description": "We're looking for an experienced ERP Product Manager to join the Sage X3 team and help shape the product strategy for manufacturing and distribution customers. This is a senior individual contributor role for someone who combines strong ERP knowledge with solid exposure to manufacturing or distribution business processes - and who can translate that expertise into compelling product direction and market-facing vision. Sage X3 is an AI enabled cloud ERP solution designed for product-centric businesses: manufacturers, distributors, and the complex operational environments in between. It is a strategically important part of Sage's portfolio, and we have clear ambitions to lead on AI, automation, and time-to-value for our target segments. You will help make that ambition real - working across product strategy, roadmap, customer insight, and partner relationships to ensure Sage X3 stays ahead in its market. 💻/🏡 This is a hybrid role working 3 days a week in our Barcelona office. First 90 Days 30 Days: Immerse yourself in Sage X3: its current capabilities, roadmap, customer base, and competitive positioning in the manufacturing and distribution space. Build relationships with Product Delivery, Product Marketing, country sales teams, and key partners. Develop a clear picture of where the product is strong, where the gaps are, and where the biggest market opportunities lie. 60 Days: Begin contributing actively to product planning and roadmap discussions. Engage directly with customers and partners to gather insight and validate priorities. Start articulating your initial point of view on where Sage X3 should focus its manufacturing and distribution strategy, and how AI and automation capabilities can be positioned to drive differentiation. 90 Days: Own the manufacturing and distribution product vision for Sage X3. Your roadmap is defined, communicated, and aligned with key stakeholders across Product, Marketing, and Sales. You are the recognised internal and external voice of Sage X3's manufacturing and distribution strategy, contributing to customer conversations, partner discussions, and industry-facing activity. Meet the Team You'll join the Sage X3 Product Management team, working in close partnership with Product Delivery, Product Marketing, Growth managers, and country sales and marketing organisations. You'll also engage regularly with third-party integration partners and independent software vendors who extend the Sage X3 ecosystem. This is a cross-functional, influence-led role. You'll be the connective tissue between market insight, customer need, and product capability - bringing stakeholders together around a coherent strategy and ensuring Sage X3's manufacturing and distribution proposition is compelling, well-articulated, and commercially grounded. How Success Will Be Measured Growth in category ARR and new customer acquisition volume and value Customer NPS and retention and renewal rates within the manufacturing and distribution segment Quality, consistency, and timeliness of roadmap communication and change management Strength of partner and stakeholder relationships across the ecosystem Sage X3's competitive positioning and profile in the manufacturing and distribution market Qualifications Demonstrable ERP product management, implementation, or sales experience - with a strong understanding of how ERP solutions serve the needs of manufacturing and/or distribution businesses Solid knowledge of manufacturing or distribution business processes: production management, supply chain, inventory, operations, or adjacent domains Experience working in Agile product management and development environments Commercial acumen and experience bringing cloud technology products to market Strong analytical skills - able to identify market opportunities, interpret customer insight, and make well-reasoned product decisions Excellent communication and stakeholder management skills - able to represent Sage X3 internally and externally wit",
-   "criteria": {}
-  },
-  {
-   "id": "4436655720",
-   "title": "Director, Product Management",
-   "company": "ADP",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4436655720",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "head of product@Spain [remote]",
-    "chief product officer@Spain [remote]",
-    "head of product@Barcelona, Catalonia, Spain"
-   ],
-   "remote": true,
-   "description": "Location: Milan or Barcelona ADP is looking for a Director of Product Management to lead our product business across Southern Europe. This is a critical leadership role at the intersection of global platform strategy and local market execution, with accountability for driving growth, adoption, and client value across Spain, Portugal, and Italy. You will operate as the regional product leader, owning product-market fit and business outcomes in your markets while shaping and influencing ADP’s global HCM platform. This role requires strong product judgment, commercial acumen, and the ability to lead in a complex, matrixed, multinational environment. What you’ll do Own business outcomes Drive product-market fit, growth, and profitability across Southern Europe Share accountability with regional leadership for revenue, adoption, client retention, and NPS Act as the voice of the market, ensuring product investments translate into measurable business impact Lead product strategy in a global platform model Own the regional product strategy and roadmap, aligned with ADP’s global platform direction Drive two-way influence, embedding regional needs into global roadmaps while scaling global capabilities locally Make trade-offs between standardization and localization, balancing platform consistency with market competitiveness Drive AI-enabled product innovation Lead the development of AI-powered product experiences, embedding automation and intelligence into core HR and payroll workflows Partner with Engineering, AI, and UX to productize agentic capabilities at scale Ensure solutions meet enterprise standards for security, compliance, and data governance Build and lead a high-performing product organization Lead, coach, and develop a team of Product Managers across the region Establish strong product management practices, including discovery, prioritization, and outcome measurement Build a culture of ownership, accountability, and continuous improvement Deliver at scale Own end-to-end delivery outcomes, from discovery through launch and market adoption Ensure execution excellence, balancing speed, quality, and scalability Drive alignment across Product, Engineering, Sales, and Client Success Act as an executive product partner Engage directly with enterprise clients, partners, and senior stakeholders Shape demand and validate strategy through deep customer insight Represent the region in global product forums and leadership discussions To succeed in this role Proven experience owning regional or multi-market product portfolios with measurable business impact Strong track record of delivering growth, adoption, and customer value in enterprise environments Experience operating in a global product organization with local market adaptations Deep understanding of complex, regulated domains (HR tech, payroll, or adjacent industries preferred) Demonstrated ability to lead through influence in matrixed organizations Strong commercial acumen and executive stakeholder management skills Experience driving or contributing to AI-enabled product innovation is a strong advantage Fluent in English; advanced in Italian and/or Spanish You’ll love working here because you can Shape the product strategy of a critical region within a global product management team Operate autonomous with real business ownership and visible impact Work on AI-driven product innovation at enterprise scale Lead and grow a high-impact product organization in an international environment Base salary offers for this position may vary based on factors such as location, skills, and relevant experience. Some positions may include additional compensation in the form of variable pay. The full-time compensation for this role is EUR79400 - EUR171400 / Year (gross). Livello contrattuale: Dirigente del terziario, della distribuzione e dei servizi What are you waiting for? Apply today! Find out why people come to ADP and why they stay: https://youtu.be/ODb8lxBrxrY (ADA version: https://youtu.",
-   "criteria": {}
-  },
-  {
-   "id": "4474831368",
-   "title": "Senior Pricing & Commercial Manager - Russian Speaker",
-   "company": "SITA",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4474831368",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "pricing@Spain [remote]",
-    "pricing@Barcelona, Catalonia, Spain",
-    "commercial excellence@Spain"
-   ],
-   "remote": true,
-   "description": "Overview WELCOME TO SITA At SITA, we keep airports moving, airlines flying smoothly, and borders open. Our technology and communication innovations power the success of the global air travel industry. You'll find us in 95% of international airports, working closely with over 2,500 transportation and government clients. Each partnership brings unique challenges, and we thrive on delivering fresh solutions and cutting-edge tech to keep operations running like clockwork. We don't just move the world forward-we're proud to be recognized as a Great Place to Work ® by 79% of our employees and certified in most of our growing locations. Here, we feel empowered, supported, and inspired to grow. Are you ready to love your job? The adventure begins right here, with you, at SITA. About The Role & Team The Senior Pricing & Commercial Manager is responsible for the commercial management of complex, tailored, standard renewal and Pre-sales business deals. The role provides independent oversight of commercial activities, policy and process in support of renewal and Pre-sales standard business opportunities, ensuring financial profitability, compliance with financial and business objectives, and sustainable business growth. As Senior Pricing & Commercial Manager you will not only bring expertise in Commercial Pricing, Commercial Strategy and Financial Modelling, but also play a critical role in driving transformation and innovation within Europe Business Unit. Being able to successfully support Europe Business Unit wider vision, it requires the ability to have Entrepreneurial Mindset and Customer-Centric Thinking WHAT YOU’LL DO Commercial Strategy & Deal Leadership Lead the commercial strategy for complex renewal and Pre-sales business opportunities, including deal structuring, pricing, negotiations, risk assessment, and competitive positioning. Act as a trusted advisor to internal stakeholders, ensuring commercial viability, governance compliance, financial discipline, and business growth. Pricing, Financial Modelling & Profitability Own pricing strategies, market benchmarking, financial modelling, and business case development to maximize profitability and long-term value. Analyze financial performance, cash flow, CAPEX, risks, and commercial trade-offs to support informed decision-making and sustainable contract outcomes. Commercial Review, Risk & Governance Evaluate commercial structures, contractual terms, regulatory requirements, and delivery considerations to ensure commercially sound opportunities. Identify and mitigate commercial, financial, contractual, and operational risks while ensuring compliance with governance, approval frameworks, and company policies. Negotiation & Customer Engagement Lead negotiations for complex commercial agreements, balancing customer value, profitability, and risk throughout the contract lifecycle. Represent commercial interests in customer and executive-level discussions, providing clear recommendations on pricing, terms, and strategic positioning. Cross-Functional Collaboration Partner with Sales, Bid Management, Finance, Legal, Procurement, Technical, and Delivery teams to develop competitive, executable, and profitable proposals. Align commercial strategies with technical solutions, contract requirements, and business objectives while contributing to best-practice improvements. Leadership & Team Contribution Serve as a senior commercial point of contact, providing guidance, coaching, and knowledge sharing on complex opportunities and commercial best practices. Demonstrate leadership, accountability, stakeholder management, and ownership while fostering collaboration and commercial excellence across the team. Who You Are Entrepreneurial Mindset : Identify and develop Pre-sales business opportunities through strong commercial and technical expertise and drive innovative deal structures and provide guidance on complex commercial opportunities. Customer-Centric Thinking: Develop customer-focused solutio",
-   "criteria": {}
-  },
-  {
-   "id": "4491947264",
-   "title": "France Growth Strategy",
-   "company": "Fever",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4491947264",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "head of monetization@Spain [remote]",
-    "head of growth@Spain [remote]",
-    "head of growth@Madrid, Community of Madrid, Spain"
-   ],
-   "remote": true,
-   "description": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. Every month, our platform inspires over 300 million people in +55 countries (and counting) to discover unforgettable experiences while also empowering event creators with our data and technology, helping them scale, innovate, and enhance their events to reach new audiences. Our results? We’ve teamed up with major industry leaders like Netflix, F.C. Barcelona, and Primavera Sound, presented international award-winning experiences, and are backed by several leading global investors! Impressive, right? To achieve our mission, we are looking for bar-raisers with a hands-on mindset who are eager to help shape the future of entertainment! Ready to be part of the experience? Now, let’s discuss this role and what you will do to help achieve Fever’s mission. Meet the Team Growth is the team responsible for promoting the Fever business plan across all Markets and ensuring that our Partners perform as expected, helping them grow within Fever. Our decisions are data-driven from the highest to the lowest strategy level, allowing us to fully understand the Fever business model and how we can leverage this to interact with every single team within the company to grow the business in the expected direction The Role Enhance the overall company performance across different business units Own full responsibility for the decisions taken by the growth team in your business line Define and establish new growth strategies to improve key business metrics Implement end-to-end solutions and projects with high-impact Work with people and projects across all different markets and teams, in a big international atmosphere (up to 40 countries) Report directly to the global growth direction Who You Are +6 years of experience in an analytics & business role. Proven experience in building trust to effectively lead teams or key projects You have an Engineering bachelor's (Civil, Industrial, Telecommunications, or Aeronautics) or a Maths / Statistics / Data Analytics / Strategy background. Data-driven person who brings numbers to strategic and business decisions Excellent interpersonal skills with the ability to work successfully across many disciplines departments and business cases Advanced English speaker. Other languages are a plus. Proactive problem-solver and an opportunities-seeker Why You'll Love it Here Have a real impact on the company's growth and evolution. Excellent working conditions with a location in the heart of the Madrid scene. Home-office friendly Great work environment with a young, international team of talented people to work with. 40% Discount on all events on Fever. Health insurance and other benefits such as Flexible remuneration with a 100% tax exemption through Cobee. English Lessons We have free food, drink, and fruit at the office! Possibility to receive in advance part of your salary by Payflow Gympass Membership Thank you for considering joining Fever. We cannot wait to learn more about you! If you want to learn more about us: Fever's Blog | Tech.Eu |TechCrunch Fever is committed to creating an inclusive and diverse workspace where everyone's background and ideas count. Our main goal is to find the best possible talent regardless of place of birth, racial or ethnic origin, gender, gender identity, religion, opinion, sexual orientation, disability, pregnancy, marital status, age or caring responsibilities. We encourage everyone to apply! If you require any kind of accommodation during the selection process please contact our Talent team so we can help you by providing a welcoming and seamless journey. If you want to know more about how Fever processes your personal data, click here Fever - Candidate Privacy Notice",
-   "criteria": {}
-  },
-  {
-   "id": "4501738217",
-   "title": "Growth Product Manager",
-   "company": "Symmetry",
-   "location": "Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4501738217",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "growth product manager@Spain [remote]",
-    "product manager@Madrid, Community of Madrid, Spain",
-    "growth product manager@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "We are looking for a Product Manager to own viral growth at Symmetry. Fully remote. Full time. Priority search. Symmetry is a gym training app for iOS and Android: workout tracking, guided plans, AI routines, ranks, streaks and a social side. We have more than 3 million downloads and more than 50,000 paying subscribers, most of them in Spain and Latin America, and we are growing in English-speaking markets. We hire for potential and for what you have built, not for years of experience. The role You will own viral growth, working directly with the CPO and the CEO. You are a complete PM who can also move distribution: you design the loops that make one user bring another (sharing, referrals, content, the social side of the app) and combine them with marketing channels to raise ARPU and ARR. You decide what gets built and why, and you are measured on whether viral growth, activation, retention and monetization move. This is not project management. You form a data-backed hypothesis, ship the smallest thing that tests it with your engineers and designer, read the results honestly and decide whether to double down or stop. Then you start again, faster than last time. What you will do Design viral loops inside the app: sharing, invites, challenges and the social side. Mix product and marketing channels: referrals, content, creators, paid, ASO and partnerships, measured by ARPU and ARR. Run several A/B experiments at once, with a clear hypothesis, a defined metric and an honest read of the results, including the ones that lose. Work inside the funnel: acquisition, activation, retention, monetization and cohorts. Decide with engineering and design what gets built and how it looks and feels. Talk to users constantly through session recordings, reviews and interviews. Use AI as your everyday tool for research, analysis, specs, data and prototypes. Share what you learn, fast and in writing. What weighs most You have grown a social product: a social network, a community or an app that grows because its users bring others. Tell us which numbers you moved and what the product behind them was like. You have combined product and marketing channels to raise ARPU or ARR. Tell us what you moved and by how much. Also required A strong interest in consumer apps. Things you have built: apps, side projects, tools or a small business. Share the link in your application. Very fast learning. Tell us something you knew nothing about six months ago and are proficient at today. Product judgment. Share three products you think are excellent and explain exactly why. Acting on feedback the same day you receive it. Comfort with data: funnels, cohorts, statistical significance, ARPU, ARR and decisions under uncertainty. Daily use of AI tools in your work, and a record of finishing what you start. Nice to have, not required Having helped a consumer app grow from thousands to millions of users. Subscription monetization: paywalls, pricing, free trials and lifetime value. A technical background, or experience building AI features into consumer products. Experience with fitness, health, wellness or lifestyle products. How we work Real autonomy, no fixed hours and very few meetings: one weekly post-mortem, one 15-minute daily standup and one monthly company review. The rest of your calendar is yours. We give direct, immediate feedback, keep a high bar and evaluate by results. What we offer Competitive salary with a results bonus. We share the range in the first interview. Equity: real ownership in the company. Fully remote work, no fixed hours. Direct coaching from the leadership team. The process Application, a 15-minute culture fit call, an async case study at your own pace and a final interview with the CPO. We reply to everyone, whether you advance or not. If you have grown something, include it in your application. It tells us far more than a CV.",
-   "criteria": {}
-  },
-  {
-   "id": "4501702763",
-   "title": "Founding Growth Hacker (Madrid)",
-   "company": "Luci",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4501702763",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "founding team@Spain [remote]",
-    "founder associate@Spain"
-   ],
-   "remote": true,
-   "description": "Buscamos a quien haga crecer Luci con sus propias manos. De punta a punta. En Luci estamos cambiando la forma en la que se compra una casa en España. Es la decisión económica más importante en la vida de una persona, y hoy sigue siendo un proceso lento, opaco y pensado para quien vende. Nosotros lo estamos construyendo del lado del comprador, de la búsqueda a la firma, con una ambición clara: revolucionar el mercado inmobiliario . Y ya no somos una idea: tenemos producto en el mercado, clientes pagando y compras reales que ocurren gracias a nosotros. Estamos en pleno despegue , con una ronda de inversión en curso, y este es el momento de entrar. No empiezas de cero. Hoy Luci tiene: Más de 90.000 seguidores entre todas las plataformas Más de 130 millones de impresiones en 2026 Más de 50 piezas de contenido a la semana 2.000 € al mes de inversión en Meta Ads Buscamos a quien coja esa base y la convierta en compradores. 🎯 Tu rol Vas a ser el dueño del crecimiento de Luci: del contenido al funnel. Es un rol de hacer: creas, pruebas, mides y decides tú, cada semana. Toda la compañía se mide con una sola métrica: el match , una compra que ocurre gracias a Luci. Tu trabajo es entender quién es nuestro comprador, hablarle con el mensaje correcto y traerlo hasta ahí. Trabajarás codo a codo con el CEO. Te damos el objetivo, todos los datos y libertad para encontrar el cómo. 🛠️ Qué harás 1 · Estrategia de contenido que convierte Decidir qué contenido, qué mensajes y qué canales llevan a un comprador a dar el siguiente paso en nuestro proceso comercial Generar clientes para nuestro Personal Shopper : llenar cada semana la agenda de compradores que quieren que les acompañemos Entender a nuestro comprador ideal y probar estrategias nuevas cada semana. Quedarte con lo que funciona y matar lo que no 2 · Creación de contenido de principio a fin Crear tú mismo el contenido: guion, grabación, edición y publicación En redes (Instagram, TikTok, LinkedIn) y también en otros canales: campañas de pago, email, WhatsApp y landings Mantener el ritmo de publicación y subir el listón de cada pieza 3 · Medición y seguimiento de KPIs Llevar al día los números que importan: contenido creado, impacto, leads generados y conversión en cada paso del funnel Saber en todo momento dónde se pierde la gente y por qué Decidir cada semana con esos datos qué se repite, qué se cambia y qué se corta 💡 Qué buscamos Piensas el contenido como estrategia de conversión , no como publicaciones sueltas Creas contenido tú solo, del guion a la publicación , y puedes enseñarlo Mides lo que haces : te manejas con KPIs y montas tus propios cuadros de mando Has hecho crecer algo tú mismo (un producto, una cuenta, una comunidad, un negocio) y puedes enseñar los números Criterio : sabes qué probar primero, cuándo insistir y cuándo parar Experiencia con Meta Ads y redes de formato corto; se valora usar IA para ir más rápido Hambre y recursos : si no existe, lo montas Español nativo o bilingüe 🏢 Cómo trabajamos Madrid (presencial) : creemos en trabajar juntos, cerca del producto y del equipo Nos movemos rápido : decidimos, probamos y publicamos mejoras cada semana Directamente con el CEO, sin capas ni burocracia: aquí se viene a hacer que las cosas pasen Objetivos claros y libertad total de ejecución Exigencia alta y confianza total: cada uno responde de lo suyo 🚀 Qué ofrecemos Fijo + equity : entras en el equipo fundador El momento exacto : una startup en pleno despegue, con nuevas líneas de negocio lanzándose. El sitio donde más se aprende Ownership real del crecimiento de una startup con tracción IA aplicada al marketing desde el primer día Recorrido: si lo haces crecer, creces con él 📩 Cómo aplicar Envíanos tu perfil (CV o LinkedIn) a yasir.valdivieso@aura-app.es con algo que hayas hecho crecer tú y sus números . Si al leer esto has pensado «esto es para mí», escríbenos.",
-   "criteria": {}
-  },
-  {
-   "id": "4501727331",
-   "title": "Founding Associate | Business (Madrid)",
-   "company": "Luci",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4501727331",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "founding team@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4501378493",
-   "title": "Руководитель",
-   "company": "Brunello by Kats",
-   "location": "Marbella, Andalusia, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4501378493",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "chief operating officer@Spain [remote]"
-   ],
-   "remote": true,
-   "description": "Руководитель строительной компании (General Manager) — NOBRE / Brunello Group, Марбелья Brunello Group — группа компаний на Коста-дель-Соль, которая ведёт проекты премиальной недвижимости под ключ: архитектура и дизайн, строительство и ремонт, комплектация интерьеров мебелью и материалами европейских фабрик. Мы ищем руководителя для нашей строительной компании NOBRE. Он возьмёт на себя полное управление направлением строительства и ремонтов и будет развивать его вместе с собственником. Задачи: операционное управление компанией: объекты, прорабы, подрядчики и субподрядчики; контроль сроков, бюджета и качества на всех объектах; сметы и коммерческие предложения, участие в переговорах с клиентами; построение процессов: этапы работ, приёмка, отчётность, работа в CRM и системе управления проектами; подбор, обучение и мотивация команды; взаимодействие с архитекторами, дизайнерами и отделом комплектации группы; финансовый результат направления: маржинальность, план-факт, платёжная дисциплина; работа с лицензиями, разрешениями и нормами строительства в Испании. Требования: опыт руководства строительной или ремонтной компанией либо крупным строительным направлением от 5 лет; опыт в жилой недвижимости премиум-сегмента (виллы, апартаменты, реконструкции); умение управлять несколькими объектами одновременно и по цифрам: бюджет, сроки, маржа; знание строительных технологий и материалов, умение читать проектную документацию; опыт найма и управления командой и подрядчиками; языки: [русский/украинский, испанский — рабочий уровень, английский — желателен]; знание рынка Испании и Коста-дель-Соль будет большим плюсом. Мы предлагаем: руководящую позицию с прямым подчинением собственнику и реальными полномочиями; проекты высокого уровня для международных клиентов; поддержку группы: архитектура, дизайн, комплектация, маркетинг, финансы; официальное оформление в Испании, офис в Пуэрто-Банусе, Марбелья. Как откликнуться: отправьте резюме и 2–3 примера реализованных объектов на interiors@brunello.es или в личные сообщения с пометкой «Директор NOBRE». #вакансия #строительство #директор #Марбелья #Испания #недвижимость #generalmanager #construction",
-   "criteria": {}
-  },
-  {
-   "id": "4493259321",
-   "title": "General Manager, Communication, Media, Entertainment, and Technology",
-   "company": "Toptal",
-   "location": "Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4493259321",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "VP sales@Spain [remote]",
-    "head of GTM@Spain [remote]",
-    "head of business development@Spain",
-    "head of growth@Madrid, Community of Madrid, Spain",
-    "general manager@Madrid, Community of Madrid, Spain",
-    "business unit director@Spain",
-    "general manager@Spain",
-    "country manager@Spain",
-    "head of growth@Spain [remote]",
-    "head of sales@Madrid, Community of Madrid, Spain"
-   ],
-   "remote": true,
-   "description": "About Toptal Toptal is a global network of top talent in business, design, and technology that enables companies to scale their teams, on-demand. With $200+ million in annual revenue and team members based around the globe , Toptal is the world’s largest fully remote workforce. We take the best elements of virtual teams and combine them with a support structure that encourages innovation, social interaction, and fun. We see no borders, move at a fast pace, and are never afraid to break the mold. Job Summary: As the General Manager for Communication, Media, Entertainment, & Technology (CMET) at Toptal, you will be the visionary architect of our growth strategy in this dynamic industry. We’re seeking a hands-on leader with an entrepreneurial spirit who can inspire and scale a world-class team to drive exponential growth in our enterprise customer base. In this high-impact role, you will collaborate with Senior Leadership to unlock transformative market opportunities and identify the highest-potential avenues for value creation. Your strategic insight and foresight will be pivotal in shaping the future of Toptal’s presence in the CMET landscape. You will lead from the front, rolling up your sleeves to work directly with your sales team in forging and nurturing relationships with Fortune 500 companies. Your ability to strategically target and close deals will be integral to our success, positioning Toptal as a leader in the industry. If you are a strategic thinker with a passion for driving growth, a knack for crafting compelling strategies, and the ability to execute at the highest level, we want to hear from you. This is a remote position. Resumes and communication must be submitted in English. Responsibilities: The following information is intended to describe the general nature and level of work being performed. It is not intended to be an exhaustive list of all duties, responsibilities, or required skills. Define strategy & execute tactics to acquire key target prospects while deepening strategic relationships with CMET portfolio clients. Cultivate relationships with Senior leaders at accounts in your team’s portfolio. Leverage your professional network connections to expand reach within your industry. Develop hypotheses to drive the team’s Go-to-Market Strategy and expand Toptal’s presence within Communication, Media, Entertainment, & Technology. Develop & prioritize industry-specific offerings in alignment with Category Service Leaders Evaluate and evolve the team’s short-, medium-, and long-term plan to establish Toptal as the leading provider of professional services in the enterprise space. Develop account prioritization criteria and work with members of the team to optimize account portfolios and engagement strategies. Develop account plans and relationship maps by leveraging industry insights. Lead a team of experienced Sales & Client Services professionals to expand Toptal’s professional services market share within the Communication, Media, Entertainment, and Technology industries. Regularly meet with Sales Director & CMET team members to review KPIs, provide guidance to increase deal velocity, evaluate performance, and develop coaching plans. Lead with both inspiration and accountability, establishing clear performance standards, providing direct feedback in real time, and driving execution through focused, consistent coaching. Actively recruit new members to join our rapidly growing team In the first week, expect to: Onboard and integrate into Toptal. Learn Toptal’s model, our value proposition, and our story. Learn our sales method and our selling process. Meet the team and understand targets and goals. In the first month, expect to: Build your initial GTM strategy for CMET in partnership with Services GMs, iterating based on feedback from clients while exercising discretion and independent judgment. Get up to speed on your industry territory and understand priority focus areas at the portfolio level Develop a per",
-   "criteria": {}
-  },
-  {
-   "id": "4501729338",
-   "title": "Project Manager – Healthcare & Pharma",
-   "company": "Ailin.health",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4501729338",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "launch manager@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4484969909",
-   "title": "Product Manager Connect: integrations, API & AI (Barcelona)",
-   "company": "Skello",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4484969909",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "product manager@Barcelona, Catalonia, Spain",
-    "head of product@Barcelona, Catalonia, Spain"
-   ],
-   "description": "🌰 About Skello Skello is the AI-powered HR management solution for frontline teams. HR tools were designed for offices, yet 55% of the workforce works on their feet and deserves technology built for the field. Our mission is to make their day-to-day better. For managers and HR leads, Skello offers seamless management from hiring to payroll: our AI automates time-consuming tasks so they can anticipate and oversee while staying fully in control. For teams, Skello guarantees a transparent, collaborative experience from day one. In July 2026, we reached a major milestone by announcing a €200M funding round to accelerate our growth. After 10 years of listening to our customers, this new chapter reflects our conviction: technology should support and simplify work, never replace people. Our ambition is to become the go-to AI HR management solution for every frontline team in Europe. 🚀 🚀 Skello in numbers 7 key sectors: hospitality, restaurants, retail, healthcare, construction, industry, services 30,000 companies trust Skello today 700,000 employees use Skello every day 400+ people on the Skello team 3 European hubs: Paris, Lille and Barcelona 💙 Our culture We know that to achieve our mission, we have to live our values every day: SHIFT. 💡 Set the bar higher every day 🤝 Have each other’s back 🚀 Imagine tomorrow, start today 👟 Focus on customers first 😄 Take work seriously, not ourselves 🧭 Context At Skello, connectivity is at the heart of our strategy: connecting Skello to our customers' ecosystem (payroll, HRIS, POS), and making Skello the center of that ecosystem. With MCP and AI, it also means building tomorrow's Skello, a product that our customers' tools and AI assistants drive directly. We've also changed the way we build: an AI-augmented product and tech team, where specs, analyses, prototypes and part of development rely on agents. 🎯 Your missions You lead Connect, with a team of Engineering Builders and TPMs augmented by AI. You own the Connect vision and roadmap: the Skello API as a product, our payroll, HRIS and POS integrations, and our integration partners (including Kombo). You move forward both the foundations and the integrations that need to go fast. One goal: connect our customers in days rather than quarters, and industrialize what needs to be. You make trade-offs under constraints between customer requests, business stakes and foundational work, and you make the call. You manage the relationship and roadmap with our integration partners, and you work with the team building the Skello MCP. What We're Looking For At least 4 years of Product Management experience, ideally in B2B SaaS. Strong business sense: you've already owned a product decision and know how to size its impact. Technical appetite: you understand an API and a data model, and you read code or can get up to speed quickly. No need to be an engineer, or to have been an API PM before. AI in your daily work: you prototype, automate, put agents to work, and keep a critical eye on what they produce. You make the call: you look for the right level of information, you decide and you own disagreement. You enjoy getting your hands dirty as much as shaping the vision. Professional English: fluent, written and spoken. Big plus You've worked on payroll, HR, time management or scheduling products (SaaS vendor or internal team). You know the business rules that come with them and the reality on the ground. Nice to have You've already worked on APIs, a platform or integrations. You know POS software or partner ecosystems. Spanish or French. 📍 Location : based in our Barcelona office, with 1 remote day per week. What You’ll Find At Skello 🙌 🤑 Compensation : Depending on level 🏢 Hybrid setup : 4 days a week at the office, 1 day remote 🍔 Meal vouchers with Pluxee 🩺 Health insurance with Alan 🌴 5 extra days off (Very Relaxing Days) 🌆 Modern, central offices (WeWork) with an amazing rooftop, game areas and weekly happy hours ☕ Free fruit and coffee at the office 🍕 Monthly ",
-   "criteria": {}
-  },
-  {
-   "id": "4501700728",
-   "title": "GTM Strategy & Operations Associate",
-   "company": "Prosper AI",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4501700728",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "revenue operations@Barcelona, Catalonia, Spain",
-    "GTM@Barcelona, Catalonia, Spain",
-    "founder associate@Spain",
-    "GTM transformation@Spain"
-   ]
-  },
-  {
-   "id": "4491147668",
-   "title": "Senior Operations Manager (Supply Chain & Fulfillment), Physical Products",
-   "company": "Codeway",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4491147668",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "business operations@Spain",
-    "head of operations@Barcelona, Catalonia, Spain"
-   ],
-   "description": "About Codeway Codeway builds category-leading consumer AI apps on mobile and web, at global scale. 600M+ downloads. 60+ apps. 400+ builders across Barcelona and İstanbul. Completely bootstrapped. No board. Profitable since year two. Small teams move faster than big ones. But they need big resources to win at scale. Nobody starts from zero. The problem decides the solution, not us. We turn category wins into six focused vertical companies: Wishlabs (AI Creativity), Wellture (Wellness), Learna (Language Learning), Sparked (Education), Cosmic Jam (Physical Products) and Catalyst Apps (Utilities & Productivity). Each has full ownership and the depth to go further than anyone else in its space. Codeway HQ powers them all. One platform. One team that finds and grows builders. One set of guardrails. Every idea born here starts with an unfair advantage: the platform, the people, and the profits of every product before it. That's the system. Turns out you can do both. Move like an indie. Hit like a giant. About The Role Codeway is bringing what it does best > consumer apps people love > into hardware. Cosmic Jam team creates connected devices, each paired with its own app and membership, and sells them direct to consumers in the US. You'll own everything between the factory and the customer's hands: manufacturing, inbound logistics, inventory, fulfillment, returns and customer care. You'll make every step reliable, measurable and ready to scale with each new device we add. You'll work closely with product, engineering, growth and our manufacturing partners, and you'll lead a hands-on operations team. This role is for operators who want to own the whole chain. People who are as comfortable on a factory floor as in a spreadsheet. Who fix root causes, not just tickets. Who know that delivery, unboxing and returns are part of the product. Every device we add makes the chain longer. You'll make it stronger. What You'll Do Own the full journey of every device, from the production line to the customer's door. Manage our manufacturing partners, from purchase orders and production follow-up to quality control and defect resolution. Run inbound logistics into the US, including freight, customs, duties and product compliance. Plan inventory so we never run out and never sit on too much. Manage our fulfillment partners and hold them to clear standards on speed, accuracy and cost. Build returns, warranty and refurbishment flows that protect both the customer experience and our margins. Set up customer care that scales, with the right tools, standards and escalation paths. Track and report the numbers that matter, from landed cost and cost to deliver to return, defect and on-time delivery rates. Lead and grow a hands-on operations team. What You'll Bring You've run operations for a direct-to-consumer hardware or consumer electronics brand, ideally from its earliest orders. You've worked directly with contract manufacturers in China and brought products into the US, end to end. You've managed US fulfillment partners and direct-to-consumer delivery day to day. You've built or run returns and warranty processes for consumer devices. You're fluent in landed cost, duties and shipping terms. You're hands-on, and you'd rather fix a problem than write a memo about it. You communicate clearly in English and stay calm when plans change. You're happy to travel to our manufacturing partners in China a few times a year. NICE TO HAVE Mandarin. Experience with devices sold alongside a subscription. Experience with marketplace or retail channels. Experience leading a small team. What We Offer Competitive Compensation. Because great work deserves great pay. Full Private Health Insurance. Unlimited coverage. Free Breakfast & Lunch. Every day at Codebrew, our in-office coffee shop, with barista coffee and healthy snacks all day long. Meal & Transport Support. Monthly compensation that actually covers a proper lunch and your daily commute. A Top-Notch Office. In the ic",
-   "criteria": {}
-  },
-  {
-   "id": "4490324569",
-   "title": "Associate Director Sales, EMEA",
-   "company": "IDEXX",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4490324569",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "head of sales@Barcelona, Catalonia, Spain",
-    "sales director@Barcelona, Catalonia, Spain",
-    "commercial director@Spain",
-    "VP sales@Spain [remote]",
-    "head of sales@Spain"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500901095",
-   "title": "Director/a Comercial Real Estate Alto Standing",
-   "company": "W EXECUTIVE",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4500901095",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "head of growth@Barcelona, Catalonia, Spain",
-    "sales director@Spain",
-    "sales director@Barcelona, Catalonia, Spain",
-    "commercial director@Spain",
-    "head of sales@Barcelona, Catalonia, Spain",
-    "head of sales@Spain"
-   ],
-   "description": "Buscamos un/a Director/a Comercial Alto Standing para incorporarse a una compañía inmobiliaria especializada en la comercialización de activos residenciales. La persona seleccionada liderará la estrategia comercial y el canal de ventas, impulsando el posicionamiento de la compañía, la captación de clientes y la consecución de los objetivos de comercialización, garantizando una experiencia diferencial y personalizada para un cliente de alto poder adquisitivo. Principales responsabilidades Diseñar y ejecutar la estrategia comercial para la comercialización de activos residenciales de lujo. Liderar, coordinar y desarrollar el equipo comercial y los canales de venta. Definir los objetivos de ventas, realizar seguimiento de KPIs y asegurar el cumplimiento del presupuesto comercial. Gestionar y desarrollar relaciones con clientes nacionales e internacionales, inversores y compradores de alto patrimonio. Identificar nuevas oportunidades de negocio y establecer alianzas estratégicas con agencias inmobiliarias, intermediarios y colaboradores especializados. Supervisar el proceso de comercialización, desde la generación de oportunidades hasta el cierre de las operaciones. Definir estrategias de pricing, posicionamiento y go-to-market junto con las áreas de marketing y producto. Analizar la evolución del mercado, la competencia y las tendencias del segmento residencial prime. Garantizar una experiencia de cliente excelente, alineada con los estándares de exclusividad y servicio de la compañía. Requisitos Formación universitaria. Experiencia consolidada en posiciones de dirección comercial dentro del sector inmobiliario. Experiencia específica en comercialización de activos residenciales de alto standing, lujo o promoción inmobiliaria premium. Experiencia liderando equipos comerciales y gestionando canales de venta directos e indirectos. Conocimiento del mercado inmobiliario residencial y de los procesos de comercialización de producto prime de Cataluña idealmente. Capacidad de negociación, orientación a resultados y visión estratégica. Nivel alto de inglés. Se valorarán otros idiomas. Perfil con excelentes habilidades relacionales, orientación al cliente y capacidad para desenvolverse en entornos de alto nivel. ¿Qué ofrecemos? Incorporación a una compañía con posicionamiento en el segmento inmobiliario de alto standing. Responsabilidad directa sobre la estrategia comercial y el desarrollo del canal de ventas. Participación en proyectos inmobiliarios de alto valor añadido. Paquete retributivo competitivo, compuesto por salario fijo y variable vinculado a objetivos. Buscamos un perfil con visión estratégica, capacidad de liderazgo y una sólida orientación comercial, que quiera impulsar el crecimiento de una compañía dentro del segmento residencial de lujo.",
-   "criteria": {}
-  },
-  {
-   "id": "4484998259",
-   "title": "Marketing Data Scientist",
-   "company": "Scopely",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4484998259",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "monetization@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4476805238",
-   "title": "Senior Data Analyst (Customer Success Operations)",
-   "company": "Docplanner",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4476805238",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "revenue operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4499567321",
-   "title": "Transformation Delivery Consultant",
-   "company": "Puig",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4499567321",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "chief of staff@Barcelona, Catalonia, Spain",
-    "strategy and operations@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Descripción del puesto: Quiénes somos Puig es un Home of Love Brands dentro de una empresa familiar que promueve el bienestar, la confianza y la autoexpresión mientras dejamos un mundo mejor. Durante más de un siglo, nuestro espíritu emprendedor y nuestra pasión por la creatividad nos han convertido en un referente en la industria de la belleza premium. Con 17 Marcas de Amor en Fragancias y Moda, Maquillaje y Cuidado de la Piel, creamos historias que conectan con las emociones de las personas y contamos con un equipo global de más de 13.000 profesionales. Con productos vendidos en más de 150 países y unos ingresos netos de 5.042 millones de euros en 2025, y guiados por valores sólidos y compromisos de sostenibilidad, Puig sigue creciendo como un Home of Creativity: un espacio abierto donde Creators Of All Kinds están empoderados para prosperar, innovar y expresar quiénes son. La oportunidad Drive cross-functional transformation programmes across the Group, taking ownership of key workstreams and supporting end-to-end programme delivery Lo que harás Lead complex workstreams within key strategic cross-functional programmes. Take ownership of specific workstreams within bigger transformation programmes, coordinating stakeholders and driving delivery. This would include: Defining workstream plans, governance and ways of working Preparing governance meetings and supporting Steering Committees Coordinating with stakeholders and partners to ensure timely delivery Identifying risks, dependencies and blockers, and supporting teams in resolving cross-functional topics Conducting quantitative and qualitative analyses, including impact calculations and value tracking Support in the governance of strategic programmes. Report workstream and program progress, key decisions and areas requiring escalation in the monthly program Steercos Prepare status update (presentations, minutes, summary emails) to report progress to the Transformation Director and other teams involved in the programme Present in meetings with the Chief Information and Transformation Officer to review project status, discuss areas to unblock and align on next steps Nos encantaría conocerte si tienes Experience: 1-3 years of professional experience in project delivery, project management, transformation or management consulting teams Experience in transformation, strategy or cross-functional project work Proven experience independently managing workstreams within complex transformation initiatives or cross-functional corporate projects Experience in Beauty, Consumer Goods, Retail or Luxury sectors (preferred) Experience in management consulting or in a similar internal consulting role (preferred) Education: Bachelor's / Master’s degree in Business Administration / Engineering (or similar educational backgrounds) Languages: Spanish English French (As a plus) Lo que te encantará de nostros Una cultura de trabajo emprendedora, creativa y acogedora Oportunidades de aprendizaje y desarrollo Una empresa internacional con muchas oportunidades de crecimiento profesional Un paquete competitivo de compensación y beneficios",
-   "criteria": {}
-  },
-  {
    "id": "4483485199",
    "title": "Business Strategy Manager - Mandarin speaker",
    "company": "Fever",
@@ -11451,161 +11526,6 @@
    "first_seen": "2026-12-15T16:15:17+00:00",
    "searches": [
     "head of product@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4499169590",
-   "title": "Team Lead and Digital Product Owner - Workplace and Collaboration Enablement (m/f/d)",
-   "company": "BASF",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499169590",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "product lead@Spain [remote]",
-    "head of product@Madrid, Community of Madrid, Spain",
-    "head of product@Spain [remote]",
-    "chief product officer@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500181545",
-   "title": "Product Owner",
-   "company": "SCRM - Lidl International Hub",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500181545",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "product lead@Spain [remote]",
-    "head of product@Barcelona, Catalonia, Spain",
-    "senior product manager@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499408614",
-   "title": "EMEA Principal Product Manager, Modern PCI PREP (Based in the UK, Germany, Spain or Italy)",
-   "company": "Boston Scientific",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499408614",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "product lead@Spain [remote]",
-    "product manager@Madrid, Community of Madrid, Spain",
-    "senior product manager@Spain [remote]",
-    "growth product manager@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4492707036",
-   "title": "Senior Director Market Development",
-   "company": "Fresenius Medical Care",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4492707036",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "head of growth@Spain [remote]",
-    "sales strategy@Spain"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4501371194",
-   "title": "DIRECTOR/A DE OPERACIONES ESPAÑA",
-   "company": "Grupo Essentia",
-   "location": "Tarragona, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501371194",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "chief operating officer@Spain [remote]",
-    "associate general manager@Spain"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500148189",
-   "title": "Product Manager - ERP & CRM (Salesforce)",
-   "company": "Leyton",
-   "location": "Sant Cugat del Vallès, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500148189",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "product manager@Barcelona, Catalonia, Spain",
-    "revenue operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4501341986",
-   "title": "AI Platform Product Owner",
-   "company": "Allianz Technology",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501341986",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "product manager@Barcelona, Catalonia, Spain",
-    "senior product manager@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500173128",
-   "title": "Director, Enterprise Data Programmes",
-   "company": "AstraZeneca",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500173128",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain",
-    "head of product@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4482529440",
-   "title": "New Joiners | Consultoría Estratégica | Septiembre 2027 | Barcelona",
-   "company": "PwC España",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4482529440",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4499167391",
-   "title": "AI Transformation Lead",
-   "company": "ALTEN",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499167391",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4501340003",
-   "title": "Automotive Business & Demand Planning Lead",
-   "company": "etalentum Selección",
-   "location": "Vallès Occidental, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501340003",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "head of product@Barcelona, Catalonia, Spain",
-    "pricing@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -13362,256 +13282,6 @@
     "revenue operations@Worldwide [remote]"
    ],
    "remote": true
-  },
-  {
-   "id": "4500880817",
-   "title": "Senior Business & Product Development (h/m/x)",
-   "company": "Axpo Iberia",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500880817",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "senior product manager@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500828665",
-   "title": "Technical Product Manager / Senior Business Analyst | Agile, Jira & Confluence | Madrid, Spain",
-   "company": "Luxoft",
-   "location": "Greater Madrid Metropolitan Area",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500828665",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "senior product manager@Spain [remote]",
-    "product manager@Madrid, Community of Madrid, Spain"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4492058295",
-   "title": "Líder de Servicio EDR/XDR (Product Owner / Service Lead)",
-   "company": "Inetum",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4492058295",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "product lead@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500698709",
-   "title": "Responsable Senior de Revenue Management Alojamientos turísticos",
-   "company": "Hostinn | Gestión de alojamientos turísticos",
-   "location": "Granada, Andalusia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500698709",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "pricing@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4498731940",
-   "title": "CTO PYME líder en su sector",
-   "company": "TRANSEARCH",
-   "location": "Greater Madrid Metropolitan Area",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4498731940",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "chief product officer@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4410195757",
-   "title": "Legal Counsel",
-   "company": "HappyRobot",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4410195757",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "founding team@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4483867627",
-   "title": "Program Manager",
-   "company": "Nextpower",
-   "location": "Valencia, Valencian Community, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4483867627",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "launch manager@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4363217627",
-   "title": "Senior Strategic Partner Manager",
-   "company": "Fever",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4363217627",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "launch manager@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499764480",
-   "title": "Responsable de Homologación e Implementación de Producto",
-   "company": "NOVOMATIC Spain",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4499764480",
-   "first_seen": "2026-12-13T06:40:48+00:00",
-   "searches": [
-    "launch manager@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499646533",
-   "title": "Product Owner",
-   "company": "Shiji Group",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4499646533",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "product manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4491822695",
-   "title": "Manager, Strategic Account Programs",
-   "company": "Gartner",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4491822695",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4500695852",
-   "title": "Director, Global Payroll Operations",
-   "company": "Ball Corporation",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500695852",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "head of operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4490130069",
-   "title": "Director of Global Supply Chain / Site Head, Valencia",
-   "company": "ICON plc",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4490130069",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "head of operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4499717457",
-   "title": "RESPONSABLE AGENCIA TRANSPORTE H/M",
-   "company": "LID",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4499717457",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "head of operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4492014357",
-   "title": "Manager, Clin Ops Hub",
-   "company": "ICON Strategic Solutions",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4492014357",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "head of operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4490292555",
-   "title": "Sales Leader (Health and Personal Care)",
-   "company": "Caldic",
-   "location": "Sant Cugat del Vallès, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4490292555",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "head of sales@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4448618843",
-   "title": "Data Analyst (CRM)",
-   "company": "Scopely",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4448618843",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "monetization@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4499706602",
-   "title": "CRM Lifecycle Specialist",
-   "company": "Pillar",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4499706602",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "revenue operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4476647584",
-   "title": "Coordinador/a Comercial Senior (Salud) - Barcelona",
-   "company": "HM Hospitales",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4476647584",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "revenue operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4498753976",
-   "title": "AI Transformation Lead",
-   "company": "Capitole",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4498753976",
-   "first_seen": "2026-12-13T07:59:59+00:00",
-   "searches": [
-    "chief of staff@Barcelona, Catalonia, Spain"
-   ]
   },
   {
    "id": "4499683705",
