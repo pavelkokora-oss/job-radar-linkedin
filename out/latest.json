@@ -1,22 +1,16 @@
 {
- "generated_utc": "2026-12-16T10:40:13+00:00",
+ "generated_utc": "2026-12-16T12:40:15+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4503050009; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=pricing&location=Barcelona%2C+Catalonia%2C+Spain&f_TPR=r259200&start=0; saved what was collected",
  "searches_this_run": {
-  "head of product@Spain [remote]": 10,
-  "product lead@Spain [remote]": 10,
-  "pricing@Spain [remote]": 10,
-  "head of monetization@Spain [remote]": 10,
-  "head of growth@Spain [remote]": 10,
-  "growth product manager@Spain [remote]": 10,
-  "chief product officer@Spain [remote]": 10,
-  "founding team@Spain [remote]": 10,
-  "chief operating officer@Spain [remote]": 10,
-  "VP sales@Spain [remote]": 10,
-  "launch manager@Spain [remote]": 10,
-  "product manager@Barcelona, Catalonia, Spain": 20
+  "strategy and operations@Barcelona, Catalonia, Spain": 20,
+  "head of operations@Barcelona, Catalonia, Spain": 10,
+  "head of product@Barcelona, Catalonia, Spain": 10,
+  "head of sales@Barcelona, Catalonia, Spain": 10,
+  "head of growth@Barcelona, Catalonia, Spain": 10,
+  "general manager@Barcelona, Catalonia, Spain": 10
  },
- "next_search": 23,
+ "next_search": 29,
  "jobs": [
   {
    "id": "4501865610",
@@ -531,6 +525,132 @@
    ]
   },
   {
+   "id": "4500852797",
+   "title": "Transformation Lead - Spain & Portugal",
+   "company": "Valtera Group Ltd",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4500852797",
+   "first_seen": "2026-12-16T12:40:15+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4503078153",
+   "title": "Adjunto/a Gerencia (Managing Director) - Ingeniería Civil",
+   "company": "etalentum Selección",
+   "location": "Vallès Occidental, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503078153",
+   "first_seen": "2026-12-16T12:40:15+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "head of operations@Barcelona, Catalonia, Spain",
+    "head of growth@Barcelona, Catalonia, Spain",
+    "general manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4494379304",
+   "title": "Product Operations Lead, Marketplace Experience",
+   "company": "Glovo",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4494379304",
+   "first_seen": "2026-12-16T12:40:15+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4502118433",
+   "title": "Corporate strategy analyst (Interinidad)",
+   "company": "SEAT S.A.",
+   "location": "Martorell, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4502118433",
+   "first_seen": "2026-12-16T12:40:15+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4501133896",
+   "title": "Plant Director",
+   "company": "AANPAK PEOPLE SOLUTIONS",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501133896",
+   "first_seen": "2026-12-16T12:40:15+00:00",
+   "searches": [
+    "head of operations@Barcelona, Catalonia, Spain",
+    "general manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4501135931",
+   "title": "Head of Logistics",
+   "company": "Nuclio Talent",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501135931",
+   "first_seen": "2026-12-16T12:40:15+00:00",
+   "searches": [
+    "head of operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4503077080",
+   "title": "Responsable Zona Barcelona",
+   "company": "HARRY The Coffee Collective",
+   "location": "Viladecans, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503077080",
+   "first_seen": "2026-12-16T12:40:15+00:00",
+   "searches": [
+    "head of operations@Barcelona, Catalonia, Spain",
+    "general manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4503069013",
+   "title": "RESPONSABLE DE OFICINA TRABAJO TEMPORAL (ETT)",
+   "company": "NEURONIX Headhunting & Executive Search",
+   "location": "Vallès Oriental, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503069013",
+   "first_seen": "2026-12-16T12:40:15+00:00",
+   "searches": [
+    "head of operations@Barcelona, Catalonia, Spain",
+    "general manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4503074570",
+   "title": "Head of Marketing & Growth UK",
+   "company": "Factorial",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503074570",
+   "first_seen": "2026-12-16T12:40:15+00:00",
+   "searches": [
+    "head of growth@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4502112075",
+   "title": "Responsable de Tienda / Adjunto de Tienda (Cadena Supermercados)",
+   "company": "Eurofirms Group | People first",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4502112075",
+   "first_seen": "2026-12-16T12:40:15+00:00",
+   "searches": [
+    "general manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
    "id": "4502629134",
    "title": "Regente de Farmacia Supernumerario Pereira",
    "company": "Medipiel",
@@ -947,7 +1067,8 @@
    "url": "https://www.linkedin.com/jobs/view/4498166830",
    "first_seen": "2026-12-15T10:40:14+00:00",
    "searches": [
-    "product manager@Barcelona, Catalonia, Spain"
+    "product manager@Barcelona, Catalonia, Spain",
+    "head of product@Barcelona, Catalonia, Spain"
    ],
    "description": "En IMAN Global Consulting buscamos un/a Responsable de Producto de Cable de Aluminio y Cable Flexible para incorporarse a una compañía industrial de referencia en el sector eléctrico, en una posición estratégica de nueva creación, con ubicación en Vitoria o Barcelona. La persona seleccionada impulsará el desarrollo comercial de los cables de aluminio de baja tensión y la apertura de nuevos mercados y aplicaciones para el cable flexible de aluminio, en coordinación con los equipos comerciales y técnicos. Funciones principales: Impulsar las ventas de cables de aluminio de baja tensión, identificando oportunidades y dando soporte a la red comercial. Gestionar el seguimiento de proyectos con compañías eléctricas, EPCs y distribuidores. Identificar nuevas aplicaciones y oportunidades de negocio para el cable flexible de aluminio. Desarrollar la prescripción del producto en el sector solar y fotovoltaico. Abrir mercado en cuadristas, fabricantes de maquinaria y otros sectores industriales. Colaborar con los equipos técnicos y comerciales en la adaptación y desarrollo de productos según las necesidades del mercado. Requisitos imprescindibles: Experiencia en Product Management, desarrollo de producto o Business Development en el sector eléctrico o industrial. Conocimiento de cables, material eléctrico o componentes industriales. Experiencia en desarrollo de negocio e identificación de oportunidades de mercado. Capacidad de trabajo transversal con equipos comerciales y técnicos. Nivel alto de inglés. Condiciones: Contrato indefinido y jornada completa. Ubicación: oficinas de Vitoria o Barcelona. Proyecto estratégico de nueva creación, con autonomía e impacto en el desarrollo de producto y negocio. Salario fijo a partir de 40.000 € brutos anuales. La retribución salarial se determinará atendiendo a criterios objetivos relacionados con la experiencia, formación y competencias profesionales. Somos una empresa comprometida con la igualdad y no discriminamos por género, raza, etnia, orientación sexual, diversidad funcional, edad u otros aspectos protegidos por la legislación. Este proceso de selección se basa en criterios objetivos de profesionalidad, méritos y capacidad.",
    "criteria": {}
@@ -1476,7 +1597,10 @@
     "GTM@Barcelona, Catalonia, Spain",
     "head of GTM@Spain [remote]",
     "head of business development@Spain",
-    "GTM transformation@Spain"
+    "GTM transformation@Spain",
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "head of sales@Barcelona, Catalonia, Spain",
+    "head of growth@Barcelona, Catalonia, Spain"
    ],
    "remote": true,
    "description": "Banyan Software is the best permanent home for software businesses that serve specialized industries, their employees, and their customers. With a buy-grow-and-hold-for-life approach and a permanent capital base, Banyan acquires and grows companies worldwide, honoring founder legacies and helping portfolio companies modernize through shared AI expertise and operational discipline. Founded in 2016, Banyan operates more than 120 portfolio companies across North and South America, Europe, and APAC, and has appeared on the Inc. 5000 list for six consecutive years. The Banyan Software Foundation, endowed with $100 million in Banyan stock, leverages technology to build a greener and more equitable world. About Host Hotel Systems: Host is building the future of hospitality technology! We’re creating a modern, unified platform that brings together property management, payments, and the entire guest journey into one seamless system—replacing the fragmented, outdated tools that hotels have had to rely on for years. Our mission is simple: help hotels run better, move faster, and deliver exceptional guest experiences at every touchpoint. But what really sets Host apart is the stage we’re at. We’re growing fast, solving real-world problems for leading hotel groups, and building technology that sits at the heart of how hospitality businesses operate every single day. This isn’t a maintenance role on a legacy system—this is an opportunity to shape a platform that is actively redefining an industry. We’re looking for exceptional people who care deeply about quality, ownership, and impact. At Host, you won’t get lost in layers of bureaucracy. You’ll have autonomy, responsibility, and the chance to make a visible difference from day one. We value people who think critically, move with urgency, and take pride in doing things properly. We’re building something ambitious and we’re looking for people who want to build it with us. The Opportunity HHS is looking for a leader to grow the group outside Portugal, starting with Spain, and to build its indirect business through a network of resellers and distribution partners. You will decide which markets to open, in what order and with what entry model (direct sales, reseller and distribution, or local partnership), and you will design and run the partner programme and its tiers (Registered, Certified Integration and Strategic). The aim is to widen the group’s revenue base beyond Portugal in a sequenced, sustainable way, growing revenue through the channel without proportional structure cost. You will report to the CEO, lead the Reseller & Partnerships Specialists, and build the international team as markets open, working in the meantime through the Sales and Professional Services teams. What You Will Own Strategy and Commercial Outcomes Define market selection criteria (hotel stock, segment fit, competitive density, partner availability and regulatory cost), present a sequencing plan to the CEO with the cost of entry quantified, and decide the entry model market by market. Open Spain as the first market, personally leading the first international opportunities and signing the first reference customers and local partners. Own the indirect channel strategy for Portugal, Spain and each new market, achieve the annual channel revenue target, and set the commercial terms of the channel (discounts, margins, commissions and deal registration rules). Ensure each market reaches Sales Efficiency of at least 1.0x on the international investment before scaling the structure. Product and Technology Partnership Anticipate, with the CTO, COO and CFO, the internal cost of each new market: fiscal certification, product localisation, multi-language support and delivery capacity. Protect the brands by ensuring partners sell, implement and support HHS products to the required quality standard. Team and Operations Lead and develop the Reseller & Partnerships Specialists, and build the international team as revenue justifies",
@@ -4054,7 +4178,9 @@
    "first_seen": "2026-12-16T08:57:04+00:00",
    "searches": [
     "growth lead@Spain",
-    "chief product officer@Spain [remote]"
+    "chief product officer@Spain [remote]",
+    "head of product@Barcelona, Catalonia, Spain",
+    "head of growth@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -4273,7 +4399,8 @@
    "first_seen": "2026-12-16T10:40:13+00:00",
    "searches": [
     "head of product@Spain [remote]",
-    "chief product officer@Spain [remote]"
+    "chief product officer@Spain [remote]",
+    "head of product@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -4325,7 +4452,8 @@
    "url": "https://www.linkedin.com/jobs/view/4501811507",
    "first_seen": "2026-12-16T10:40:13+00:00",
    "searches": [
-    "head of monetization@Spain [remote]"
+    "head of monetization@Spain [remote]",
+    "head of growth@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -4427,6 +4555,66 @@
    "first_seen": "2026-12-16T10:40:13+00:00",
    "searches": [
     "product manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4432978368",
+   "title": "Business Capability Lead - Source-to-Pay",
+   "company": "Roche",
+   "location": "Sant Cugat del Vallès, Catalonia, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4432978368",
+   "first_seen": "2026-12-16T12:40:15+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4501814316",
+   "title": "Manager of Supply Operations",
+   "company": "Glovo",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501814316",
+   "first_seen": "2026-12-16T12:40:15+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4502720084",
+   "title": "Consultor/a Senior de Procesos y Organización.",
+   "company": "IZERTIS",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502720084",
+   "first_seen": "2026-12-16T12:40:15+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4502725148",
+   "title": "Business Analysis Manager",
+   "company": "Cisco",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502725148",
+   "first_seen": "2026-12-16T12:40:15+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4490292555",
+   "title": "Sales Leader (Health and Personal Care)",
+   "company": "Caldic",
+   "location": "Sant Cugat del Vallès, Catalonia, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4490292555",
+   "first_seen": "2026-12-16T12:40:15+00:00",
+   "searches": [
+    "head of sales@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -7729,7 +7917,8 @@
    "searches": [
     "senior product manager@Spain [remote]",
     "product manager@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain"
+    "growth product manager@Barcelona, Catalonia, Spain",
+    "head of product@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -8253,7 +8442,8 @@
    "searches": [
     "product manager@Barcelona, Catalonia, Spain",
     "growth product manager@Barcelona, Catalonia, Spain",
-    "senior product manager@Spain [remote]"
+    "senior product manager@Spain [remote]",
+    "head of product@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -8381,7 +8571,8 @@
    "url": "https://www.linkedin.com/jobs/view/4500364130",
    "first_seen": "2026-12-15T12:40:16+00:00",
    "searches": [
-    "head of operations@Barcelona, Catalonia, Spain"
+    "head of operations@Barcelona, Catalonia, Spain",
+    "strategy and operations@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -8613,7 +8804,8 @@
    "url": "https://www.linkedin.com/jobs/view/4501253191",
    "first_seen": "2026-12-15T14:57:17+00:00",
    "searches": [
-    "sales director@Barcelona, Catalonia, Spain"
+    "sales director@Barcelona, Catalonia, Spain",
+    "head of sales@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -8637,7 +8829,8 @@
    "url": "https://www.linkedin.com/jobs/view/4501235547",
    "first_seen": "2026-12-15T14:57:17+00:00",
    "searches": [
-    "sales director@Barcelona, Catalonia, Spain"
+    "sales director@Barcelona, Catalonia, Spain",
+    "head of sales@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -8649,7 +8842,8 @@
    "url": "https://www.linkedin.com/jobs/view/4501237229",
    "first_seen": "2026-12-15T14:57:17+00:00",
    "searches": [
-    "sales director@Barcelona, Catalonia, Spain"
+    "sales director@Barcelona, Catalonia, Spain",
+    "head of sales@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -9511,17 +9705,16 @@
    "remote": true
   },
   {
-   "id": "4481623924",
-   "title": "SVP Sales & Industry Solutions, Europe",
-   "company": "Topcon Healthcare",
-   "location": "Denmark",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4481623924",
-   "first_seen": "2026-12-13T10:42:17+00:00",
+   "id": "4502243575",
+   "title": "Global Rewards Operations & Enablement ( all genders ) Lead",
+   "company": "Opella",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4502243575",
+   "first_seen": "2026-12-16T12:40:15+00:00",
    "searches": [
-    "head of GTM@European Union [remote]"
-   ],
-   "remote": true
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
   },
   {
    "id": "4501729100",
@@ -10908,195 +11101,6 @@
    "remote": true
   },
   {
-   "id": "4467819862",
-   "title": "Head of Sales",
-   "company": "Gallagher Animal Management",
-   "location": "Hamilton, Waikato, New Zealand",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4467819862",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "head of sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "eShepherd technology is proven. Customer demand is growing. Now we’re looking for a commercial leader who can turn that demand into global growth. As Head of Sales – eShepherd at Gallagher, you’ll play a defining role in the next chapter of eShepherd – shaping the strategy, relationships and commercial capability to put our technology in the hands of more farmers around the world. Backed by Gallagher’s 85-year legacy of innovation, eShepherd is transforming livestock management through world-leading virtual fencing technology. Combining hardware, software and real-time data insights, we’re helping farmers to improve productivity, sustainability and unlock operational efficiencies. Today, eShepherd is being used in more than 10 countries worldwide. With strong customer bases and growing momentum across Australia, New Zealand and North America, we’re entering our next phase of global expansion. The Opportunity This is far more than a traditional Head of Sales role. It’s an opportunity to build on strong foundations and shape the next phase of eShepherd’s global commercial growth. As a member of the eShepherd Leadership Team, you’ll lead global sales function, accelerating revenue growth, expanding our market presence and building a high-performing commercial organisation capable of scaling internationally. Just as importantly, you’ll keep us connected to the people at the heart of our business – farmers. You’ll know how to build credibility with producers and turn conversations in the paddock into insights that shape our commercial approach. Whether you already bring strong agricultural networks or have a proven ability to build them, you’ll understand that successful AgTech adoption starts with the customer. Working closely with Marketing, Product, Strategic Partnerships and the broader Gallagher Animal Management business, you’ll help make it easier for more farmers to discover, adopt and realise value from eShepherd. What You’ll Be Doing You’ll own eShepherd’s global sales strategy and growth agenda, turning market opportunity into sustainable revenue and increasing adoption across existing and emerging markets. You’ll Be Responsible For Driving sustainable revenue growth and customer adoption across international markets. Leading, developing and scaling high-performing sales and customer success teams. Building a scalable, repeatable sales model and strengthening forecasting, pipeline management and conversion. Developing routes to market and identifying the right channels, partners and approaches to reach more farmers. Identifying new markets, customer segments and growth opportunities while maximising existing markets. Staying close to farmers and using customer and market insights to influence commercial strategy. Building trusted relationships with customers, channel partners and influential industry stakeholders. Creating strong alignment across Sales, Customer Success, Marketing, Product and Strategic Partnerships. Developing future commercial leaders and contributing to eShepherd’s strategic direction as part of the Leadership Team. Who We’re Looking For We’re looking for an accomplished commercial leader with a strong track record of growing revenue, building sales capability and creating the structure and momentum needed to scale a business. You’ll combine strategic thinking with a willingness to stay close to customers. You’ll also understand that selling technology into agriculture takes more than a great product. It takes credibility, relationships and a genuine understanding of the people who will use it. You’ll Bring A proven track record of significant revenue growth and market expansion across many markets. Experience building and leading high-performing sales or commercial teams. Strong strategic and operational capability, building strategy and translating it into execution. Experience developing sales channels, routes to market and customer acquisition strategies. Experience working across multiple regions",
-   "criteria": {}
-  },
-  {
-   "id": "4467830696",
-   "title": "Head of Sales",
-   "company": "Gallagher Animal Management",
-   "location": "Melbourne, Victoria, Australia",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4467830696",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "head of sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "eShepherd technology is proven. Customer demand is growing. Now we’re looking for a commercial leader who can turn that demand into global growth. As Head of Sales – eShepherd at Gallagher, you’ll play a defining role in the next chapter of eShepherd – shaping the strategy, relationships and commercial capability to put our technology in the hands of more farmers around the world. Backed by Gallagher’s 85-year legacy of innovation, eShepherd is transforming livestock management through world-leading virtual fencing technology. Combining hardware, software and real-time data insights, we’re helping farmers to improve productivity, sustainability and unlock operational efficiencies. Today, eShepherd is being used in more than 10 countries worldwide. With strong customer bases and growing momentum across Australia, New Zealand and North America, we’re entering our next phase of global expansion. The Opportunity This is far more than a traditional Head of Sales role. It’s an opportunity to build on strong foundations and shape the next phase of eShepherd’s global commercial growth. As a member of the eShepherd Leadership Team, you’ll lead global sales function, accelerating revenue growth, expanding our market presence and building a high-performing commercial organisation capable of scaling internationally. Just as importantly, you’ll keep us connected to the people at the heart of our business – farmers. You’ll know how to build credibility with producers and turn conversations in the paddock into insights that shape our commercial approach. Whether you already bring strong agricultural networks or have a proven ability to build them, you’ll understand that successful AgTech adoption starts with the customer. Working closely with Marketing, Product, Strategic Partnerships and the broader Gallagher Animal Management business, you’ll help make it easier for more farmers to discover, adopt and realise value from eShepherd. What You’ll Be Doing You’ll own eShepherd’s global sales strategy and growth agenda, turning market opportunity into sustainable revenue and increasing adoption across existing and emerging markets. You’ll Be Responsible For Driving sustainable revenue growth and customer adoption across international markets. Leading, developing and scaling high-performing sales and customer success teams. Building a scalable, repeatable sales model and strengthening forecasting, pipeline management and conversion. Developing routes to market and identifying the right channels, partners and approaches to reach more farmers. Identifying new markets, customer segments and growth opportunities while maximising existing markets. Staying close to farmers and using customer and market insights to influence commercial strategy. Building trusted relationships with customers, channel partners and influential industry stakeholders. Creating strong alignment across Sales, Customer Success, Marketing, Product and Strategic Partnerships. Developing future commercial leaders and contributing to eShepherd’s strategic direction as part of the Leadership Team. Who We’re Looking For We’re looking for an accomplished commercial leader with a strong track record of growing revenue, building sales capability and creating the structure and momentum needed to scale a business. You’ll combine strategic thinking with a willingness to stay close to customers. You’ll also understand that selling technology into agriculture takes more than a great product. It takes credibility, relationships and a genuine understanding of the people who will use it. You’ll Bring A proven track record of significant revenue growth and market expansion across many markets. Experience building and leading high-performing sales or commercial teams. Strong strategic and operational capability, building strategy and translating it into execution. Experience developing sales channels, routes to market and customer acquisition strategies. Experience working across multiple regions",
-   "criteria": {}
-  },
-  {
-   "id": "4491990621",
-   "title": "VP Sales",
-   "company": "Justrite Safety Group",
-   "location": "Deerfield, IL",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4491990621",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Justrite Safety Group is a growing family of industrial safety companies. Together we protect workers, workplaces and the environment with a comprehensive range of industrial safety solutions. All Justrite Safety Group portfolio companies are united by deep safety knowledge, long experience, and a commitment to protecting people, property, and the planet Summary Reporting directly to the business unit GM the Vice President Sales is a key member of the Sales Leadership Team. He/she is responsible for the direction and management of all sales and business development for our safety matting products. He/she will be responsible for leading and directing teams of outside sellers, inside sellers, manufactures representatives. A successful candidate will have a history of demonstrated strength in strategic planning, large team leadership, sales process deployment, leveraging technology and process improvement. The Vice President of Safety Identification Sales provides overall direction and guidance to the activities of the sales organization and leads all matting sales functions. This will include building and managing a growing sales team; designing and implementing profitable programs; designing and optimizing sales process workflows; designing and implementing programs to drive profitable growth The Vice President of Sales will demonstrate superior leadership skills, work well with a team, work with all levels of management, and have the ability to work independently with little or no supervision. The VP of Sales must have superior decision-making skills, problem-solving skills, and conflict-management abilities. He/she must have a have deep experience in industrial distribution and be able to design programs that will drive success through distribution. Responsibilities Maintain key customer relationships and develop and implement strategies for expanding the company's customer base Provide detailed and accurate sales forecasting; consistently meet or exceed monthly and quarterly revenue quotas. Implement revenue and compensation plans to ensure attainment of business plan for growth and profit; develop and create strategies aligned with organizational goals. Implement improved processes and management methods to generate higher ROI and workflow optimization. Review performance against operating plans and standards; Provide reports of results and make recommendations for changes in direction of plans if needed. Work with the finance to develop cost estimates and manpower and facilities requirements forecasts. Manage the selection process and maintain qualified sales personnel; Research and recommend appropriate compensation that drives behavior that supports the Company’s business goals. Define and coordinate sales training programs that enable staff to achieve their potential and support company sales objectives and ensures that the responsibility for each position is defined and understood. Identify ongoing training needs, recommend employee actions and communicate with employees on the progress of plans. Provide direction and structure for sales team. Supports the Executive Management team in all aspects of program growth specifically through strategic and operational planning and guidance and by ensuring that required infrastructure and support services are in place. Requirements Bachelor’s or master’s degree in a related field of study (advanced management degree preferred) >10 years proven success in sales with over half of this in sales management and leadership positions Excellent growth performance track record and employee management skills Experience building and managing direct and channel sales teams Deep sales process knowledge and history of successful installation of sales process Background in a fast paced, B2B technology sales environment is a must History of helping sales teams in closing large strategic partners and deals Experience in implementing and managing a metrics-based sales organization Ability to dev",
-   "criteria": {}
-  },
-  {
-   "id": "4492310398",
-   "title": "Vice President of Sales",
-   "company": "RedBalloon",
-   "location": "Spokane, WA",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4492310398",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Company: Nic Nac Naturals RedBalloon posts jobs on behalf of client companies Job Summary We're hiring a highly driven, entrepreneurial VP of Sales to own and accelerate Nic Nac's retail and wholesale growth. Nic Nac is redefining the nicotine category with a fully dissolvable nicotine lozenge built around simplicity, convenience, and a completely different experience from traditional nicotine products. We've built momentum, and now we're looking for someone to help us take it to the next level. This is not a position for someone who wants to inherit a mature sales organization and simply manage it. We want a builder and a closer. You'll develop our national sales strategy, open major retail and distribution accounts, and build a high-performing sales organization, all while staying comfortable going from a strategy meeting to personally getting on the phone with a buyer and closing a deal. Responsibilities Lead Nic Nac's overall global sales strategy and execution Drive aggressive growth in retail distribution and wholesale revenue Develop and close relationships with national and regional convenience, grocery, specialty, and other high-volume retailers Build relationships with distributors, wholesalers, brokers, and strategic sales partners Personally pursue and close high-value accounts Develop strategies to increase sales and velocity within existing retail accounts Identify new channels and untapped opportunities for Nic Nac Build, manage, and motivate an internal and/or external sales team Establish sales targets, KPIs, forecasting, pipelines, and accountability systems Develop commission structures and incentives that reward growth Work closely with marketing to support retailer launches, promotions, events, sampling, and sell-through Represent Nic Nac at trade shows, buyer meetings, distributor events, and key industry events Maintain a strong understanding of the competitive landscape and emerging opportunities within the nicotine category Provide regular reporting on pipeline, distribution growth, revenue, opportunities, and sales performance Qualifications WHAT SUCCESS LOOKS LIKE You won't be measured by meetings or PowerPoint presentations. You'll be measured by doors opened, accounts won, distribution expanded, product sold, and revenue generated. PAY AND PATH The position starts at a $120,000 base salary plus uncapped commission. The commission structure will reward new accounts, revenue growth, and overall sales performance, with significant earning potential for someone who delivers. You'll help build the sales organization, shape our national retail strategy, land major accounts, and become a key part of Nic Nac's long-term growth. IS THIS YOU? Are you a builder and a closer? Do you get excited about turning a growing brand into a major national player? Do you enjoy opening doors, winning accounts, and personally closing deals? Do you want to join a growing American company where one exceptional sales leader can have an enormous impact?",
-   "criteria": {}
-  },
-  {
-   "id": "4476229403",
-   "title": "Vice President of Sales",
-   "company": "Trystar",
-   "location": "Burnsville, MN",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4476229403",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Job Title: Vice President of Sales Job Description: Trystar is at the forefront of advancing power solutions, charged and driven by a committed, dynamic team, tackling complex challenges, and creating innovative solutions. At Trystar, safety and integrity aren’t just buzzwords, they are the north star guiding us as we aspire to wow our customers every day. We’ve created power solutions that are not only durable and unique but are also the result of serious teamwork from every corner of our organization. As a big name and pioneer in power solutions, we’re not just part of the power conversation – we’re shaping its future, and we’re doing so across diverse industry sectors including healthcare, data centers, entertainment, education, government, and commercial construction – just to name a few. We’re committed to growing and evolving our product lineup and customer solutions to stay ahead of the curve and that includes leaning into sustainable, resilient, and renewable energy solutions. Our cutting-edge headquarters in Faribault, MN is partially solar, and wind powered by our own microgrid. You’ll find that we’re also pushing boundaries at our additional facilities across the country. Together, we are Trystar, where we power the future and nurture innovation for a brighter tomorrow. The Vice President of Sales is the senior executive responsible for leading Trystar's sales organization and translating commercial strategy into disciplined, measurable execution. The role is accountable for sales decisions, prioritization, talent, operating cadence, and delivery of bookings, revenue, forecast, pipeline, customer growth, and productivity commitments. This leader is responsible for improving the gross margin quality of the opportunities the sales organization pursues and wins. The role partners with the General Manager, Finance, Pricing, Product Management, the Proposal and Order Delivery team, Operations, and Legal to protect price realization, manage commercial risk, and close margin gaps. Success balances top-line growth with margin quality, customer experience, diversification, and long-term enterprise value. We are looking for people who believe in our guiding principles and values of: Safety – We believe everyone should leave Trystar facilities in the same or better condition than when they arrived. Integrity – We’re honest, transparent, and committed to doing what’s right. Customer focus – We have relentless focus on our customers and their success. Right with speed – We use good judgement, make thoughtful decisions quickly, and execute them with purpose and intensity. Play for each other – We’re a team. We show up for each other and we know that through teamwork we achieve greatness. Champion change – We know adaptation and improvement are requirements to survive and to thrive. Enjoy the journey – We create an environment where our team feels appreciated and has fun along the way. In this role you will: Deliver Revenue Growth and Commercial Performance Deliver annual bookings and revenue commitments across target markets, regions, channels, and customer segments. Establish sales plans, territory strategies, account priorities, coverage models, and resource allocation aligned with enterprise strategy. Drive growth through new customer acquisition, share-of-wallet expansion, cross-sell across the Trystar portfolio and acquisitions, and penetration of priority markets. Sponsor priority pursuits, Win Room activity, and executive-level customer engagement. Lead, Develop, and Retain the Sales Organization Lead, coach, and develop Regional Sales Managers, Strategic and Key Account leaders, Channel leaders, Business Development resources, Territory sellers, and other sales roles within the approved organization. Create a high-performance culture grounded in accountability, customer focus, preparation, fact-based decisions, and continuous improvement. Establish clear expectations, individual development plans, succession depth, and pe",
-   "criteria": {}
-  },
-  {
-   "id": "4500902072",
-   "title": "Vice President of Sales",
-   "company": "Ready Restrooms",
-   "location": "West Des Moines, IA",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4500902072",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "VP of Sales | Ready Restrooms | West Des Moines, IA (On-site) Build the sales team that powers our growth. Ready Restrooms is growing fast. We're adding new markets, more customers and bigger programs, and we need a sales leader to build the team that gets us there. As our VP of Sales , you'll report to the President and be in charge of profitable revenue growth across our route service, event and restroom-trailer rental businesses. You won't be carrying most of the quota yourself. Your main job is building a strong sales team: recruiting, coaching, rewarding and holding sales managers and account executives accountable in every market we serve. This is a full-time, on-site role at our Branch Support Center in West Des Moines, IA. It is not hybrid or remote. What you'll do Design and build the sales team across route, event and rental lines of business Recruit, hire and develop sales managers and account executives in current and new markets Own revenue targets, go-to-market plans, forecasting and pricing strategy Lead sales launches in new markets and build a profitable customer base in each Personally manage and grow key, national and data-center accounts Drive CRM adoption, pipeline discipline, territories and quotas Lead weekly performance reviews and design commission plans with Finance and HR Work with Operations so sales commitments match our scheduling and service capacity Lead centralized Customer Service What you bring 7+ years of progressive sales leadership in a related industry Proven success scaling multi-location sales teams in a route- or field-service business Experience launching sales in new markets A track record of improving retention and margins through pricing and contract terms Hands-on CRM leadership (ServiceCore or similar is a plus) Experience with general contractor and national-account relationships A leadership style that holds people accountable with professional empathy and sound judgment Bachelor's degree or equivalent experience The details On-site at our West Des Moines, IA Branch Support Center Monday–Friday, with some nights and weekends Regular travel, including overnight, to markets, job sites and industry events Valid driver's license and clean driving record required If you're a builder who wants to put your mark on a growing company, we'd like to hear from you. Ready Restrooms is an Equal Opportunity Employer. Offers are contingent on a background check.",
-   "criteria": {}
-  },
-  {
-   "id": "4499532439",
-   "title": "Director Sales, TSMC Account",
-   "company": "Thermo Fisher Scientific",
-   "location": "Tainan City, Tainan City, Taiwan",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4499532439",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "sales director@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Work Schedule Standard (Mon-Fri) Environmental Conditions Office When you’re part of the team at Thermo Fisher Scientific, you’ll do important work. Surrounded by collaborative colleagues, you’ll have the support and opportunities of a global leader as you help make meaningful contributions to the world. The Sales Director, TSMC Account will lead the commercial strategy and execution for Thermo Fisher Scientific’s relationship with Taiwan Semiconductor Manufacturing Company (TSMC). This role is accountable for profitable bookings and revenue growth, strategic account positioning, and an outstanding customer experience across relevant Thermo Fisher Scientific businesses. The Director will build trusted relationships at multiple levels, shape opportunities early with customer and internal stakeholders, and mobilize the company’s global and cross-divisional capabilities to support TSMC’s priorities. The role also develops a capable account team that can lead customer engagements with shared ownership and continuity. What will you do? The successful candidate will make an impact in the following key areas: Set TSMC account strategy. Develop and maintain a multi-year account thesis and strategic plan and measurable growth outcomes also work with customer and technical team to identify customer needs and emerging programs early; align technical, product, and business stakeholders to influence roadmaps, specifications, and solution selection. Deliver commercial results. Own bookings, revenue, profitability, and sustainable growth for the assigned account. Lead pipeline reviews, opportunity qualification, forecasting, pricing, margin management, negotiation, and deal closure with strong commercial discipline. Build executive and global relationships. Develop a broad network across TSMC, including senior decision-makers, technical leaders, procurement, key influencers, and relevant global stakeholders. Create a purposeful engagement cadence and use Thermo Fisher Scientific’s global reach to support customer priorities across geographies. Lead a high-performing account team. Set clear priorities, roles, and performance expectations. Coach and develop talent through delegation, feedback, and customer-facing ownership; build independent account capability and a culture of accountability, collaboration, and customer focus. Mobilize cross-functional resources. Partner with Business Units, product management, service, technical teams, and regional and global commercial colleagues to deliver integrated solutions, resolve customer needs, and execute account initiatives. Use market and competitive insight. Monitor semiconductor market trends, customer investment priorities, technology developments, and competitor activity and proactive customer engagement. Maintain commercial governance. Lead or coordinate pricing approvals, contractual negotiations, confidentiality agreements, and other commercial processes in line with company policies and delegated authority. Apply disciplined tools and processes. Use Salesforce.com and other commercial tools to maintain account plans, stakeholder maps, opportunity records, next steps, forecast visibility, and risk mitigation. Represent Thermo Fisher Scientific values. Demonstrate Integrity, Intensity, Innovation, and Involvement in customer and internal interactions. How will you get here? 15+ years of successful sales experience, including 5–7 years in sales or strategic account leadership, preferably in high-value capital equipment or complex technology solutions. A strong track record and network in Taiwan’s semiconductor industry, with experience managing complex strategic accounts and engaging across technical, commercial, and executive stakeholders. Demonstrated success in solution selling, value-based selling, and building multi-year account strategies that translate customer priorities into profitable growth. Strong commercial acumen in business development, pipeline and opportunity management, nego",
-   "criteria": {}
-  },
-  {
-   "id": "4499538135",
-   "title": "Director Sales, TSMC Account",
-   "company": "Thermo Fisher Scientific",
-   "location": "Taipei, Taipei City, Taiwan",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4499538135",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "sales director@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Work Schedule Standard (Mon-Fri) Environmental Conditions Office When you’re part of the team at Thermo Fisher Scientific, you’ll do important work. Surrounded by collaborative colleagues, you’ll have the support and opportunities of a global leader as you help make meaningful contributions to the world. The Sales Director, TSMC Account will lead the commercial strategy and execution for Thermo Fisher Scientific’s relationship with Taiwan Semiconductor Manufacturing Company (TSMC). This role is accountable for profitable bookings and revenue growth, strategic account positioning, and an outstanding customer experience across relevant Thermo Fisher Scientific businesses. The Director will build trusted relationships at multiple levels, shape opportunities early with customer and internal stakeholders, and mobilize the company’s global and cross-divisional capabilities to support TSMC’s priorities. The role also develops a capable account team that can lead customer engagements with shared ownership and continuity. What will you do? The successful candidate will make an impact in the following key areas: Set TSMC account strategy. Develop and maintain a multi-year account thesis and strategic plan and measurable growth outcomes also work with customer and technical team to identify customer needs and emerging programs early; align technical, product, and business stakeholders to influence roadmaps, specifications, and solution selection. Deliver commercial results. Own bookings, revenue, profitability, and sustainable growth for the assigned account. Lead pipeline reviews, opportunity qualification, forecasting, pricing, margin management, negotiation, and deal closure with strong commercial discipline. Build executive and global relationships. Develop a broad network across TSMC, including senior decision-makers, technical leaders, procurement, key influencers, and relevant global stakeholders. Create a purposeful engagement cadence and use Thermo Fisher Scientific’s global reach to support customer priorities across geographies. Lead a high-performing account team. Set clear priorities, roles, and performance expectations. Coach and develop talent through delegation, feedback, and customer-facing ownership; build independent account capability and a culture of accountability, collaboration, and customer focus. Mobilize cross-functional resources. Partner with Business Units, product management, service, technical teams, and regional and global commercial colleagues to deliver integrated solutions, resolve customer needs, and execute account initiatives. Use market and competitive insight. Monitor semiconductor market trends, customer investment priorities, technology developments, and competitor activity and proactive customer engagement. Maintain commercial governance. Lead or coordinate pricing approvals, contractual negotiations, confidentiality agreements, and other commercial processes in line with company policies and delegated authority. Apply disciplined tools and processes. Use Salesforce.com and other commercial tools to maintain account plans, stakeholder maps, opportunity records, next steps, forecast visibility, and risk mitigation. Represent Thermo Fisher Scientific values. Demonstrate Integrity, Intensity, Innovation, and Involvement in customer and internal interactions. How will you get here? 15+ years of successful sales experience, including 5–7 years in sales or strategic account leadership, preferably in high-value capital equipment or complex technology solutions. A strong track record and network in Taiwan’s semiconductor industry, with experience managing complex strategic accounts and engaging across technical, commercial, and executive stakeholders. Demonstrated success in solution selling, value-based selling, and building multi-year account strategies that translate customer priorities into profitable growth. Strong commercial acumen in business development, pipeline and opportunity management, nego",
-   "criteria": {}
-  },
-  {
-   "id": "4485260606",
-   "title": "Senior Product Marketing Manager and Evangelist, ASEAN",
-   "company": "Snowflake",
-   "location": "Singapore, Singapore",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4485260606",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "GTM lead@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset — who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done. Build Whats Next For Ai And Data In Asean This is not a typical product marketing role. At Snowflake, you’ll help shape how the ASEAN market understands, adopts, and accelerates the future of the AI Data Cloud. You’ll sit at the intersection of product marketing, technical evangelism, go-to-market strategy, and industry influence—bringing together customers, partners, sellers, and marketers around one of the most important technology shifts of our time. If you thrive on turning complex technology into market momentum, love being in front of customers and communities, and want to make a visible impact in one of the world’s most exciting growth regions, this role was built for you. WHY THIS ROLE IS EXCITING Snowflake is scaling fast, and ASEAN is a strategic growth market. In this role, you won’t just support the business—you’ll help define how Snowflake wins in-region. You’ll be the voice of Snowflake’s AI Data Cloud across the market, translating innovation into relevance for customers, shaping go-to-market strategy, and influencing adoption at scale. With more than 13,000 customers already using Snowflake to modernize data access, accelerate analytics, and unlock data-driven insight, you’ll help drive the next wave of growth powered by AI. What You'll Do Lead Snowflake’s Product Marketing and Evangelism efforts across the ASEAN market. Build and execute go-to-market strategies and innovative programs that strengthen Snowflake’s market position and accelerate growth. Evangelize the AI Data Cloud through speaking engagements, social media, video, and community engagement across customers, partners, media, analysts, and broader industry audiences. Develop compelling messaging, content, and sales enablement assets for Snowflake teams and partner teams. Partner cross-functionally with demand generation, content marketing, sales, product management, and global stakeholders to align and execute regional go-to-market plans. Own and lead end-to-end product launches for ASEAN, including internal and external briefings, spokesperson support, enablement content and sessions, and alignment with marketing and PR on launch campaigns and events. Build market and competitive intelligence, and serve as a thought leader on the trends shaping the industry. Champion diversity and belonging as part of how we work, lead, and grow as a company. What Makes You a Stand Out You’re equal parts strategist, storyteller, and technologist. You can move comfortably from executive conversations to technical narratives, from launch planning to live evangelism, and from market insight to field execution. Our ideal candidate brings: 15-20+ years of experience spanning technology, product, and market-facing roles, with strong exposure to data management and AI/ML. Strong cross-functional leadership skills, including the ability to influence without authority and work effectively with senior stakeholders. Outstanding communication and presentation skills, with confidence engaging internal leaders, external stakeholders, and public audiences. Excellent writing skills, with the ability to distill complex ideas into clear, compelling presentations and plans. A track record of working on complex data solutions and demonstrating architectural or technical leadership. An analyt",
-   "criteria": {}
-  },
-  {
-   "id": "4485222047",
-   "title": "Staff Demo Engineer",
-   "company": "1Password",
-   "location": "United States",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4485222047",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "GTM engineer@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4421858318",
-   "title": "Member of Technical Staff, Growth Engineering",
-   "company": "GC AI",
-   "location": "California, United States",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4421858318",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "GTM engineer@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4493211534",
-   "title": "Directeur des ventes SaaS - Contech (Femme ou Homme)",
-   "company": "CANDIDATE FIRST",
-   "location": "Paris, Île-de-France, France",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4493211534",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "sales director@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499557424",
-   "title": "Head of Marketing & Sales (m/w/d) – Automotive & Industrie",
-   "company": "QMH Consulting GmbH",
-   "location": "Norderstedt, Schleswig-Holstein, Germany",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4499557424",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "head of GTM@European Union [remote]"
-   ],
-   "remote": true,
-   "description": "Head of Marketing & Sales (m/w/d) – Automotive & Industrie | Deutschland & China QMH Consulting GmbH · Hamburg / Hybrid · Vollzeit · Ab sofort Über uns Bei QMH Consulting sind Beratungen lebendig und nahbar – Qualitätsmanagement, Risikomanagement und Prozessoptimierung verbinden wir mit moderner Kommunikation, innovativen Methoden und echter Teamarbeit. Seit über zehn Jahren unterstützen wir OEMs, Tier-1- und Tier-2-Zulieferer sowie technologieorientierte Industrieunternehmen bei der Weiterentwicklung ihrer Qualitätsorganisationen, Produktionsprozesse und internationalen Lieferketten. Unsere Schwerpunkte liegen in den Bereichen Qualitätsmanagement, Lieferantenentwicklung, Audits, Operational Excellence, FMEA, Trainings und der operativen Lösung komplexer Qualitätsprobleme. Mit ASRAD , unserer eigenen Methodik für risikobasierte System- und Prozess-Assessments, verfügen wir über einen eigenständigen Beratungsansatz. Unsere Teams in Deutschland und China arbeiten eng zusammen und begleiten Kunden insbesondere an der Schnittstelle zwischen europäischen und chinesischen Lieferketten. Jetzt möchten wir unser Geschäft gezielt weiterentwickeln und nachhaltig wachsen. Dafür suchen wir einen Head of Marketing & Sales (m/w/d) , der unsere Marketing- und Vertriebsaktivitäten strategisch aufbaut, operativ steuert und messbare Ergebnisse erzielt. Deine Aufgaben Du übernimmst die strategische und operative Gesamtverantwortung für Marketing und Vertrieb und entwickelst beide Bereiche zu einem strukturierten, datengetriebenen und leistungsfähigen Wachstumssystem. Dabei berichtest du direkt an die Geschäftsführung, koordinierst unser Marketing- und Vertriebsteam sowie externe Dienstleister und verantwortest die systematische Entwicklung von Neukunden, Vertriebspipeline und Umsatz. Marketing- & Vertriebsstrategie: Du entwickelst und implementierst eine integrierte Marketing- und Vertriebsstrategie für unsere Zielgruppen in Automotive, Maschinenbau, Elektronik, Medizintechnik und weiteren technologieorientierten Industrien. Positionierung & Marktentwicklung: Du analysierst Zielgruppen, Kundenbedürfnisse und Wettbewerber, definierst relevante Kundenprofile und entwickelst unsere Marktpositionierung sowie zentrale Vertriebs- und Marketingbotschaften weiter. Leadgenerierung & Kampagnenmanagement: Du baust eine planbare B2B-Leadgenerierung über LinkedIn, Google, Website, E-Mail-Marketing, Content, Webinare, Fachveranstaltungen und Messen auf. Marketingsteuerung: Du planst und koordinierst Marketingkampagnen, Landingpages, Präsentationen, Newsletter und weitere Vertriebs- und Marketingmaterialien. Teamführung & Organisation: Du führst und entwickelst unsere Marketing- und Vertriebsaktivitäten im Innen- und Außendienst, definierst Verantwortlichkeiten und etablierst klare Prozesse, Ziele und regelmäßige Vertriebsreviews. Agentur- & Dienstleistermanagement: Du steuerst externe Marketingagenturen und Dienstleister in Deutschland und China und übernimmst Verantwortung für Budgets, Qualität und messbare Ergebnisse. CRM & Sales Operations: Du entwickelst unsere Vertriebsprozesse in HubSpot und Vertec weiter, stellst eine konsequente CRM-Nutzung sicher und etablierst einen transparenten Lead-to-Order-Prozess. KPI-Steuerung & Reporting: Du definierst relevante Kennzahlen, analysierst Kampagnen- und Vertriebsergebnisse, optimierst Conversion-Rates und erstellst regelmäßige Pipeline-, Umsatz- und Forecast-Reports für die Geschäftsführung. Strategische Kundenentwicklung: Du begleitest wichtige Neukundenchancen persönlich, unterstützt komplexe Vertragsverhandlungen und entwickelst gemeinsam mit unseren Senior-Beratern passende Beratungs- und Dienstleistungsangebote. Internationales Wachstum: Du koordinierst Marketing- und Vertriebsaktivitäten an der Schnittstelle zwischen Deutschland und China und unterstützt die Weiterentwicklung unserer internationalen Marktpräsenz. Dein Ziel: Eine Marketing- und Vertriebsorganisation aufzubauen, die nicht nur Sichtbarkeit und",
-   "criteria": {}
-  },
-  {
    "id": "4467564189",
    "title": "Senior Tendering Engineer",
    "company": "Sulzer",
@@ -12149,109 +12153,6 @@
    "searches": [
     "head of product@Madrid, Community of Madrid, Spain"
    ]
-  },
-  {
-   "id": "4501339708",
-   "title": "SALES OPERATIONS & ENABLEMENT",
-   "company": "SEBASTIÁN CONSULTORES",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501339708",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "sales enablement@Spain",
-    "sales operations@Spain"
-   ]
-  },
-  {
-   "id": "4501089656",
-   "title": "SAP Market Unit Lead Iberia",
-   "company": "Westernacher Consulting",
-   "location": "Bilbao, Basque Country, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501089656",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "head of business development@Spain"
-   ]
-  },
-  {
-   "id": "4437233611",
-   "title": "Vice President of Sales",
-   "company": "TERREPOWER (formerly BBB Industries)",
-   "location": "Orlando, FL",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4437233611",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499503329",
-   "title": "VP, Commercial Sales, Americas",
-   "company": "Equinix",
-   "location": "Redwood City, CA",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499503329",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4501335329",
-   "title": "GTM Engineer",
-   "company": "Medendo",
-   "location": "Utrecht, Utrecht, Netherlands",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501335329",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "GTM engineer@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500119693",
-   "title": "Head of Sales",
-   "company": "Oligoplus",
-   "location": "Paris, Île-de-France, France",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500119693",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "head of sales@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4493220277",
-   "title": "Area Director of Sales - ITALY & GREECE HOTELS",
-   "company": "Meliá Hotels International",
-   "location": "Milan, Lombardy, Italy",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4493220277",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "sales director@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500502260",
-   "title": "Director of Sales - Verdura Resort",
-   "company": "Keen",
-   "location": "Sciacca, Sicily, Italy",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500502260",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "sales director@European Union [remote]"
-   ],
-   "remote": true
   },
   {
    "id": "4498317027",
@@ -13787,123 +13688,6 @@
    "first_seen": "2026-12-14T16:15:16+00:00",
    "searches": [
     "revenue operations@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4448843328",
-   "title": "PA26SWSALNQ3003 Head of Sales, Super & Wealth",
-   "company": "SS&C Technologies",
-   "location": "Melbourne, Victoria, Australia",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4448843328",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "head of sales@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4492077849",
-   "title": "Vice President of Sales",
-   "company": "Wausau Tile",
-   "location": "Rothschild, WI",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4492077849",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4491360123",
-   "title": "VP Sales -SID",
-   "company": "Justrite Safety Group",
-   "location": "Deerfield, IL",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4491360123",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500804417",
-   "title": "Market Manager",
-   "company": "Hitachi Energy",
-   "location": "Metro Manila",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500804417",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "GTM lead@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4501076078",
-   "title": "GTM Engineer",
-   "company": "Drata",
-   "location": "San Francisco, CA",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4501076078",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "GTM engineer@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500826319",
-   "title": "Head of Sales",
-   "company": "EUROGLAS Verpackungsgesellschaft m.b.H.",
-   "location": "Germaringen, Bavaria, Germany",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500826319",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "head of sales@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500845489",
-   "title": "Director Sales",
-   "company": "Van der Hoeven Horticultural Projects",
-   "location": "Den Hoorn, South Holland, Netherlands",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500845489",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "head of sales@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500800411",
-   "title": "Head of Sales Belux – Beursgenoteerde Multinational – Uitstekend Loon",
-   "company": "GS Recruitment",
-   "location": "Flemish Region, Belgium",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500800411",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "head of sales@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4498758523",
-   "title": "Sales Director",
-   "company": "Auxilion",
-   "location": "Dublin, County Dublin, Ireland",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4498758523",
-   "first_seen": "2026-12-13T10:42:17+00:00",
-   "searches": [
-    "sales director@European Union [remote]"
    ],
    "remote": true
   },
