@@ -1,14 +1,20 @@
 {
- "generated_utc": "2026-12-16T14:40:15+00:00",
+ "generated_utc": "2026-12-16T16:15:15+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=growth+product+manager&location=Barcelona%2C+Catalonia%2C+Spain&f_TPR=r259200&start=0; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=GTM&location=Madrid%2C+Community+of+Madrid%2C+Spain&f_TPR=r259200&start=0; saved what was collected",
  "searches_this_run": {
-  "pricing@Barcelona, Catalonia, Spain": 10,
-  "monetization@Barcelona, Catalonia, Spain": 10,
-  "revenue operations@Barcelona, Catalonia, Spain": 10,
-  "chief of staff@Barcelona, Catalonia, Spain": 10
+  "growth product manager@Barcelona, Catalonia, Spain": 10,
+  "chief of staff@Spain": 10,
+  "chief of staff@European Union [remote]": 10,
+  "founder associate@Spain": 10,
+  "associate general manager@Spain": 10,
+  "head of sales@Spain": 10,
+  "sales director@Spain": 10,
+  "head of sales@Madrid, Community of Madrid, Spain": 10,
+  "sales director@Barcelona, Catalonia, Spain": 10,
+  "GTM@Barcelona, Catalonia, Spain": 10
  },
- "next_search": 33,
+ "next_search": 43,
  "jobs": [
   {
    "id": "4501865610",
@@ -308,7 +314,8 @@
    "url": "https://www.linkedin.com/jobs/view/4501134699",
    "first_seen": "2026-12-16T08:40:16+00:00",
    "searches": [
-    "commercial director@Spain"
+    "commercial director@Spain",
+    "sales director@Spain"
    ]
   },
   {
@@ -454,7 +461,8 @@
    "url": "https://www.linkedin.com/jobs/view/4501137998",
    "first_seen": "2026-12-16T10:40:13+00:00",
    "searches": [
-    "chief operating officer@Spain [remote]"
+    "chief operating officer@Spain [remote]",
+    "associate general manager@Spain"
    ],
    "remote": true
   },
@@ -519,7 +527,8 @@
    "url": "https://www.linkedin.com/jobs/view/4503010332",
    "first_seen": "2026-12-16T10:40:13+00:00",
    "searches": [
-    "product manager@Barcelona, Catalonia, Spain"
+    "product manager@Barcelona, Catalonia, Spain",
+    "growth product manager@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -547,7 +556,8 @@
     "strategy and operations@Barcelona, Catalonia, Spain",
     "head of operations@Barcelona, Catalonia, Spain",
     "head of growth@Barcelona, Catalonia, Spain",
-    "general manager@Barcelona, Catalonia, Spain"
+    "general manager@Barcelona, Catalonia, Spain",
+    "associate general manager@Spain"
    ]
   },
   {
@@ -635,7 +645,8 @@
    "url": "https://www.linkedin.com/jobs/view/4503074570",
    "first_seen": "2026-12-16T12:40:15+00:00",
    "searches": [
-    "head of growth@Barcelona, Catalonia, Spain"
+    "head of growth@Barcelona, Catalonia, Spain",
+    "GTM@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -735,6 +746,190 @@
    "first_seen": "2026-12-16T14:40:15+00:00",
    "searches": [
     "revenue operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4488922346",
+   "title": "Product & Growth Builder con IA",
+   "company": "StartupsHub",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4488922346",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "growth product manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4502138905",
+   "title": "Senior Product Manager - B2B",
+   "company": "Preply",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4502138905",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "growth product manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4501183475",
+   "title": "Founder's Associate - Barcelona",
+   "company": "Manage Resources",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501183475",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "chief of staff@Spain",
+    "founder associate@Spain"
+   ]
+  },
+  {
+   "id": "4503076482",
+   "title": "Chief of Staff - Payment & Trust F/M",
+   "company": "Betclic Group",
+   "location": "Bordeaux, Nouvelle-Aquitaine, France",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503076482",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "chief of staff@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503086499",
+   "title": "Director de Operaciones",
+   "company": "Page Executive",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503086499",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "associate general manager@Spain"
+   ]
+  },
+  {
+   "id": "4496372806",
+   "title": "GERENTE PARA DIVISIÓN DE GRUAS TORRE PARA CONSTRUCCIÓN INDUSTRIALIZADA",
+   "company": "TRANSGRUMA",
+   "location": "Leganés, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4496372806",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "associate general manager@Spain"
+   ]
+  },
+  {
+   "id": "4503049797",
+   "title": "Responsable de Delegación y Equipo, Ibiza",
+   "company": "IMAN Global Consulting",
+   "location": "Ibiza, Balearic Islands, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503049797",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "associate general manager@Spain"
+   ]
+  },
+  {
+   "id": "4501153128",
+   "title": "Gerente (H/M/D)",
+   "company": "Michael Page",
+   "location": "Seville, Andalusia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501153128",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "associate general manager@Spain"
+   ]
+  },
+  {
+   "id": "4501176267",
+   "title": "VP Sales South Europe – Fast-Growing B2B SaaS",
+   "company": "Empresa confidencial",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501176267",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "head of sales@Spain",
+    "head of sales@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4501185484",
+   "title": "Sales Director",
+   "company": "Quality Chemicals",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501185484",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "sales director@Spain",
+    "sales director@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4503066645",
+   "title": "DIRECTOR/A COMERCIAL (SECTOR AGROALIMENTARIO)",
+   "company": "Ayanet Recursos Humanos",
+   "location": "Soria, Castilla and Leon, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503066645",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "sales director@Spain"
+   ]
+  },
+  {
+   "id": "4494728134",
+   "title": "Senior Director, Business Development (UK/Europe)",
+   "company": "Worldwide Clinical Trials",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4494728134",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "sales director@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4478577516",
+   "title": "Senior Specialist, ALM Product Marketing",
+   "company": "PTC",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4478577516",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "GTM@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4468791813",
+   "title": "Senior Manager, Growth Strategy & Operations (PLG & Pricing)",
+   "company": "Preply",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4468791813",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "GTM@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4503220151",
+   "title": "Director/a de Marketing",
+   "company": "Standard Hidráulica",
+   "location": "Montcada i Reixac, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503220151",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "GTM@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -843,7 +1038,8 @@
     "strategy and operations@Barcelona, Catalonia, Spain",
     "head of product@Barcelona, Catalonia, Spain",
     "head of growth@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain"
+    "chief of staff@Barcelona, Catalonia, Spain",
+    "growth product manager@Barcelona, Catalonia, Spain"
    ],
    "remote": true,
    "description": "Job Location: Amsterdam, Anderlecht, Barcelona, Berlin, Brussels, Courbevoie, Crissier, De Meern, Diegem, Düsseldorf, Frankfurt am Main, Göteborg, Hamburg, Helsinki, Linz, Lisboa, Lodz, Luxembourg, Lyon, Madrid, Malaga, Malaga, Malmö, Mechelen, München, Östersund, Paris, Sevilla, Stockholm, Stuttgart, Toulouse, Warszawa, Wien, Zoetermeer, Zürich Location Flexibility: Multiple Locations Globally Req Id: 15577 Posting Start Date: 12/14/26 At Fujitsu, our purpose is to make the world more sustainable by building trust in society through innovation. Founded in Japan in 1935, Fujitsu has been a pioneer in technology and innovation for decades. Today, as a world-leading digital transformation partner, we are committed to transforming business and society in the digital age. With approximately 130,000 employees across over 50 countries, Fujitsu offers a broad range of products, services, and solutions. We collaborate with our customers to co-create solutions that drive enterprise-wide digitalization while actively working to address social issues and contribute to the United Nations Sustainable Development Goals (SDGs). The opportunity We are looking for an experienced Digital Workplace Product Manager to lead the strategy, development and commercial performance of our European Digital Workplace portfolio. In this European leadership role, you will shape the three-year portfolio strategy, identify new market opportunities, scale successful services across countries, and bring new pan-European offerings from concept to launch. Working across portfolio, sales, commercial and engineering teams, you will ensure that our Digital Workplace services remain competitive, scalable and commercially successful. What you'll do Own and drive the three-year European Digital Workplace portfolio strategy and roadmap. Take accountability for portfolio performance, including revenue, margin, adoption and lifecycle management. Identify market trends, competitive developments and new growth opportunities across Digital Workplace. Decide where to invest, evolve, scale or retire services based on commercial and market insights. Scale successful country-developed services into standardized European offerings. Incubate new pan-European services, taking them from initial concept and business case through development and launch. Develop investment business cases and present recommendations to senior European stakeholders. Work with commercial teams to shape pricing models and commercial frameworks. Partner with Go-to-Market and Sales teams to ensure services are positioned effectively and adopted across European markets. Support strategic customer opportunities as a senior Digital Workplace portfolio expert. Build strong collaboration across country teams and create a European community for knowledge sharing, requirements and best practices. What you'll bring Around 10+ years of relevant experience in product management, portfolio management, business development or service development within IT services. Strong knowledge of the Digital/Modern Workplace market, including technologies, customer trends and major ecosystem partners such as Microsoft. Demonstrable experience managing the commercial performance of a portfolio, including revenue, margin, business cases and/or commercial models. Experience taking new services or propositions from concept through development to market launch. Experience managing and evolving existing products, services or portfolios throughout their lifecycle. Strong strategic and analytical thinking, combined with the ability to turn strategy into execution. Proven ability to influence senior stakeholders and work across sales, commercial, technology and delivery teams in a complex international environment. Experience working across multiple European markets would be a strong advantage. Relocation Supported: No Visa Sponsorship Approved: No At Fujitsu, we are committed to an inclusive recruitment process that values the diverse back",
@@ -4155,7 +4351,8 @@
    "url": "https://www.linkedin.com/jobs/view/4500773606",
    "first_seen": "2026-12-16T08:40:16+00:00",
    "searches": [
-    "business operations@Spain"
+    "business operations@Spain",
+    "chief of staff@Spain"
    ]
   },
   {
@@ -4216,7 +4413,8 @@
    "first_seen": "2026-12-16T08:40:16+00:00",
    "searches": [
     "commercial director@Spain",
-    "GTM transformation@Spain"
+    "GTM transformation@Spain",
+    "chief of staff@Spain"
    ]
   },
   {
@@ -4433,7 +4631,9 @@
    "first_seen": "2026-12-16T08:57:04+00:00",
    "searches": [
     "country manager@Spain",
-    "VP sales@Spain [remote]"
+    "VP sales@Spain [remote]",
+    "head of sales@Spain",
+    "head of sales@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -4553,7 +4753,9 @@
    "url": "https://www.linkedin.com/jobs/view/4502686779",
    "first_seen": "2026-12-16T10:40:13+00:00",
    "searches": [
-    "VP sales@Spain [remote]"
+    "VP sales@Spain [remote]",
+    "head of sales@Spain",
+    "head of sales@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -4605,7 +4807,8 @@
    "url": "https://www.linkedin.com/jobs/view/4486408958",
    "first_seen": "2026-12-16T10:40:13+00:00",
    "searches": [
-    "product manager@Barcelona, Catalonia, Spain"
+    "product manager@Barcelona, Catalonia, Spain",
+    "growth product manager@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -4763,6 +4966,81 @@
    "first_seen": "2026-12-16T14:40:15+00:00",
    "searches": [
     "chief of staff@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4503096051",
+   "title": "Chief of Staff",
+   "company": "Nixtla",
+   "location": "Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4503096051",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "chief of staff@Spain",
+    "founder associate@Spain"
+   ]
+  },
+  {
+   "id": "4503087331",
+   "title": "Chief of Staff",
+   "company": "Nixtla",
+   "location": "Netherlands",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4503087331",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "chief of staff@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503075922",
+   "title": "Chief of Staff",
+   "company": "Nixtla",
+   "location": "Germany",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4503075922",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "chief of staff@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502686063",
+   "title": "Founding Account Executive (Portugal)",
+   "company": "Blu Selection - Recruitment Agency",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502686063",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "founder associate@Spain"
+   ]
+  },
+  {
+   "id": "4502762913",
+   "title": "Socio Estratégico Copropietario Y Chief Commercial Officer y Experto en IA desarrollador de software orientado a IA",
+   "company": "Empresa de desarrollo de Software orientado a IA",
+   "location": "Puerto del Rosario, Canary Islands, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502762913",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "founder associate@Spain"
+   ]
+  },
+  {
+   "id": "4502784182",
+   "title": "Senior Content & Customer Marketing Specialist in Cybersecurity(Remote in EU or UK) - Spain",
+   "company": "Abusix, Inc.",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502784182",
+   "first_seen": "2026-12-16T16:15:15+00:00",
+   "searches": [
+    "GTM@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -8097,7 +8375,8 @@
    "searches": [
     "senior product manager@Spain [remote]",
     "product lead@Spain [remote]",
-    "product manager@Barcelona, Catalonia, Spain"
+    "product manager@Barcelona, Catalonia, Spain",
+    "growth product manager@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -9865,47 +10144,6 @@
    ]
   },
   {
-   "id": "4500927174",
-   "title": "Director of Growth Marketing",
-   "company": "Blue Marble Geographics",
-   "location": "Hallowell, ME",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4500927174",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "head of growth@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "At Blue Marble Geographics, we create software that helps people turn complex geographic data into practical insights. Our products, including Global Mapper and Avenza Maps, are used by professionals around the world across industries such as engineering, surveying, energy, mining, forestry, agriculture and government. We’re evolving how we bring our products to market, connect with customers and grow our subscription business. We’re looking for an experienced marketing leader to help shape that next chapter. The Opportunity Build the strategy. Develop the team. Drive measurable growth. As Director of Growth Marketing, you’ll bring together strategic thinking, commercial judgment and hands-on execution. Reporting to the VP of Marketing, you’ll lead our integrated growth marketing function across four key areas: website subscriptions, mobile app subscriptions, direct sales pipeline and partner demand generation. You’ll build and lead a growth marketing team spanning lifecycle marketing and events, supported by external agency partners. You’ll lead acquisition and conversion initiatives and direct internal and agency resources to maximize commercial impact. This is an opportunity for someone who enjoys building, experimenting and solving complex growth challenges while staying close to the programs, data and decisions that drive business results. What You’ll Lead Growth Strategy and Team Leadership Develop and execute an integrated growth strategy across Global Mapper and Avenza Maps, spanning product-led growth (PLG), sales-led growth (SLG), and partner channels. Build, coach and develop the growth marketing team, establishing clear objectives and accountability for commercial outcomes. Prioritize growth initiatives, manage budgets, and lead agency relationships across paid media, organic search, and other specialized growth disciplines, ensuring accountability for execution and measurable commercial outcomes. Customer Acquisition and Conversion Lead multichannel acquisition programs across paid search, paid social, SEO, generative engine optimization (GEO) and account-based marketing (ABM). Drive product-led growth through conversion rate optimization (CRO), trial acquisition, activation, trial-to-paid conversion, and self-service purchasing journeys, partnering with Product and Lifecycle Marketing on instrumentation and rapid experimentation. Partner with Product to develop and execute an Avenza Maps app growth strategy, including app store optimization, acquisition and subscription retention. Evaluate specialist agency capabilities and investment opportunities. Demand Generation and Revenue Growth Own Marketing’s contribution to direct and partner sales pipeline. Develop vertical ABM programs, target-account strategies, partner co-marketing initiatives, and lead-sharing practices in coordination with Sales and Channel teams. Collaborate with Sales, Product Marketing and Channel teams to generate qualified opportunities and accelerate revenue growth. Lifecycle Marketing and Events Guide lifecycle marketing strategies across lead nurturing, onboarding, activation, trial-to-paid conversion, subscription migration, customer expansion and retention. Establish strategic direction and performance expectations for webinars, industry events and field marketing programs. Analytics and Performance Measure growth performance across customer acquisition costs, conversion rates, annual recurring revenue (ARR), qualified pipeline and partner contribution. Partner with Marketing Operations on CRM governance, website and app analytics, attribution, funnel performance, and commercial reporting. Translate customer behavior and performance data into actionable insights, investment decisions and growth opportunities. What You’ll Bring Growth marketing experience: 10+ years of experience in growth marketing, demand generation or performance marketing, with demonstrated ownership of both product-led growth and sales-led B2B pipeline. Experience in",
-   "criteria": {}
-  },
-  {
-   "id": "4501756984",
-   "title": "Pricing Analyst (BPO IS A MUST)",
-   "company": "TP",
-   "location": "Qesm El Maadi, Cairo, Egypt",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4501756984",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "pricing@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500916037",
-   "title": "Owner",
-   "company": "PT MEDIKA KARYA AIRLANGGA",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4500916037",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "chief product officer@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
    "id": "4501777437",
    "title": "Group Chief Operating Officer (COO)",
    "company": "Bilaf Recruitment Solutions",
@@ -11157,122 +11395,6 @@
    "remote": true
   },
   {
-   "id": "4501722465",
-   "title": "Head of Demand Generation (B2B SaaS)",
-   "company": "Viva Talent",
-   "location": "Mexico",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4501722465",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "head of growth@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "We’re looking for experienced marketing leaders in roles such as Head of Marketing, VP of Marketing, Marketing Director, Director of Growth Marketing, or CMO who have built B2B marketing functions, led marketing teams, and owned end-to-end marketing strategy and execution, with a strong focus on SEO, AEO, GEO, demand generation, and growth marketing. Remote (LATAM) · Reports to our Co-CEO About Viva Talent Viva Talent connects US companies with Executive Assistants and Recruiting Coordinators and opens meaningful, career-defining work for talented people across Latin America and South Africa. We're a globally distributed team of 240+ people across 16+ countries and 3 continents, on a mission to expand real opportunity for women in LatAm. Why this role exists Viva’s gearing up for its next growth phase. We need you to build our marketing function from the ground up and improve/accelerate the sustainable pipeline of qualified buyers that drives more revenue. This is a build-and-lead seat: you’ll set the strategy, get it moving yourself, then hire and coach the team that runs it. If getting into the weeds makes you excited, this is your seat. If being a player-coach does not excite you, or being the player until you hire the team to coach, this is not the role for you. What you’ll do Two numbers you'll be measured on: Inbound calls booked and Inbound closed-won deals. Define and lead marketing strategy. Decide where we place our next bets and where we don’t: focus, channel mix, budget allocation, quarterly rocks. ← This is the 1st problem you'll own. Execute the strategy. Once you build the plan and identify the processes, tools, and support needed, make it happen, test fast, and use results to decide what to double down on next. ← This is the 2nd problem you’ll own. Build the team. Hire, develop, and coach the team you need to deliver results (e.g., SEO, content, design, link building, etc), and vendors where/if it makes sense. Connect marketing to business outcomes. Plan OKRs with leadership, define success metrics across the funnel, from first touch to closed-won, and track progress so everyone has a clear view of what it will take to see results. Own our narrative. Shape Viva’s story, messaging, and positioning so the right buyers understand why Viva, why our services, and why now. Drive cross-functional alignment. Work with both Co-CEOs and leaders across Sales, Customer Success, People, and RevOps to keep priorities aligned, keep HubSpot lead reporting accurate, and diagnose funnel issues together. Who you are You’re a hands-on marketing leader who has already solved this challenge elsewhere. 5+ years managing & leading marketing teams end to end, from defining the strategy to driving execution and results. You’ve generated qualified pipeline for B2B companies with $30K+ ACV. You’ve marketed to US executive buyers, ideally C-suite, VP, or Head-level, at tech companies from scale-ups to enterprise. You’ve set, influenced, or carried out SEO strategy measured on leads or pipeline , not just rankings or traffic. You’ve also built or scaled other channels such as paid ads or events, and know how to test your way to what works. Strong working level of English (C1). You keep up in fast-paced conversations with executives, clearly explain your decisions and the reasoning behind them, and negotiate trade-offs and how plans move forward. You think ahead on where search is going : you’ve worked on AEO/GEO or have a clear plan for it. You’ve hired, coached, and developed marketing teams , and managed external vendors and agencies. Why you’ll want this This is a rare seat where you build the function instead of inheriting it. You'll own the number, the playbook, and the team, with a direct line to the founders and real autonomy over how Viva grows. The work you’ll do will be pivotal to Viva’s growth, revenue, and team and will directly impact how we reach our mission of creating 1,000 meaningful career opportunities across Latin Americ",
-   "criteria": {}
-  },
-  {
-   "id": "4493250709",
-   "title": "Head of Growth, Tilt Mexico",
-   "company": "Tilt",
-   "location": "Mexico",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4493250709",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "head of growth@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide , we're not just changing how people access financial products — we're creating a new credit system that backs the working, whatever they're working toward. The Opportunity: Head of Growth, Tilt Mexico Mexico was Tilt's first market outside the US. Since 2022, our mobile-first personal loan has helped over 1 million customers access short-term credit on transparent, affordable terms. We now offer a 3-month installment loan and are rolling out a credit card in beta. As Head of Growth, you'll own how Tilt Mexico finds, activates and keeps customers across all three products, with real budget accountability and the mandate to drive profitable growth. Acquisition works today but is concentrated in a few paid channels. Lifecycle and cross-sell are early, and the brand is under-measured. This is a chance to build an AI-native growth function in one of Latin America's largest and fastest-moving consumer credit markets. This is a remote role based in Mexico. Travel for company onsites is expected at least four times a year. How You'll Make An Impact Own the full growth funnel: Lead acquisition, activation, retention and cross-sell as one strategy, measured on profitable customers rather than installs or approvals. Paid acquisition stays the engine; you'll bring lifecycle and brand up to parity over time. Drive performance marketing sophistication: Allocate the acquisition budget across channels with rigour: proper attribution, event-based optimisation, and payback and CAC (customer acquisition cost) discipline tied to credit outcomes. Push beyond the current channel mix into new paid, partnership, referral and app store channels, backed by steady creative testing. Make growth and credit work together: Use the unit economics model with Credit and Data Science to decide which customers to acquire, at what cost and through which channels. Make sure growth targets account for approval rates and losses, not just volume. Build the brand and its measurement: Define how Tilt shows up in Mexico, in voice, visual identity and awareness strategy, and put in place the measurement it lacks today: brand tracking, organic search and app store visibility, and social listening. Grow customer value through lifecycle and cross-sell: Build triggered campaigns across push, SMS, WhatsApp, email and in-app that move customers from first loan to repeat loans, installment loans and the credit card. Partner with Product and Engineering to define what the lifecycle stack needs, and own the strategy that runs on it. Run a small, leveraged team: Lead a tight, high-output team that uses AI for creative production, budget allocation and analytics rather than defaulting to headcount growth. Share what works with the growth teams in our other markets: the US, Brazil, India and the Philippines. Why you're a great fit 8+ years in growth or marketing, with hands-on performance marketing experience earlier in your career. You've personally run campaigns, not just overseen them. You've had real budget accountability: your name on spend decisions, not just advisory input. Consumer fintech or digital lending experience in Mexico or Latin America. You understand how acquisition cost, approval rates and credit losses shape what growth is worth. Strong quantitative fluency. CAC, LTV (lifetime value), payback, attribution models and A/B test design (sample size, statistical significance) are second nature. Familiarity with CRM and lifecycle tooling (Iterable or equivalent). You know what good looks like, even if you weren't the one building it. You hold both halves of growth at once, analytical rigour and creative judgment, and you're honest about where your edge sits. An AI-native mindset. You ",
-   "criteria": {}
-  },
-  {
-   "id": "4501723441",
-   "title": "Head of Growth Marketing (Remote)",
-   "company": "Viva Talent",
-   "location": "Mexico",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4501723441",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "head of growth@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "We’re looking for experienced marketing leaders in roles such as Head of Marketing, VP of Marketing, Marketing Director, Director of Growth Marketing, or CMO who have built B2B marketing functions, led marketing teams, and owned end-to-end marketing strategy and execution, with a strong focus on SEO, AEO, GEO, demand generation, and growth marketing. Remote (LATAM) · Reports to our Co-CEO About Viva Talent Viva Talent connects US companies with Executive Assistants and Recruiting Coordinators and opens meaningful, career-defining work for talented people across Latin America and South Africa. We're a globally distributed team of 240+ people across 16+ countries and 3 continents, on a mission to expand real opportunity for women in LatAm. Why this role exists Viva’s gearing up for its next growth phase. We need you to build our marketing function from the ground up and improve/accelerate the sustainable pipeline of qualified buyers that drives more revenue. This is a build-and-lead seat: you’ll set the strategy, get it moving yourself, then hire and coach the team that runs it. If getting into the weeds makes you excited, this is your seat. If being a player-coach does not excite you, or being the player until you hire the team to coach, this is not the role for you. What you’ll do Two numbers you'll be measured on: Inbound calls booked and Inbound closed-won deals. Define and lead marketing strategy. Decide where we place our next bets and where we don’t: focus, channel mix, budget allocation, quarterly rocks. ← This is the 1st problem you'll own. Execute the strategy. Once you build the plan and identify the processes, tools, and support needed, make it happen, test fast, and use results to decide what to double down on next. ← This is the 2nd problem you’ll own. Build the team. Hire, develop, and coach the team you need to deliver results (e.g., SEO, content, design, link building, etc), and vendors where/if it makes sense. Connect marketing to business outcomes. Plan OKRs with leadership, define success metrics across the funnel, from first touch to closed-won, and track progress so everyone has a clear view of what it will take to see results. Own our narrative. Shape Viva’s story, messaging, and positioning so the right buyers understand why Viva, why our services, and why now. Drive cross-functional alignment. Work with both Co-CEOs and leaders across Sales, Customer Success, People, and RevOps to keep priorities aligned, keep HubSpot lead reporting accurate, and diagnose funnel issues together. Who you are You’re a hands-on marketing leader who has already solved this challenge elsewhere. 5+ years managing & leading marketing teams end to end, from defining the strategy to driving execution and results. You’ve generated qualified pipeline for B2B companies with $30K+ ACV. You’ve marketed to US executive buyers, ideally C-suite, VP, or Head-level, at tech companies from scale-ups to enterprise. You’ve set, influenced, or carried out SEO strategy measured on leads or pipeline , not just rankings or traffic. You’ve also built or scaled other channels such as paid ads or events, and know how to test your way to what works. Strong working level of English (C1). You keep up in fast-paced conversations with executives, clearly explain your decisions and the reasoning behind them, and negotiate trade-offs and how plans move forward. You think ahead on where search is going : you’ve worked on AEO/GEO or have a clear plan for it. You’ve hired, coached, and developed marketing teams , and managed external vendors and agencies. Why you’ll want this This is a rare seat where you build the function instead of inheriting it. You'll own the number, the playbook, and the team, with a direct line to the founders and real autonomy over how Viva grows. The work you’ll do will be pivotal to Viva’s growth, revenue, and team and will directly impact how we reach our mission of creating 1,000 meaningful career opportunities across Latin Americ",
-   "criteria": {}
-  },
-  {
-   "id": "4501711415",
-   "title": "VP Business Growth",
-   "company": "profound.me",
-   "location": "Bengaluru, Karnataka, India",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4501711415",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "head of growth@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "This role is for one of our partner companies. What is the role? As VP Business Growth at GrowthX, you will own the subscription business end to end , growing membership and giving professionals reasons to renew. Your remit spans acquisition, learning and community, with accountability across the member lifecycle. The work requires consumer marketing expertise and judgment about what sustains paid membership. You will report to the COO and lead the growth, learning and community functions. What will you own? The subscription business plan. Set the business plan, team structure and accountable goals for each functional lead. The membership acquisition funnel. Grow paid membership through content, social, advertising and launches. First-week member activation. Identify where new members disengage and change what helps them get started. Learning and premium add-ons. Guide the learning portfolio, including Build Sprint cohorts and paid live courses. Engagement and annual renewals. Connect learning and community participation to reasons members renew. The weekly business review. Review acquisition, activity, renewals and revenue; decide where to invest or change course. Functional leadership. Lead growth, learning and community leaders toward shared business results. Are you a good fit? Grew a paid consumer business. You can connect subscription, membership or course growth to specific decisions you made. Built marketing-led acquisition. Your content, social, advertising and launches converted audience interest into paying customers. Improved activation or renewals. You changed the member lifecycle and measured the effect on continued participation or payment. Owned a business plan. You set priorities, planned headcount and assigned accountable goals across functions. Managed functional leaders. You aligned managers around business results while staying close to execution. Built an AI workflow. You use Claude or Codex in a working process you created and rely on.",
-   "criteria": {}
-  },
-  {
-   "id": "4485369538",
-   "title": "Ad Monetisation Analyst",
-   "company": "Tripledot Studios",
-   "location": "Berlin, Berlin, Germany",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4485369538",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "monetization@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4492959353",
-   "title": "Pricing Analyst",
-   "company": "Norwegian Cruise Line Holdings Ltd.",
-   "location": "Miami, FL",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4492959353",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "pricing@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499556956",
-   "title": "Chief Product & Technology Officer",
-   "company": "WEFY Group | Groupe EDG",
-   "location": "Greater Paris Metropolitan Region",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4499556956",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "chief product officer@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "What if you could redesign how a global software leader builds, from the ground up, for the age of AI? That is the mandate. We are looking for the Group Chief Product & Technology Officer who will take it on: a seat on the executive committee, full ownership of product, technology, data & AI and IT, and the backing of the founders and the board to rethink everything. THE COMPANY • A European tech company, global leader in its B2B SaaS and data category • More than 1,500 people, trusted by many of the world's largest companies • Founder-led, backed by top-tier investors, with a product that matters to its customers • Product and tech teams across several countries in Europe and Asia THE JOB • Own the full scope at group level: product, technology, data & AI and IT • Reinvent how the organisation builds software: AI-native engineering, new roles, new ways of working, a leaner and faster operating model • Lead and inspire a multi-country product and tech organisation • Shape the company's next chapter alongside the founders and the board • Set the strategy, then drive the execution yourself, team by team WHY THIS ROLE • A real mandate: board backing and room to redesign the whole organisation • Real scale: a global platform, a rich data product, an international footprint • Real timing: AI is changing how software gets built right now, and you will write the playbook YOU ARE • A leader who has already driven a large-scale product and tech transformation, ideally in a software company or scale-up • A strategist who also delivers • Deeply fluent in AI and in what it changes for software delivery and organisation design • Grounded in strong analytical training: top engineering school, with a strategy consulting background as a plus • Someone people want to follow • Fluent in English THE PACKAGE • Top-tier C-level package: fixed salary + bonus • Based in Europe, with most of your time in Paris and regular travel to the teams Strictly confidential process led by WEFY. Interested, or know someone who fits? Send me a direct message.",
-   "criteria": {}
-  },
-  {
-   "id": "4492971422",
-   "title": "Chief Product Officer (CPO)",
-   "company": "Dutch Vet",
-   "location": "United States",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4492971422",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "chief product officer@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "About Us Dutch Vet is transforming veterinary care by making expert treatment accessible anytime, anywhere. Our mission is simple: help every pet live their happiest, healthiest life by connecting pet parents with licensed vets through seamless virtual visits. We’re the only veterinary telemedicine service that can diagnose, prescribe, and ship medications directly to customers in most states. For less than $100 per year, Dutch offers real relief and convenience for pets and their families. As one customer put it: “Dutch was the only site that would diagnose and prescribe meds as well as ship the meds.” Here’s what other customers have said about Dutch Vet: \"The easiest vet visit you'll ever have.” \"More thorough than my in-person vet.” \"No nonsense, quick, easy and friendly veterinarian. Much cheaper than our regular local vet that couldn’t get us in. So glad I found Dutch!\" Backed by world-class investors including Forerunner Ventures, Eclipse Ventures, and Bling Capital, our team is made-up of successful startup founders (Hims, PlushCare, Nasty Gal) with expertise in scaling enterprises (TripAdvisor, Walmart, BARK). Featured in TechCrunch, Forbes, Wired, and Axios, Dutch is setting the standard for quality, accessibility, and compassion in pet care. The opportunity Dutch is hiring a Chief Product Officer to set the product vision, strategy and execution for our next phase of scale and our path to the public markets. As a member of the executive leadership team, the CPO will lead the product and design organization and work closely with the CEO, the board and executive peers. Above all, the CPO will drive business transformation, making sure every product investment produces lasting growth in member value. We're looking for an executive who is just as comfortable in the weeds building as they are setting company level direction with conviction. The right leader will stay extremely close enough to the data, the members and the work to shape outcomes directly. Key Responsibilities Vision and strategy: Set clear near term and long term product vision and strategy tied to company objectives, and align the company, investors, and the exec team around these north stars Business transformation: Lead the organizational and operating changes that improve how Dutch builds, prioritizes and measures product, at the pace our growth demands, including leading several new business lines that Dutch will launch in 2027 Member lifetime value: Own the product levers of acquisition, conversion, engagement and retention across the membership, and drive steady LTV improvement. Growth partnership: Work closely with marketing leadership on the full-funnel growth agenda, including conversion, lifecycle and marketing technology. Customer insight: Champion the voice of the member. Bring research, feedback and behavioral data together into one view that guides decisions across the company. Investment discipline: Hold the portfolio to rigorous business cases, and put resources behind high-confidence, high-return initiatives. Company planning and prioritization: Design the company's planning cadence, including OKRs and company-level priorities. Weigh diverse inputs, make clear trade-offs and set a roadmap the whole organization can commit to. Organizational leadership: Build, scale and inspire a high-performing product and design organization that is accountable for business outcomes. Executive partnership: Be a trusted partner to Marketing, Operations, Engineering, Data, Finance and our clinical teams. Qualifications 15+ years in product, including significant time leading product organizations at the VP or C-level. A proven record of leading business transformation, with measurable results in growth, retention or profitability. Experience scaling a high-growth company from early stage to meaningful scale. IPO readiness or public-company experience is a strong plus. Deep subscription expertise and a record of improving lifetime value, ideally in models ",
-   "criteria": {}
-  },
-  {
    "id": "4500592072",
    "title": "Chief Operating Officer - Housing Finance Company",
    "company": "TRANSEARCH",
@@ -12067,136 +12189,6 @@
    "searches": [
     "head of product@Madrid, Community of Madrid, Spain"
    ]
-  },
-  {
-   "id": "4500105849",
-   "title": "Product Manager, Growth",
-   "company": "Voy",
-   "location": "London, England, United Kingdom",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500105849",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "growth product manager@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4501366641",
-   "title": "Senior Product Manager, Growth",
-   "company": "Trustpilot",
-   "location": "London, England, United Kingdom",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501366641",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "growth product manager@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4491680829",
-   "title": "Staff Product Manager, Growth",
-   "company": "Airwallex",
-   "location": "San Francisco, CA",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4491680829",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "growth product manager@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499328471",
-   "title": "Head of Growth Marketing",
-   "company": "Euphoric",
-   "location": "London Area, United Kingdom",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499328471",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "head of growth@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4495010391",
-   "title": "Ad Operations Executive, User Acquisition",
-   "company": "Opera",
-   "location": "Singapore, Singapore",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4495010391",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "monetization@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4336577304",
-   "title": "Growth Manager",
-   "company": "Good Job Games",
-   "location": "Istanbul, Türkiye",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4336577304",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "monetization@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4498382667",
-   "title": "Hà Nội - Junior/Senior UA Marketing (Game Mobile)",
-   "company": "Super Game",
-   "location": "Hanoi, Hanoi, Vietnam",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4498382667",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "monetization@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499779727",
-   "title": "Pricing Specialist",
-   "company": "Philippine Airlines",
-   "location": "National Capital Region, Philippines",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499779727",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "pricing@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4484160974",
-   "title": "QR040 - Pricing Analyst",
-   "company": "Cummins Asia Pacific",
-   "location": "Scoresby, Victoria, Australia",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4484160974",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "pricing@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500526163",
-   "title": "Pricing Analyst - Universal",
-   "company": "AIT Worldwide Logistics",
-   "location": "Humble, TX",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500526163",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "pricing@Worldwide [remote]"
-   ],
-   "remote": true
   },
   {
    "id": "4486264540",
@@ -13497,32 +13489,6 @@
    "first_seen": "2026-12-14T16:15:16+00:00",
    "searches": [
     "revenue operations@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4492014837",
-   "title": "Product Manager (Growth and Commons)",
-   "company": "MakeMyTrip",
-   "location": "Gurgaon, Haryana, India",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4492014837",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "growth product manager@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4496349822",
-   "title": "TREBEL Music - Chief Product Officer",
-   "company": "Connecticut Innovations",
-   "location": "United States",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4496349822",
-   "first_seen": "2026-12-13T14:46:23+00:00",
-   "searches": [
-    "chief product officer@Worldwide [remote]"
    ],
    "remote": true
   },
