@@ -1,16 +1,14 @@
 {
- "generated_utc": "2026-12-16T12:40:15+00:00",
+ "generated_utc": "2026-12-16T14:40:15+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=pricing&location=Barcelona%2C+Catalonia%2C+Spain&f_TPR=r259200&start=0; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=growth+product+manager&location=Barcelona%2C+Catalonia%2C+Spain&f_TPR=r259200&start=0; saved what was collected",
  "searches_this_run": {
-  "strategy and operations@Barcelona, Catalonia, Spain": 20,
-  "head of operations@Barcelona, Catalonia, Spain": 10,
-  "head of product@Barcelona, Catalonia, Spain": 10,
-  "head of sales@Barcelona, Catalonia, Spain": 10,
-  "head of growth@Barcelona, Catalonia, Spain": 10,
-  "general manager@Barcelona, Catalonia, Spain": 10
+  "pricing@Barcelona, Catalonia, Spain": 10,
+  "monetization@Barcelona, Catalonia, Spain": 10,
+  "revenue operations@Barcelona, Catalonia, Spain": 10,
+  "chief of staff@Barcelona, Catalonia, Spain": 10
  },
- "next_search": 29,
+ "next_search": 33,
  "jobs": [
   {
    "id": "4501865610",
@@ -533,7 +531,8 @@
    "url": "https://www.linkedin.com/jobs/view/4500852797",
    "first_seen": "2026-12-16T12:40:15+00:00",
    "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain"
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "chief of staff@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -560,7 +559,8 @@
    "url": "https://www.linkedin.com/jobs/view/4494379304",
    "first_seen": "2026-12-16T12:40:15+00:00",
    "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain"
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "chief of staff@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -648,6 +648,93 @@
    "first_seen": "2026-12-16T12:40:15+00:00",
    "searches": [
     "general manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4503076625",
+   "title": "Senior Manager, Plasma Pricing 1",
+   "company": "Grifols",
+   "location": "Sant Cugat del Vallès, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503076625",
+   "first_seen": "2026-12-16T14:40:15+00:00",
+   "searches": [
+    "pricing@Barcelona, Catalonia, Spain",
+    "monetization@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4501158794",
+   "title": "Analista de Precios",
+   "company": "SGS",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501158794",
+   "first_seen": "2026-12-16T14:40:15+00:00",
+   "searches": [
+    "pricing@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4501170629",
+   "title": "Revenue Manager Hotels & STR",
+   "company": "Olala!",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501170629",
+   "first_seen": "2026-12-16T14:40:15+00:00",
+   "searches": [
+    "pricing@Barcelona, Catalonia, Spain",
+    "monetization@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4423347488",
+   "title": "Revenue Manager",
+   "company": "OnPace Hospitality",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4423347488",
+   "first_seen": "2026-12-16T14:40:15+00:00",
+   "searches": [
+    "pricing@Barcelona, Catalonia, Spain",
+    "monetization@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4494162226",
+   "title": "Commercial Excellence Analyst",
+   "company": "Externalia Outsourcing Comercial",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4494162226",
+   "first_seen": "2026-12-16T14:40:15+00:00",
+   "searches": [
+    "revenue operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4503002491",
+   "title": "Sales Capabilities Coordinator",
+   "company": "Costa Crociere S.p.A.",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503002491",
+   "first_seen": "2026-12-16T14:40:15+00:00",
+   "searches": [
+    "revenue operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4503080247",
+   "title": "CRM Specialist",
+   "company": "Bayer",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503080247",
+   "first_seen": "2026-12-16T14:40:15+00:00",
+   "searches": [
+    "revenue operations@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -4602,7 +4689,8 @@
    "url": "https://www.linkedin.com/jobs/view/4502725148",
    "first_seen": "2026-12-16T12:40:15+00:00",
    "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain"
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "revenue operations@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -4615,6 +4703,66 @@
    "first_seen": "2026-12-16T12:40:15+00:00",
    "searches": [
     "head of sales@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4502736321",
+   "title": "Pricing Business Partner (m/f/d)",
+   "company": "Allianz Technology",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502736321",
+   "first_seen": "2026-12-16T14:40:15+00:00",
+   "searches": [
+    "pricing@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4502729850",
+   "title": "Senior Deal Desk Analyst",
+   "company": "Appfire",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502729850",
+   "first_seen": "2026-12-16T14:40:15+00:00",
+   "searches": [
+    "pricing@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4494552431",
+   "title": "Software Backend Engineer - Customer Data & Engagement Platform (m/f/d)",
+   "company": "MediaMarkt España",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4494552431",
+   "first_seen": "2026-12-16T14:40:15+00:00",
+   "searches": [
+    "monetization@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4494027457",
+   "title": "CRM Engineering Lead",
+   "company": "Amenitiz",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4494027457",
+   "first_seen": "2026-12-16T14:40:15+00:00",
+   "searches": [
+    "revenue operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4502725420",
+   "title": "Business Process Owner - Contract Intelligence & Analytics (fixed-term 12 months)",
+   "company": "Roche",
+   "location": "Sant Cugat del Vallès, Catalonia, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502725420",
+   "first_seen": "2026-12-16T14:40:15+00:00",
+   "searches": [
+    "chief of staff@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -9717,98 +9865,6 @@
    ]
   },
   {
-   "id": "4501729100",
-   "title": "Director/a de Marketing Digital y Operaciones",
-   "company": "Certus Formatio",
-   "location": "Spain",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4501729100",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "head of growth@Madrid, Community of Madrid, Spain",
-    "head of growth@Spain [remote]"
-   ],
-   "description": "La empresa Certus Formatio es una empresa de formación online con seis webs en España e Italia: Alimentos.Cloud (manipulador de alimentos y alérgenos), curso-prl.es (prevención de riesgos laborales), cursos-carretilla.com (operador de carretilla elevadora), Iberocert (plataforma multicurso de alimentos, PRL y maquinaria) y, en el mercado italiano, HACCP-corso.it y accademiahaccp.it. Todas comparten el mismo modelo: temario gratuito, examen online gratuito y certificado de pago una vez superado el examen. Misión del puesto La persona seleccionada liderará el crecimiento de las seis webs a través del marketing digital y asumirá la dirección operativa que lo sostiene, ejercida hasta ahora por los socios fundadores. El eje del puesto es el posicionamiento de las webs y la conversión de su tráfico en ventas; la operativa diaria está al servicio de ese objetivo. Es un puesto de dirección con ejecución directa: la persona seleccionada diseña y ejecuta, apoyada en colaboradores externos y en una infraestructura ya construida y en funcionamiento (webs, embudos de compra, email marketing, agente de soporte con inteligencia artificial, cuadros de mando y automatizaciones). La estrategia se trabaja en conjunto con los fundadores, que deciden sobre nuevas líneas de negocio. Reportará a los fundadores, con una reunión semanal de seguimiento. Funciones Posicionamiento orgánico (SEO) de las seis webs: estrategia, ejecución directa y coordinación con una agencia especializada para cuestiones concretas. Visibilidad en motores de IA (GEO) y presencia en redes sociales: plan de contenidos, publicación y medición. Conversión del tráfico en ventas: optimización de páginas y embudos en cada paso (de la visita a la descarga del temario, del temario al examen y del examen a la compra), pruebas y mejora continua de las tasas de conversión. Email marketing y venta cruzada entre cursos con Brevo: automatizaciones, secuencias de recuperación y ofertas posteriores a la compra. Apertura del canal de empresas y de nuevos canales de marketing, y lanzamiento de nuevas webs y negocios digitales, con la prioridad y el presupuesto acordados con los fundadores. Medición: cuadros de mando existentes (GA4, Looker Studio, Stripe), lectura semanal de resultados y decisiones a partir de los datos. Dirección de la operativa diaria de las webs: páginas, formularios, embudos de compra, experiencia de usuario y diseño, y agente de soporte con IA. Gestión de los colaboradores externos: agencia de SEO, profesionales freelance de atención al cliente, autores y supervisores técnicos de contenidos, y desarrollo. Definición de encargos y revisión de entregas. Uso de la inteligencia artificial como herramienta principal de trabajo. La empresa opera con Claude (Cowork y Claude Code) y con agentes propios; se espera un uso intensivo y la mejora continua de estos sistemas. Propuesta de presupuestos, precios y contrataciones a los fundadores, y reporte semanal de resultados. Apoyo en la internacionalización de la empresa y en desarrollo de negocio. Fuera del alcance del puesto La gestión de las cuentas de Google Ads, que continúa a cargo de los fundadores. Los conocimientos en este ámbito se valoran, pero no forman parte de las funciones. Facturación, contabilidad y relación con la asesoría. Asuntos jurídicos (contratación, internacionalización). Requisitos Imprescindibles Experiencia demostrable en SEO y posicionamiento de webs, con resultados acreditables. Dominio del marketing digital en su conjunto: redes sociales, email marketing, contenidos y optimización de la conversión, con experiencia en la gestión completa del embudo de venta. Experiencia mínima de cinco años dirigiendo un negocio digital o el marketing de uno, con responsabilidad sobre la cuenta de resultados. Conocimiento avanzado de WordPress u otros CMS, sin necesidad de programar: funcionamiento de la plataforma, selección y configuración de plugins e integraciones. Conocimiento profundo de la inteligencia artificial ",
-   "criteria": {},
-   "remote": true
-  },
-  {
-   "id": "4499597676",
-   "title": "Head of Product (m/f/d) | Full-time",
-   "company": "Ayunis / Locaboo",
-   "location": "Munich, Bavaria, Germany",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4499597676",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "head of product@Worldwide [remote]",
-    "head of product@European Union [remote]"
-   ],
-   "remote": true,
-   "description": "Help us build the future of public administration! Ayunis is a Munich-based GovTech company trusted by more than 1000 cities, municipalities and districts across the DACH region. With Ayunis Core, we are building an open-source AI platform that automates repetitive administrative work. We use cutting-edge AI and engineering tools to build cutting-edge agentic technology—both for our customers and for our own development workflows. Tasks Your role As Head of Product, you own Ayunis Core: its vision, strategy and roadmap, and the decisions about what we build next. You lead our product team, work closely with Engineering, Sales, Marketing and Customer Success, and make sure we build the products our customers need. Your responsibilities Own the product vision, strategy and roadmap of Ayunis Core. Decide priorities based on customer value, business goals and technical feasibility. Lead and develop the product team across product management and design. Set up and improve how we discover, decide, build and release. Work closely with Engineering to deliver, and with Sales, Marketing and Customer Success to bring the product to market. Talk to customers regularly and turn what you learn into product decisions. Define product metrics and use them to steer the product. Requirements What you bring Several years of product management experience in B2B software, including ownership of a product and its roadmap. Experience leading and developing product managers and designers. Strong prioritization skills and the ability to explain your decisions convincingly. Experience building product processes in a growing company. Enough technical understanding to work as an equal partner with engineers, ideally including AI products. A hands-on attitude: you write specs, talk to users and look at the data yourself. Confident communication in German and English. Experience with platform products, open-source software or the public sector is helpful but not required. Benefits What we offer A competitive salary €2,000 annual personal development budget 30 days of holiday Significant influence over an open-source product and engineering organization Flexible working hours, hybrid work and EU workations Modern Munich office and equipment Regular team events and off-sites Public transport subsidy and Wellpass Interested? We look forward to hearing from you.",
-   "criteria": {}
-  },
-  {
-   "id": "4485333813",
-   "title": "Lead Product Manager - Patient Data Collection (x/f/m)",
-   "company": "Doctolib",
-   "location": "Levallois-Perret, Île-de-France, France",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4485333813",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "product lead@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Set a new pulse for healthcare! We are looking for a Lead Product Manager to join the Patient Profile team in the Patient domain. Your mission will be to make the patient health record complete, accurate and current enough that everything else we build can act on it, the health recommendations, care plans and assistant experiences that help people take their health into their own hands. You will work in a feature team developing the Patient Health Record, health trackers, patient account and online identity, contributing directly to the quality of the medical support we provide to both patients and practitioners. A patient record is built from four channels: what patients enter themselves, what they share when preparing a consultation, what we retrieve from health professionals' systems, and what they connect from third-party sources such as Apple Health, Google Health Connect and national health record services. Three of those channels belong to teams you will not manage. You will own the outcome across all four, the most leveraged place to sit in a health platform, and only reachable through other people. You will also work inside a hard regulatory perimeter: health data, GDPR, consent by design. What You'll Do Your responsibilities include but are not limited to: Own the end-to-end patient data collection programme across every channel a patient record is built from, and be accountable for the result across all four Define what a useful record actually means for the teams that depend on it, make that definition measurable, and instrument it rather than inheriting a dashboard Partner with the channel-owning teams inside and outside the group: set the inter-team contracts, agree how each channel contributes, and arbitrate collection priorities Own record quality and freshness rather than volume, alongside health data storage consent, patient account and online identity Ship the layers that serve this data to the rest of the product: the patient feature store, the patient context service and the Patient Health Record feature Lead the Patient Profile team's roadmap and delivery, from PHR (patient health record) and trackers through to the feature store and context service Who You Are Before you read on: if you don't have the exact profile described below, but you feel this job description matches your skill set, we still encourage you to apply. You'll Be a Great Fit If You You have owned a coverage, completeness or data quality metric as your primary objective, and can say what it went from, to what, and over how long You have worked at millions-of-records scale You have moved that metric through teams that did not report to you, setting interfaces, contracts and SLAs with partner teams You have shipped under a hard regulatory or consent constraint, in health, finance or identity, with privacy and consent by design You have real technical depth: you have owned a data platform component as a product, a feature store, a context or profile service, or an identity layer. You are fluent in English It Would Be Fantastic If You You have had a data quality problem surface only once it reached a downstream consumer, and you changed how you worked because of it You have built a completeness or quality definition and made an organisation adopt it You have worked on interoperability, health data standards, or identity and account models What We Offer Free comprehensive health insurance (basic package) for you and your children 25 days of paid vacation per year, plus up to 14 days of RTT Free mental health and coaching services through our partner Moka.care Work from abroad for up to 10 days per year thanks to our flexibility days policy Lunch vouchers (Swile card) worth €8.50 per working day, with €4.50 covered by Doctolib A subsidy from the work council to refund part of the membership to a sport club or a creative class 50% reimbursement of your public transport subscription ParentCare Program: Enjoy full salary coverage (100%) during yo",
-   "criteria": {}
-  },
-  {
-   "id": "4309203901",
-   "title": "Sr. Product Manager, Compute Platform",
-   "company": "Databricks",
-   "location": "Seattle, WA",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4309203901",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "senior product manager@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "RDQ127R236 At Databricks, we are passionate about enabling data teams to solve the world’s toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world’s best data and AI infrastructure platform so our customers can use deep data insights to improve their business. Founded by engineers — and customer obsessed — we leap at every opportunity to tackle technical challenges, from designing next-gen UI/UX for interfacing with data to scaling our services and infrastructure across millions of virtual machines. And we're only getting started. We are looking for a customer-obsessed, strategic, and action-oriented Sr. Product Manager for the Compute Platform. What’s the Compute Platform? Simply, it’s what powers Databricks workloads - providing customers many types of compute for different types of work - Classic Compute, SQL Warehouses, and Serverless Compute. This platform is mission-critical to many Databricks products and features. This role will be highly cross-functional and deeply technical. It will require coordinating product activities from vision to implementation, including engaging large enterprise customers to understand their needs, developing long-term product strategy, defining product roadmaps, working with engineering to build those products, and coordinating with various internal stakeholders (both pre- and post-launch) to ensure product success. The Impact You Will Have Research, define, and own the product vision, strategy, and roadmap for compute platform features and products (Classic and Serverless) Work closely with engineering, design, sales, and marketing to launch new features and drive adoption. Engage directly with customers and partners to understand their needs and prioritize high-impact solutions. Continually improve efficiency and value for internal stakeholders and external customers though measured and strategic execution. Drive competitive differentiation and positioning between our compute platform and competitive SaaS and IaaS products. Collaborate with leadership to align product initiatives with business goals. Use data-driven insights to measure success, iterate, and improve user experience. What We Look For 5+ years of product management experience, preferably in cloud, analytics, or data platforms. Deep understanding of data platforms, the compute products that power them, and compute use cases. Educational background in computer science or related engineering practice. Experience working with engineers and designers to ship high-impact and cross-functional products. Exceptional communication and storytelling skills to inspire teams and stakeholders. Experience in working hand-in-hand with enterprise customers and ISV partners in the data market. Pay Range Transparency Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles. Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here. Zone 2 Pay Range $148,800—$204,525 USD About Databricks Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquart",
-   "criteria": {}
-  },
-  {
-   "id": "4484832846",
-   "title": "Senior Product Manager - Paradino",
-   "company": "Netwealth - See Wealth Differently (ASX:NWL)",
-   "location": "Melbourne, Victoria, Australia",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4484832846",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "senior product manager@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "About Netwealth Netwealth isn't just a company. We're shaping the future of wealth in Australia. Our award-winning platform and NextGen technology empower advisers and investors to achieve more, and we're proud to be recognised as one of Australia's most innovative FinTech businesses. Since 1999, we've grown rapidly by challenging the status quo. We move fast, think big, and stay agile. Free from unnecessary bureaucracy so we can deliver smarter solutions for our clients and create real impact. But what truly sets us apart? Our people. We're a team of curious, optimistic and courageous individuals who collaborate to make life better for more Australians. We value authenticity, and agility, and we believe in creating an environment where you can do your best work, grow your career, and feel part of something meaningful. If you're looking for a place where your ideas matter, where innovation is celebrated, and where you can help shape a brighter financial future, join us at Netwealth. The Opportunity We’ve acquired Paradino, an AI powered advice platform for financial advisers, and now we’re bringing the best of Paradino and Netwealth together. The opportunity is bigger than simply connecting two platforms. We want to create a genuinely connected adviser experience, where advisers can move seamlessly from onboarding and advice through to implementation and ongoing review, without repeatedly entering the same information. We’re looking for a Senior Product Manager to help turn that ambition into products advisers love. Reporting to the Head of Software Product, you’ll own multiple integration problem spaces across the adviser journey, working closely with Product, Design, Engineering, Data, Sales, Risk and Compliance teams across both Netwealth and Paradino. This is a role for someone who loves solving complex problems, can bring structure to ambiguity and knows how to turn a compelling product vision into something real. What you’ll be working on You’ll help determine where the biggest opportunities sit across the Netwealth and Paradino experience and turn them into clear priorities and roadmaps. That could mean: Connecting advice to implementation so recommendations made in Paradino can be actioned seamlessly through Netwealth Exploring how Paradino’s intelligence can create more proactive and personalised adviser and client experiences Finding opportunities for AI to simplify and automate adviser workflows from end to end Speaking directly with advisers to understand how they work today and where the biggest efficiency gains can be made Defining meaningful outcomes and measures of success, then using qualitative and quantitative research to guide decisions Managing dependencies across the Netwealth and Paradino roadmaps and determining what should be delivered together and what can move independently Partnering with Product, Design, Engineering, Data, Sales, Risk and Compliance to turn ideas into integrated products Supporting go to market planning so new capabilities are understood and ready to land with advisers What we’re looking for You’re an experienced product leader who combines strong product judgement with the ability to get things done. You’ll bring: Strong product sense and an ability to simplify complex, multi step workflows into intuitive experiences A proven track record of shipping complex products from discovery through to delivery, ideally within a regulated environment Experience working across connected businesses or organisations, particularly where different roadmaps, technology, governance and ways of working need to come together An entrepreneurial mindset and comfort operating where not everything has been figured out yet Strong stakeholder skills and the ability to influence senior leaders without relying on formal authority Enough technical fluency to confidently work with engineers across APIs, single sign on, data flows and AI enabled products Strong attention to detail without losing sight of the b",
-   "criteria": {}
-  },
-  {
-   "id": "4493112764",
-   "title": "Senior Product Manager",
-   "company": "HotDoc",
-   "location": "Melbourne, Victoria, Australia",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4493112764",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "senior product manager@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "About Us At HotDoc, our purpose is to improve the healthcare experience for everyone in Australia, by improving the way patients and doctors communicate. We're passionate about building products that have a real impact on patient health outcomes and delivering services that support the growth and sustainability of Australian healthcare. The role Practice Intelligence is the mission based team responsible for GP SaaS — HotDoc's largest revenue line, and the product practice managers, reception staff and GPs rely on every day to run their practice and engage with their patients. Our mission is to transform how practices operate: modernising GP SaaS, finding where we help clinics grow revenue or save admin time, and harnessing AI to improve the care experience for clinics and patients.. As Senior Product Manager, you'll own discovery, product strategy and the roadmap for Practice Intelligence, with a strong commercial lens. You'll work alongside the team's Product Manager, who owns delivery of validated bets — you decide what the team should build next and why, and they make sure it ships. Why this role matters Decisions on this roadmap directly affect whether clinics stay with HotDoc, how many seats they hold and what they pay. You'll hold the question of what GP SaaS should become, balancing regulatory, partner and keep-the-lights-on work against the growth bets clinics, Sales and Marketing are asking for and your view feeds into HotDoc's product strategy with the CPO. What You'll Do Own the Practice Intelligence product strategy and a validated, sequenced roadmap up to 12 months, and show the trade-offs. Lead the product trio to set the team’s direction, make trade-offs and decide what goes to delivery. Run continuous discovery with practice managers, reception staff, GPs and patients Take ideas from opportunity to build-ready: research, prototyping with Design, scoping with Engineering, PRD and a clear go or no-go. Set baselines and targets for churn, seat growth and ARPU, and show how the roadmap moves them. Lead product input to pricing, packaging and tiers with Sales, Marketing and Finance. Pull and analyse your own data (SQL, Metabase or similar) to size opportunities, set targets and decide what to stop. Shape AI-powered products for clinics — including how output quality is evaluated and what they cost to run. Mentor associate and junior PMs on discovery, research and prioritisation. What You'll Bring Substantial product management experience, mostly in B2B SaaS, including owning a product strategy and multi-quarter roadmap. A track record of scaling and monetising a B2B SaaS product — pricing, trial-to-paid conversion, retention and growing revenue from existing customers. AI or LLM-powered products you've shipped to paying customers, including measuring output quality with evals and forecasting running costs against pricing and margin. Independent discovery in ambiguous problem spaces, turned into build-ready work. Comfort pulling and reviewing data from a BI tool, and using it for strategic and commercial decisions. Experience partnering with Sales and Customer Success, and mentoring other PMs. Clear written communication, and an AI-first way of working with judgement about when AI output is good enough to use. Bonus points Healthcare or health technology experience, ideally primary care or clinic workflows. Regulated workflows such as Medicare billing, patient consent, privacy or health information handling. Clinical experience, or a track record of earning clinicians’ trust in a clinically dominated setting Designing product packaging and tiered pricing. Third-party platform integrations, ideally practice management software such as Best Practice or Medical Director. Why HotDoc Flexibility to work from home and from our Melbourne HQ. Access to our comprehensive Health & Wellbeing Program. A generous Learning and Development budget. Parental leave benefits program, including paid baby sleep school, first aid courses",
-   "criteria": {}
-  },
-  {
    "id": "4500927174",
    "title": "Director of Growth Marketing",
    "company": "Blue Marble Geographics",
@@ -11101,148 +11157,6 @@
    "remote": true
   },
   {
-   "id": "4467564189",
-   "title": "Senior Tendering Engineer",
-   "company": "Sulzer",
-   "location": "Algete, Community of Madrid, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4467564189",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "pricing@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4493204476",
-   "title": "Strategy and Accounts Ops Manager, Uber Eats",
-   "company": "Uber",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4493204476",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "strategy and operations@Madrid, Community of Madrid, Spain"
-   ],
-   "description": "About The Role And Team Working as a Strategy and Account Ops Manager at Uber Eats means moving beyond the polished surface of account management to solve the complex, high-stakes operational realities our largest enterprise partners face every day. You will be the bridge between our digital platform and the physical storefronts of our most important enterprise partners, ensuring that Uber remains their preferred delivery engine through relentless analytical rigor and hands-on problem solving. The pace is intense and the environment is frequently ambiguous, requiring a mindset that thrives when there is no established playbook. This role is for those who take extreme ownership of partner outcomes, possess the grit to navigate internal friction, and are energized by the challenge of turning complex data into real-world marketplace reliability. If you prefer a predictable, transactional routine over the rewarding but demanding work of scaling global partnerships, this may not be the right fit for you. What You’ll Do Build and grow long-term partnerships by deeply understanding what matters most to our enterprise customers, moving beyond simple product support to deliver tangible business value. Navigate internal complexity and cross-functional tension to advocate for product enhancements and unblock operational bottlenecks for your partners. Solve messy, high-impact problems using data-driven insights to identify patterns that impact experience at scale. Adapt your strategy based on shifting market dynamics and imperfect information to ensure partners see consistent ROI and platform reliability. Champion operational excellence by identifying and reducing \"operational debt\" while maintaining a high quality bar for your portfolio. Lead cross-functional collaborations with operations, product, and legal teams to shape and deliver solutions that scale. Basic Qualifications Minimum 4 years of client-facing experience in account management, customer success, or consulting. Proficiency in data analysis and using Excel to drive business judgment and decision-making. Proficiency in SQL to independently extract insights from large-scale datasets. Experience managing stakeholders across diverse business functions and levels. Bachelor’s degree or equivalent practical experience. Experience creating detailed execution plans for large-scale projects. Preferred Qualifications Demonstrated systems thinking with the ability to turn unstructured, ambiguous problems into focused execution plans. Experience in the technology or food delivery industry managing high-pressure projects. Proven ability to influence without authority and navigate complex interpersonal dynamics. Ready to Ride? This isn't the kind of place where you follow a playbook — it's where you help write one. If you're driven by impact, energized by challenge, and ready to shape how the world moves — we'd love to hear from you. You may be eligible for bonuses, equity, and other compensation, as well as a range of benefits. Explore our benefits. Offices remain key to collaboration and Uber's culture. Unless approved for full remote work, employees must spend at least 50% of their time in-office. Some roles, like those at greenlight hubs, require full-time in-office presence. Ask your Recruiter for details about this role's requirements. Uber is proud to be an Equal Opportunity employer. All qualified applicants will receive consideration for employment without regard to sex, gender identity, sexual orientation, race, color, religion, national origin, disability, protected Veteran status, age, or any other characteristic protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you have a disability or special need that requires accommodation, please let us know by completing this form.",
-   "criteria": {}
-  },
-  {
-   "id": "4492907718",
-   "title": "Deal Desk Analyst",
-   "company": "Synopsys Inc",
-   "location": "Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4492907718",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "revenue operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4501744077",
-   "title": "Head of Product【Global AI Company】Voice AI | Up to ¥18M | | Hybrid",
-   "company": "GAIDOOR RECRUIT",
-   "location": "Tokyo, Japan",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4501744077",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "head of product@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Our client is a Japanese technology company developing AI-powered B2B SaaS products that help enterprise customers transform customer engagement and business performance. The company operates internationally, bringing together a multinational team in Japan and engineering teams across overseas locations. You will collaborate with product, engineering, sales and business stakeholders in a multicultural environment. The company is expanding its AI-powered communication solutions and is looking for an experienced Bilingual Head of Product (Voice AI) to lead its Voice AI product strategy and next stage of business growth. Its Voice AI solution has built a strong foundation in outbound calling for enterprise customers in recruitment, financial services, insurance and real estate. The next stage is to expand beyond outbound calling and telephone automation into AI-powered sales conversations, appointment scheduling and customer service, while connecting voice with LINE, SMS and other communication channels. Annual Salary: JPY 10,000,000–18,000,000 Location: Aoyama, Minato-ku, Tokyo or Osaka Working Style: Hybrid — Approximately one office day per week recommended Working Hours: Flextime / Core Hours 10:00–16:00 Japanese: Business Level or Above Required English: Working Proficiency Required Experience: Department-head, VP or comparable leadership experience in Voice AI, conversational AI, contact centers or CX Employment Type: Permanent Employee Role Overview As Head of Product, you will hold final responsibility for the Voice AI product, including its strategy, roadmap and key technology decisions. You will partner with the business leader responsible for the sales organization to define target markets, evaluate business opportunities and turn technology investments and partnerships into measurable results. You will lead the Product Management team and work closely with AI quality specialists, data team members and international engineering teams. This position emphasizes the ability to evaluate Voice AI technologies and markets, make strategic decisions and lead an organization. Hands-on implementation expertise is less central than domain knowledge, business judgment and leadership. Key Responsibilities Own the Voice AI product strategy and make final roadmap decisions. Define the medium- and long-term Voice strategy, including integration with LINE, SMS and other company products. Identify priority industries and use cases based on customer needs, competitors and market opportunities. Lead the exploration of new markets and use cases alongside the business leader. Work with engineering teams to evaluate speech recognition, speech synthesis, LLMs and telephony infrastructure. Decide which technologies and vendors to invest in. Make build-versus-buy-versus-partner decisions based on quality, cost, customer experience and business impact. Lead partnerships with Voice AI providers, telecommunications vendors, systems integrators, BPO providers and platform companies. Connect product decisions to customer acquisition, account expansion, pricing and per-call costs. Define and track how the product contributes to business growth. Manage and develop the Product Management team. Establish effective collaboration with AI quality specialists, data team members and international engineering teams. Communicate with product and engineering teams in English and with Japanese customers and commercial stakeholders in Japanese. Align stakeholders around product priorities, technology investments and business objectives. Required Qualifications Experience leading business development, business planning or product initiatives in Voice AI, conversational AI, contact centers or customer experience. Leadership experience at department-head, VP or a comparable level. Domain knowledge sufficient to explain how speech recognition, speech synthesis, LLMs and telephony infrastructure affect product quality, costs and customer experience. Experience taking ",
-   "criteria": {}
-  },
-  {
-   "id": "4492595998",
-   "title": "VP, Product Management (Digital)",
-   "company": "Gartner",
-   "location": "Irving, TX",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4492595998",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "head of product@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "About The Role This is a unique opportunity for a digital product leader to join a fast-growing product organization focused on creating effortless, customer-centric, and engaging digital experiences. The team’s mission is to help clients achieve their most important business priorities through cost-effective, scalable, secure, and connected digital platforms. We are seeking a Vice President, Digital Product Management to lead a team of product managers and business associates while partnering closely with Engineering and other cross-functional teams to build and improve digital products and platforms. This leader will focus on increasing product adoption, improving the client experience, and creating cohesive, connected digital journeys across multiple products and services. The ideal candidate demonstrates strong ownership of product outcomes, intellectual curiosity, and a passion for helping clients solve important business challenges through digital experiences. In this role, you will set product vision and strategy, drive execution, develop talent, and influence cross-functional stakeholders to align around shared objectives. What You Will Do Lead, develop, and mentor a team of product managers responsible for a portfolio of digital products and experiences. Partner with global stakeholders, including senior leaders, software engineers, product designers, data scientists, and business partners, to deliver high-value products for clients. Define and communicate product vision and strategy across multiple product areas in support of business objectives. Lead concept development and planning sessions to establish product roadmaps and define critical features and capabilities aligned with strategic priorities. Drive portfolio prioritization by balancing customer needs, business value, technical investment, and organizational capacity. Use customer insights, market trends, research, and performance data to identify opportunities and inform strategic decisions. Champion digital innovation by identifying opportunities to enhance client value, improve user experiences, and streamline end-to-end journeys. Monitor experience-focused KPIs, including adoption, engagement, satisfaction, retention, and expansion, using these insights to inform product improvements and business strategies. Influence executive stakeholders, communicate product vision, and build alignment across the organization. Establish effective product management practices, operating rhythms, and decision-making processes across the team. What You Will Need 12+ years of experience in digital product management, product ownership, or a related discipline, ideally involving large-scale SaaS applications, enterprise software, or digital platforms. 6+ years of experience directly managing and developing product managers. Proven experience defining product strategy, setting vision, developing and delivering multi-year roadmaps, and managing and prioritizing backlogs. Strong focus on delivering exceptional user experiences through critical thinking, problem-solving, customer insight, and collaborative solution development. Experience defining and improving product performance metrics and measuring contributions to broader digital platform objectives. Strong people leadership, communication, and stakeholder management skills. Ability to translate complex project dynamics into clear, concise updates for executives, individual contributors, and cross-functional partners. Demonstrated ability to build trust and collaborate effectively with product managers, engineers, designers, data professionals, and business stakeholders. Excellent organizational and project management skills, including the ability to meet deadlines, manage dependencies, and balance competing priorities. Experience experimenting with and adopting emerging tools and technologies, including artificial intelligence, to improve and scale product management practices. Bachelor’s degree required; MBA preferred. W",
-   "criteria": {}
-  },
-  {
-   "id": "4492814254",
-   "title": "VP, Product Management (Role-Based)",
-   "company": "Gartner",
-   "location": "Irving, TX",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4492814254",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "head of product@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "About The Role This is a unique opportunity to make an impact by creating, managing, and evolving products as part of the Global Product Management team. The Vice President, Product Management will lead product strategy and execution for a defined market segment and client audience. This role will help deliver value to clients across a range of industries and organizations by developing products and services that address their most important business needs. As a member of the broader product leadership team, this role will drive cross-functional initiatives focused on business growth, client value, and retention. This leader will be responsible for identifying new market opportunities, managing and innovating existing products, and creating new offerings. Success in this role requires a strong understanding of customer needs, a passion for solving complex problems, and the ability to translate market insights into compelling product strategies. The Vice President will define product vision and strategy, gather and prioritize customer and business requirements, and guide products through the full lifecycle using quantitative and qualitative insights. What You Will Do Own the Product Vision and Strategy Develop business cases and build data-informed products and services for target markets and client audiences. Launch and grow products in collaboration with key partners, including Research, Product Marketing, Sales, Sales Enablement, Sales Operations, and Customer Success. Define the portfolio of products and services needed to meet customer needs, incorporating existing offerings and identifying opportunities for new ones. Create meaningful insights and capabilities that help clients make informed business decisions. Manage the product portfolio to support sustained growth, client adoption, satisfaction, and retention. Continuously prioritize opportunities for improvement based on customer feedback, market insights, performance data, and business objectives. Drive Collaboration and Influence Lead a direct team while operating effectively in a matrixed organization. Facilitate brainstorming, strategic planning, and collaborative problem-solving sessions with partners across the organization. Accomplish business objectives by building strong relationships with internal stakeholders and external partners. Develop alignment and gain support for product strategies, priorities, and investments. Present regular updates, recommendations, and performance results to senior executives. Lead Product Execution and Iteration Lead the team in conceptualizing, piloting, and refining offerings that deliver measurable customer value and demonstrate strong product-market fit. Track critical product and business metrics to continuously improve the customer experience and value proposition. Apply a test-and-learn approach to build, measure, learn, and iterate. Create, launch, evaluate, and enhance products and value-added features that deliver meaningful value to clients. Work with product development and delivery teams to pilot new products and capabilities. Identify and analyze business metrics to uncover opportunities, address obstacles, and guide improvements. Prioritize initiatives and translate complex data and competing demands into clear, concise actions. Ensure products evolve in response to changing customer needs, market conditions, and business priorities. What You Will Need Bachelor’s degree required; MBA preferred. 12+ years of progressive business experience, including 7+ years of experience in product strategy or product management, developing products and leading revenue-generating go-to-market initiatives. Strategy consulting experience at a leading firm is highly valued. Experience in product management, product development, or a related leadership role is preferred. Demonstrated success launching new products and managing them through periods of sustained growth, adoption, and retention. Proven experience leading cross-functiona",
-   "criteria": {}
-  },
-  {
-   "id": "4431472544",
-   "title": "Lead Product Manager (MOH)",
-   "company": "GovTech Singapore",
-   "location": "Singapore, Singapore",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4431472544",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "product lead@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "The Government Technology Agency (GovTech) is the lead agency driving Singapore’s Smart Nation initiatives and public sector digital transformation. As the Centre of Excellence for Infocomm Technology and Smart Systems (ICT & SS), GovTech develops the Singapore Government’s capabilities in Data Science & Artificial Intelligence, Application Development, Smart City Technology, Digital Infrastructure, and Cybersecurity. At GovTech, we offer you a purposeful career to make lives better. We empower our people to master their craft through continuous and robust learning and development opportunities all year round. Our GovTechies embody our Agile, Bold and Collaborative values to deliver impactful solutions. GovTech aims to transform the delivery of Government digital services by taking an \"outside-in\" view, putting citizens and businesses at the heart of everything we do. Play a part in Singapore’s vision to build a Smart Nation and embark on your meaningful journey to build tech for public good. Join us to advance our mission and shape your future with us today! Learn more about GovTech at tech.gov.sg. [What you will be working on] We are seeking a Lead Product Manager to lead upstream discovery for high-impact healthcare financing initiatives, translating policy intent into effective, sustainable product solutions. You will define the \"What\" and \"Why\" behind future healthcare financing systems—spanning areas such as subsidies, claims, means tests, and financial governance. This is a strategic \"0-to-1\" role focused on ensuring we solve the right problems before implementation begins. Key Responsibilities Strategy & Vision: Own and communicate a clear product vision and multi-year roadmap for data-centric healthcare financing products. Establish and track product OKRs to drive adoption and measurable impact. Stakeholder Leadership: Act as the single accountable owner for product outcomes across multiple agencies and senior stakeholders, balancing policy intent, fiscal constraints, and operational realities. Product Discovery: Lead multidisciplinary teams through problem discovery to de-risk investments and frame problem statements before solutioning. Team Mentorship: Lead and coach a team of Product Managers and analysts, setting standards for discovery, product requirements, and experimentation. Governance & Risk: Ensure products meet stringent requirements for data governance, security, and operational sustainability. [What we are looking for] 5+ years of product management experience. Experience leading cross-functional squads and mentoring product managers. Proven track record of delivering complex digital products, ideally in government or large enterprise environments. Strong clarity of thought with the ability to influence stakeholders using data and user research. Passion for public good, with a strong interest in the healthcare sector. What we offer you: GovTech is an equal opportunity employer committed to fostering an inclusive workplace that values diverse voices and perspectives, as we believe that diversity is the foundation to innovation. Our employee benefits are based on a total rewards approach, offering a holistic and market-competitive suite of perks. These include leave benefits to meet your work-life needs and employee wellness programs. We champion flexible work arrangements (subject to your job role) and trust that you will manage your own time to deliver your best, wherever you are, and whatever works best for you. Learn more about life inside GovTech at go.gov.sg/GovTechCareers. Stay connected with us on social media at go.gov.sg/ConnectWithGovTech",
-   "criteria": {}
-  },
-  {
-   "id": "4485232256",
-   "title": "Senior Product Manager, Developer and Agentic Experience",
-   "company": "MongoDB",
-   "location": "Dublin, County Dublin, Ireland",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4485232256",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "senior product manager@Worldwide [remote]",
-    "senior product manager@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4476248260",
-   "title": "Sr Product Manager, Charting",
-   "company": "Jeppesen ForeFlight",
-   "location": "Austin, TX",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4476248260",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "senior product manager@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "As a Senior Product Manager for Charting, you'll drive a core part of the transformation of our chart production pipeline. We are replacing a legacy system with a modern, automated charting tool. You'll support key areas of the product roadmap, work to make life easier for the people who build our charts, and help identify new products the tooling can unlock. This role is part of our scaling charting organization and works closely with senior product leadership on one of its most consequential initiatives. Key Responsibilities Drive major workstreams of the migration from our legacy chart production system to a modern, automated charting tool, helping double productivity Conduct customer discovery with charting users to identify real bottlenecks and shape the roadmap around them, not assumed ones Help identify and scope new product opportunities the new tooling unlocks Partner with engineering teams across the globe to plan, sequence, and de-risk delivery Collaborate with the Lead Product Manager and fellow PMs, and share your product craft as the team grows Apply hands-on AI experience to find where AI genuinely improves the charting workflow, grounded in what you've built rather than trend-chasing Basic Qualifications 5+ years of product management experience, including significant ownership of a platform or system migration, or a major component of one Hands-on experience building with AI, and the ability to speak concretely about what you built and how, not just that you used it Strong customer discovery skills, with the ability to identify a customer's actual problem, not just their stated request Experience partnering with distributed, global engineering teams Preferred Qualifications Aviation background, particularly as a pilot who has used Jeppesen charts (strongly preferred) Experience at an airline or in the military, particularly with a technology background About Jeppesen ForeFlight Jeppesen ForeFlight is a leading provider of innovative aviation software solutions, serving the Commercial, Business, Military, and General Aviation sectors globally. Combining Jeppesen’s 90-year legacy of accurate aeronautical data with ForeFlight’s expertise in cutting-edge aviation technology, the company delivers an integrated suite of tools designed to enhance safety, improve operational efficiency, and sharpen decision-making. Why You Should Join At Jeppesen ForeFlight, we know you want a rewarding career. To do that, you need challenging projects, a good work environment, and awesome coworkers. We believe in our employees, and we empower them to make a direct impact on our products and services messaging. We strive to provide our team and their loved ones with a world-class benefits experience, focused on supporting their physical, financial, and emotional wellbeing. Our benefits package includes but not limited to the following: Medical, dental, vision insurance with employer-paid health premiums Open PTO policy 401(k) with up to 10% company matching and immediate vesting 12 weeks paid parent leave 2 days off to volunteer annually Employee Assistance Program Flight Training Stipend Jeppesen ForeFlight – EOE including Disability/Vets | Pay Transparency | E-Verify Participant Pay is based upon candidate experience and qualifications, as well market and business considerations: Summary Base Pay Range: $160,000-$200,000 USD",
-   "criteria": {}
-  },
-  {
-   "id": "4466236408",
-   "title": "Senior Product Manager (Chronosphere)",
-   "company": "Palo Alto Networks",
-   "location": "Austin, TX",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4466236408",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "senior product manager@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Our Mission At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do the most meaningful work of your career alongside people who are just as passionate as you are, you’re in the right place. Who We Are In order to be the cybersecurity partner of choice, we must trailblaze the path and shape the future of our industry. This is something our employees work at each day and is defined by our values: Disruption, Collaboration, Execution, Integrity, and Inclusion. We weave AI into the fabric of everything we do and use it to augment the impact every individual can have. If you are passionate about solving real-world problems and ideating beside the best and the brightest, we invite you to join us! This role is remote, but distance is no barrier to impact. Our hybrid teams collaborate across geographies to solve big problems, stay close to our customers, and grow together. You will be part of a culture that values trust, accountability, and shared success where your work truly matters. Job Summary About our team: Chronosphere, a Palo Alto Networks company, is the observability platform built for control in the modern, containerized world. Chronosphere empowers customers to focus on the data and insights that matter by reducing complexity, optimizing costs, and remediating issues faster. Chronosphere reduces data volumes and associated costs by 89% on average while saving developers thousands of hours. Recognized as a leader by major analyst firms, Chronosphere is trusted by the world's most innovative brands, including DoorDash, Affirm, and Zillow. About The Role Chronosphere, a Palo Alto Networks company, is looking for a Senior Product Manager to join our team and lead us forward. You’ll operate with one foot in the factory and one foot in the field, bridging between our customers and our engineering team, building feedback loops, and testing hypotheses. You must be comfortable with a deeply technical product that serves a deeply technical audience, driving technical requirements. Along with building great products, you’ll drive the messaging and storytelling for how these products help solve problems for developers, while identifying and leading the team to improvements in usage and adoption. We run two lanes: a validation track to choose and specify what to build, and an agile build track to get it delivered. You’ll be responsible for both. Why this is an exciting time to join us By joining us, you are becoming part of Palo Alto Networks as we rapidly grow and evolve our strategy to expand within and beyond security, anchored by a strong focus on AI. You will be a vital part of the Chronosphere team during a period of accelerated growth, fully backed by the vast resources and support of Palo Alto Networks. At Chronosphere, we handle some of the world's largest Observability workloads. This massive scale makes our platform uniquely and perfectly suited for AI-native organizations dealing with immense data volumes. You’ll be at the epicenter of this next-generation scale, driving innovation where it matters most. Qualifications You will Perform primary research, interviewing end-users and buyers. Present strategies to senior leadership giving direction to complexity and ambiguity Build a researched perspective on current customer and future prospects needs. Deeply understand the competition. Set priorities and shape the roadmap. Work cross functionally to establish key performance metrics and manage to them Communicate priorities and the roadmap, and align the team around them. Convert concepts into buildable projects. Act as product owner for a Scrum team working on observability features. Manage the backlog, groom stories, and break down tasks. Coordinate with GTM teams on positioning and mes",
-   "criteria": {}
-  },
-  {
    "id": "4501722465",
    "title": "Head of Demand Generation (B2B SaaS)",
    "company": "Viva Talent",
@@ -12153,111 +12067,6 @@
    "searches": [
     "head of product@Madrid, Community of Madrid, Spain"
    ]
-  },
-  {
-   "id": "4498317027",
-   "title": "Head of Platform Management",
-   "company": "SUSE",
-   "location": "Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4498317027",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "head of product@Madrid, Community of Madrid, Spain",
-    "head of product@Spain [remote]",
-    "chief product officer@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499502570",
-   "title": "Sr Mgr, Strategic Mkt Access & Pricing",
-   "company": "Novo Nordisk",
-   "location": "Greater Madrid Metropolitan Area",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499502570",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "pricing@Madrid, Community of Madrid, Spain",
-    "pricing@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4477150927",
-   "title": "Head of Middle and Back Office (Asset Management)",
-   "company": "ALTEN",
-   "location": "Greater Madrid Metropolitan Area",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4477150927",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "head of operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4484988640",
-   "title": "Store Manager - ECI Castellana",
-   "company": "Christian Dior Couture",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4484988640",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "general manager@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4501377656",
-   "title": "Vice President of Product Management",
-   "company": "BTC searching",
-   "location": "Center District, Israel",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501377656",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "head of product@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4474004232",
-   "title": "Principal Product Manager - Healthcare",
-   "company": "OpenText",
-   "location": "Richmond Hill, Ontario, Canada",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4474004232",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "product lead@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500143554",
-   "title": "Senior Product Manager, Google Cloud Storage",
-   "company": "Google",
-   "location": "Bengaluru, Karnataka, India",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500143554",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "senior product manager@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4492173129",
-   "title": "Senior Product Manager – Agentic Platform",
-   "company": "PointClickCare",
-   "location": "Mississauga, Ontario, Canada",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4492173129",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "senior product manager@Worldwide [remote]"
-   ],
-   "remote": true
   },
   {
    "id": "4500105849",
@@ -13688,70 +13497,6 @@
    "first_seen": "2026-12-14T16:15:16+00:00",
    "searches": [
     "revenue operations@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500870174",
-   "title": "INTERIM Tech & Product Lead",
-   "company": "PeopleSetup",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500870174",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "head of product@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4499686326",
-   "title": "Operations & Integration Lead (Director)",
-   "company": "ICF",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4499686326",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "strategy and operations@Madrid, Community of Madrid, Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain",
-    "business operations@Spain"
-   ]
-  },
-  {
-   "id": "4498756356",
-   "title": "Madrid Store Manager",
-   "company": "Puig",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4498756356",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "general manager@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4501029974",
-   "title": "Senior Product Manager, Industrial AI - Aerospace & Defense",
-   "company": "IFS",
-   "location": "Itasca, IL",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4501029974",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "senior product manager@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500891369",
-   "title": "Sr. Product Manager, Seller Experience",
-   "company": "Amazon",
-   "location": "Shanghai, Shanghai, China",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500891369",
-   "first_seen": "2026-12-13T12:43:05+00:00",
-   "searches": [
-    "senior product manager@Worldwide [remote]"
    ],
    "remote": true
   },
