@@ -1,23 +1,217 @@
 {
- "generated_utc": "2026-12-15T18:40:21+00:00",
+ "generated_utc": "2026-12-16T06:40:26+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4502643773; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=product+manager&location=Armenia&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
  "searches_this_run": {
-  "general manager@Madrid, Community of Madrid, Spain": 10,
-  "chief of staff@Madrid, Community of Madrid, Spain": 10,
-  "head of product@Worldwide [remote]": 20,
-  "product lead@Worldwide [remote]": 10,
-  "senior product manager@Worldwide [remote]": 20,
-  "growth product manager@Worldwide [remote]": 10,
-  "head of growth@Worldwide [remote]": 10,
-  "monetization@Worldwide [remote]": 10,
-  "pricing@Worldwide [remote]": 10,
-  "chief product officer@Worldwide [remote]": 10,
-  "chief operating officer@Worldwide [remote]": 10,
-  "general manager@Worldwide [remote]": 10
+  "country manager@Worldwide [remote]": 10,
+  "chief revenue officer@Worldwide [remote]": 10,
+  "revenue operations@Worldwide [remote]": 10,
+  "chief of staff@Worldwide [remote]": 10,
+  "founding team@Worldwide [remote]": 10,
+  "business unit@Worldwide [remote]": 10,
+  "head of product@European Union [remote]": 10,
+  "senior product manager@European Union [remote]": 20,
+  "head of growth@European Union [remote]": 10,
+  "general manager@European Union [remote]": 10,
+  "product manager@Kazakhstan [remote]": 6
  },
- "next_search": 77,
+ "next_search": 88,
  "jobs": [
+  {
+   "id": "4501865610",
+   "title": "Brazil Country Manager",
+   "company": "Career Executive 赛睿人力资源",
+   "location": "São Paulo, São Paulo, Brazil",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501865610",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "country manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503050009",
+   "title": "Managing Director, Zeekr Benelux and Country Manager Zeekr Netherlands",
+   "company": "Zeekr Europe",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503050009",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "country manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501875723",
+   "title": "Chief Revenue Officer",
+   "company": "DSD Recruitment",
+   "location": "United States",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501875723",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "chief revenue officer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501133279",
+   "title": "Revenue Operations Analyst",
+   "company": "Jeeves",
+   "location": "Bogota, D.C., Capital District, Colombia",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501133279",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "revenue operations@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501860530",
+   "title": "Senior Revenue Operations Manager / Gestionnaire sénior(e), Opérations des revenus",
+   "company": "Optable",
+   "location": "Montreal, Quebec, Canada",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501860530",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "revenue operations@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503020768",
+   "title": "Senior Analyst, Data Foundations & Revenue Operations",
+   "company": "ELMO Software",
+   "location": "Greater Sydney Area",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503020768",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "revenue operations@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503025366",
+   "title": "Senior Sales Operations Analyst",
+   "company": "Employment Hero",
+   "location": "Sydney, New South Wales, Australia",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503025366",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "revenue operations@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503004993",
+   "title": "CEO",
+   "company": "Toolkit For Founders",
+   "location": "Chicago, IL",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503004993",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "founding team@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4472924731",
+   "title": "Product Director",
+   "company": "Powerdot",
+   "location": "Lisbon, Lisbon, Portugal",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4472924731",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "head of product@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502736428",
+   "title": "Senior Product Manager - Card Readers",
+   "company": "Toast",
+   "location": "Dublin, County Dublin, Ireland",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4502736428",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500799346",
+   "title": "Senior Product Manager, Portfolio - AI for Infrastructure",
+   "company": "SUSE",
+   "location": "Greater Funchal Area",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4500799346",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500789788",
+   "title": "Senior Product Manager, Portfolio - AI for Infrastructure",
+   "company": "SUSE",
+   "location": "Bulgaria",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4500789788",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501861784",
+   "title": "Head of Growth Marketing for Sustainability SaaS",
+   "company": "Jobgether",
+   "location": "Germany",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501861784",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "head of growth@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501870649",
+   "title": "Directeur de magasin H/F",
+   "company": "Orchestra",
+   "location": "Le Kremlin-Bicêtre, Île-de-France, France",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501870649",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "general manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503042711",
+   "title": "Head of Growth",
+   "company": "YouTrade",
+   "location": "Almaty, Kazakhstan",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503042711",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "product manager@Kazakhstan [remote]"
+   ],
+   "remote": true
+  },
   {
    "id": "4502629134",
    "title": "Regente de Farmacia Supernumerario Pereira",
@@ -160,7 +354,8 @@
     "head of monetization@Spain [remote]",
     "head of growth@Spain [remote]",
     "head of growth@Madrid, Community of Madrid, Spain",
-    "head of growth@Worldwide [remote]"
+    "head of growth@Worldwide [remote]",
+    "head of growth@European Union [remote]"
    ],
    "description": "En Auren Personas trabajamos desde la división de Selección & Executive Search y nos dedicamos a proporcionar servicios especializados de consultoría de Recursos Humanos. Actualmente estamos colaborando con una destacada empresa del sector de ocio, eventos, ferias y comunicación ubicada en Madrid que busca incorporar a su plantilla a una persona para el puesto de Head of Growth, Digital & Revenue . Acerca del Rol: Definir la estrategia anual de growth y revenue para ticketing, productos asociados y nuevas líneas B2C. Construir y gobernar el funnel de adquisición-conversión, con forecast de ventas e ingresos por mercado, producto, audiencia y canal. Diseñar la estrategia de paid media junto con agencias/partners: Search, Meta, TikTok, programática, retargeting y test de nuevos canales. Liderar la optimización de web y journeys digitales con foco en conversión, experiencia y calidad de tráfico. Traducir objetivos comerciales en calendario de campañas, releases de inventario, audiencias, mensajes, promociones y investment phasing. Coordinar con CRM, Data, Product, Ticketing, Fever, Match, Comunicación y partners para alinear demanda, disponibilidad y propuesta de valor. Implantar una disciplina de experimentación: A/B testing, incrementality, atribución, creative testing y CRO. Gestionar presupuesto y performance con visión de negocio: CAC, CPA, ROAS incremental, CVR, ATP/ticket medio, revenue y ocupación. Desarrollar estrategias específicas de captación internacional adaptadas a mercados prioritarios. Presentar semanalmente a Dirección riesgos, forecast, gaps y palancas de recuperación con propuestas de decisión. Requisitos: 8-10 años en funciones comparables, preferentemente en entornos B2C, internacionales y de alta exigencia comercial. Growth marketing, performance, e-commerce/ticketing, CRO y planificación comercial. Google Ads, Meta Ads Manager, TikTok Ads, GA4 y herramientas de analítica/conversión. Modelos de atribución, experimentación, incrementality y unit economics. Forecasting, presupuestación y lectura de P&L; comercial. Experiencia en negocios de alto volumen transaccional, leisure, travel, sports, entertainment o eventos valorable. Agradecemos tu aplicación e interés. ¡Esperamos conocer tu talento! En Auren Selección & Executive Search, ofrecemos un abanico global de soluciones de identificación, captación, selección y evaluación de talento. Brindamos servicios locales e internacionales para cualquier volumen. Contamos con equipos altamente especializados, más de 20 años de experiencia y probados casos de éxito.",
    "criteria": {},
@@ -788,7 +983,8 @@
    "url": "https://www.linkedin.com/jobs/view/4500709070",
    "first_seen": "2026-12-15T14:40:13+00:00",
    "searches": [
-    "chief of staff@European Union [remote]"
+    "chief of staff@European Union [remote]",
+    "chief of staff@Worldwide [remote]"
    ],
    "remote": true,
    "description": "L’ENTREPRISE Fondé en France en 1989, Alliance Automotive Group (AAG) est un leader européen de la distribution indépendante de pièces détachées et de fournitures pour véhicules légers, utilitaires et poids lourds. Filiale de Genuine Parts Company (GPC), leader mondial du secteur, le Groupe est un acteur majeur de l’après-vente automobile. En France, AAG s’appuie sur un réseau de 1 000 points de vente et compte 4 300 collaborateurs. Présent dans 11 pays européens, le Groupe met son expertise au service des professionnels grâce à une offre complète de pièces multimarques, de services de maintenance et de solutions dédiées aux véhicules légers et industriels. VOS MISSIONS Rattaché(e) au Directeur Général et invité(e) permanent(e) du Comex, vous contribuez à accélérer la prise de décision et l’exécution du plan stratégique d’Alliance Automotive Group France. Véritable sparring partner du Directeur Général, vous intervenez sur des enjeux de performance et de développement du Groupe. Vos principales responsabilités Bâtir, avec les différentes directions, une offre AAG France reconnue comme la meilleure du marché ; Contribuer au rebond commercial aux côtés des directions concernées ; Construire les documents stratégiques du Directeur Général, souvent en anglais ; Préparer les Comex et les Business Reviews , formaliser les décisions prises et en assurer le suivi ; Challenger les plans d’action des directions au regard des priorités stratégiques ; Coordonner les sujets transverses entre les directions et lever les points de blocage ; Faire remonter au Directeur Général les signaux du terrain : alertes, risques et opportunités ; Représenter le Directeur Général sur mandat et piloter directement des chantiers prioritaires. VOTRE PROFIL Issu(e) d’une formation supérieure Bac+5 — école de commerce, d’ingénieur ou université — vous disposez au minimum d’une première expérience de 2 années en conseil en stratégie, idéalement au sein d’un cabinet de premier plan. Vous souhaitez évoluer vers un rôle stratégique et opérationnel, au plus près de la Direction Générale. Vous combinez vision stratégique, rigueur analytique et orientation opérationnelle. Vous savez structurer des problématiques complexes, formuler des recommandations claires et mobiliser des interlocuteurs variés, y compris sans lien hiérarchique. Vous disposez d’excellentes capacités d’analyse, de synthèse et de communication. Vous disposez idéalement de connaissances en : économie d’un réseau de distribution : P&L d’agence, marge, BFR et stocks ; finance d’entreprise : budget, business plan, indicateurs de performance et création de valeur ; gouvernance au sein d’un groupe international ; pilotage de transformation, gestion de projet et conduite du changement ; leviers de l’offre : gamme, disponibilité, prix et qualité de service ; enjeux opérationnels d’un environnement multisites ; organisation, digitalisation et amélioration continue. Rigoureux(se), fiable et discret(e), vous êtes reconnu(e) pour votre diplomatie, votre pragmatisme, votre sens des priorités et votre capacité à fédérer. Vous maîtrisez Excel, PowerPoint et les outils d’IA afin de produire des analyses et supports de qualité. Un anglais bilingue, écrit et oral, est indispensable pour évoluer efficacement dans un environnement international. Pourquoi nous rejoindre ? Un poste en CDI à pourvoir immédiatement ; Une rémunération fixe et variable selon expérience ; Des formations régulières et des perspectives de mobilité interne ; L’opportunité d’évoluer au sein d’un groupe international solide ; Une culture d’entreprise de proximité, conviviale et exigeante. Processus de recrutement Manon, Responsable Recrutement, sera votre interlocutrice tout au long du processus. Si votre candidature est retenue, vous participerez à trois entretiens : 1. Un entretien avec Lauriane, Directrice Talent et Académie ; 2. Un entretien avec Pauline, Directrice des Ressources Humaines ; 3. Un entretien final avec Albéric, Directeur Génér",
@@ -803,7 +999,8 @@
    "url": "https://www.linkedin.com/jobs/view/4502646879",
    "first_seen": "2026-12-15T14:40:13+00:00",
    "searches": [
-    "chief of staff@European Union [remote]"
+    "chief of staff@European Union [remote]",
+    "chief of staff@Worldwide [remote]"
    ],
    "remote": true,
    "description": "L'ENTREPRISE Fondé en France en 1989, Alliance Automotive Group (AAG) est un leader européen de la distribution indépendante de pièces détachées et de fournitures pour véhicules légers, utilitaires et poids lourds. Filiale de Genuine Parts Company (GPC), leader mondial du secteur, le Groupe est un acteur majeur de l’après-vente automobile. En France, AAG s’appuie sur un réseau de 1 000 points de vente et compte 4 300 collaborateurs. Présent dans 11 pays européens, le Groupe met son expertise au service des professionnels grâce à une offre complète de pièces multimarques, de services de maintenance et de solutions dédiées aux véhicules légers et industriels. VOS MISSIONS Rattaché(e) au Directeur Général et invité(e) permanent(e) du Comex, vous contribuez à accélérer la prise de décision et l’exécution du plan stratégique d’Alliance Automotive Group France. Véritable sparring partner du Directeur Général, vous intervenez sur des enjeux de performance et de développement du Groupe. Vos principales responsabilités Bâtir, avec les différentes directions, une offre AAG France reconnue comme la meilleure du marché ; Contribuer au rebond commercial aux côtés des directions concernées ; Construire les documents stratégiques du Directeur Général, souvent en anglais ; Préparer les Comex et les Business Reviews, formaliser les décisions prises et en assurer le suivi ; Challenger les plans d’action des directions au regard des priorités stratégiques ; Coordonner les sujets transverses entre les directions et lever les points de blocage ; Faire remonter au Directeur Général les signaux du terrain : alertes, risques et opportunités ; Représenter le Directeur Général sur mandat et piloter directement des chantiers prioritaires. VOTRE PROFIL Issu(e) d’une formation supérieure Bac+5 — école de commerce, d’ingénieur ou université — vous disposez d’une première expérience de 2 ans en conseil en stratégie, idéalement au sein d’un cabinet de premier plan. Vous souhaitez évoluer vers un rôle stratégique et opérationnel, au plus près de la Direction Générale. Vous combinez vision stratégique, rigueur analytique et orientation opérationnelle. Vous savez structurer des problématiques complexes, formuler des recommandations claires et mobiliser des interlocuteurs variés, y compris sans lien hiérarchique. Vous disposez d’excellentes capacités d’analyse, de synthèse et de communication. Vous Disposez Idéalement De Connaissances En économie d’un réseau de distribution : P&L d’agence, marge, BFR et stocks ; finance d’entreprise : budget, business plan, indicateurs de performance et création de valeur ; gouvernance au sein d’un groupe international ; pilotage de transformation, gestion de projet et conduite du changement ; leviers de l’offre : gamme, disponibilité, prix et qualité de service ; enjeux opérationnels d’un environnement multisites ; organisation, digitalisation et amélioration continue. Rigoureux(se), fiable et discret(e), vous êtes reconnu(e) pour votre diplomatie, votre pragmatisme, votre sens des priorités et votre capacité à fédérer. Vous maîtrisez Excel, PowerPoint et les outils d’IA afin de produire des analyses et supports de qualité. Un anglais bilingue, écrit et oral, est indispensable pour évoluer efficacement dans un environnement international. Pourquoi nous rejoindre ? Un poste en CDI à pourvoir immédiatement ; Une rémunération fixe et variable selon expérience ; Des formations régulières et des perspectives de mobilité interne ; L’opportunité d’évoluer au sein d’un groupe international solide ; Une culture d’entreprise de proximité, conviviale et exigeante. Processus de recrutement Manon, Responsable Recrutement, Sera Votre Interlocutrice Tout Au Long Du Processus. Si Votre Candidature Est Retenue, Vous Participerez à Trois Entretiens Un entretien avec Lauriane, Directrice Talent et Académie ; Un entretien avec Pauline, Directrice des Ressources Humaines ; Un entretien final avec Albéric, Directeur Général. Chez AAG, nous valorison",
@@ -852,10 +1049,12 @@
     "head of growth@Madrid, Community of Madrid, Spain",
     "strategy and operations@Madrid, Community of Madrid, Spain",
     "head of operations@Madrid, Community of Madrid, Spain",
-    "general manager@Madrid, Community of Madrid, Spain"
+    "general manager@Madrid, Community of Madrid, Spain",
+    "country manager@Worldwide [remote]"
    ],
    "description": "Country Manager Donio | Madrid, Spain Help shape the future of charitable crowdfunding in Spain and beyond. Founded in Prague in 2019, Donio is one of the largest digital crowdfunding platforms in Central Europe. Since then, we have raised more than 160 million EUR, helping people turn solidarity into meaningful support and connecting individuals and organisations with donors who want to make a difference. Following our launch in Spain in 2026, we are looking for a Country Manager to lead Donio’s next stage of growth. This is an opportunity to build a strong local organisation with the backing, technology and experience of an established international team. Your role You will take ownership of Donio’s development and day-to-day operations in Spain, setting priorities, leading our six-person Spanish team, building partnerships and turning our ambition into measurable results. You will work directly with Donio’s founder and in close collaboration with the Czech team, combining strategic leadership with practical execution. You should be equally comfortable discussing the country’s growth strategy, meeting a potential partner and helping the team solve an operational challenge. Your influence will extend beyond Spain. You will have the opportunity to contribute to group-level strategy and management discussions, helping shape decisions across Donio, including our Czech and Slovak operations. We want insights and successful approaches from Spain to help improve the whole group. What you will be responsible for Strategy and growth Define and execute Donio Spain’s strategy, priorities and operating plan. Grow the number and quality of campaigns, the donor community and the platform’s social impact. Identify and test opportunities across partnerships, marketing, communications and campaign acquisition. Own the country budget, monitor performance and improve financial sustainability. Lead, develop and support our six-person Spanish team, with clear responsibilities, goals and accountability. Build relationships with NGOs, foundations, companies, communities and other potential partners. Represent Donio externally and strengthen its reputation in Spain. Maintain strong standards of transparency, verification and responsible fundraising. Coordinate with legal, financial and other specialist advisers on local requirements. Work with the group’s product and technology teams to improve the platform for Spanish users. Exchange knowledge with the Czech and Slovak teams and help scale successful approaches across markets. What we are looking for Experience leading a team, business unit or organisation, ideally in a startup, digital platform, fundraising or social-impact environment. A track record of turning strategy into measurable growth and effective operations. Strong commercial and partnership skills, combined with a clear commitment to social impact. An entrepreneurial mindset: you take ownership, make decisions and remain effective when the path is still being defined. A practical leadership style, you can set direction and get involved when needed. Native Spanish and fluent English. An understanding of the Spanish market, an established network in the nonprofit, business or media sectors is a big advantage. What success looks like A growing pipeline of meaningful campaigns, an engaged donor community, productive partnerships and a team that takes ownership. Alongside that growth, you will build reliable operations, protect public trust and establish a clear path towards financial sustainability.",
-   "criteria": {}
+   "criteria": {},
+   "remote": true
   },
   {
    "id": "4501472638",
@@ -866,8 +1065,10 @@
    "url": "https://www.linkedin.com/jobs/view/4501472638",
    "first_seen": "2026-12-15T14:40:13+00:00",
    "searches": [
-    "founder associate@Spain"
-   ]
+    "founder associate@Spain",
+    "founding team@Worldwide [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4492634374",
@@ -1533,7 +1734,8 @@
    "url": "https://www.linkedin.com/jobs/view/4499402055",
    "first_seen": "2026-12-15T16:15:17+00:00",
    "searches": [
-    "head of GTM@European Union [remote]"
+    "head of GTM@European Union [remote]",
+    "chief revenue officer@Worldwide [remote]"
    ],
    "remote": true
   },
@@ -1900,7 +2102,8 @@
    "url": "https://www.linkedin.com/jobs/view/4486179936",
    "first_seen": "2026-12-15T18:40:21+00:00",
    "searches": [
-    "head of product@Worldwide [remote]"
+    "head of product@Worldwide [remote]",
+    "head of product@European Union [remote]"
    ],
    "remote": true
   },
@@ -2199,7 +2402,8 @@
    "url": "https://www.linkedin.com/jobs/view/4500716175",
    "first_seen": "2026-12-15T18:40:21+00:00",
    "searches": [
-    "head of growth@Worldwide [remote]"
+    "head of growth@Worldwide [remote]",
+    "head of growth@European Union [remote]"
    ],
    "remote": true
   },
@@ -2525,6 +2729,630 @@
    "first_seen": "2026-12-15T18:40:21+00:00",
    "searches": [
     "general manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500378211",
+   "title": "Managing Director/General Manager (Arabic National)",
+   "company": "NADIA",
+   "location": "Doha, Qatar",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4500378211",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "country manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502766139",
+   "title": "Country Manager – Indonesia",
+   "company": "ByteBridge",
+   "location": "Jakarta, Jakarta, Indonesia",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502766139",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "country manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502712876",
+   "title": "Country & Sales Manager – Hinterland & Crossborder",
+   "company": "A.P. Moller - Maersk",
+   "location": "Walvis Bay, Erongo Region, Namibia",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502712876",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "country manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502749933",
+   "title": "Country Manager",
+   "company": "ByteBridge",
+   "location": "Taguig, National Capital Region, Philippines",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502749933",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "country manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4484389037",
+   "title": "Head of Europe, Middle East & Africa (EMEA)",
+   "company": "Summit Therapeutics, Inc.",
+   "location": "International, Osh Region, Kyrgyzstan",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4484389037",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "country manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501492533",
+   "title": "Chief Revenue Officer",
+   "company": "Space Executive",
+   "location": "London Area, United Kingdom",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501492533",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "chief revenue officer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501855278",
+   "title": "Chief Revenue Officer",
+   "company": "iMatch Technical Services",
+   "location": "Seattle, WA",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501855278",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "chief revenue officer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502670419",
+   "title": "Chief Commercial Officer (m/w/d) – Industrial Safety",
+   "company": "ERTLER EXECUTIVE SEARCH",
+   "location": "Rhineland-Palatinate, Germany",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502670419",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "chief revenue officer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502665077",
+   "title": "Director of Revenue Operations",
+   "company": "RECRUITMENT PARTNERS INC.",
+   "location": "Edmonton, Alberta, Canada",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502665077",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "revenue operations@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502738294",
+   "title": "Director of Revenue Operations",
+   "company": "Exodigo",
+   "location": "Chicago, IL",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502738294",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "revenue operations@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502747023",
+   "title": "Director of Revenue Operations",
+   "company": "Exodigo",
+   "location": "Miami, FL",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502747023",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "revenue operations@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501815047",
+   "title": "Revenue Operations Manager",
+   "company": "Energy CX",
+   "location": "Chicago, IL",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501815047",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "revenue operations@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501459412",
+   "title": "Revenue Strategy and Operations Associate",
+   "company": "IFRS Foundation",
+   "location": "London, England, United Kingdom",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501459412",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "revenue operations@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501471149",
+   "title": "Chief of Staff",
+   "company": "Business Line",
+   "location": "Lahore, Punjab, Pakistan",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501471149",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "chief of staff@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502708464",
+   "title": "Chief of Staff",
+   "company": "Wonderful",
+   "location": "Sydney, New South Wales, Australia",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502708464",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "chief of staff@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501441403",
+   "title": "Chief of Staff",
+   "company": "TAAS Partners",
+   "location": "Bengaluru, Karnataka, India",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501441403",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "chief of staff@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4493909844",
+   "title": "Co-Founder-Strata",
+   "company": "AI Fund",
+   "location": "San Francisco, CA",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4493909844",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "founding team@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501473627",
+   "title": "Mobility Co-Founder / CFO",
+   "company": "Jobgether",
+   "location": "Netherlands",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501473627",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "founding team@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4493922414",
+   "title": "Founding Product Director",
+   "company": "AI Fund",
+   "location": "Mountain View, CA",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4493922414",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "founding team@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502691975",
+   "title": "Founder & CEO (Robot Risk Rating)",
+   "company": "Founders Factory",
+   "location": "London, England, United Kingdom",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502691975",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "founding team@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502780505",
+   "title": "Founder & CEO (Robot Risk Rating)",
+   "company": "Founders Factory",
+   "location": "New York, United States",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502780505",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "founding team@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4486844650",
+   "title": "Head of Retail, South Territory EMEA",
+   "company": "New Balance",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4486844650",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "business unit@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502735471",
+   "title": "Vice President, Business Transformation and Corporate Operations",
+   "company": "Western Governors University",
+   "location": "Salt Lake City Metropolitan Area",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502735471",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "business unit@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502785818",
+   "title": "Head of Animal Health",
+   "company": "Boehringer Ingelheim",
+   "location": "Quito, Pichincha, Ecuador",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502785818",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "business unit@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501402964",
+   "title": "VP of Operations",
+   "company": "Hudson Table",
+   "location": "Brooklyn, NY",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501402964",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "business unit@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502262290",
+   "title": "Market President",
+   "company": "United Bank",
+   "location": "Greer, SC",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502262290",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "business unit@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4491467696",
+   "title": "[HN] Chief Operating Officer (COO) | Flexible Onboarding",
+   "company": "Base.vn",
+   "location": "Hanoi, Hanoi, Vietnam",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4491467696",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "business unit@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501441400",
+   "title": "Head of Product | Betty CA",
+   "company": "Betty",
+   "location": "Sofia, Sofia City, Bulgaria",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501441400",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "head of product@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502793481",
+   "title": "Senior Product Manager, Agent Platform",
+   "company": "Vinted",
+   "location": "Vilnius, Vilniaus, Lithuania",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502793481",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502790629",
+   "title": "Senior Product Manager, Agent Platform",
+   "company": "Vinted",
+   "location": "Kaunas, Kaunas, Lithuania",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502790629",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501820828",
+   "title": "Senior Data Product Manager",
+   "company": "Emma – The Sleep Company",
+   "location": "Lisboa, Lisbon, Portugal",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501820828",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4424910669",
+   "title": "Senior Product Manager - Vault Expansion",
+   "company": "Thought Machine",
+   "location": "Lisboa, Lisbon, Portugal",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4424910669",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4470087875",
+   "title": "Senior Produktmanager - Anfragen-Manager (m/w/d)",
+   "company": "Verbund Pflegehilfe",
+   "location": "Mainz, Rhineland-Palatinate, Germany",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4470087875",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4492675045",
+   "title": "Senior Product Manager, Deel Security",
+   "company": "Deel",
+   "location": "Romania",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4492675045",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502697692",
+   "title": "Senior Product Manager – Decision Product (Offer & Purchase Confidence) | Decathlon App [Permanent - CDI] (f/m/d)",
+   "company": "Decathlon Digital",
+   "location": "Lille, Hauts-de-France, France",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502697692",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4494042428",
+   "title": "Sr. Product Manager",
+   "company": "GoodData.AI",
+   "location": "Prague, Prague, Czechia",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4494042428",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501472178",
+   "title": "Senior Product Manager (f/m/x)",
+   "company": "Emporix",
+   "location": "Śląskie, Poland",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501472178",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502628983",
+   "title": "Head of Growth Marketing for Sustainability SaaS",
+   "company": "SimaPro",
+   "location": "Netherlands",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502628983",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "head of growth@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500714106",
+   "title": "Founding Head of Growth (Brokerage Vertical)",
+   "company": "TechTree",
+   "location": "Berlin, Berlin, Germany",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4500714106",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "head of growth@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502646296",
+   "title": "Head of Growth",
+   "company": "Ray studios",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502646296",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "head of growth@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502683762",
+   "title": "Directeur du e-commerce",
+   "company": "Oh Baby Hotels",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502683762",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "head of growth@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501435452",
+   "title": "General Manager - Industrial Energy",
+   "company": "Robert Half",
+   "location": "Gouda, South Holland, Netherlands",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501435452",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "general manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501818157",
+   "title": "Directeur de magasin - H/F",
+   "company": "Teamis",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501818157",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "general manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4469872237",
+   "title": "General Manager - Faubourg Saint-Honoré, Paris",
+   "company": "ALO",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4469872237",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "general manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4492425785",
+   "title": "Managing Director",
+   "company": "Smart-NRG",
+   "location": "Barendrecht, South Holland, Netherlands",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4492425785",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "general manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4494068528",
+   "title": "Butikschef i Netto - Vejle",
+   "company": "Netto, Salling Group",
+   "location": "Vejle, Region of Southern Denmark, Denmark",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4494068528",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "general manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4455118706",
+   "title": "Product Manager (Core Product)",
+   "company": "Higgsfield AI",
+   "location": "Almaty, Almaty, Kazakhstan",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4455118706",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "product manager@Kazakhstan [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501483326",
+   "title": "Product Manager – AI, Software Engineering & Cloud Infrastructure",
+   "company": "UltaHost",
+   "location": "Astana, Astana, Kazakhstan",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501483326",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "product manager@Kazakhstan [remote]"
    ],
    "remote": true
   },
@@ -6644,7 +7472,8 @@
    "url": "https://www.linkedin.com/jobs/view/4493784259",
    "first_seen": "2026-12-15T14:40:13+00:00",
    "searches": [
-    "chief of staff@European Union [remote]"
+    "chief of staff@European Union [remote]",
+    "chief of staff@Worldwide [remote]"
    ],
    "remote": true
   },
@@ -7402,7 +8231,8 @@
    "url": "https://www.linkedin.com/jobs/view/4500336140",
    "first_seen": "2026-12-15T18:40:21+00:00",
    "searches": [
-    "head of growth@Worldwide [remote]"
+    "head of growth@Worldwide [remote]",
+    "head of growth@European Union [remote]"
    ],
    "remote": true
   },
@@ -7481,6 +8311,97 @@
    "first_seen": "2026-12-15T18:40:21+00:00",
    "searches": [
     "general manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502230742",
+   "title": "Chief Revenue Officer",
+   "company": "CNA Search",
+   "location": "United States",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4502230742",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "chief revenue officer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501249770",
+   "title": "Chief Revenue Officer",
+   "company": "High Caliber Line",
+   "location": "Azusa, CA",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4501249770",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "chief revenue officer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500332205",
+   "title": "VP of Sales / Chief Revenue Officer (CRO)",
+   "company": "Discover International",
+   "location": "New York City Metropolitan Area",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4500332205",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "chief revenue officer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4486862118",
+   "title": "RevOps Manager",
+   "company": "Ryft",
+   "location": "Manchester, England, United Kingdom",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4486862118",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "revenue operations@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501237211",
+   "title": "Director de oficina - Bogotá",
+   "company": "Banco de Occidente",
+   "location": "Bogota, D.C., Capital District, Colombia",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4501237211",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "business unit@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502226984",
+   "title": "Senior Product Manager - Clearstream Fund Services (f/m/d)",
+   "company": "Deutsche Börse Group",
+   "location": "Luxembourg",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4502226984",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4422342699",
+   "title": "(Senior) Digital Produktmanager (m/w/d) TaxTech",
+   "company": "CHECK24",
+   "location": "Dortmund, North Rhine-Westphalia, Germany",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4422342699",
+   "first_seen": "2026-12-16T06:40:26+00:00",
+   "searches": [
+    "senior product manager@European Union [remote]"
    ],
    "remote": true
   },
