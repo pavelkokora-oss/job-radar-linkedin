@@ -1,20 +1,19 @@
 {
- "generated_utc": "2026-12-16T08:40:16+00:00",
+ "generated_utc": "2026-12-16T08:57:04+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=business+unit+director&location=Spain&f_TPR=r259200&start=0; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=head+of+product&location=Spain&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
  "searches_this_run": {
-  "product manager@Armenia [remote]": 0,
-  "product manager@Georgia [remote]": 10,
-  "product manager@Serbia [remote]": 10,
-  "product manager@Cyprus [remote]": 8,
-  "product manager@Uzbekistan [remote]": 0,
-  "head of@Kazakhstan [remote]": 10,
-  "head of@Cyprus [remote]": 10,
-  "head of@Armenia [remote]": 7,
-  "business operations@Spain": 20,
-  "commercial director@Spain": 20
+  "business unit director@Spain": 20,
+  "growth lead@Spain": 10,
+  "fintech product manager@Spain": 10,
+  "commercial excellence@Spain": 10,
+  "GTM transformation@Spain": 10,
+  "general manager@Spain": 10,
+  "head of revenue operations@Spain": 10,
+  "country manager@Spain": 10,
+  "senior product manager@Spain [remote]": 20
  },
- "next_search": 2,
+ "next_search": 11,
  "jobs": [
   {
    "id": "4501865610",
@@ -298,7 +297,9 @@
    "url": "https://www.linkedin.com/jobs/view/4466559061",
    "first_seen": "2026-12-16T08:40:16+00:00",
    "searches": [
-    "commercial director@Spain"
+    "commercial director@Spain",
+    "business unit director@Spain",
+    "head of revenue operations@Spain"
    ]
   },
   {
@@ -311,6 +312,55 @@
    "first_seen": "2026-12-16T08:40:16+00:00",
    "searches": [
     "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4501885009",
+   "title": "Director/a de Hotel",
+   "company": "Hoteles Poseidon",
+   "location": "Benidorm, Valencian Community, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501885009",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "business unit director@Spain"
+   ]
+  },
+  {
+   "id": "4501154080",
+   "title": "Director/a General",
+   "company": "Confidential",
+   "location": "Greater Alicante Area",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501154080",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "business unit director@Spain",
+    "country manager@Spain"
+   ]
+  },
+  {
+   "id": "4501874341",
+   "title": "Product Marketing Manager",
+   "company": "Jobgether",
+   "location": "Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501874341",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "GTM transformation@Spain"
+   ]
+  },
+  {
+   "id": "4501155088",
+   "title": "Director/a General",
+   "company": "Confidentiel",
+   "location": "Greater Valencia Metropolitan Area",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501155088",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "country manager@Spain"
    ]
   },
   {
@@ -575,7 +625,8 @@
    "searches": [
     "country manager@Spain",
     "head of business development@Spain",
-    "commercial director@Spain"
+    "commercial director@Spain",
+    "business unit director@Spain"
    ],
    "description": "En Ziorem somos especialistas en Ingeniería y Tecnología . Aportamos talento especializado a través de soluciones flexibles adaptadas a la necesidad de nuestros clientes. Nuestro cliente, grupo industrial con presencia internacional , busca incorporar un/a Director/a de Unidad de Negocio para liderar un área estratégica, impulsando su crecimiento y posicionamiento dentro del sector Aeronáutica y Defensa. Asumirá la responsabilidad integral del desarrollo del negocio, desde la definición de la estrategia y la apertura de nuevas oportunidades comerciales hasta la captación de grandes programas, la negociación de contratos y la gestión de la rentabilidad de la unidad. La posición estará ubicada en Madrid y es necesario una alta disponibilidad para viajar. FUNCIONES Definir y desarrollar la estrategia de entrada y crecimiento en los mercados de Defensa y Aeroespacial, identificando las capacidades industriales y tecnológicas del grupo con mayor potencial de aplicación en estos sectores. Diseñar el plan de negocio, la estrategia comercial y el posicionamiento competitivo de la nueva unidad, estableciendo objetivos de crecimiento, previsiones de ingresos e inversiones necesarias. Liderar procesos de desarrollo de negocio y captación de grandes programas industriales y tecnológicos, desde la identificación de oportunidades y las solicitudes de oferta hasta la elaboración de propuestas técnico-económicas, negociación y adjudicación de contratos. Impulsar acuerdos de colaboración y alianzas industriales y tecnológicas con socios estratégicos, tanto a nivel nacional como internacional. Mantener interlocución con los principales agentes del ecosistema de Defensa y Aeroespacial. Asegurar la viabilidad técnica, industrial y económica de las oportunidades, coordinándose con los equipos de ingeniería, operaciones y fabricación para garantizar el correcto desarrollo, industrialización y ejecución de los programas. Asumir responsabilidad sobre la cuenta de resultados, supervisando facturación, márgenes, presupuestos, costes, inversiones y rentabilidad de los programas. Coordinación con equipos multidisciplinares y centros internacionales. EXPERIENCIA Más de 10 años de trayectoria profesional en los sectores de Defensa y Aeroespacial. Experiencia en posiciones de dirección de unidad de negocio, desarrollo de negocio estratégico, gestión de grandes cuentas o dirección de programas , con responsabilidad comercial y exposición a la gestión económica del negocio. Experiencia demostrada en captación y negociación de contratos industriales y tecnológicos. Conocimiento de los procesos industriales procesos de desarrollo como validación, industrialización y fabricación de programas complejos. Experiencia en gestión de presupuestos, márgenes y cuentas de resultados, así como en la coordinación de organizaciones industriales internacionales y estructuras matriciales. Valorable participación en creación, desarrollo o crecimiento de unidades de negocio. FORMACIÓN Formación universitaria superior, preferiblemente en Ingeniería Industrial, Electrónica, Telecomunicaciones, Aeronáutica o titulaciones técnicas equivalentes. Valorable MBA o formación complementaria en Dirección de Empresas, Gestión Empresarial o Finanzas. IDIOMAS Inglés: necesario nivel alto profesional. Español: necesario nivel alto profesional.",
    "criteria": {}
@@ -637,7 +688,8 @@
    "searches": [
     "growth product manager@Spain [remote]",
     "head of growth@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain"
+    "growth product manager@Barcelona, Catalonia, Spain",
+    "growth lead@Spain"
    ],
    "remote": true,
    "description": "⭐ Who we are Lodgify is a fast-growing scale-up company leading the vacation rental industry. Backed by $30M in funding, our platform empowers property owners and managers worldwide to efficiently manage and grow their business through technology. Headquartered in sunny Barcelona, we're now a team of 380+ people representing over 60 nationalities, united by a passion for transforming the future of short-term rentals. ⭐️ Role Overview Most of Lodgify’s subscription revenue comes from hosts who already trust us. You’ll lead retention growth for hosts past their first 90 days, finding the biggest opportunities to keep them booking and working across teams to turn those opportunities into measurable impact. ⭐ How will you make an impact? Build the retention roadmap and focus the team on the levers with the greatest potential. Identify and prioritize the retention opportunities that will have the greatest impact. Find the signals behind churn and understand why hosts leave. Prioritize an experimental backlog against capacity and run tests with holdouts. Partner with Data Science to improve the churn model and use it to guide interventions. Grow scalable saves beyond discounts, working with relevant cross-functional stakeholders, including Product. Bring evidence-backed retention opportunities to the operational, strategic and decision-making forums where priorities are set. Coordinate specialists and cross-functional partners to move work from idea to delivery. ⭐ What makes you a great fit? Experience owning and moving a retention or churn metric in B2B or prosumer SaaS. Ability to size and prioritize opportunities when ideas exceed delivery capacity. Experience designing experiments and interpreting results against a holdout. Comfort finding signals in data, building views and explaining their limitations. A record of influencing cross-functional partners without formal authority. Commercial judgment on offers, plan changes, and their revenue impact. Pragmatic judgment about when to move quickly and when more accuracy or rigor is needed, balancing delivery velocity with quality. Experience with product-led, self-serve products. Curiosity about hosts and empathy for the challenges of running their businesses. Why you’ll love us: You’ll be part of a growing, dynamic company with a truly international team. At Lodgify, we are full of contagious energy, hard work, and passion for what we do. We celebrate diversity and are proud to acknowledge a variety of backgrounds, perspectives and skills in our team; committed to creating a workplace where everyone is heard and feels a sense of belonging. What's in it for you? * 🏠 Remote Flexibility : The freedom to work from home any day that works for you. 🌴 Time to Recharge: 25 working days of paid vacation and Jornada Intensiva in August.. 💊 Alan Health Insurance : Premium health, dental, and mental health support via Alan. Pre-existing conditions are covered. 😋 Meal Perk: €150/month allowance on your Alan card + 50% off Ametller Origen prepared dishes at the office. 💸 Tax-Free Savings : Increase your take-home pay by using Flexible Remuneration for extra meal costs (up to €70/mo) and public transport (up to €136/mo). 🖥️ Home Office Gear: We provide a table, ergonomic chair, and monitor for your home setup. 🇪🇸 Language Learning : Free Spanish classes. 🤑 Referrals: Cash rewards for bringing in new talent. 🌟 Social Life: Daily office breakfast and monthly team events 🎯 Dynamic Hub: A high-energy, inclusive environment designed for collaboration and connection with a team that represents over 60 countries. *Benefits offered may differ based on the type of contract that is issued So, what are you waiting for? Apply now! All applications and CVs must be submitted in English 😉",
@@ -880,7 +932,8 @@
    "first_seen": "2026-12-15T12:40:16+00:00",
    "searches": [
     "general manager@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain"
+    "chief of staff@Barcelona, Catalonia, Spain",
+    "country manager@Spain"
    ],
    "description": "Desde Talent Brand, consultora de Recursos Humanos y Gestión del Talento , estamos colaborando con una empresa industrial consolidada, ubicada en la comarca de La Selva (Girona) , con una trayectoria reconocida y una clara orientación a la calidad, la innovación y el desarrollo del negocio. En un momento de evolución y continuidad del proyecto empresarial, buscamos incorporar un/a Director/a General que asuma el liderazgo global de la compañía, con la responsabilidad de dirigir su actividad, impulsar su crecimiento y garantizar su sostenibilidad y competitividad a largo plazo. Buscamos un/a profesional con sólida experiencia en dirección general, visión global de negocio y una elevada capacidad de gestión financiera y comercial. PRINCIPALES RESPONSABILIDADES Definir e implementar la estrategia empresarial, alineándola con los objetivos de negocio y las perspectivas de crecimiento. Dirigir y coordinar las diferentes áreas de la organización, asegurando su correcto funcionamiento y la consecución de los objetivos establecidos. Supervisar la gestión económica y financiera de la compañía, controlando presupuestos, cuentas de resultados, márgenes y principales indicadores de negocio. Impulsar el desarrollo comercial, identificando nuevas oportunidades de negocio y potenciando la presencia en los diferentes mercados. Gestionar y desarrollar las relaciones con clientes estratégicos, proveedores y otros colaboradores. Liderar, desarrollar y cohesionar los equipos, fomentando una cultura organizativa orientada a la responsabilidad y a los resultados. Identificar oportunidades y anticiparse a los cambios del mercado para adaptar la organización a los nuevos retos del sector. Representar a la compañía ante los principales interlocutores externos. PERFIL BUSCADO Requisitos imprescindibles: Experiencia reciente y demostrable en posiciones de Gerencia o Dirección General. Haber gestionado compañías con una facturación anual mínima de 30 millones de euros . Sólida experiencia en gestión financiera, control de cuentas de resultados, presupuestos, rentabilidad y toma de decisiones estratégicas. Experiencia liderando y desarrollando la estrategia comercial y de negocio. Visión 360º de la empresa, con capacidad para coordinar e integrar las diferentes áreas de la organización. Experiencia en entornos industriales y conocimiento de procesos productivos y operativos. Requisitos muy valorables: Formación universitaria en Ingeniería, ADE, Economía o titulaciones similares. Experiencia en sectores como automoción, vehículos industriales, fabricación o entornos industriales afines. Experiencia en entornos B2B y desarrollo de negocio internacional. Capacidad para liderar procesos de transformación, crecimiento y mejora organizativa. Nivel alto de inglés. Se valorarán otros idiomas. Disponibilidad para viajar puntualmente. Competencias clave: Liderazgo, gestión de equipos y capacidad de comunicación. Visión estratégica y orientación global al negocio. Capacidad analítica, financiera y de toma de decisiones. Orientación comercial, iniciativa y enfoque a resultados. ¿QUÉ OFRECEMOS? Posición de máxima responsabilidad, con un alto grado de autonomía y capacidad de decisión. Participación directa en la definición y ejecución de la estrategia empresarial. Oportunidad de liderar e impulsar el desarrollo global de la compañía. Paquete retributivo competitivo, acorde con la responsabilidad del puesto y la experiencia aportada, compuesto por una parte fija y otra variable vinculada a objetivos. Si buscas un nuevo reto profesional en el que aportar tu experiencia directiva, asumir un papel clave en la evolución de una compañía industrial y contribuir directamente a su crecimiento, ¡nos encantará conocerte! Somos una empresa comprometida con la diversidad y la igualdad de género, por eso, todos nuestros procesos de selección están guiados por principios éticos pensados para reducir nuestros sesgos y atraer el mejor potencial de cada uno/a sin importar la etnia, el ",
    "criteria": {}
@@ -1152,7 +1205,10 @@
     "strategy and operations@Madrid, Community of Madrid, Spain",
     "head of operations@Madrid, Community of Madrid, Spain",
     "general manager@Madrid, Community of Madrid, Spain",
-    "country manager@Worldwide [remote]"
+    "country manager@Worldwide [remote]",
+    "business unit director@Spain",
+    "general manager@Spain",
+    "country manager@Spain"
    ],
    "description": "Country Manager Donio | Madrid, Spain Help shape the future of charitable crowdfunding in Spain and beyond. Founded in Prague in 2019, Donio is one of the largest digital crowdfunding platforms in Central Europe. Since then, we have raised more than 160 million EUR, helping people turn solidarity into meaningful support and connecting individuals and organisations with donors who want to make a difference. Following our launch in Spain in 2026, we are looking for a Country Manager to lead Donio’s next stage of growth. This is an opportunity to build a strong local organisation with the backing, technology and experience of an established international team. Your role You will take ownership of Donio’s development and day-to-day operations in Spain, setting priorities, leading our six-person Spanish team, building partnerships and turning our ambition into measurable results. You will work directly with Donio’s founder and in close collaboration with the Czech team, combining strategic leadership with practical execution. You should be equally comfortable discussing the country’s growth strategy, meeting a potential partner and helping the team solve an operational challenge. Your influence will extend beyond Spain. You will have the opportunity to contribute to group-level strategy and management discussions, helping shape decisions across Donio, including our Czech and Slovak operations. We want insights and successful approaches from Spain to help improve the whole group. What you will be responsible for Strategy and growth Define and execute Donio Spain’s strategy, priorities and operating plan. Grow the number and quality of campaigns, the donor community and the platform’s social impact. Identify and test opportunities across partnerships, marketing, communications and campaign acquisition. Own the country budget, monitor performance and improve financial sustainability. Lead, develop and support our six-person Spanish team, with clear responsibilities, goals and accountability. Build relationships with NGOs, foundations, companies, communities and other potential partners. Represent Donio externally and strengthen its reputation in Spain. Maintain strong standards of transparency, verification and responsible fundraising. Coordinate with legal, financial and other specialist advisers on local requirements. Work with the group’s product and technology teams to improve the platform for Spanish users. Exchange knowledge with the Czech and Slovak teams and help scale successful approaches across markets. What we are looking for Experience leading a team, business unit or organisation, ideally in a startup, digital platform, fundraising or social-impact environment. A track record of turning strategy into measurable growth and effective operations. Strong commercial and partnership skills, combined with a clear commitment to social impact. An entrepreneurial mindset: you take ownership, make decisions and remain effective when the path is still being defined. A practical leadership style, you can set direction and get involved when needed. Native Spanish and fluent English. An understanding of the Spanish market, an established network in the nonprofit, business or media sectors is a big advantage. What success looks like A growing pipeline of meaningful campaigns, an engaged donor community, productive partnerships and a team that takes ownership. Alongside that growth, you will build reliable operations, protect public trust and establish a clear path towards financial sustainability.",
    "criteria": {},
@@ -1207,7 +1263,9 @@
    "url": "https://www.linkedin.com/jobs/view/4495979565",
    "first_seen": "2026-12-15T14:40:13+00:00",
    "searches": [
-    "associate general manager@Spain"
+    "associate general manager@Spain",
+    "business unit director@Spain",
+    "country manager@Spain"
    ],
    "description": "¿Te ves dirigiendo una delegación como si fuera tu propio negocio, pero con el respaldo de un grupo sólido detrás? En VYNE colaboramos con un grupo consolidado de instalaciones industriales, con varias delegaciones en el norte, que busca a la persona que liderará su delegación de Gipuzkoa en una nueva etapa de crecimiento. No buscamos solo un técnico ni solo un comercial. B uscamos a alguien que entienda la delegación como un negocio : que cuide y haga crecer a los clientes, que haga que las obras salgan bien y sean rentables, y que saque lo mejor de su equipo. Responsabilidades: Dirigir la delegación: un equipo de unas 25 personas entre obra y oficina, con un plan de crecimiento claro a 3 años. Desarrollar el negocio con clientes industriales y de construcción de Gipuzkoa, profundizando en la relación con la cartera actual y abriendo nuevas oportunidades. Asegurar la rentabilidad de las obras con una gestión moderna: planificación, seguimiento, costes y motivación del equipo. Aportar criterio técnico en ofertas y obras, con el apoyo de los servicios centrales del grupo. Reportar directamente a la dirección del grupo. ¿En qué pensamos? Ingeniería de cualquier especialidad, o FP de grado superior relacionado con el sector. Experiencia en el sector eléctrico, de instalaciones, ingeniería o servicios industriales, con responsabilidad sobre proyectos, obras o clientes. Conocimiento del tejido industrial de Gipuzkoa y red de contactos en la zona. Capacidad para liderar equipos, generar confianza y tomar decisiones con visión de negocio. ¿Qué se ofrece? Liderar una delegación con autonomía real, dentro de un grupo sólido y con servicios centrales que te apoyan. Un proyecto de crecimiento con objetivos claros y margen para dejar tu sello. Retribución acorde a tu valía y a la responsabilidad del puesto. Trabajo en Gipuzkoa, cerca de casa.",
    "criteria": {}
@@ -1239,7 +1297,8 @@
    "searches": [
     "GTM@Barcelona, Catalonia, Spain",
     "head of GTM@Spain [remote]",
-    "head of business development@Spain"
+    "head of business development@Spain",
+    "GTM transformation@Spain"
    ],
    "remote": true,
    "description": "Banyan Software is the best permanent home for software businesses that serve specialized industries, their employees, and their customers. With a buy-grow-and-hold-for-life approach and a permanent capital base, Banyan acquires and grows companies worldwide, honoring founder legacies and helping portfolio companies modernize through shared AI expertise and operational discipline. Founded in 2016, Banyan operates more than 120 portfolio companies across North and South America, Europe, and APAC, and has appeared on the Inc. 5000 list for six consecutive years. The Banyan Software Foundation, endowed with $100 million in Banyan stock, leverages technology to build a greener and more equitable world. About Host Hotel Systems: Host is building the future of hospitality technology! We’re creating a modern, unified platform that brings together property management, payments, and the entire guest journey into one seamless system—replacing the fragmented, outdated tools that hotels have had to rely on for years. Our mission is simple: help hotels run better, move faster, and deliver exceptional guest experiences at every touchpoint. But what really sets Host apart is the stage we’re at. We’re growing fast, solving real-world problems for leading hotel groups, and building technology that sits at the heart of how hospitality businesses operate every single day. This isn’t a maintenance role on a legacy system—this is an opportunity to shape a platform that is actively redefining an industry. We’re looking for exceptional people who care deeply about quality, ownership, and impact. At Host, you won’t get lost in layers of bureaucracy. You’ll have autonomy, responsibility, and the chance to make a visible difference from day one. We value people who think critically, move with urgency, and take pride in doing things properly. We’re building something ambitious and we’re looking for people who want to build it with us. The Opportunity HHS is looking for a leader to grow the group outside Portugal, starting with Spain, and to build its indirect business through a network of resellers and distribution partners. You will decide which markets to open, in what order and with what entry model (direct sales, reseller and distribution, or local partnership), and you will design and run the partner programme and its tiers (Registered, Certified Integration and Strategic). The aim is to widen the group’s revenue base beyond Portugal in a sequenced, sustainable way, growing revenue through the channel without proportional structure cost. You will report to the CEO, lead the Reseller & Partnerships Specialists, and build the international team as markets open, working in the meantime through the Sales and Professional Services teams. What You Will Own Strategy and Commercial Outcomes Define market selection criteria (hotel stock, segment fit, competitive density, partner availability and regulatory cost), present a sequencing plan to the CEO with the cost of entry quantified, and decide the entry model market by market. Open Spain as the first market, personally leading the first international opportunities and signing the first reference customers and local partners. Own the indirect channel strategy for Portugal, Spain and each new market, achieve the annual channel revenue target, and set the commercial terms of the channel (discounts, margins, commissions and deal registration rules). Ensure each market reaches Sales Efficiency of at least 1.0x on the international investment before scaling the structure. Product and Technology Partnership Anticipate, with the CTO, COO and CFO, the internal cost of each new market: fiscal certification, product localisation, multi-language support and delivery capacity. Protect the brands by ensuring partners sell, implement and support HHS products to the required quality standard. Team and Operations Lead and develop the Reseller & Partnerships Specialists, and build the international team as revenue justifies",
@@ -1432,7 +1491,8 @@
    "searches": [
     "sales operations@Spain",
     "strategy and operations@Madrid, Community of Madrid, Spain",
-    "revenue operations@Madrid, Community of Madrid, Spain"
+    "revenue operations@Madrid, Community of Madrid, Spain",
+    "commercial excellence@Spain"
    ],
    "description": "About The Role And Team Sales at Uber means navigating ambiguity, earning trust fast, and solving problems that don’t come with a script. As a Commercial Operations Manager, you will be a key analytical partner to our Go-to-Market leadership, building the models and frameworks that drive our commercial engine. You will sit at the intersection of strategy, data, and execution, translating complex business questions into practical sales strategies that improve productivity and marketplace health. This role is for a data-driven operator who thrives in the \"messy reality\" of a fast-growing business and can stay calm under the pressure of tight deadlines. You won’t just report numbers; you will own critical planning cadences, manage territory disputes, and troubleshoot process inefficiencies to ensure our sales teams are set up to win. If you have a \"roll-up-your-sleeves\" mentality and the analytical intuition to find signals in unstructured data, this is where you’ll grow. What You’ll Do Own sales planning and semi-annual quota setting in partnership with Finance to ensure revenue targets and key operating metrics are achieved Establish and manage complex sales performance dashboards that provide transparency and strategic oversight to global leadership teams Analyze large sets of unstructured data to evaluate the economics and opportunity costs of programs, driving smarter selection and coverage models Influence and enforce rules of engagement across selling teams to resolve conflicts around territory assignments and attainment crediting Develop and maintain SQL-based automations and data tools that streamline workflows and reduce manual effort across the commercial organization Design and implement scalable pricing or incentive frameworks to optimize deal-making and enhance the bottom line Partner cross-functionally with Product, Marketing, and Legal to champion strategic projects and deliver data-backed recommendations Basic Qualifications Minimum 5 years of experience in Sales Operations, Business Analytics, Commercial Strategy, or Financial Planning. Advanced proficiency in SQL for handling large, unstructured datasets and synthesizing business insights. Proven experience with data visualization tools (e.g., Tableau) and CRM platforms (e.g., Salesforce). Bachelor’s degree in a quantitative field such as Economics, Mathematics, Finance, or Business Administration. Preferred Qualifications Experience within B2B, SaaS, or consumption-based marketplace businesses. Strong project management skills with the ability to lead multiple competing workstreams using tools like Asana or JIRA. Knowledge of Python, R, or ETL processes to further automate and scale reporting solutions. Proven ability to communicate complex technical concepts clearly to non-technical stakeholders and C-level executives. The base salary for this role is € 61,500 - € 68,500 per year. In addition to base salary, this role is eligible to participate in Uber’s discretionary Annual Bonus Plan. The target annual bonus for this role is € 10,500. The actual bonus payment is based on individual performance and the terms of the plan. Additionally, you may be offered an equity award, along with other forms of compensation and be eligible to employee benefits based upon your role and location. Learn more about our comprehensive employee benefits package here: https://jobs.uber.com/en/benefits. Ready to Ride? This isn't the kind of place where you follow a playbook — it's where you help write one. If you're driven by impact, energized by challenge, and ready to shape how the world moves — we'd love to hear from you. You may be eligible for bonuses, equity, and other compensation, as well as a range of benefits. Explore our benefits. Offices remain key to collaboration and Uber's culture. Unless approved for full remote work, employees must spend at least 50% of their time in-office. Some roles, like those at greenlight hubs, require full-time in-office presence. Ask your Re",
    "criteria": {}
@@ -1876,8 +1936,11 @@
    "url": "https://www.linkedin.com/jobs/view/4500730921",
    "first_seen": "2026-12-15T16:15:17+00:00",
    "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
+    "product manager@Madrid, Community of Madrid, Spain",
+    "fintech product manager@Spain",
+    "senior product manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4486426132",
@@ -1900,8 +1963,11 @@
    "url": "https://www.linkedin.com/jobs/view/4493902507",
    "first_seen": "2026-12-15T16:15:17+00:00",
    "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
+    "product manager@Madrid, Community of Madrid, Spain",
+    "fintech product manager@Spain",
+    "senior product manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4502656033",
@@ -1912,8 +1978,11 @@
    "url": "https://www.linkedin.com/jobs/view/4502656033",
    "first_seen": "2026-12-15T16:15:17+00:00",
    "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
+    "product manager@Madrid, Community of Madrid, Spain",
+    "fintech product manager@Spain",
+    "senior product manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4501481417",
@@ -1924,8 +1993,10 @@
    "url": "https://www.linkedin.com/jobs/view/4501481417",
    "first_seen": "2026-12-15T16:15:17+00:00",
    "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
+    "product manager@Madrid, Community of Madrid, Spain",
+    "senior product manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4442040247",
@@ -1937,8 +2008,10 @@
    "first_seen": "2026-12-15T16:15:17+00:00",
    "searches": [
     "product manager@Madrid, Community of Madrid, Spain",
-    "pricing@Madrid, Community of Madrid, Spain"
-   ]
+    "pricing@Madrid, Community of Madrid, Spain",
+    "senior product manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4500371047",
@@ -1973,7 +2046,8 @@
    "url": "https://www.linkedin.com/jobs/view/4502647027",
    "first_seen": "2026-12-15T16:15:17+00:00",
    "searches": [
-    "head of growth@Madrid, Community of Madrid, Spain"
+    "head of growth@Madrid, Community of Madrid, Spain",
+    "growth lead@Spain"
    ]
   },
   {
@@ -1985,7 +2059,8 @@
    "url": "https://www.linkedin.com/jobs/view/4492638202",
    "first_seen": "2026-12-15T16:15:17+00:00",
    "searches": [
-    "head of growth@Madrid, Community of Madrid, Spain"
+    "head of growth@Madrid, Community of Madrid, Spain",
+    "growth lead@Spain"
    ]
   },
   {
@@ -1997,7 +2072,8 @@
    "url": "https://www.linkedin.com/jobs/view/4501476315",
    "first_seen": "2026-12-15T16:15:17+00:00",
    "searches": [
-    "pricing@Madrid, Community of Madrid, Spain"
+    "pricing@Madrid, Community of Madrid, Spain",
+    "head of revenue operations@Spain"
    ]
   },
   {
@@ -2084,7 +2160,8 @@
    "url": "https://www.linkedin.com/jobs/view/4493671972",
    "first_seen": "2026-12-15T16:15:17+00:00",
    "searches": [
-    "revenue operations@Madrid, Community of Madrid, Spain"
+    "revenue operations@Madrid, Community of Madrid, Spain",
+    "commercial excellence@Spain"
    ]
   },
   {
@@ -2108,7 +2185,8 @@
    "url": "https://www.linkedin.com/jobs/view/4500745866",
    "first_seen": "2026-12-15T18:40:21+00:00",
    "searches": [
-    "general manager@Madrid, Community of Madrid, Spain"
+    "general manager@Madrid, Community of Madrid, Spain",
+    "business unit director@Spain"
    ]
   },
   {
@@ -2132,7 +2210,9 @@
    "url": "https://www.linkedin.com/jobs/view/4500737851",
    "first_seen": "2026-12-15T18:40:21+00:00",
    "searches": [
-    "general manager@Madrid, Community of Madrid, Spain"
+    "general manager@Madrid, Community of Madrid, Spain",
+    "business unit director@Spain",
+    "country manager@Spain"
    ]
   },
   {
@@ -3119,7 +3199,8 @@
    "url": "https://www.linkedin.com/jobs/view/4486844650",
    "first_seen": "2026-12-16T06:40:26+00:00",
    "searches": [
-    "business unit@Worldwide [remote]"
+    "business unit@Worldwide [remote]",
+    "business unit director@Spain"
    ],
    "remote": true
   },
@@ -3738,8 +3819,253 @@
    "url": "https://www.linkedin.com/jobs/view/4492480643",
    "first_seen": "2026-12-16T08:40:16+00:00",
    "searches": [
-    "commercial director@Spain"
+    "commercial director@Spain",
+    "GTM transformation@Spain"
    ]
+  },
+  {
+   "id": "4501801683",
+   "title": "Agency Director - Madrid",
+   "company": "ACENSI",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501801683",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "business unit director@Spain"
+   ]
+  },
+  {
+   "id": "4500742270",
+   "title": "Digital Engineering Director",
+   "company": "Empresa confidencial",
+   "location": "Greater Madrid Metropolitan Area",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4500742270",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "business unit director@Spain"
+   ]
+  },
+  {
+   "id": "4492628703",
+   "title": "Senior Growth Marketing Manager",
+   "company": "Fever",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4492628703",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "growth lead@Spain"
+   ]
+  },
+  {
+   "id": "4502788497",
+   "title": "Digital Solutions & Innovation Adoption Team Lead",
+   "company": "Roche",
+   "location": "Sant Cugat del Vallès, Catalonia, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502788497",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "growth lead@Spain"
+   ]
+  },
+  {
+   "id": "4500683242",
+   "title": "Head of Growth",
+   "company": "Applivery",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4500683242",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "growth lead@Spain"
+   ]
+  },
+  {
+   "id": "4500752166",
+   "title": "Senior User Acquisition Manager (Incent and Affiliates)",
+   "company": "Scrambly",
+   "location": "Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4500752166",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "growth lead@Spain"
+   ]
+  },
+  {
+   "id": "4500737812",
+   "title": "Product Manager (100% remoto en España)",
+   "company": "UST",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4500737812",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "fintech product manager@Spain",
+    "senior product manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502714936",
+   "title": "Analista Comercial - Precio, Promoción y Surtido",
+   "company": "Eroski",
+   "location": "Elorrio, Basque Country, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502714936",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4501810016",
+   "title": "Commercial Strategy Analyst - Spain",
+   "company": "Glovo",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501810016",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4494397079",
+   "title": "Sales Strategy Manager",
+   "company": "Wolters Kluwer",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4494397079",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4502724854",
+   "title": "Senior Upstream Marketing Manager, Interventional Therapies - EMEA",
+   "company": "Boston Scientific",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502724854",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "GTM transformation@Spain"
+   ]
+  },
+  {
+   "id": "4500723556",
+   "title": "Marketing Lead – Product & Growth",
+   "company": "Orizon",
+   "location": "Alicante, Valencian Community, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4500723556",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "GTM transformation@Spain"
+   ]
+  },
+  {
+   "id": "4502741379",
+   "title": "Upstream Marketing Manager, Interventional Therapies - EMEA",
+   "company": "Boston Scientific",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502741379",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "GTM transformation@Spain"
+   ]
+  },
+  {
+   "id": "4500782011",
+   "title": "IE Sales Strategy & Business Development Manager",
+   "company": "Schindler, S.A.",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4500782011",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "GTM transformation@Spain"
+   ]
+  },
+  {
+   "id": "4501837999",
+   "title": "Director/a de librería",
+   "company": "LEETERS",
+   "location": "Vitoria-Gasteiz, Basque Country, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501837999",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "general manager@Spain"
+   ]
+  },
+  {
+   "id": "4502636989",
+   "title": "Director de Centro Sector Retail (H/M/X) / Donosti",
+   "company": "Triangle Talent - Solutions RRHH (España)",
+   "location": "San Sebastián, Basque Country, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502636989",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "general manager@Spain"
+   ]
+  },
+  {
+   "id": "4502720586",
+   "title": "🚗 President / Country Sales Director – Automotive (Europe) 💰 €200,000 – €277,000 + Bonus 📍 UK | Germany | France | Italy | Spain 🌍 Remote ✈️ Relocation Assistance & Visa Sponsorship Available",
+   "company": "Superstars",
+   "location": "Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502720586",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "country manager@Spain"
+   ]
+  },
+  {
+   "id": "4403708853",
+   "title": "Regional Manager",
+   "company": "Fever",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4403708853",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "country manager@Spain"
+   ]
+  },
+  {
+   "id": "4494037684",
+   "title": "Senior Technical Product Manager",
+   "company": "Airalo",
+   "location": "Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4494037684",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "senior product manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4490686971",
+   "title": "Senior SW Engineer - Product Owner",
+   "company": "Roche",
+   "location": "Sant Cugat del Vallès, Catalonia, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4490686971",
+   "first_seen": "2026-12-16T08:57:04+00:00",
+   "searches": [
+    "senior product manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4501903465",
@@ -7562,8 +7888,10 @@
    "first_seen": "2026-12-15T10:40:14+00:00",
    "searches": [
     "product manager@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain"
-   ]
+    "growth product manager@Barcelona, Catalonia, Spain",
+    "senior product manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4442182713",
@@ -8815,34 +9143,6 @@
     "head of@Cyprus [remote]"
    ],
    "remote": true
-  },
-  {
-   "id": "4500908603",
-   "title": "Global Project Management Office Expert",
-   "company": "CMA CGM",
-   "location": "Marseille, Provence-Alpes-Côte d'Azur, France",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4500908603",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "chief of staff@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4498229836",
-   "title": "Director/a Comercial",
-   "company": "Titchfield Iberia",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4498229836",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "sales director@Spain",
-    "head of sales@Madrid, Community of Madrid, Spain"
-   ],
-   "description": "En Titchfield Iberia diseñamos, fabricamos e instalamos soportes publicitarios y pantallas LED. Buscamos un/a Director/a Comercial que lidere el crecimiento de nuestra área de negocio audiovisual, tanto en el sector privado como en el público. Serás la persona responsable de abrir mercado, captar oportunidades y convertirlas en nuevos proyectos. ¿Qué harás? • Definir y ejecutar la estrategia comercial para la venta de pantallas LED y proyectos audiovisuales llave en mano. • Identificar y analizar licitaciones y concursos públicos de interés. • Preparar y presentar ofertas técnicas y económicas, en coordinación con el departamento de Ingeniería. • Captar nuevos clientes y desarrollar la cartera existente (agencias, ayuntamientos, recintos deportivos, retail, etc.). • Negociar condiciones y cerrar acuerdos comerciales. • Hacer seguimiento de los proyectos para asegurar la satisfacción del cliente y detectar nuevas oportunidades. • Elaborar previsiones de ventas y reportar a Dirección. ¿Qué buscamos? • Experiencia mínima de 5 años en puestos comerciales de responsabilidad en el sector audiovisual, LED, señalización digital o similar. • Experiencia demostrable en licitaciones públicas: búsqueda, preparación de pliegos y presentación de ofertas. • Capacidad para entender y defender propuestas técnicas. • Perfil orientado a resultados, con iniciativa, autonomía y habilidades de negociación. Se valorará • Formación en Ingeniería, Telecomunicaciones, Administración de Empresas o similar. • Conocimientos de inglés. • Experiencia gestionando equipos comerciales. ¿Te interesa? Envíanos tu candidatura a informacion@titchfieldgroup.com",
-   "criteria": {}
   },
   {
    "id": "4481623924",
@@ -10242,50 +10542,6 @@
    "remote": true
   },
   {
-   "id": "4483485199",
-   "title": "Business Strategy Manager - Mandarin speaker",
-   "company": "Fever",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4483485199",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "chief of staff@Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain",
-    "founder associate@Spain"
-   ],
-   "description": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. Every month, our platform inspires over 300 million people in +55 countries (and counting) to discover unforgettable experiences while also empowering event creators with our data and technology, helping them scale, innovate, and enhance their events to reach new audiences. Our results? We’ve teamed up with major industry leaders like Netflix, F.C. Barcelona, and Primavera Sound, presented international award-winning experiences, and are backed by several leading global investors! Impressive, right? To achieve our mission, we are looking for bar-raisers with a hands-on mindset who are eager to help shape the future of entertainment! Ready to be part of the experience? Now, let’s discuss this role and what you will do to help achieve Fever’s mission. Meet the Team Growth is the team responsible for promoting the Fever business plan across all Markets and ensuring that our Partners perform as expected, helping them grow within Fever. Our decisions are data-driven from the highest to the lowest strategy level, allowing us to fully understand the Fever business model and how we can leverage this to interact with every single team within the company to grow the business in the expected direction. What You´ll Do Enhance the overall company performance across different business units Own full responsibility for the decisions taken by the growth team in your business line Define and establish new growth strategies to improve key business metrics Implement end-to-end solutions and projects with high-impact Work with people and projects across all different markets and teams, in a big international atmosphere (up to 40 countries) Report directly to the global growth direction Who You Are +6 years of experience in an analytics & business role. Proven experience in building trust to effectively lead teams or key projects You have an Engineering bachelor's (Civil, Industrial, Telecommunications, or Aeronautics) or a Maths / Statistics / Data Analytics / Strategy background. Data-driven person who brings numbers to strategic and business decisions Excellent interpersonal skills with the ability to work successfully across many disciplines departments and business cases Native/bilingual level of English; professional working proficiency in Mandarin Chinese strongly preferred (spoken and written) Proactive problem-solver and an opportunities-seeker Prior experience with the Chinese consumer — e.g. marketing, growth, or partnerships exposure to China's digital ecosystem (WeChat, Douyin, Xiaohongshu) Interest in developing your career at Fever and working from Madrid Why You´ll Love It Here Attractive compensation package with room to grow. 40% discount on all Fever events and experiences + free Candlelight voucher. Flexible remuneration with Cobee: meals, transport, training, and nursery support (tax-exempt). Payflow: option to access part of your salary in advance. Taxdown: help optimizing and filing your taxes. You can pay an upgrade to manage the Beckham law with them, among other procedures. Private health & dental insurance with Cigna: 100% covered by Fever. You can also add your family members via flexible remuneration. Wellhub membership for gym and wellness access: 100% covered by Fever up to the Silver plan. Language learning support: English and Spanish lessons. Hybrid work setup: home office friendly with a central Madrid office location. Snacks, drinks, and fresh fruit are always available at the office. Dynamic international team: a young, talented group creating a great work environment. Thank you for considering joining Fever. We cannot wait to learn more about you! If you want to learn more about us: Fever's Blog | Tech.Eu |TechCrunch",
-   "criteria": {}
-  },
-  {
-   "id": "4468260766",
-   "title": "Revenue Operations Manager - Demand Generation",
-   "company": "SoSafe",
-   "location": "Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4468260766",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "GTM@Madrid, Community of Madrid, Spain",
-    "revenue operations@Madrid, Community of Madrid, Spain",
-    "GTM transformation@Spain"
-   ],
-   "description": "About SoSafe SoSafe is a leading human risk management platform designed to transform the \"human factor\" from a security vulnerability into a proactive layer of defense. We focus on driving measurable behavior change and quantifiable risk reduction for our global customers. Your Role: Architect of Our Demand Engine As Revenue Operations Manager for Demand Generation, you will own the end-to-end operational architecture connecting Marketing, our SDR organization, and Account Executives into a single, cohesive pipeline creation engine. Rather than viewing demand in isolated channel silos, you will design the infrastructure, data routing, and AI-native automations that fuel both Inbound and Outbound motions. You will ensure that every inbound handoff is seamless and that outbound prospecting is hyper-targeted toward our highest-converting opportunities; directly counteracting broader SaaS industry trends where late-stage conversion rates have tightened.. What You Will Own (key Responsibilities) Own the Holistic Lead & Pipeline Lifecycle: Design, optimize, and oversee the full demand funnel from initial buyer signal to Closed-Won deal. Bridge the gap between HubSpot Marketing automation, Salesloft cadences, and Salesforce CRM to eliminate lead leakage and friction. Operationalize Our 2026 ICP & Intent Signals: Hardwire our target ICP criteria, EU mid-market organizations with 500–5,000 employees in regulated industries (Manufacturing, Healthcare, Finance, Public Sector), into our lead scoring and routing logic. Use Clay and Zapier to enrich accounts based on Microsoft 365 tech stack indicators and regulatory pressure signals (e.g., NIS2, DORA compliance deadlines). Supercharge SDR & AE Outbounding: Build automated prospecting workflows that allow SDRs and AEs to discover, enrich, and add target ICP contacts into Salesloft cadences with one click. Channel Efficiency & Attribution: Track and optimize lead-to-opportunity conversion metrics across all GTM motions. Capitalize on data showing that AE-sourced pipeline yields significantly higher win rates than traditional cold marketing leads, using insights to reallocate GTM focus dynamically. Introduce AI-Native Lead Generation: Partner with our dedicated GTM Engineer to implement cutting-edge AI use cases across the top of the funnel. Drive automated lead enrichment, intent-based account prioritization, and automated meeting scheduling to maximize representative output per hour. Pipeline Health & Target Setting: Partner with Marketing Leadership, Sales Leadership, and the Revenue Operations team to set MQL/SQL targets, track funnel velocity, and maintain a robust unweighted pipeline coverage ratio of 3-4x across all territories. What You Bring (requirements) Experience: 5+ years of professional experience in Revenue Operations, Marketing Operations, or Sales Operations within a high-growth B2B SaaS environment. Holistic GTM Perspective: You view demand generation as a single team sport. You understand how marketing campaigns, SDR outbound cadences, AE self-prospecting, and channel partner motions interact to create a pipeline. Tech Stack Mastery: Advanced experience administering and integrating HubSpot (Marketing Suite), Salesforce (SFDC), and Salesloft. Experience with data orchestrators like Clay, Zapier, and forecasting platforms like Clari is highly preferred. Data-Driven by heart: Fluency across core SaaS funnel metrics, including MQL-to-SQL Conversion, Cost per Opportunity, Win Rates by Channel, CAC Payback, and Pipeline Velocity. Process Engineering Mindset: You excel at translating complex go-to-market strategies into automated, fail-safe system logic with clear SLA governance between Marketing, SDRs, and AEs. Why Join the SoSafe RevOps Team? A Seat at the Table: Our RevOps organization manages the entire GTM stack and architecture. You will have direct exposure to executive leaders (CRO, COO, and Director of RevOps) and have a large, visible impact on our profitability journ",
-   "criteria": {}
-  },
-  {
-   "id": "4483080055",
-   "title": "Sales Engineer, Madrid",
-   "company": "Cato Networks",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4483080055",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
    "id": "4467819862",
    "title": "Head of Sales",
    "company": "Gallagher Animal Management",
@@ -11526,121 +11782,6 @@
    "first_seen": "2026-12-15T16:15:17+00:00",
    "searches": [
     "head of product@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4500130638",
-   "title": "Chief of Staff (m/w/d) – Referent der Geschäftsführung (m/w/d)",
-   "company": "BRIGHT Group",
-   "location": "Böblingen, Baden-Württemberg, Germany",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500130638",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "chief of staff@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499511648",
-   "title": "Chief of Staff - Strategie / Transformation / Pharma (m/w/d)",
-   "company": "Workwise",
-   "location": "Ismaning, Bavaria, Germany",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499511648",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "chief of staff@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499164184",
-   "title": "Gerente asistente",
-   "company": "GCT PLUS",
-   "location": "Berga, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499164184",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "associate general manager@Spain",
-    "head of business development@Spain",
-    "business unit director@Spain",
-    "country manager@Spain"
-   ]
-  },
-  {
-   "id": "4499159034",
-   "title": "Head of Desk (French Market)",
-   "company": "Mostyn Chase",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499159034",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "head of sales@Madrid, Community of Madrid, Spain",
-    "VP sales@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499156181",
-   "title": "Business Development Executive (AWS)",
-   "company": "TD SYNNEX Spain",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499156181",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "GTM@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4481921818",
-   "title": "Sales Engineer",
-   "company": "Broadvoice",
-   "location": "Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4481921818",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4499152399",
-   "title": "Associate Applied (AI) Value Engineer (France) - Orbit Program",
-   "company": "Celonis",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499152399",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4501381797",
-   "title": "Consultor-a Técnico Gran Instalación",
-   "company": "Girbau",
-   "location": "Vic, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501381797",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4501503314",
-   "title": "Principal DevOps Engineer (m/f/d) for Industrial AI Cloud",
-   "company": "Deutsche Telekom",
-   "location": "Seville, Andalusia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501503314",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "GTM engineer@Spain"
    ]
   },
   {
@@ -13282,54 +13423,6 @@
     "revenue operations@Worldwide [remote]"
    ],
    "remote": true
-  },
-  {
-   "id": "4499683705",
-   "title": "Gerente de Operaciones (Metal)",
-   "company": "EGA CONSULTORES",
-   "location": "Narón, Galicia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4499683705",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "associate general manager@Spain"
-   ]
-  },
-  {
-   "id": "4500801301",
-   "title": "Jefe/a de Ventas – DJI Agriculture España",
-   "company": "Glovap",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500801301",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "head of sales@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4500671923",
-   "title": "PRESALES ENGINEER -MES",
-   "company": "Becolve Digital | AVEVA Select Iberia",
-   "location": "Rubí, Catalonia, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500671923",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4475187895",
-   "title": "CRM Solutions Engineer",
-   "company": "Fever",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4475187895",
-   "first_seen": "2026-12-13T08:43:19+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
   },
   {
    "id": "4448843328",
