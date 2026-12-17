@@ -1,22 +1,17 @@
 {
- "generated_utc": "2026-12-17T10:06:29+00:00",
+ "generated_utc": "2026-12-17T10:43:26+00:00",
  "jobage_days": 3,
- "stopped": "",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=general+manager&location=Spain&f_TPR=r259200&start=0; saved what was collected",
  "searches_this_run": {
-  "senior product manager@European Union [remote]": 20,
-  "head of growth@European Union [remote]": 10,
-  "general manager@European Union [remote]": 10,
-  "product manager@Kazakhstan [remote]": 6,
-  "product manager@Armenia [remote]": 0,
-  "product manager@Georgia [remote]": 10,
-  "product manager@Serbia [remote]": 10,
-  "product manager@Cyprus [remote]": 9,
-  "product manager@Uzbekistan [remote]": 3,
-  "head of@Kazakhstan [remote]": 10,
-  "head of@Cyprus [remote]": 10,
-  "head of@Armenia [remote]": 10
+  "business operations@Spain": 20,
+  "commercial director@Spain": 20,
+  "business unit director@Spain": 20,
+  "growth lead@Spain": 10,
+  "fintech product manager@Spain": 10,
+  "commercial excellence@Spain": 10,
+  "GTM transformation@Spain": 10
  },
- "next_search": 0,
+ "next_search": 7,
  "jobs": [
   {
    "id": "4492122196",
@@ -391,6 +386,91 @@
    "remote": true,
    "description": "Job Description 🚀 ¡LIDERA, INSPIRA Y POTENCIA EL CRECIMIENTO COMERCIAL DE GRUPO EMI EN PEREIRA! ¿Tienes experiencia liderando equipos comerciales, te apasiona el trabajo en campo y sabes cómo transformar los objetivos comerciales en resultados? ¡Esta oportunidad puede ser el siguiente gran paso en tu carrera profesional! En Grupo EMI , empresa del sector salud con presencia nacional, estamos en búsqueda de un SUPERVISOR COMERCIAL para nuestra operación en la ciudad de Pereira. Buscamos un profesional con visión estratégica, liderazgo y orientación a resultados, capaz de movilizar equipos comerciales, desarrollar el talento de las personas y ejecutar estrategias que impulsen la captación de nuevos clientes, la fidelización y el crecimiento del negocio. Tu principal reto será liderar y acompañar al equipo comercial en campo, garantizando el cumplimiento de los objetivos, realizando seguimiento a los indicadores de gestión y fortaleciendo las habilidades comerciales de cada integrante del equipo. 💼 ¿QUÉ TE OFRECEMOS? Queremos que encuentres estabilidad y una oportunidad para continuar desarrollando tu trayectoria profesional: Contrato a término indefinido, directamente con la compañía. Salario básico de $3.000.000. Auxilio extralegal de $275.500. Comisiones adicionales por cumplimiento de objetivos comerciales. Estabilidad laboral y oportunidad de crecimiento dentro de una compañía con presencia nacional. 💰 Condiciones Salariales Contarás con una asignación básica de $3.000.000, más un auxilio extralegal de $275.500 y un esquema de comisiones asociado al cumplimiento de los resultados comerciales. 🕒 Horario y Modalidad Modalidad presencial en Pereira. Lunes a viernes: jornada completa. Sábados: medio día. 🎯 ¿QUÉ PERFIL ESTAMOS BUSCANDO? Profesional en Administración de Empresas, Mercadeo, Negocios Internacionales o carreras afines. Experiencia de 4 a 5 años liderando equipos comerciales en calle. Experiencia en gestión de canales B2C y B2B. Conocimiento en administración de indicadores, presupuestos y estrategias comerciales. Habilidades de liderazgo, negociación, comunicación y desarrollo de equipos. Alta orientación al logro y capacidad para tomar decisiones estratégicas. 📈 ¿CUÁLES SERÁN TUS PRINCIPALES RETOS? Diseñar y ejecutar planes de trabajo para alcanzar los objetivos comerciales de la operación en Pereira. Liderar y acompañar al equipo comercial en campo, fortaleciendo sus habilidades y desempeño. Realizar seguimiento a indicadores de gestión, presupuestos y cumplimiento de metas. Implementar estrategias de captación de nuevos clientes, fidelización y expansión de convenios comerciales. Identificar oportunidades de mejora y establecer acciones para optimizar los resultados. Gestionar novedades del personal y acompañar los procesos de selección del equipo comercial. 🌟 ¡ES MOMENTO DE LLEVAR TU LIDERAZGO AL SIGUIENTE NIVEL! Si tienes la experiencia, la visión comercial y la capacidad de inspirar equipos para alcanzar grandes resultados, queremos conocerte. Únete a una compañía en crecimiento, asume nuevos desafíos y convierte tu experiencia en una oportunidad para seguir construyendo tu trayectoria profesional. ¿Estás listo para asumir este reto y liderar el crecimiento comercial de Grupo EMI en Pereira? ¡Postúlate y hagamos equipo!",
    "criteria": {}
+  },
+  {
+   "id": "4503401114",
+   "title": "Senior Business Director, EMEA CARE",
+   "company": "Univar Solutions",
+   "location": "L'Hospitalet de Llobregat, Catalonia, Spain",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4503401114",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "commercial director@Spain",
+    "business unit director@Spain"
+   ]
+  },
+  {
+   "id": "4501671026",
+   "title": "Director Comercial Vehículo de Ocasión",
+   "company": "Volkswagen Group Retail Spain",
+   "location": "Valencia, Valencian Community, Spain",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4501671026",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4501654717",
+   "title": "Director de Desarrollo de Negocio",
+   "company": "NOVERCY",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4501654717",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4501650535",
+   "title": "Director General Consultoría",
+   "company": "LHH",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4501650535",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "business unit director@Spain"
+   ]
+  },
+  {
+   "id": "4503457618",
+   "title": "Directeur de Filiale Transport Espagne et Portugal H/F - Barcelone",
+   "company": "Turnpoint Executive Search | Supply Chain, Logistics & Transport - and the Technologies driving them",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4503457618",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "business unit director@Spain"
+   ]
+  },
+  {
+   "id": "4486310265",
+   "title": "Digital Business Director",
+   "company": "Publicis Groupe España",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4486310265",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "business unit director@Spain"
+   ]
+  },
+  {
+   "id": "4501627562",
+   "title": "Senior Product Marketing Manager, Sales Enablement",
+   "company": "Deel",
+   "location": "Spain",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4501627562",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "GTM transformation@Spain"
+   ]
   },
   {
    "id": "4501865610",
@@ -869,7 +949,9 @@
    "url": "https://www.linkedin.com/jobs/view/4494364604",
    "first_seen": "2026-12-16T10:40:13+00:00",
    "searches": [
-    "chief operating officer@Spain [remote]"
+    "chief operating officer@Spain [remote]",
+    "business operations@Spain",
+    "business unit director@Spain"
    ],
    "remote": true,
    "description": "Job Description Key Accountabilities Strategy Execution Contributes to the definition of the BUl species and product strategy. Ensures that the OpCo strategy is aligned with the BU strategy. Validates and coordinates annual plans and budgets across the key areas of the OpCo. Ensures effective planning, organization and execution of activities to deliver the agreed budget, KPIs and business targets. Drives fit-for-purpose simplification across OpCo processes and interfaces, leveraging approved shared services, common standards and digital tools to improve productivity and decision-making. Marketing & Sales Defines the OpCo commercial strategy and go-to-market plans within the BU framework. Drives sales growth, market-share expansion and profitability through strong local customer and market insight. Develops the OpCo client, product and service base through domestic and international initiatives. Champions excellence in key account management and maintains active oversight of the OpCo’s main accounts. Leads business-development initiatives and leverages the knowledge, innovation and added value of the Nutreco network. Budget Control Controls the OpCo budget, monitors performance and takes corrective action when necessary. Ensures accurate and timely reporting in line with corporate guidelines. Provides full visibility of the status and development of the OpCo’s financial performance. Logistics & Supply Chain Coordinates procurement of raw materials and supplies within global resource plans and category-managed contracts. Ensures supply-chain and production schedules are designed and executed in line with BU production plans. Coordinates order execution and goods flow to ensure timely delivery of the specified products to customers. Manufacturing Ensures the optimal running of production processes across all OpCo plants and production lines. Organises streamlined production processes and drives continuous optimisation. Develops and delivers maintenance plans to safeguard asset quality, reliability and availability. Human Resources Organises, leads and develops the OpCo Management Team and wider organization in line with corporate guidelines and values. Attracts, develops and retains the talent and capabilities required to meet current and future business challenges. Builds the team effectiveness and capabilities required to deliver the OpCo’s strategic priorities, with particular attention to commercial excellence, supply chain and digital ways of working. Embeds Own It behaviours through collaboration, clear accountability, constructive feedback and sustainable high performance. Maintains constructive employee relations and supports effective dialogue with employees and relevant social partners. HSE Enforces full compliance with statutory requirements, policies and procedures relating to health, safety, and environment. Promotes a safe and healthy working environment and culture while minimising the OpCo’s environmental footprint. Role model for developing a strong safety culture Ethics & Compliance Ensures full adherence to SHV and Nutreco Values, the Code of Ethics and all relevant policies and procedures in the Nutreco Policy House. Ensures that all activities performed by or on behalf of the OpCo meet required ethical and compliance standards. Food/Feed Safety Sets the direction and holds the Management Team accountable for quality, food and feed safety across the OpCo, embedding these priorities in business plans, operational decisions and resource allocation. Ensures effective governance and oversight of compliance with corporate standards and legal requirements in the countries of production and consumption, with clear ownership and escalation of material risks. Safeguards the production of healthy and nutritious food or feed for human or animal consumption by ensuring that food and feed safety risks are addressed in strategic and operational decisions. Reviews quality and food/feed safety performance with the Management",
@@ -1148,7 +1230,8 @@
    "first_seen": "2026-12-16T14:40:15+00:00",
    "searches": [
     "revenue operations@Barcelona, Catalonia, Spain",
-    "sales operations@Spain"
+    "sales operations@Spain",
+    "commercial excellence@Spain"
    ]
   },
   {
@@ -1240,7 +1323,9 @@
     "associate general manager@Spain",
     "strategy and operations@Madrid, Community of Madrid, Spain",
     "head of operations@Madrid, Community of Madrid, Spain",
-    "general manager@Madrid, Community of Madrid, Spain"
+    "general manager@Madrid, Community of Madrid, Spain",
+    "business operations@Spain",
+    "business unit director@Spain"
    ]
   },
   {
@@ -1307,7 +1392,8 @@
    "searches": [
     "sales director@Spain",
     "sales director@Barcelona, Catalonia, Spain",
-    "sales strategy@Spain"
+    "sales strategy@Spain",
+    "commercial director@Spain"
    ]
   },
   {
@@ -1343,7 +1429,8 @@
    "url": "https://www.linkedin.com/jobs/view/4478577516",
    "first_seen": "2026-12-16T16:15:15+00:00",
    "searches": [
-    "GTM@Barcelona, Catalonia, Spain"
+    "GTM@Barcelona, Catalonia, Spain",
+    "GTM transformation@Spain"
    ]
   },
   {
@@ -1355,7 +1442,9 @@
    "url": "https://www.linkedin.com/jobs/view/4468791813",
    "first_seen": "2026-12-16T16:15:15+00:00",
    "searches": [
-    "GTM@Barcelona, Catalonia, Spain"
+    "GTM@Barcelona, Catalonia, Spain",
+    "growth lead@Spain",
+    "commercial excellence@Spain"
    ]
   },
   {
@@ -1415,7 +1504,8 @@
    "url": "https://www.linkedin.com/jobs/view/4501162034",
    "first_seen": "2026-12-16T18:40:22+00:00",
    "searches": [
-    "GTM@Madrid, Community of Madrid, Spain"
+    "GTM@Madrid, Community of Madrid, Spain",
+    "growth lead@Spain"
    ]
   },
   {
@@ -1427,7 +1517,8 @@
    "url": "https://www.linkedin.com/jobs/view/4502123852",
    "first_seen": "2026-12-16T18:40:22+00:00",
    "searches": [
-    "GTM@Madrid, Community of Madrid, Spain"
+    "GTM@Madrid, Community of Madrid, Spain",
+    "GTM transformation@Spain"
    ]
   },
   {
@@ -1442,7 +1533,8 @@
     "head of GTM@Spain [remote]",
     "head of growth@Madrid, Community of Madrid, Spain",
     "strategy and operations@Madrid, Community of Madrid, Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain"
+    "chief of staff@Madrid, Community of Madrid, Spain",
+    "GTM transformation@Spain"
    ],
    "remote": true
   },
@@ -1491,7 +1583,9 @@
    "url": "https://www.linkedin.com/jobs/view/4503226326",
    "first_seen": "2026-12-16T18:40:22+00:00",
    "searches": [
-    "sales enablement@Spain"
+    "sales enablement@Spain",
+    "commercial excellence@Spain",
+    "GTM transformation@Spain"
    ]
   },
   {
@@ -1503,7 +1597,8 @@
    "url": "https://www.linkedin.com/jobs/view/4503069202",
    "first_seen": "2026-12-16T18:40:22+00:00",
    "searches": [
-    "sales operations@Spain"
+    "sales operations@Spain",
+    "business operations@Spain"
    ]
   },
   {
@@ -1516,7 +1611,8 @@
    "first_seen": "2026-12-16T18:40:22+00:00",
    "searches": [
     "sales operations@Spain",
-    "revenue operations@Madrid, Community of Madrid, Spain"
+    "revenue operations@Madrid, Community of Madrid, Spain",
+    "commercial excellence@Spain"
    ]
   },
   {
@@ -1946,7 +2042,8 @@
    "url": "https://www.linkedin.com/jobs/view/4493429446",
    "first_seen": "2026-12-17T00:58:09+00:00",
    "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
+    "product manager@Madrid, Community of Madrid, Spain",
+    "fintech product manager@Spain"
    ]
   },
   {
@@ -2045,7 +2142,8 @@
    "searches": [
     "strategy and operations@Madrid, Community of Madrid, Spain",
     "head of operations@Madrid, Community of Madrid, Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain"
+    "chief of staff@Madrid, Community of Madrid, Spain",
+    "business operations@Spain"
    ]
   },
   {
@@ -2106,7 +2204,8 @@
    "url": "https://www.linkedin.com/jobs/view/4494162195",
    "first_seen": "2026-12-17T06:41:37+00:00",
    "searches": [
-    "general manager@Madrid, Community of Madrid, Spain"
+    "general manager@Madrid, Community of Madrid, Spain",
+    "business unit director@Spain"
    ]
   },
   {
@@ -2847,7 +2946,8 @@
    "url": "https://www.linkedin.com/jobs/view/4493050828",
    "first_seen": "2026-12-17T10:06:29+00:00",
    "searches": [
-    "senior product manager@European Union [remote]"
+    "senior product manager@European Union [remote]",
+    "fintech product manager@Spain"
    ],
    "remote": true
   },
@@ -3253,6 +3353,186 @@
     "head of@Armenia [remote]"
    ],
    "remote": true
+  },
+  {
+   "id": "4503231646",
+   "title": "BUSINESS OPERATIONS PARTNER ( Con inglés)",
+   "company": "SlashMobility",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503231646",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4503278172",
+   "title": "ROM- Regional Operations Manager",
+   "company": "ACTIVUM",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503278172",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4502144944",
+   "title": "Area Manager De Salones de Juego - Zona Levante",
+   "company": "Noa's Talent Recruitment",
+   "location": "San Pedro del Pinatar, Región de Murcia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4502144944",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4503236193",
+   "title": "Responsable de operaciones",
+   "company": "BO GROWTH",
+   "location": "Greater Valencia Metropolitan Area",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503236193",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4501153778",
+   "title": "ES - Business Operations Analyst",
+   "company": "Job&Talent",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501153778",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4502120278",
+   "title": "Director of Supply & Operations",
+   "company": "Empresa confidencial",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4502120278",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4501156808",
+   "title": "Data Operations Manager",
+   "company": "Mática Partners",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501156808",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "business operations@Spain"
+   ]
+  },
+  {
+   "id": "4501191331",
+   "title": "Dirección Comercial Sector Eléctrico",
+   "company": "Michael Page",
+   "location": "Bizkaia, Basque Country, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501191331",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "commercial director@Spain"
+   ]
+  },
+  {
+   "id": "4501173717",
+   "title": "Director/a de Delegación TUDELA",
+   "company": "Adecco",
+   "location": "Tudela, Chartered Community of Navarre, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501173717",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "business unit director@Spain"
+   ]
+  },
+  {
+   "id": "4503204867",
+   "title": "DIRECTOR/A GENERAL CONSTRUCTORA",
+   "company": "Commonsense RRHH",
+   "location": "Girona, Catalonia, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503204867",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "business unit director@Spain"
+   ]
+  },
+  {
+   "id": "4503251371",
+   "title": "Customer Activation Strategy Lead - Growth (Openbank)",
+   "company": "Openbank España",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503251371",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "growth lead@Spain"
+   ]
+  },
+  {
+   "id": "4493429449",
+   "title": "Lead Product Manager",
+   "company": "Trading 212",
+   "location": "Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4493429449",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "fintech product manager@Spain"
+   ]
+  },
+  {
+   "id": "4431501383",
+   "title": "Revenue Growth Management Senior Analyst - SodaStream - South Europe Cluster - H/F",
+   "company": "PepsiCo",
+   "location": "Alcobendas, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4431501383",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4503062913",
+   "title": "Commercial Analytics Analyst",
+   "company": "IFF",
+   "location": "Oviedo, Principality of Asturias, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503062913",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4486075276",
+   "title": "Senior Product Marketing Manager",
+   "company": "Maisa",
+   "location": "Cantabria, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4486075276",
+   "first_seen": "2026-12-17T10:43:26+00:00",
+   "searches": [
+    "GTM transformation@Spain"
+   ]
   },
   {
    "id": "4502629134",
@@ -7702,150 +7982,6 @@
     "head of@Cyprus [remote]"
    ],
    "remote": true
-  },
-  {
-   "id": "4500976449",
-   "title": "Sales Director – Field Sales Leadership | Confidential",
-   "company": "Empresa Confidencial",
-   "location": "Greater Madrid Metropolitan Area",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4500976449",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "sales director@Spain",
-    "head of sales@Madrid, Community of Madrid, Spain",
-    "head of GTM@Spain [remote]",
-    "sales strategy@Spain",
-    "head of sales@Worldwide [remote]",
-    "head of sales@European Union [remote]",
-    "sales director@European Union [remote]",
-    "commercial director@Spain",
-    "VP sales@Spain [remote]",
-    "head of sales@Spain"
-   ],
-   "remote": true,
-   "description": "Sales Director – Field Sales Leadership (Confidential) Location: Madrid Work model: hybrid *Please note that only CVs submitted in English will be considered. About the Company We are a well-established international business with a leading position in our market, a strong track record of profitability, and a reputation built over decades. Our success has been driven by deep customer relationships, a highly capable commercial organisation, and an unwavering focus on delivering value. This is a unique opportunity to join the Executive Committee of a successful company and play a defining role in its future. About the Role Reporting directly to the Managing Director and serving as a member of the Executive Committee, the Sales Director will lead a large, nationwide field sales organisation, with direct accountability for sales performance, revenue growth and the achievement of sales targets. This is not a turnaround role. It is an opportunity to build on a strong foundation while helping the organisation adapt to changing market dynamics, unlock new growth opportunities and evolve its commercial model. The successful candidate will combine strong sales leadership, a proven track record of delivering sales results and a deep understanding of customers and market dynamics with the strategic vision needed to drive the next stage of business growth. Key Responsibilities Lead, develop and inspire a nationwide field sales organisation, working closely with regional sales leaders to drive performance and achieve sales targets. Define and execute the sales strategy in alignment with the company's long-term business objectives, ensuring effective sales execution across territories. Maintain close relationships with customers and the market, actively contributing to key commercial negotiations and business development opportunities. Drive customer acquisition, retention and market development, identifying new growth opportunities, customer segments and routes to market. Shape the future commercial model to support sustainable growth in an evolving and increasingly mature market. Develop sales leaders and their teams, fostering a strong performance-driven sales culture. Build strong partnerships across the business and contribute actively to Executive Committee discussions and decision-making. What We Are Looking For The ideal candidate will be an accomplished senior sales leader who combines commercial acumen, strategic vision and strong leadership capabilities. We are particularly interested in individuals who can demonstrate: Significant experience as a Sales Director or in an equivalent senior sales leadership role. Proven experience leading large, geographically dispersed field sales forces through multiple levels of sales management. A strong track record of direct accountability for sales targets, revenue generation and business growth. Experience in complex, relationship-based and multi-stakeholder sales environments. Strong negotiation skills and experience in customer acquisition, retention and business development. Experience developing growth opportunities beyond traditional routes to market, including customer-centric or B2C-oriented approaches. The ability to think strategically while remaining close to customers, sales teams and market realities. A collaborative leadership style, combined with sound judgement, resilience and adaptability. Fluent English. Why This Role? This position offers the opportunity to: Join the leadership team of a highly successful and respected business. Influence the future direction of the organisation at the highest level. Lead an established nationwide sales force and drive the next stage of commercial growth. Work in an international environment while remaining close to the realities of a local business. Assume a role with meaningful long-term leadership potential and significant impact on the future of the company. We are looking for a leader who understands that lasting commercial success is ",
-   "criteria": {}
-  },
-  {
-   "id": "4501926756",
-   "title": "IT Business Development Director",
-   "company": "Robert Walters",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4501926756",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "sales director@Spain"
-   ],
-   "description": "Lidera el crecimiento de una compañía tecnológica en plena expansión Una empresa tecnológica especializada en ingeniería de software, transformación digital, datos e inteligencia artificial busca incorporar un/a IT Business Development Director para impulsar su crecimiento en el mercado enterprise español. Se trata de una oportunidad estratégica para un perfil comercial senior con capacidad real para abrir mercado, generar negocio y convertirse en una pieza clave en la evolución de la compañía. Esta posición ofrece un alto nivel de autonomía, acceso directo al equipo directivo y la posibilidad de influir de forma tangible en la estrategia comercial de una organización con una sólida trayectoria y ambiciosos planes de crecimiento. El reto Buscamos una persona capaz de identificar nuevas oportunidades de negocio, generar relaciones de confianza con altos ejecutivos y liderar todo el proceso comercial, desde la prospección inicial hasta el cierre de contratos y el desarrollo de las cuentas estratégicas. La compañía cuenta con experiencia contrastada en proyectos de ingeniería digital, desarrollo de software, transformación tecnológica, datos e IA para organizaciones de primer nivel y quiere acelerar su presencia en grandes cuentas del mercado español. ¿Qué harás? Detectar, desarrollar y cerrar nuevas oportunidades de negocio en grandes organizaciones del mercado español. Construir relaciones estratégicas con CIOs, CTOs, Directores de Transformación Digital y otros decisores de negocio y tecnología. Liderar procesos de discovery para comprender los retos de cada cliente y diseñar soluciones adaptadas a sus necesidades. Comercializar servicios de ingeniería tecnológica, desarrollo de software, equipos dedicados, modelos nearshore, proyectos de transformación digital y servicios especializados. Trabajar de manera coordinada con equipos de Delivery y líderes técnicos para construir propuestas de alto valor. Negociar contratos complejos y gestionar oportunidades de gran volumen económico. Desarrollar alianzas estratégicas con partners, consultoras y ecosistemas tecnológicos. Impulsar el crecimiento de las cuentas captadas mediante estrategias de upselling y cross-selling. Gestionar previsiones de negocio, pipeline comercial y reporting ejecutivo. Qué buscamos Buscamos un perfil claramente orientado a la generación de nuevo negocio, acostumbrado a desenvolverse en entornos consultivos y a gestionar procesos de venta complejos de principio a fin. Requisitos imprescindibles Más de 10 años de experiencia en venta B2B de servicios IT, consultoría tecnológica o proyectos de ingeniería. Historial demostrable generando y cerrando oportunidades de negocio de más de 100.000 €. Experiencia gestionando el ciclo comercial completo de manera autónoma. Red consolidada de contactos en grandes empresas, especialmente dentro del mercado de Madrid. Capacidad para interactuar con interlocutores C-Level y generar relaciones de confianza a largo plazo. Inglés y español a nivel profesional. Residencia en España. Valorable Experiencia en sectores como Aviación, Seguros, HealthCare, Farma o Consumo. Desarrollo de negocio a través de partners o canales indirectos. Experiencia comercializando servicios de staff augmentation, equipos dedicados, outsourcing tecnológico o modelos nearshore. ¿Qué ofrece esta oportunidad? ✅ Reporte directo a Dirección General, con una capacidad real de influencia en la estrategia de crecimiento. ✅ Entorno emprendedor y ágil donde las decisiones se toman rápido y el impacto es visible. ✅ Operaciones de alto valor económico y acceso a grandes clientes del mercado enterprise. ✅ Atractivo paquete retributivo con salario fijo competitivo y un esquema de variable sin límite ligado al nuevo negocio generado. ✅ Beneficios sociales, formación continua, flexibilidad laboral y plan de desarrollo profesional. ¿Por qué puede interesarte? Porque no se trata de una posición comercial al uso. Es una oportunidad para liderar la expansión de una comp",
-   "criteria": {}
-  },
-  {
-   "id": "4501934920",
-   "title": "Forward Deployed Engineer",
-   "company": "Bridged - Event Growth Platform",
-   "location": "Spain",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4501934920",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4501943658",
-   "title": "JEFE DE VENTAS REGIONAL (H|M|D) PARA MADRID Y EL OESTE DE ESPAÑA",
-   "company": "LEICHT Küchen AG",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4501943658",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "sales enablement@Spain"
-   ],
-   "description": "Die LEICHT Academy ist die zentrale Plattform für Kompetenzentwicklung und Markenverständnis bei LEICHT. Sie befähigt unsere Mitarbeitenden, Partner und deren Teams, ihr Wissen zu erweitern, ihre Fähigkeiten gezielt weiterzuentwickeln und langfristig erfolgreich zu sein. Als Head of LEICHT Academy verantworten Sie die strategische Ausrichtung, die inhaltliche Weiterentwicklung und die operative Steuerung der Academy. Sie schaffen Lern- und Entwicklungsformate, die Fachkompetenz fördern, unsere Marke erlebbar machen und Menschen für LEICHT begeistern. Entwicklung und Umsetzung der Academy-Strategie entlang der Unternehmens-, Distributions- und Markenstrategie Verantwortung für das gesamte Trainings- und Seminarangebot inklusive Lernpfaden und Zertifizierungsprogrammen Budget- und Ressourcenverantwortung sowie Steuerung relevanter Kennzahlen Konzeption; Durchführung und Weiterentwicklung von Trainings zu Produkten, Planung, Verkauf, Montage, Architektur und Marke Konzeption und Betreuung von Online-Trainings sowie der E-Learning-Plattform Sicherstellung fachlicher, didaktischer und qualitativer Standards sowie kontinuierliche Erfolgskontrolle Systematische Weiterentwicklung der Fach-, Beratungs- und Verkaufskompetenz der Handelspartner Entwicklung von Maßnahmen zur langfristigen Qualifizierung und Bindung der Partner Vermittlung der LEICHT Identität, Werte und Haltung in allen Lern- und Entwicklungsformaten Enge Zusammenarbeit mit Vertrieb, Marketing und Produktmanagement Steuerung interner und externer Referenten sowie Dienstleister Abgeschlossenes Studium, beispielsweise in Betriebswirtschaft, Personalentwicklung oder einem vergleichbaren Bereich, alternativ eine entsprechende qualifizierte Berufsausbildung mit relevanter Weiterbildung und Berufserfahrung Mehrjährige Berufserfahrung in der Konzeption, Steuerung und strategischen Weiterentwicklung von Trainings-, Weiterbildungs- oder Academy-Programmen Kenntnisse in der technischen Planung von Küchen oder vergleichbaren Produkten Ausgeprägte Kommunikations- und Präsentationskompetenz Strategische Denkweise mit hoher Umsetzungsstärke Begeisterung für Architektur, Design, Marken und Menschen",
-   "criteria": {}
-  },
-  {
-   "id": "4431721632",
-   "title": "Team Lead Revenue Operations (f/m/d)",
-   "company": "plancraft",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4431721632",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "sales operations@Spain",
-    "revenue operations@Madrid, Community of Madrid, Spain",
-    "GTM transformation@Spain",
-    "head of revenue operations@Spain"
-   ],
-   "description": "OUR PURPOSE AT PLANCRAFT Building the backbone of European trades – together, with modern software and smart AI solutions. We don’t just develop software – we’re on a mission to give tradespeople and contractors more room to focus on what matters. We do this by providing a practical SaaS solution that works the way they do: fast, efficient, and without unnecessary administrative overhead. Supported by smart AI features exactly where they make a real difference in everyday work. Backed by Tier 1 investors from Europe and the US such as Headline and Creandum, and with more than 30,000 craftspeople as our customer base, we are scaling across Europe to turn individual, scattered businesses into connected and successful communities. We believe in zero admin, not zero personality – and we build every feature with the people wearing safety boots in mind, not suits. We’re excited to shape the future together as a team, staying grounded in our mission to empower the builders and makers of tomorrow. YOUR MISSION AT PLANCRAFT As Team Lead Revenue Operations (f/m/d) you lead our Operations Managers and own Process Excellence across the entire customer lifecycle. You design, implement, and govern the cross-functional processes that connect Marketing, Sales, Customer Success, and Enablement. You start with the commercial outcome: understanding how a process impacts conversion, retention, efficiency, or revenue before designing the solution. By combining process design, automation, AI, and operational rigor, you ensure our GTM engine scales consistently across markets, reduces friction, and protects conversion from lead generation through renewal and expansion. RevOps at plancraft is a commercial function, not a service desk. You operate as a strategic GTM partner and use systems, data, automation, and enablement as levers to drive business outcomes. This is a Team Lead role from day one. You lead our Operations Managers (Sales Ops, CS Ops, Marketing Ops), set the standards they work to, and are accountable for their performance and development. Your Responsibilities Lead our Operations Managers (Sales Ops, CS Ops, Marketing Ops): set goals, give regular feedback, and develop their careers. Own and continuously improve cross-functional GTM processes across lead generation, sales, onboarding, activation, retention, renewal, and expansion. Design, implement, document, and govern scalable process standards that improve efficiency and commercial performance. Define and standardize lifecycle stages, handoffs, and SLAs across Marketing, Sales, Customer Success, and Enablement. Monitor process performance, identify conversion leakage, and drive measurable improvements across the customer lifecycle. Build and maintain AI-powered automations and workflows that eliminate manual work and increase operational leverage. Lead operational rollouts across Germany, Austria, the Netherlands, Spain, and Italy while adapting processes to local market requirements. Translate strategic market priorities into scalable execution, including onboarding journeys, workflows, content operations, and tool configurations. Build and own the GTM Process Library as the single source of truth for process documentation, onboarding, and change management, and set the standards our Operations Managers work to. Coach our Operations Managers on process design, automation, and governance, raising the bar for how the team operates. Own cross-functional process change from design and stakeholder alignment through rollout, adoption, and impact measurement. Review process design with the Operations Managers, resolve cross-functional challenges, and establish consistent operating standards. Enable GTM teams through documentation, training, and process best practices, with a focus on driving lasting behavior change. Run regular process audits, KPI reviews, and operational health checks as a recurring cadence the team follows, to ensure process integrity and adoption. YOUR PROFILE Must-ha",
-   "criteria": {}
-  },
-  {
-   "id": "4500968142",
-   "title": "Global Head of Commercial Partnerships & Enterprise Sales",
-   "company": "St Trinity Property Group",
-   "location": "Spain",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4500968142",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "head of business development@Spain",
-    "VP sales@Spain [remote]",
-    "head of sales@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Wonder Group | International | Remote / Hybrid | Flexible Engagement Build the next generation of global luxury, travel and celebration partnerships. Wonder Group is building an international ecosystem connecting luxury travel, weddings, hospitality, destination marketing, media, consumer intelligence and technology. Through our brands, including Wedded Wonderland, Wedded Network and Travel in Wonderland, we connect consumers, industry professionals, luxury brands, hospitality businesses and destinations. We are seeking exceptional commercial leaders who can transform these capabilities into high-value strategic partnerships with some of the world’s most influential tourism, hospitality and luxury organisations. This is not a conventional advertising sales role. It is an opportunity to help build an international commercial function and develop significant, long-term enterprise partnerships. Your mandate - Develop and lead global enterprise partnership strategies. - Personally originate, pitch, negotiate and close high-value strategic accounts. - Develop relationships with tourism authorities, destination marketing organisations, luxury hotel groups, airlines, luxury brands and influential luxury wedding and event planners. - Translate our media, research, data, technology, content, events and consumer audience into compelling commercial propositions. - Identify relevant enterprise budgets, procurement pathways and senior decision-makers. - Develop annual and multi-year strategic partnership programmes. - Lead executive-level discovery meetings, presentations and commercial workshops. - Build an international network of commercial representatives and strategic agency partners. - Collaborate with our GTM, data, product and creative teams to convert account intelligence into qualified opportunities. - Establish disciplined pipeline, forecasting and revenue management processes. - Support partnership delivery, renewal and expansion. Who we are looking for You are an experienced commercial professional with a demonstrable history of developing and closing complex enterprise partnerships. Your background may include international media, luxury publishing, tourism marketing, hospitality, aviation, advertising, events, commercial consulting or integrated agency services. You should bring: - Typically 10–15+ years of relevant commercial experience, or equivalent demonstrated achievements. - A proven record of personally securing high-value strategic commercial agreements. - Experience negotiating with senior executives, procurement teams and complex buying committees. - Strong commercial strategy, proposition development and presentation capabilities. - An understanding of integrated marketing, strategic partnerships and commercial measurement. - The ability to build relationships and generate revenue across international markets. - An entrepreneurial mindset and willingness to operate hands-on. Experience working with tourism boards, government authorities, major hotel groups, airlines or luxury brands will be highly regarded. What makes this opportunity different You will work directly with our founders and have access to an established international media ecosystem, specialist research capabilities, consumer intelligence, industry relationships and AI-powered GTM infrastructure. We are looking for people who can create commercial opportunities, shape compelling propositions and personally help close strategic accounts. Flexible engagement and strategic partnership opportunities We recognise that exceptional commercial talent may already be employed, operating an established business or consulting independently. We are open to exploring: - Full-time executive appointments. - Part-time and fractional leadership. - Independent consulting and advisory arrangements. - Strategic commercial partnerships. - Regional representation. - Business referral and introduction partnerships. - Co-selling and revenue-share arrangements. You do not ne",
-   "criteria": {},
-   "remote": true
-  },
-  {
-   "id": "4501929218",
-   "title": "Head of International Sales 国際営業責任者 - Sales Leadership",
-   "company": "Specialized Group",
-   "location": "Tokyo, Tokyo, Japan",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4501929218",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "head of sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Head of International Sales 国際営業責任者 - Sales Leadership Overview Our client is seeking a Head of International Sales for a leading hotel ownership and management group based in Central Tokyo. This role offers the opportunity to lead a team of six sales professionals and manage key international partnerships, focusing on diverse segments such as MICE, corporate, group sales, wholesale, leisure, and international travel trade. The position includes tangible benefits such as working in a central Tokyo location with a competitive package. 主な責任: 国際販売戦略の策定と実行 6名の国際販売専門チームの指導と管理 国際企業アカウントおよび旅行パートナーとの関係管理 国際MICE、企業、グループ、卸売、レジャー販売の監督 販売予測の作成と国際販売実績の監視 米国拠点のパートナーとの海外販売活動の調整 主要国際市場における新規ビジネス機会の特定と開発 複数施設にわたるグループ予約および企業契約の推進 販売目標の設定とチームパフォーマンスの定期的な監視 ホテルの総支配人および営業部長との連携 市場動向の分析と販売増加のための戦略提案 要件: 国際ホテルセールスマネジメントにおける10年以上の経験（必須） MICE、法人、グループ、卸売販売における実績（必須） 5名以上の営業チームの管理および育成経験（必須） 国際旅行業者および法人アカウントとの確立されたネットワーク（必須） ビジネスレベルの日本語および英語能力（望ましい） 国際ホテルブランドまたは複数施設グループでの経験（望ましい） 強力な交渉力および商業的洞察力（必須） 国際販売戦略の立案および実行能力（必須） 販売予測および市場パフォーマンスレポートの作成経験（必須） CRMおよび販売実績追跡ツールの知識（望ましい） 国際旅行業流通チャネルおよびDMCに関する知識（必須）",
-   "criteria": {}
-  },
-  {
-   "id": "4500976351",
-   "title": "Head of International Sales",
-   "company": "MS-Schramberg GmbH & Co. KG",
-   "location": "Schramberg, Baden-Württemberg, Germany",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4500976351",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "head of sales@Worldwide [remote]",
-    "head of sales@European Union [remote]"
-   ],
-   "remote": true,
-   "description": "Head of International Sales / Leiter internationaler Vertrieb (m/w/d) Ihr Profil Erfolgreich abgeschlossenes Studium im Bereich Betriebswirtschaft, Wirtschaftsingenieurwesen, Maschinenbau oder einer vergleichbaren Fachrichtung/Qualifikation mit ausgeprägtem technischem Verständnis Mehrjährige Berufs- und Führungserfahrung im internationalen B2B-Vertrieb eines technisch geprägten Industrieunternehmens Sicherer Umgang mit Vertriebskennzahlen, CRM-Systemen, Pipeline-Management, Forecasting und strukturierten Entscheidungsgrundlagen Ausgeprägte Verhandlungskompetenz, souveränes Auftreten sowie überzeugende Kommunikations- und Durchsetzungsstärke Sehr gute Deutsch- und Englischkenntnisse sowie internationale Reisebereitschaft, insbesondere für die Zusammenarbeit mit bestehenden und zukünftigen internationalen Niederlassungen Ihre Aufgaben Führung, Motivation und Weiterentwicklung des national und international ausgerichteten Vertriebsteams Verantwortung für Umsatz, Profitabilität, Auftragseingang und nachhaltiges Wachstum im internationalen Vertrieb sowie Weiterentwicklung des KPI-, Forecast- und Reporting-Systems Aktive Mitgestaltung beim Aufbau der US-Vertriebsorganisation und enge Zusammenarbeit mit internationalen Standorten und Kunden Ausbau und Pflege bestehender Kundenbeziehungen sowie Identifikation und Gewinnung von Neukunden und Erschließung neuer Märkte Analyse von Markt- und Wettbewerbsentwicklungen, Technologietrends sowie Identifikation neuer Geschäftspotenziale Führung von Jahrespreisverhandlungen sowie Begleitung strategischer Vertrags- und Kundengespräche Aktive Schnittstelle zwischen Markt, Kunde und Technologie mit dem Ziel, Kundenanforderungen und Markttrends frühzeitig in neue Produkte, Anwendungen und profitable Geschäftspotenziale zu übersetzen Für Ihre Fragen vorab Katja Wolber Personalreferentin Bewerbermanagement 07422/519-1303 bewerbung@ms-schramberg.de Wir freuen uns auf Ihre Bewerbung! Bitte nutzen Sie dazu unser Online-Formular und nennen uns in Ihrem Anschreiben Ihren möglichen Eintrittstermin und Ihre Entgeltvorstellung. MS-Schramberg GmbH & Co. KG Personalabteilung Max-Planck-Straße 15 78713 Schramberg-Sulgen Hinweis Zur Bewerbungsfrist Solange die Stellen auf unserer Karriereseite angezeigt werden, freuen wir uns über Ihre Bewerbung! Zurück zu den Stellenangeboten",
-   "criteria": {}
-  },
-  {
-   "id": "4501902733",
-   "title": "Head of Sales",
-   "company": "Unigrà",
-   "location": "Bang Phli, Samut Prakan, Thailand",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4501902733",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "head of sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "As a Head of Sales, you will be responsible for leading our sales team and developing strategies to achieve sales targets and objectives in Thailand. Your primary focus will be on driving revenue growth, expanding market share, and building strong relationships with key clients. Job Description: Developing and implementing strategic sales plans to achieve company objectives and targets in Thailand. Leading and managing the sales team, providing guidance, coaching, and support to ensure performance goals are met. Identify new business opportunities and develop strategies to penetrate new markets and customer segments. Building and maintaining strong relationships with key clients, understanding their needs and requirements to effectively deliver solutions. Collaborating with other departments, including marketing, product development, and operations, to ensure alignment and support for sales initiatives. Analysing market trends, competitor activities, and customer feedback to identify opportunities for growth and improvement. Monitoring sales performance metrics and KPIs, providing regular reports and updates to senior management. Driving a culture of accountability, professionalism, and excellence within the sales team. Staying updated on industry developments, market conditions, and best practices to maintain a competitive edge. Representing the company at industry events, conferences, and networking opportunities to enhance brand visibility and expand the customer base. Job Requirement: Candidate must possess at least Bachelor Degree or Diploma in any relevant field. Proven track record of success in sales leadership roles, with at least 5-7 years of experience in a similar capacity. Experience in bakery business promoting and developing products such as Chocolate, Margarine or UHT non-dairy Cream is a must. Extensive knowledge of the food industry market in Thailand, including key players, trends, and challenges. Strong leadership and management skills, with the ability to inspire and motivate a sales team to achieve goals. Excellent communication and interpersonal skills, with the ability to build rapport and negotiate effectively with clients and stakeholders. Strategic thinker with the ability to develop and execute sales plans that drive business growth. Analytical mindset with proficiency in data analysis and reporting. Results-oriented with a focus on delivering exceptional customer service and satisfaction. Fluency in Thai and English languages. Willing to travel within assigned territory.",
-   "criteria": {}
   },
   {
    "id": "4500977317",
@@ -12606,18 +12742,6 @@
    "remote": true
   },
   {
-   "id": "4458958559",
-   "title": "Forensics Solutions Activation Leader Associate Director",
-   "company": "EY",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4458958559",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "GTM@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
    "id": "4490934553",
    "title": "Vice President of Sales",
    "company": "Clear Channel Outdoor",
@@ -13084,73 +13208,6 @@
    "remote": true
   },
   {
-   "id": "4475972243",
-   "title": "Sales Leader, Italian Market",
-   "company": "Xometry EMEA & APAC",
-   "location": "Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4475972243",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "head of sales@Madrid, Community of Madrid, Spain"
-   ],
-   "description": "Xometry (NASDAQ: XMTR) powers the industries of today and tomorrow by connecting the people with big ideas to the manufacturers who can bring them to life. Xometry’s digital marketplace gives manufacturers the critical resources they need to grow their business while also making it easy for buyers at Fortune 1000 companies to tap into global manufacturing capacity. We are seeking a high-energy, results-driven Sales Leader for the I talian Market region to spearhead growth within our sales division. In this role, you will be responsible for crafting winning strategies, mentoring a high-performing team, and ensuring we consistently outperform our market targets. If you are a strategic thinker with a passion for people development and data-backed decision-making, we want to hear from you. How You’ll Contribute Strategic Leadership & Planning: Develop and execute targeted sales strategies to expand our customer base and increase market share Partner with the Regional Sales Director to ensure team tactics align with broader corporate objectives Team Management & Coaching: Lead, inspire, and mentor a team of sales professionals to meet and exceed individual goals Conduct regular performance reviews and provide ongoing professional development and coaching Foster a high-performance, positive culture centered on accountability and growth Performance Monitoring & Analysis: Track and analyze key sales metrics to ensure the team stays on path to hit targets Deliver detailed performance reports and data-driven insights to executive leadership Relationship Management & Market Intelligence: Build and sustain strong, long-term relationships with key accounts and stakeholders Conduct market research to identify emerging trends and untapped growth opportunities within the territory What You’ll Bring To Xometry Strategic Mindset: Proven ability to develop, implement, and pivot sales strategies in a competitive landscape Leadership Excellence: Exceptional communication skills with a track record of motivating teams to reach peak performance Data Fluency: Proficiency in CRM software (e.g., Salesforce, HubSpot) and advanced data analysis tools Problem Solving: An analytical approach to overcoming obstacles and optimizing sales processes Customer-Centric: Strong interpersonal skills with a focus on high-standard service and client loyalty Italian, English - fluent We Offer Full-time remote job Base salary + team bonus Annual review Corporate laptop and smartphone Employment contract with the third part (EOR) Please apply with your CV in English. #Promoted Xometry is an equal opportunity employer. All applicants will be considered for employment without attention to race, color, religion, sex, sexual orientation, gender identity, national origin, veteran or disability status. Please read our privacy policy here.",
-   "criteria": {}
-  },
-  {
-   "id": "4475250044",
-   "title": "Head Of Managed Services",
-   "company": "BETWEEN Group",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4475250044",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "sales director@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Between Group es un grupo empresarial formado por marcas especializadas en ofrecer soluciones tecnológicas avanzadas. Nuestra propuesta de valor abarca desde Digital Experience, desarrollo tecnológico, data e inteligencia artificial, infraestructuras, business apps y certificaciones, hasta ingeniería, operaciones, instalaciones industriales y ciberseguridad. Entre las empresas que conforman el grupo se encuentran BETWEEN Technology, Gammaux, Hopla, DMD Solutions y DQS Consulting. Contamos con sedes distribuidas por toda la geografía española, lo que nos permite estar cerca de nuestros clientes y responder con agilidad a sus necesidades. En Between Technology , aportamos más de 20 años de experiencia como consultora multinacional en servicios integrales y soluciones tecnológicas. Apostamos por el mejor talento en ingeniería y tecnología, y nos implicamos en proyectos punteros que emplean las últimas tecnologías del sector. Actualmente, somos más de 1.000 profesionales desarrollando proyectos tanto desde nuestra Oficina Técnica como en las instalaciones de nuestros clientes, en sectores clave de la economía global. Estamos ampliando nuestro equipo y buscamos incorporar un/a Head of Managed Services para potenciar los servicios dentro de esta área en nuestros clientes principales. Misión: Hacer crecer los Servicios Gestionados, dentro de las cuentas claves de Between Group, de forma incremental. Presentar y ganar propuestas de MS, crear valor y acompañar a las grandes cuentas en la evolución desde el staffing hacia la prestación de este tipo de servicios. Funciones Desarrollo de negocio en Servicios Gestionados dentro de los clientes más grandes. Evolución de los servicios existentes que requieran ser cambiados a Servicios gestionados. Análisis de las propuestas de Servicios Gestionados: toma de requerimientos, redacción de propuesta, presentación a cliente. Trabajar de forma conjunta con los General Business Maanger y con el Chief Operations Officer. Beneficios En BETWEEN Apostamos Por El Bienestar, El Desarrollo Profesional y La Conciliación De Nuestros Equipos. Por Eso, Te Ofrecemos Un Paquete De Beneficios Diseñado Para Que Crezcas Con Nosotros y Disfrutes Del Camino Ofrecemos un salario entre 40000 y 60000 anuales brutos en función de la experiencia y conocimiento aportados + variables anuales. Flexibilidad horaria para que puedas organizar tu jornada de forma eficiente y equilibrada. Seguro médico privado incluido desde el primer día, por el simple hecho de ser Betweener. Plan de retribución flexible, con opciones como restaurante, transporte y guardería, adaptado a tus necesidades personales. Descuentos exclusivos en bienestar, fitness y nutrición, para que cuides tu salud física y mental. Planes de formación personalizados, orientados a tu crecimiento profesional y evolución dentro del grupo. Si estás preparado para dar el siguiente paso en tu carrera, esta es tu oportunidad. ¡Nos encantará conocerte! Requisitos Formación en ADE o en áreas a fines a la tecnología. Se valorará positivamente el conocimiento en áreas como Desarrollo web, infraestructura, Data, soporte técnico, etc. Experiencia en venta y gestión de servicios IT en cuentas grandes de al menos 5 años. Orientación a negocio: capacidad para crear una red sólida y hacer crecer las cuentas. Orientación a resultados: gestión de SLA's, KPI Experiencia en redacción de ofertas IT. Catalán e Inglés alto. Valorable disponer de vehículo propio Disponibilidad para viajar puntualmente.",
-   "criteria": {}
-  },
-  {
-   "id": "4457716123",
-   "title": "Geoinformation Product & Business Developer",
-   "company": "Airbus",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4457716123",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "GTM@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4457244828",
-   "title": "Forward Deployed Engineer Google Workspace & Gemini (m/f/d)",
-   "company": "Zoi",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4457244828",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4499531637",
-   "title": "Vice President of Sales",
-   "company": "Atharva Science",
-   "location": "Surat, Gujarat, India",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4499531637",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "head of sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "WE ARE HIRING | VICE PRESIDENT – SALES Lead Growth. Build Markets. Drive Excellence. Atharva Science, a growing name in the Home Care & Personal Care Chemicals Industry , is looking for an experienced and dynamic Vice President – Sales to lead our sales organisation and drive the next phase of business expansion. Position Details Designation: Vice President – Sales Industry: Specialty Chemicals / Home Care & Personal Care Location: Mumbai / Gujarat Experience: 8-10 Years Employment Type: Full-Time Key Responsibilities Develop and execute strategic sales plans to achieve business growth. Lead and mentor the sales team across regions. Drive domestic and international business development. Build and strengthen relationships with key accounts and strategic customers. Identify new markets, business opportunities and revenue streams. Manage sales targets, profitability and business forecasting. Develop distribution networks and strategic partnerships. Take ownership of overall sales performance and market expansion. Candidate Profile Extensive experience in B2B sales leadership. Background in Specialty Chemicals, Surfactants, Home Care or Personal Care ingredients preferred. Strong industry network and key account management experience. Proven track record of leading teams and delivering business growth. Excellent strategic planning, negotiation and leadership capabilities. Be Part of Our Growth Journey! We are looking for a visionary sales leader who can take ownership, build high-performing teams and create long-term business opportunities. 📩 Share your CV at: info@atharvascience.com Atharva Science We Serve Chemistry. #WeAreHiring #VicePresidentSales #SalesLeadership #ChemicalIndustry #SpecialtyChemicals #Surfactants #B2BSales #HomeCare #PersonalCare #AtharvaScience",
-   "criteria": {}
-  },
-  {
    "id": "4500902051",
    "title": "Vice President of Sales - Cash Automation",
    "company": "GardaWorld",
@@ -13511,79 +13568,6 @@
    "first_seen": "2026-12-15T16:15:17+00:00",
    "searches": [
     "head of product@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4501345447",
-   "title": "Advisory Partnerships Lead",
-   "company": "Payhawk",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501345447",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "sales director@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4498545602",
-   "title": "Growth Marketing Specialist",
-   "company": "Zoomo",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4498545602",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "GTM@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4499141891",
-   "title": "Ingeniero sénior de ventas",
-   "company": "GROUPE ADF IBERIA",
-   "location": "Getafe, Community of Madrid, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499141891",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4498768259",
-   "title": "Especialista en Formación y Activación Comercial – Canal Farmacia",
-   "company": "Alliance Healthcare",
-   "location": "Bilbao, Basque Country, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4498768259",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "sales enablement@Spain"
-   ]
-  },
-  {
-   "id": "4501507992",
-   "title": "Responsable Comercial Nacional | Canal Contract",
-   "company": "Fritz & Muller",
-   "location": "Valencia, Valencian Community, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501507992",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "head of business development@Spain"
-   ]
-  },
-  {
-   "id": "4477651320",
-   "title": "Executive Director of Clinical Business Development - Strategic Accounts",
-   "company": "Syneos Health Commercial Solutions",
-   "location": "Valencia, Valencian Community, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4477651320",
-   "first_seen": "2026-12-14T10:40:16+00:00",
-   "searches": [
-    "head of business development@Spain",
-    "sales strategy@Spain"
    ]
   },
   {
