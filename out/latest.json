@@ -1,23 +1,86 @@
 {
- "generated_utc": "2026-12-17T00:58:09+00:00",
+ "generated_utc": "2026-12-17T06:41:37+00:00",
  "jobage_days": 3,
- "stopped": "",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=monetization&location=Worldwide&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
  "searches_this_run": {
-  "head of sales@Worldwide [remote]": 10,
-  "VP sales@Worldwide [remote]": 10,
-  "sales director@Worldwide [remote]": 10,
-  "GTM lead@Worldwide [remote]": 10,
-  "GTM engineer@Worldwide [remote]": 10,
-  "head of sales@European Union [remote]": 10,
-  "sales director@European Union [remote]": 10,
-  "head of GTM@European Union [remote]": 10,
-  "head of product@Madrid, Community of Madrid, Spain": 10,
-  "product manager@Madrid, Community of Madrid, Spain": 20,
-  "head of growth@Madrid, Community of Madrid, Spain": 10,
-  "pricing@Madrid, Community of Madrid, Spain": 10
+  "strategy and operations@Madrid, Community of Madrid, Spain": 10,
+  "head of operations@Madrid, Community of Madrid, Spain": 10,
+  "revenue operations@Madrid, Community of Madrid, Spain": 10,
+  "general manager@Madrid, Community of Madrid, Spain": 10,
+  "chief of staff@Madrid, Community of Madrid, Spain": 10,
+  "head of product@Worldwide [remote]": 20,
+  "product lead@Worldwide [remote]": 10,
+  "senior product manager@Worldwide [remote]": 20,
+  "growth product manager@Worldwide [remote]": 10,
+  "head of growth@Worldwide [remote]": 10
  },
- "next_search": 62,
+ "next_search": 72,
  "jobs": [
+  {
+   "id": "4492122196",
+   "title": "Head of Product",
+   "company": "Topo Solutions - Next Level Supply Chain Platform",
+   "location": "Kwun Tong District, Hong Kong SAR",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4492122196",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of product@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501619937",
+   "title": "Head of Product",
+   "company": "Reo Group",
+   "location": "Prestons, New South Wales, Australia",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4501619937",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of product@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503410301",
+   "title": "Product Lead, Pixels",
+   "company": "Commonwealth Bank",
+   "location": "Greater Melbourne Area",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4503410301",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "product lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503411808",
+   "title": "Sr Product Manager, Tech - Product",
+   "company": "Uber",
+   "location": "Sunnyvale, CA",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4503411808",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "senior product manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503405789",
+   "title": "Growth Product Manager",
+   "company": "MISA CAREERS",
+   "location": "Hanoi Capital Region",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4503405789",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "growth product manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
   {
    "id": "4501865610",
    "title": "Brazil Country Manager",
@@ -308,7 +371,9 @@
    "url": "https://www.linkedin.com/jobs/view/4501880771",
    "first_seen": "2026-12-16T08:40:16+00:00",
    "searches": [
-    "business operations@Spain"
+    "business operations@Spain",
+    "strategy and operations@Madrid, Community of Madrid, Spain",
+    "chief of staff@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -499,7 +564,8 @@
    "first_seen": "2026-12-16T10:40:13+00:00",
    "searches": [
     "chief operating officer@Spain [remote]",
-    "associate general manager@Spain"
+    "associate general manager@Spain",
+    "general manager@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -847,7 +913,10 @@
    "url": "https://www.linkedin.com/jobs/view/4503086499",
    "first_seen": "2026-12-16T16:15:15+00:00",
    "searches": [
-    "associate general manager@Spain"
+    "associate general manager@Spain",
+    "strategy and operations@Madrid, Community of Madrid, Spain",
+    "head of operations@Madrid, Community of Madrid, Spain",
+    "general manager@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -859,7 +928,8 @@
    "url": "https://www.linkedin.com/jobs/view/4496372806",
    "first_seen": "2026-12-16T16:15:15+00:00",
    "searches": [
-    "associate general manager@Spain"
+    "associate general manager@Spain",
+    "general manager@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -1046,7 +1116,9 @@
    "first_seen": "2026-12-16T18:40:22+00:00",
    "searches": [
     "head of GTM@Spain [remote]",
-    "head of growth@Madrid, Community of Madrid, Spain"
+    "head of growth@Madrid, Community of Madrid, Spain",
+    "strategy and operations@Madrid, Community of Madrid, Spain",
+    "chief of staff@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -1119,7 +1191,8 @@
    "url": "https://www.linkedin.com/jobs/view/4494458354",
    "first_seen": "2026-12-16T18:40:22+00:00",
    "searches": [
-    "sales operations@Spain"
+    "sales operations@Spain",
+    "revenue operations@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -1623,6 +1696,378 @@
    "searches": [
     "pricing@Madrid, Community of Madrid, Spain"
    ]
+  },
+  {
+   "id": "4501182965",
+   "title": "Head of Customer Operations & Experience",
+   "company": "The Cigna Group",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501182965",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "strategy and operations@Madrid, Community of Madrid, Spain",
+    "head of operations@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4476016160",
+   "title": "Director, Operations",
+   "company": "Deel",
+   "location": "Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4476016160",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "strategy and operations@Madrid, Community of Madrid, Spain",
+    "head of operations@Madrid, Community of Madrid, Spain",
+    "chief of staff@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4493416115",
+   "title": "Director/a Soporte a la Operación de Servicio Técnico",
+   "company": "Movistar Prosegur Alarmas",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4493416115",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of operations@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4477150927",
+   "title": "Head of Middle and Back Office (Asset Management)",
+   "company": "ALTEN",
+   "location": "Greater Madrid Metropolitan Area",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4477150927",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of operations@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4503054769",
+   "title": "Director/a de Centro (H/M) - Madrid (Corredor del Henares)",
+   "company": "Oficinas MyForce",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503054769",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of operations@Madrid, Community of Madrid, Spain",
+    "general manager@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4503298232",
+   "title": "Senior Revenue Ops",
+   "company": "Alan",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503298232",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "revenue operations@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4494162195",
+   "title": "General Manager Oncology Pathway Enterprise Solutions International",
+   "company": "GE HealthCare",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4494162195",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "general manager@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4501148973",
+   "title": "Store Manager",
+   "company": "Décimas",
+   "location": "Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501148973",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "general manager@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4503267579",
+   "title": "Manager Strategy",
+   "company": "Havas Media Network España",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503267579",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "chief of staff@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4501744077",
+   "title": "Head of Product【Global AI Company】Voice AI | Up to ¥18M | | Hybrid",
+   "company": "GAIDOOR RECRUIT",
+   "location": "Tokyo, Japan",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501744077",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of product@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4472707970",
+   "title": "Head of Product Management (m/w/d)",
+   "company": "SimonsVoss Technologies GmbH | Allegion",
+   "location": "Unterföhring, Bavaria, Germany",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4472707970",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of product@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503070104",
+   "title": "Head of product",
+   "company": "SearchWorks",
+   "location": "England, United Kingdom",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503070104",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of product@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501885931",
+   "title": "Vice President, Product",
+   "company": "Seclore",
+   "location": "Mumbai, Maharashtra, India",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501885931",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of product@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503234203",
+   "title": "Head of Product",
+   "company": "Clarus Technology",
+   "location": "New York, NY",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503234203",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of product@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503223755",
+   "title": "Head of Product",
+   "company": "Clarus Technology",
+   "location": "Illinois, United States",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503223755",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of product@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4461058102",
+   "title": "Vice President, Product Management - Integrated Memory",
+   "company": "Penguin Solutions",
+   "location": "Newark, CA",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4461058102",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of product@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4493055752",
+   "title": "Lead Principal Product Manager",
+   "company": "Oracle",
+   "location": "Santa Clara, CA",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4493055752",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "product lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4486001926",
+   "title": "Lead Product Manager - Food User",
+   "company": "LINE MAN Wongnai",
+   "location": "Bangkok, Bangkok City, Thailand",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4486001926",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "product lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4494381200",
+   "title": "Senior Product Manager, Cloud Memorystore",
+   "company": "Google",
+   "location": "Kirkland, WA",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4494381200",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "senior product manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502124096",
+   "title": "Senior Product Manager, Marketplace Balancing",
+   "company": "Bolt",
+   "location": "Berlin, Berlin, Germany",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4502124096",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "senior product manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4494905376",
+   "title": "Senior Product Manager, AI Models and Agentic Platform, Google Distributed Cloud",
+   "company": "Google",
+   "location": "Kirkland, WA",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4494905376",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "senior product manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503038022",
+   "title": "Product Manager, Flights & AI Growth",
+   "company": "Traveloka",
+   "location": "Singapore, Singapore",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503038022",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "growth product manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503238720",
+   "title": "Senior Growth Product Manager",
+   "company": "Doctrine",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503238720",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "growth product manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503020880",
+   "title": "Product Manager, AI Applications & Growth",
+   "company": "Traveloka",
+   "location": "Singapore, Singapore",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503020880",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "growth product manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502115240",
+   "title": "Head of Growth",
+   "company": "Major Players | B Corp™",
+   "location": "London Area, United Kingdom",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4502115240",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of growth@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501601098",
+   "title": "Digital Growth & Performance Director",
+   "company": "Verisure",
+   "location": "Solna, Stockholm County, Sweden",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501601098",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of growth@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4448831631",
+   "title": "VP-Head of High Value Mobility Growth Sumatra",
+   "company": "PT. Indosat Tbk",
+   "location": "Jakarta, Indonesia",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4448831631",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of growth@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499328471",
+   "title": "Head of Growth Marketing",
+   "company": "Euphoric",
+   "location": "London Area, United Kingdom",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4499328471",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of growth@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503225783",
+   "title": "Head of Marketing & Growth",
+   "company": "Viva Talent",
+   "location": "Argentina",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503225783",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of growth@Worldwide [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4502629134",
@@ -3470,7 +3915,8 @@
    "first_seen": "2026-12-15T18:40:21+00:00",
    "searches": [
     "general manager@Madrid, Community of Madrid, Spain",
-    "business unit director@Spain"
+    "business unit director@Spain",
+    "head of operations@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -4575,7 +5021,8 @@
    "url": "https://www.linkedin.com/jobs/view/4502793481",
    "first_seen": "2026-12-16T06:40:26+00:00",
    "searches": [
-    "senior product manager@European Union [remote]"
+    "senior product manager@European Union [remote]",
+    "senior product manager@Worldwide [remote]"
    ],
    "remote": true
   },
@@ -5044,7 +5491,9 @@
    "first_seen": "2026-12-16T08:40:16+00:00",
    "searches": [
     "business operations@Spain",
-    "chief of staff@Spain"
+    "chief of staff@Spain",
+    "strategy and operations@Madrid, Community of Madrid, Spain",
+    "chief of staff@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -5056,7 +5505,8 @@
    "url": "https://www.linkedin.com/jobs/view/4502788090",
    "first_seen": "2026-12-16T08:40:16+00:00",
    "searches": [
-    "business operations@Spain"
+    "business operations@Spain",
+    "head of operations@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -5244,7 +5694,8 @@
    "first_seen": "2026-12-16T08:57:04+00:00",
    "searches": [
     "commercial excellence@Spain",
-    "sales operations@Spain"
+    "sales operations@Spain",
+    "revenue operations@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -5681,7 +6132,8 @@
    "first_seen": "2026-12-16T16:15:15+00:00",
    "searches": [
     "chief of staff@Spain",
-    "founder associate@Spain"
+    "founder associate@Spain",
+    "chief of staff@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -5755,7 +6207,8 @@
    "url": "https://www.linkedin.com/jobs/view/4503091205",
    "first_seen": "2026-12-16T18:40:22+00:00",
    "searches": [
-    "GTM engineer@Spain"
+    "GTM engineer@Spain",
+    "revenue operations@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -5907,6 +6360,83 @@
    "searches": [
     "pricing@Madrid, Community of Madrid, Spain"
    ]
+  },
+  {
+   "id": "4495268675",
+   "title": "RevOps Specialist",
+   "company": "Applivery",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4495268675",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "revenue operations@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4500785662",
+   "title": "VP Product / Product Director",
+   "company": "MRJ Recruitment",
+   "location": "London Area, United Kingdom",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4500785662",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of product@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500764082",
+   "title": "Sr. Product Manager - TDP Sensor (Hybrid)",
+   "company": "CrowdStrike",
+   "location": "Austin, TX",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4500764082",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "senior product manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502652016",
+   "title": "(Senior) Product Manager (Investigate Stream)",
+   "company": "Auror",
+   "location": "Auckland, Auckland, New Zealand",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502652016",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "senior product manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501824405",
+   "title": "Senior Product Manager",
+   "company": "Ledgent Technology",
+   "location": "Irvine, CA",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501824405",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "growth product manager@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4454122097",
+   "title": "Head of Growth",
+   "company": "Explore Group",
+   "location": "London Area, United Kingdom",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4454122097",
+   "first_seen": "2026-12-17T06:41:37+00:00",
+   "searches": [
+    "head of growth@Worldwide [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4501903465",
@@ -10955,7 +11485,8 @@
    "url": "https://www.linkedin.com/jobs/view/4502226984",
    "first_seen": "2026-12-16T06:40:26+00:00",
    "searches": [
-    "senior product manager@European Union [remote]"
+    "senior product manager@European Union [remote]",
+    "senior product manager@Worldwide [remote]"
    ],
    "remote": true
   },
