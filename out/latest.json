@@ -1,17 +1,22 @@
 {
- "generated_utc": "2026-12-16T18:40:22+00:00",
+ "generated_utc": "2026-12-17T00:58:09+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=head+of+sales&location=Worldwide&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
+ "stopped": "",
  "searches_this_run": {
-  "GTM@Madrid, Community of Madrid, Spain": 10,
-  "head of GTM@Spain [remote]": 10,
-  "GTM engineer@Spain": 10,
-  "sales enablement@Spain": 10,
-  "sales operations@Spain": 10,
-  "head of business development@Spain": 10,
-  "sales strategy@Spain": 10
+  "head of sales@Worldwide [remote]": 10,
+  "VP sales@Worldwide [remote]": 10,
+  "sales director@Worldwide [remote]": 10,
+  "GTM lead@Worldwide [remote]": 10,
+  "GTM engineer@Worldwide [remote]": 10,
+  "head of sales@European Union [remote]": 10,
+  "sales director@European Union [remote]": 10,
+  "head of GTM@European Union [remote]": 10,
+  "head of product@Madrid, Community of Madrid, Spain": 10,
+  "product manager@Madrid, Community of Madrid, Spain": 20,
+  "head of growth@Madrid, Community of Madrid, Spain": 10,
+  "pricing@Madrid, Community of Madrid, Spain": 10
  },
- "next_search": 50,
+ "next_search": 62,
  "jobs": [
   {
    "id": "4501865610",
@@ -39,7 +44,9 @@
    "searches": [
     "country manager@Worldwide [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "The Company We are Zeekr, built on a decade of European experience. We are a premium electric vehicle and technology solutions brand from Geely Holding Group, one of world’s largest automotive companies. Our goal and vision is to accelerate the shift to fully electrified mobility. We are committed to driving the future of transportation with cutting-edge technology and a customer-centric approach. Location: Amsterdam Netherlands Region: Benelux Reports to: CEO, Zeekr Europe The Role The Managing Director, Benelux Country Manager and Country Manager Zeekr Netherlands is responsible for the overall commercial success, operational excellence, and sustainable growth of Zeekr across the Netherlands, Belgium and Luxembourg, while directly leading the Benelux business, one of Zeekr Europe's most important and strategic regions. The role carries full accountability for the Benelux business strategy, commercial performance, customer experience, retail network development, and financial results. As Country Manager for the Netherlands, the incumbent also assumes direct operational leadership of the Dutch organization, ensuring execution of local business priorities and acting as the legal and executive representative of Zeekr Netherlands. As the senior executive for the Benelux region, the Managing Director partners closely with the functional leadership teams at Zeekr Europe to accelerate growth, strengthen the premium brand positioning, and deliver an exceptional customer experience across the region. Key Responsibilities Regional Business Leadership Lead the overall Benelux business across the Netherlands, Belgium and Luxembourg. Develop and execute the regional growth strategy aligned with Zeekr Europe's commercial objectives. Deliver sustainable revenue growth, market share expansion and profitability. Own the regional business plan, budget and performance reviews. Identify new business opportunities and drive strategic initiatives across the region. Country Management – Netherlands Serve as Country Manager and executive business leader for Zeekr Netherlands. Hold full responsibility for the commercial and operational performance of Zeekr Netherlands. Ensure delivery of sales, aftersales, customer satisfaction and financial targets in the Dutch market. Lead the Dutch management team and coordinate local cross-functional operations. Represent Zeekr with Dutch authorities, retail and service partners, media and key stakeholders. Commercial Performance & P&L Own the Benelux P&L and business performance. Deliver annual sales, revenue and profitability targets. Optimize pricing, sales campaigns and commercial programs. Monitor business performance through KPI governance and corrective actions. Drive fleet, corporate and retail business growth across the Benelux region. Retail Network Development Develop and optimize the retailer and service network across the Benelux region. Ensure strong retailer profitability and operational excellence. Support retailer capability development and performance management. Lead network expansion opportunities where appropriate. Ensure consistent execution of Zeekr retail standards and customer experience. Customer Experience Champion a premium end-to-end customer journey. Drive improvements in customer satisfaction, loyalty and Net Promoter Score. Ensure outstanding retail, digital and aftersales customer experiences throughout the region. Personally oversee resolution of critical customer escalations. Brand & Marketing Strengthen Zeekr's premium brand positioning throughout the Benelux region. Collaborate with European Marketing on regional campaigns, launches and brand-building initiatives. Act as Zeekr's senior spokesperson within the Benelux markets. Represent the company at industry events, media engagements and strategic partnerships. Cross-functional Leadership Ensure effective collaboration across Sales, Marketing, After Sales, Network Development, Customer Experience, Finance, HR and Operations. ",
+   "criteria": {}
   },
   {
    "id": "4501875723",
@@ -52,7 +59,9 @@
    "searches": [
     "chief revenue officer@Worldwide [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "We are conducting a search for a Chief Revenue Officer (CRO) on behalf of a high-growth, private equity-backed organization that is scaling its commercial engine. This C-suite executive will own all revenue-generating functions, including Sales, Marketing, and Customer Success , with full accountability for driving revenue growth. Reporting directly to the CEO, the CRO will serve as a key member of the Executive Leadership Team and lead the development of the company's go-to-market strategy and commercial infrastructure to deliver predictable, scalable growth. Key Responsibilities Own the company's revenue performance across Sales, Marketing, and Customer Success. Build and execute the go-to-market strategy aligned with growth and profitability objectives. Develop and optimize revenue operations, including pipeline management, forecasting, and performance metrics. Recruit, lead, and scale high-performing commercial teams. Drive pricing, packaging, customer segmentation, and retention strategies. Partner with the CEO and Board of Directors on growth initiatives, market expansion, and commercial investments. Qualifications 12+ years of experience in revenue or commercial leadership. Previous experience as a Chief Revenue Officer (CRO), SVP of Sales, or in an equivalent enterprise leadership role. Proven success scaling revenue in high-growth and/or private equity-backed organizations. Demonstrated experience leading Sales, Marketing, and Customer Success under a unified revenue strategy. Strong executive presence with experience presenting to boards and senior leadership. U.S.-based with the ability and willingness to travel as needed. Compensation Base Salary: $340,000 - $450,000 Additional Compensation: Performance Bonus + Equity",
+   "criteria": {}
   },
   {
    "id": "4501133279",
@@ -78,7 +87,9 @@
    "searches": [
     "revenue operations@Worldwide [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "About Optable & the Role / À propos d'Optable et du poste Optable is at the forefront of one of the biggest shifts shaping the future of ad tech: the rise of AI agents that plan, buy, and sell media. Our technology powers industry leaders including People Inc., Raptive, Mediavine, Goodway Group, and Unity, whose data platform was named Digiday’s 2026 Best Data Management Platform. At the core of our technology are three capabilities: Optable Identity, Optable Audience, and the Optable Agentic Marketplace. Together, they help publishers, agencies, and brands connect, build, activate, and monetize audiences in a privacy-first environment. Our leadership in identity technology has been recognized by AdExchanger, which named Optable its 2025 Best Identity Tech. Why Join? Optable has pioneered privacy-first identity and data collaboration in the advertising ecosystem, and we’re now helping shape what comes next. We’re growing quickly, with Deloitte recognizing Optable as one of Canada’s fastest-growing technology companies in both its 2025 & 2026 Technology Fast 50. To bring our vision to life, we need people who are eager to innovate, contribute to a great team, and have the skills needed to shape the future of advertising. Join us on our journey to shape the next generation of ad tech. Role Overview We're looking for a Senior Revenue Operations Manager to own day-to-day revenue operations as Optable grows across publisher and agency markets. Reporting to the Head of GTM Strategy & Operations, you'll improve our systems, processes, and reporting, and build the AI workflows and agents that Sales, Marketing, and Customer Success use every day. This is a hands-on individual contributor role for someone who can take a business problem from diagnosis through implementation and adoption. / Optable est à l’avant-garde de l’un des plus grands virages qui façonnent l’avenir de la technologie publicitaire : l’essor des agents d’IA qui planifient, achètent et vendent des médias. Notre technologie propulse des chefs de file de l’industrie, dont People Inc., Raptive, Mediavine, Goodway Group et Unity, dont la plateforme de données a été nommée Best Data Management Platform 2026 par Digiday. Notre technologie repose sur trois capacités : Optable Identity, Optable Audience et l’Optable Agentic Marketplace. Ensemble, elles permettent aux éditeurs, aux agences et aux marques de connecter, de bâtir, d’activer et de monétiser des audiences dans un environnement respectueux de la vie privée. Notre leadership en technologie d’identité a été reconnu par AdExchanger, qui a nommé Optable Best Identity Tech 2025. Pourquoi se joindre à nous? Optable a été pionnière en matière d’identité et de collaboration de données respectueuses de la vie privée dans l’écosystème publicitaire, et nous contribuons maintenant à façonner la suite. Nous connaissons une croissance rapide : Deloitte a reconnu Optable comme l’une des entreprises technologiques à la croissance la plus rapide au Canada dans ses palmarès Technology Fast 50 de 2025 et de 2026. Pour concrétiser notre vision, nous avons besoin de personnes qui ont envie d’innover, de contribuer à une équipe formidable et qui possèdent les compétences nécessaires pour façonner l’avenir de la publicité. Joignez-vous à nous pour façonner la prochaine génération de la technologie publicitaire. Aperçu du poste Nous recherchons un ou une gestionnaire sénior(e), Opérations des revenus, pour prendre en charge les opérations des revenus au quotidien alors qu’Optable croît sur les marchés des éditeurs et des agences. Relevant de la direction Stratégie et opérations GTM, vous améliorerez nos systèmes, nos processus et nos rapports, et bâtirez les flux de travail et les agents d’IA que les équipes Ventes, Marketing et Succès client utilisent chaque jour. Il s’agit d’un rôle de contributeur individuel très concret pour une personne capable de mener un problème d’affaires du diagnostic jusqu’à la mise en œuvre et à l’adoption. Wha",
+   "criteria": {}
   },
   {
    "id": "4503020768",
@@ -130,7 +141,9 @@
    "searches": [
     "head of product@European Union [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "Charging your car should feel as natural as charging your phone. That's the future we're building: a network of EV chargers where life happens. We don't just install chargers. We accelerate sustainable mobility. We obsess over partnerships. We grow relentlessly: our network, our partners, ourselves. If you're here, you're probably not looking for \"just a job.\" Neither are we. We're driven by impact, and always looking for people who thrive on turning bold ideas into reality. If that sounds like you, you'll feel at home here. We're looking for people who see challenges as puzzles, not problems, thrive in fast-growing, high-energy environments, and want to shape the future of mobility, not just watch it unfold. At Powerdot, you'll get freedom, ownership, and responsibility. The space to experiment. The chance to scale your ideas. And a team that's always pushing the edge of what's possible. Don't stop reading, the best part's coming up 👇🏼 Role we’re looking for: Product Director Languages: Fluent English Location: Portugal Seniority: 10+ years of relevant product experience, including leadership of Product Managers across multiple teams Your manager: @ Afonso Ramos Why This Role, Why Now? Powerdot’s product surface spans physical infrastructure, software platforms, customer experiences and internal tools. We are looking for a product leader who can bring these parts together, raise the quality of product decision-making and help teams prove the impact of what they build. How You’ll Shape Our Story Lead the Product organisation end to end, including product strategy, roadmap, operating model and people development. Set priorities and make clear trade-offs across multiple product areas and cross-functional teams. Raise the product craft bar across discovery, problem definition, specifications, delivery, measurement and post-launch learning. Build a strong management and coaching system for Product Managers and Product Designers at different stages of their careers. Ensure every meaningful launch has a clear definition of success and a rigorous readout. Partner closely with Engineering, Design, Data, Operations and commercial teams to connect customer needs with business outcomes. Create an environment where teams move with ownership while staying aligned on company priorities. What Makes You a Great Fit You have managed Product Managers (not only products) across several teams or product areas. You are currently operating at Head of Product or Director level in a scale-up or similarly fast-moving environment. You have experience where physical assets meet a software platform, such as mobility, logistics, energy, rental or shared transport. You understand B2B products and internal tooling as well as customer-facing experiences. You are highly fluent in prioritisation and can make difficult roadmap trade-offs with limited resources. You set a high standard for measurement and use evidence to improve both products and product practice. You are an experienced people leader who can coach senior practitioners and build an effective organisation. Also Valuable: Marketplace or two-sided product experience. Experience taking a product organisation from ad hoc ways of working to a clear, scalable operating model. The Kind of Energy We're Looking For: We're not into titles, egos, or corporate buzzwords. We're into people who make things happen. You lead and listen. Whether you're steering the ship or rowing alongside the crew, you bring others with you and keep communication wide open. You own your stuff. You don't wait for instructions: you see an opportunity, grab it, and make it better than anyone expected. You've got a green heartbeat. Sustainability isn't just cool, it's core. You care about doing work that leaves the world a little better than you found it. You balance hustle with humanity. You love the buzz of in-person teamwork, but you also know when to recharge (pun totally intended 🔋). You grow on purpose. You're hungry to learn, ",
+   "criteria": {}
   },
   {
    "id": "4502736428",
@@ -143,7 +156,9 @@
    "searches": [
     "senior product manager@European Union [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. As Senior Product Manager, Card Reader, you will own one or more strategic domains within Toast's card reader portfolio, a specialized product area which requires deep card-present payments expertise. You will work in Dublin alongside Toast's card reader engineering teams and partner with cross-functional teams globally to solve mission-critical challenges across the software and hardware integration layers that connect Toast's core payment processing infrastructure to the devices restaurants rely on every day. You are accountable for outcomes in your area: you define what success looks like, own the metrics that measure it, and set the priorities that shape your team's roadmap. You will keep Toast's card readers resilient across payment methods and geographies at global scale, and you will be seen as a leader in the card reader space whose voice shapes priorities across the teams that depend on it. A Day In The Life (Responsibilities) Own the strategy and roadmap for your card reader domains, setting priorities and making the tradeoffs that decide what your team builds and when. Define outcome metrics for your area and drive product changes that measurably improve customer value and product economics, such as reader reliability, transaction success, and time to resolve field issues. Actively manage your teams' backlogs through the creation, prioritization, and grooming of user stories in a fast paced environment. Monitor your teams' process and system health metrics to ensure optimal quality and velocity. Serve as the primary connection point between the Ireland-based engineering team and US-based payment compliance, security, and operations stakeholders. Oversee the deployment of terminal firmware updates and manage configurations within our terminal management system. Partner with customer support and hardware engineering to quickly isolate, debug, and resolve card reader field issues affecting restaurant operations. Develop and maintain a long-term strategic roadmap to continuously improve product market fit for Toast's global card reader portfolio. Advocate for card reader capabilities and customer needs across the broader Toast R&D organization. Partner closely with go-to-market teams including Solutions, Sales, Product & Customer Marketing, and others in service of your strategic vision. Embrace and advocate for the use of AI tools to accelerate product discovery, streamline execution, and explore new product experiences, helping shape how we build and what we build. How You'll Lead (Behaviors And Influence) Work autonomously as a trusted owner of your domains: take ownership, make sound tradeoffs, and lead your engineering team to execute with confidence. Solve problems proactively, before they escalate, and bring a clear point of view on where the card reader portfolio should go next, including bold ideas. Influence decisions across the multiple teams working on related initiatives, including POS, Transactions, Hardware, and payment compliance. Act as a recognized leader in the card reader product area, shaping the conversations that set priorities and guide execution, with growing influence across Toast. What You'll Need To Thrive (Requirements) 5+ years product management experience at a senior level. Minimum of 3 years of experience in payment processing, terminal management, or merchant acquiring. Direct experience working with EMV specifications, contact and contactless card present payments, and hardware-software integration. A track record of owning outcome metrics for a product area and making the tradeoffs that move them. Experience influencing priorities and decisions across multiple teams without direct authority. Strong program management and communication skills; detail oriented and with a bias towards action. Track recor",
+   "criteria": {}
   },
   {
    "id": "4500799346",
@@ -182,7 +197,9 @@
    "searches": [
     "head of growth@European Union [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Head of Growth Marketing for Sustainability SaaS based in Germany. The Head of Growth Marketing will lead the global growth strategy for an innovative sustainability-focused SaaS business, driving qualified pipeline generation across new business, enterprise accounts, and customer expansion. This senior leadership role combines strategic ownership with hands-on execution across account-based marketing (ABM), global campaigns, paid media, websites, and marketing operations. You will build and scale an integrated growth engine that aligns marketing activities with commercial objectives and revenue performance. Working closely with Sales, Enterprise Sales, Account Management, and regional marketing teams, you will strengthen demand generation and improve conversion across the entire customer journey. You will also champion AI-native workflows, automation, and data-driven decision-making to maximize marketing efficiency. This is an opportunity to shape a high-performing international growth function while contributing to the global transition toward low-carbon construction and manufacturing. Accountabilities In this role, you will take ownership of global growth initiatives, build scalable marketing systems, and ensure marketing directly contributes to business performance. Your main responsibilities will include: Own global qualified pipeline and Marketing Qualified Lead (MQL) targets across new business, enterprise opportunities, and existing customer expansion. Develop and execute the global growth strategy, allocating paid media budgets across channels, products, and regions based on pipeline contribution and performance. Drive outbound enablement in collaboration with Sales Development teams, including target account identification, intent signals, outreach sequences, and follow-up strategies. Optimize speed-to-lead processes by improving data enrichment, lead routing, AI-powered sales development workflows, and collaboration with Sales. Lead global campaigns and account-based marketing programs, scaling ABM initiatives across enterprise accounts and customer expansion opportunities. Oversee paid media strategies across paid search, paid social, and ABM advertising, managing internal specialists and external agencies to maximize return on investment. Direct website strategy and development, improving conversion rates, technical SEO, and visibility across traditional search engines and AI-powered search experiences. Lead website transformation initiatives using AI-first methodologies, collaborating with Brand teams on messaging, content, and design. Manage marketing operations, including automation, email marketing, data analytics, attribution, and integration between HubSpot and Salesforce. Oversee go-to-market engineering from the marketing perspective, developing AI-powered workflows for targeting, enrichment, lead routing, and campaign execution. Establish reliable reporting frameworks, performance dashboards, and attribution models to support strategic decision-making. Build and lead a high-performing growth marketing team covering ABM, campaigns, paid media, web, and marketing operations. Promote a culture of experimentation, accountability, continuous improvement, and AI-driven productivity across marketing and commercial teams. Requirements The ideal candidate is a commercially minded marketing leader with extensive experience building scalable B2B growth engines, managing teams, and delivering measurable pipeline results. You should demonstrate strong analytical capabilities, strategic thinking, and the ability to collaborate effectively with senior stakeholders. The key requirements include: 8–12+ years of experience in B2B growth marketing, demand generation, or revenue marketing, preferably within SaaS or technology businesses. Proven experience owning and achieving qualified pipeline ta",
+   "criteria": {}
   },
   {
    "id": "4501870649",
@@ -209,7 +226,9 @@
     "product manager@Kazakhstan [remote]",
     "head of@Kazakhstan [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "YouTrade — проп-трейдинговая компания: 8 000+ трейдеров в 15+ странах, около 700 оплат в месяц. Мы даём трейдерам капитал после прохождения челленджа и делим с ними прибыль. 80% выручки — повторные покупки, продукт люди любят. Чего нет — self-serve: сейчас каждый новый клиент проходит через отдел продаж. Через год — через воронку, которую построите вы. В 2027 году запускаем торговлю для ИИ-агентов — новая аудитория, которую никто в индустрии ещё не умеет привлекать. Что предстоит Построить self-serve воронку: лендинг → регистрация → оплата, с email- и мессенджер-цепочками и работой с брошенными корзинами Удвоить поток новых платящих клиентов при окупаемости привлечения в первый месяц Управлять платным трафиком и аутсорс-командой таргетологов по результату, а не по освоенному бюджету Руководить партнёрским каналом и SMM Запускать минимум два эксперимента в неделю вместе с продактом и разработкой Вывести на рынок продукт для ИИ-агентов в первом полугодии 2027 Кого ищем 3+ лет в growth или performance в B2C с онлайн-оплатой: финтех, брокеры, крипта, iGaming, edtech, подписки Запускали или перестраивали self-serve воронку и можете показать цифры до и после Думаете в оплатах и payback, а не в лидах и CPL. Сами собираете аналитику Умеете ставить гипотезы продукту и разработке, а не техзадания Работаете по KPI и считаете это нормальным Русский и английский Условия Фикс $2 200–3 300 + квартальный бонус до 30% от новых платящих и окупаемости привлечения Прямое подчинение CEO. В команде: партнёрства, SMM, аутсорс-таргетологи; продакт и разработка рядом Офис в Алматы Как проходит отбор: звонок 30 минут → тестовое (план на 90 дней по нашей воронке и цифрам) → разбор с CEO → оффер. Всё — в течение 2 недель. В отклике расскажите про один эксперимент, который дал больше всего денег, и один, который провалился.",
+   "criteria": {}
   },
   {
    "id": "4501859976",
@@ -261,7 +280,9 @@
    "searches": [
     "head of@Cyprus [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "Ready to take the next step in your iGaming career and move from managing affiliates to driving the growth of an entire region? An international iGaming company expanding across Asian markets is looking for an ambitious, commercially driven Affiliate Marketing professional with strong traffic acquisition expertise and the potential to grow into a Country Manager role. This opportunity is ideal for an experienced Senior Affiliate Manager, Affiliate Team Lead, or Head of Affiliates looking to take on broader strategic and commercial responsibilities. GEO: Asia Location: Cyprus preferred Industry: iGaming / Betting Key Responsibilities Develop and scale affiliate operations across Asian markets. Build and execute regional traffic acquisition and growth strategies. Acquire new strategic partners and expand the existing affiliate network. Lead and improve the performance of the Affiliate team. Monitor traffic quality, acquisition costs, profitability, and scalability. Manage key performance metrics, including FTD, CPA, ROI, LTV, NGR, and Retention. Collaborate closely with Affiliate, Media Buying, Marketing, and Product teams. Identify new traffic sources, business opportunities, and regional growth drivers. Monitor market trends, competitor activities, and local market specifics. Gradually take ownership of broader regional commercial performance. Requirements Proven experience as a Senior Affiliate Manager, Affiliate Team Lead, Head of Affiliates, or Regional Manager within the iGaming / Betting industry. Hands-on experience across Asian GEOs, particularly Pakistan, Bangladesh, Nepal, and Sri Lanka. Strong expertise in traffic acquisition, monetization, optimization, and scaling. A proven track record of growing affiliate networks and increasing FTD volumes. Solid understanding of affiliate business models, including CPA, RevShare, and Hybrid. Team management experience or readiness to take on a leadership role. Strong analytical, negotiation, and commercial skills. A proactive, independent, and results-driven mindset. Working proficiency in English. Experience with P&L management and budgeting would be an advantage. What the Company Offers A clear career development opportunity towards a Country Manager role. Direct involvement in the strategic growth of Asian markets. An opportunity to influence regional business performance. A high level of ownership and decision-making autonomy. A dynamic international working environment. Competitive compensation. This is a traffic-driven role, not a product management position. The primary focus is traffic acquisition, revenue growth, profitability, and business scaling. If you have already demonstrated strong results in Affiliate Marketing and are ready to take ownership of a growing region, we would love to hear from you. Apply by sending your CV and a brief overview of your achievements across Asian markets.",
+   "criteria": {}
   },
   {
    "id": "4503038855",
@@ -274,7 +295,9 @@
    "searches": [
     "head of@Armenia [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "🚀 ¡Impulsa el Crecimiento Comercial! Oportunidad: Líder de Proyectos y Expansión Comercial ¿Te apasiona el desarrollo de estrategias comerciales, el liderazgo de equipos y el cumplimiento de metas de alto impacto? Buscamos a un(a) profesional proactivo(a) y orientado(a) a resultados para liderar, motivar y potenciar fuerzas de venta en campo y punto de venta. ✨ ¿Qué ofrecemos? Compensación atractiva: Salario base competitivo en el mercado + esquema de bonificaciones sin techo por cumplimiento de indicadores + prestaciones de ley. Vinculación: Contrato directo con la compañía a término indefinido, tiempo completo. Proyección: Excelente ambiente laboral con oportunidades reales de crecimiento y desarrollo profesional dentro de una empresa sólida. Disponibilidad: Horario comercial (requiere disponibilidad para laborar algunos domingos al mes según programación). 🎯 Enfoque del rol Desarrollo de equipos: Acompañar, capacitar y motivar a los equipos comerciales para maximizar su productividad. Ejecución comercial: Diseñar e implementar actividades de venta externa (tomas, caravanas, eventos) y apoyar la gestión de clientes clave. Gestión operativa: Hacer seguimiento a indicadores de gestión mediante herramientas digitales (CRM) y velar por el cumplimiento de los estándares de calidad y servicio. Control de recursos: Apoyar la supervisión operativa y el control eficiente de los recursos e inventarios asignados a la operación. 📋 Perfil que buscamos Formación: Técnico, tecnólogo o profesional en Administración, Mercadeo, Gestión Comercial o áreas afines. Experiencia: Experiencia comprobable liderando grupos comerciales, puntos de venta o equipos de trabajo en campo. Habilidades: Manejo de herramientas ofimáticas y CRM, enfoque en resultados, comunicación asertiva y liderazgo cercano.",
+   "criteria": {}
   },
   {
    "id": "4501880771",
@@ -300,7 +323,9 @@
     "commercial director@Spain",
     "business unit director@Spain",
     "head of revenue operations@Spain"
-   ]
+   ],
+   "description": "Job Description: Omega CRM, a Merkle & Dentsu company, is a leading consultancy specialized in digital transformation and Customer Experience (CX) solutions. We help top-tier brands, educational institutions, and public sector organizations innovate, accelerate their business strategies, and build long-term relationships through advanced technology ecosystems and domain expertise. As a Business Unit Director for Public Sector, Education & Non-Profit , you will serve as a strategic executive leader responsible for full P&L management within the assigned Business Unit. This role balances a 360° strategic business vision, a strong sales-driven mindset, and overall delivery excellence—leading high-performing teams, driving business growth, managing strategic vendor alliances (e.g., Salesforce), and expanding key accounts across government agencies, higher education, and non-profit organizations. Main Responsibilities Develop and implement effective sales strategies tailored to the Public Sector, Education, and Non-Profit industries. Collaborate with Senior Managers and Managers within the Business Unit to achieve sales targets. Track and follow up on business opportunities reported in the Partner Portal. Ensure compliance with agreed objectives and the Omega-client promise. Drive upselling and cross-selling initiatives across assigned accounts. Participate in Steering Committees for enterprise and key accounts. Establish productive and professional relationships with key stakeholders in assigned client accounts. Negotiate and close complex agreements with enterprise accounts and public institutions. Monitor and analyze performance metrics, proactively proposing strategic improvements. Prepare monthly, quarterly, and annual sales forecasts. Conduct market research to identify new potential clients and business opportunities within the assigned verticals. Manage relationships with software vendors (manufacturers) and represent Omega CRM in relevant industry events and forums. Provide timely, viable, and effective solutions aligned with client needs. Partner with Marketing and Product Development departments to ensure Omega brand consistency. Stay up to date with new product and service launches, ensuring the sales team remains informed. Lead full P&L management for the Business Unit, ensuring business profitability, financial control, operational efficiency, and margin targets. Direct and manage the complete customer lifecycle (Customer Journey Map), from commercial capture and technical presales (public tenders/RFPs, solution design, estimation, and C-Level presentations) to operational delivery and client success. Lead, mentor, and develop cross-functional teams within the Business Unit, overseeing career paths, resource allocation, and team utilization levels. Requirements & Experience Proven Experience: +5 years of proven experience in executive leadership, sales management, or business unit management roles, with +10 years of overall experience within consulting or technology sectors related to the Business Unit. Sector Expertise: Deep domain knowledge and a proven track record managing business strategy, public procurement processes, RFPs/tenders, and digital transformation initiatives across Public Sector, Education, and Non-Profit organizations. P&L & Financial Management: Proven track record in full P&L ownership, budget control, margin optimization, and managing business performance metrics. Client-Facing & Stakeholder Management: Proven experience in client-facing roles, acting as a key point of contact to translate business requirements into viable technical solutions, empathetic to client needs, and ensuring an optimal commercial value proposition. Consulting & Enterprise Accounts Background: Solid background in Business and/or Information Systems Consulting, managing and growing key enterprise accounts. Ecosystem Expertise: Strong technical background in digital transformation ecosystems, Salesforce platforms (Sales, S",
+   "criteria": {}
   },
   {
    "id": "4501134699",
@@ -313,7 +338,9 @@
    "searches": [
     "commercial director@Spain",
     "sales director@Spain"
-   ]
+   ],
+   "description": "Harper&Neyer es la marca de hombre en España con el crecimiento más rápido. Comenzamos de 0 y nos hemos convertido en una empresa internacional. Somos desafiantes, inclusivos, apasionados y confiamos en nosotros mismos. Y nuestro equipo es un reflejo de ello. Tenemos un fuerte compromiso con los empleados y su bienestar, tanto profesional como personal. Como Director Comercial Wholesale , liderarás la estrategia y la expansión del canal multimarca. Asumirás la dirección operativa, el desarrollo de la red comercial y la optimización de márgenes para escalar nuestro modelo de negocio, aportando orden, capacidad analítica, método y una visión consolidada en la dinámica comercial y la relación operativa con agentes y representantes. Tareas Diseñar e implementar la estrategia comercial del canal multimarca a nivel internacional, definiendo objetivos de venta, políticas de crédito y márgenes. Dirigir, motivar y evaluar la red global de agentes y representantes, optimizando su rendimiento y la expansión en nuevos territorios. Supervisar la facturación, el control de cobros, las condiciones comerciales y el análisis de riesgo de clientes para asegurar la rentabilidad del canal. Liderar el análisis de ventas, sell-through y rotación de producto, elaborando informes ejecutivos para la toma de decisiones estratégicas. Garantizar la excelencia en el ciclo integral del pedido (order-to-cash) y coordinar con logística y finanzas la resolución de incidencias complejas. Requisitos Contar con experiencia mínima de 5 años en el canal multimarca del sector moda, preferiblemente en posiciones de responsabilidad o dirección comercial. Aportar experiencia sólida liderando y desarrollando redes de agentes y representantes comerciales. Demostrar conocimientos de contabilidad comercial (facturación, cobros, conciliación y control de riesgos). Poseer un manejo avanzado de Excel (tablas dinámicas, fórmulas avanzadas) y experiencia en ERPs del sector. Mantener un perfil metódico, organizado, proactivo y con visión estratégica, capaz de gestionar altos volúmenes de trabajo en picos de campaña. Beneficios Flexibilidad horaria a la entrada y salida. Los viernes salimos entre las 13:00 y las 14:00. Acceso a nuestras colecciones con un descuento especial para empleados. Formaciones especializadas en IA y herramientas digitales. Posibilidad de asistir a convenciones y eventos del sector, con los costes asumidos por Harper. Trabajar en nuestras nuevas oficinas del Parque Tecnológico de Málaga. Asistencia a nuestros FashionShows, Family&Friends y eventos de marca. Actividades de Teambuilding. Fruta fresca todas las semanas.",
+   "criteria": {}
   },
   {
    "id": "4501885009",
@@ -325,7 +352,9 @@
    "first_seen": "2026-12-16T08:57:04+00:00",
    "searches": [
     "business unit director@Spain"
-   ]
+   ],
+   "description": "Ubicación: Benidorm, Alicante – Playa de Poniente ¡Únete a uno de los proyectos más ambiciosos de Hoteles Poseidón! En Hoteles Poseidón , cadena hotelera familiar con una amplia trayectoria en el sector turístico y en pleno proceso de expansión, buscamos incorporar un/a Director/a de Hotel para nuestro nuevo Hotel Poseidón Playas de Benidorm 4★ Superior , un establecimiento de 600 habitaciones situado en primera línea de la Playa de Poniente. Buscamos un/a profesional con experiencia en gestión hotelera, visión de negocio, capacidad de liderazgo y pasión por la hospitalidad, que quiera formar parte de un proyecto de referencia en Benidorm. ¿Cuál será tu misión? Formarás parte del equipo de dirección del establecimiento, trabajando en estrecha colaboración con su Dirección General, a la que reportarás directamente. Asumirás responsabilidades directas sobre distintas áreas estratégicas y operativas del hotel , con autonomía de gestión y capacidad de decisión. La distribución de funciones se establecerá de manera flexible y complementaria con la Dirección General, teniendo en cuenta tu experiencia, aptitudes y especialización profesional, con el objetivo de aprovechar al máximo las fortalezas de cada perfil. ¿Cuáles serán tus principales responsabilidades? Participar activamente en la planificación, organización y gestión integral del establecimiento. Liderar y coordinar las áreas operativas y de negocio que se encuentren bajo tu responsabilidad. Garantizar una experiencia excelente a nuestros huéspedes, manteniendo los estándares de calidad y servicio de un hotel 4★ Superior. Supervisar el cumplimiento de los objetivos económicos, presupuestarios y de rentabilidad de las áreas asignadas. Impulsar la optimización de procesos, la eficiencia operativa y la mejora continua. Coordinar y desarrollar a los responsables departamentales, fomentando un liderazgo cercano, participativo y orientado a resultados. Colaborar en el desarrollo de nuevas oportunidades de negocio, especialmente en las áreas de restauración, eventos y grupos. Participar en la definición e implantación de los procedimientos y estándares operativos del nuevo establecimiento. Trabajar de forma coordinada con los departamentos corporativos de Hoteles Poseidón. ¿Qué buscamos en ti? Experiencia demostrable en puestos de dirección o responsabilidad de gestión en establecimientos hoteleros, preferiblemente de 4 o 5 estrellas. Formación en Dirección Hotelera, Turismo, Administración y Dirección de Empresas o similar. Capacidad de liderazgo y experiencia gestionando equipos multidisciplinares. Conocimientos sólidos de operativa hotelera, gestión presupuestaria y control de costes. Visión comercial, orientación al cliente y capacidad para la toma de decisiones. Capacidad de organización, resolución de problemas y adaptación a entornos dinámicos. Buen nivel de inglés. Se valorarán otros idiomas. Valoraremos especialmente: Experiencia en hoteles de gran capacidad o establecimientos vacacionales con múltiples servicios. Conocimientos y experiencia en MICE (Meetings, Incentives, Conferences & Exhibitions), gestión de grupos y organización de eventos. Experiencia en Food & Beverage (F&B), dirección de restauración, banquetes y gestión de diferentes puntos de venta. Participación en aperturas de nuevos establecimientos hoteleros. No buscamos necesariamente un perfil experto en todas las áreas, sino un/a profesional que aporte experiencia, iniciativa y capacidades que complementen al equipo directivo. ¿Qué te ofrecemos? Incorporarte a un nuevo proyecto hotelero 4★ Superior de 600 habitaciones, en una ubicación privilegiada de Benidorm. Formar parte de una cadena hotelera familiar consolidada, cercana y en crecimiento. Un puesto directivo con responsabilidades reales, autonomía y participación en las decisiones operativas y estratégicas del establecimiento. La oportunidad de aportar tu experiencia y desarrollar tus fortalezas en las áreas donde puedas generar mayor valor. Estabilidad",
+   "criteria": {}
   },
   {
    "id": "4501154080",
@@ -340,7 +369,9 @@
     "country manager@Spain",
     "chief operating officer@Spain [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "DIRECTOR/A GENERAL – Centro terapéutico (Alicante) Sobre la entidad Somos una entidad consolidada del ámbito terapéutico y sociosanitario, con varios centros en la provincia de Alicante y una parte importante de nuestra actividad vinculada a contratos con la Administración Pública. Buscamos una Dirección General que lidere la organización en su próxima etapa de crecimiento. Misión del puesto Dirigir la entidad en su conjunto, tanto en estrategia como en operación. Serás responsable de los contratos públicos, de la sostenibilidad económica y del buen funcionamiento de todos los centros. Funciones principales Definir y ejecutar la estrategia de la entidad junto al órgano de gobierno. Liderar el área de licitaciones: detectar oportunidades, analizar pliegos técnicos y administrativos, preparar las ofertas y hacer seguimiento de las adjudicaciones. Ser la persona de referencia ante la Administración Pública: consejerías, ayuntamientos y organismos contratantes. Gestionar los contratos en vigor, cumplir los pliegos, justificar técnica y económicamente y preparar las prórrogas y renovaciones. Controlar la parte económico-financiera: presupuestos, cuenta de resultados, tesorería, viabilidad de cada contrato y garantías. Dirigir la operativa de todos los centros: calidad asistencial, indicadores, recursos y normativa. Liderar y desarrollar al equipo directivo y a los responsables de cada centro. Requisitos Formación universitaria superior. Se valorará formación de posgrado en dirección de empresas o gestión sanitaria y sociosanitaria. Experiencia demostrable en contratación pública: preparación de licitaciones, lectura de pliegos, cálculo de ofertas económicas y relación directa con la Administración. Experiencia previa como Gerente o Director/a de varios centros o unidades de negocio, con responsabilidad sobre la operativa y la cuenta de resultados. Base financiera sólida y capacidad para analizar la rentabilidad de cada contrato. Liderazgo de equipos grandes y multidisciplinares. Se valorará experiencia en el sector sanitario, sociosanitario, de servicios sociales o de tercer sector.",
+   "criteria": {}
   },
   {
    "id": "4501874341",
@@ -353,7 +384,9 @@
    "searches": [
     "GTM transformation@Spain",
     "GTM@Madrid, Community of Madrid, Spain"
-   ]
+   ],
+   "description": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Product Marketing Manager based in Spain. As a Product Marketing Manager, you will play a central role in shaping how an innovative enterprise AI platform is positioned, launched, and communicated to the market. You will own product messaging and go-to-market initiatives, translating complex technical capabilities into clear, compelling value propositions for enterprise decision-makers. Working closely with product, solutions engineering, sales, and marketing teams across EMEA and the US, you will ensure consistent messaging throughout the customer journey. You will also lead product launches, competitive intelligence, sales enablement, and customer education initiatives. This is a hands-on opportunity to influence product strategy, strengthen market positioning, and directly contribute to commercial success. You will join a fast-growing international environment where your work has immediate visibility and impact. Accountabilities Own and develop product positioning and messaging across the product portfolio, tailoring value propositions to different enterprise buyers, industries, and use cases. Lead end-to-end product launches, defining key messages, target audiences, value propositions, and communication strategies to ensure successful adoption by customers, sales teams, and the wider market. Develop and manage sales enablement materials that support both technical and business decision-makers, including presentations, demo narratives, product methodologies, and security documentation. Lead competitive intelligence initiatives, monitoring market trends, competitor positioning, and differentiators to equip sales teams with the insights and messaging needed to win opportunities. Provide clear and consistent messaging frameworks for demand generation and Account-Based Marketing (ABM) campaigns, tailored to specific industries, target accounts, and customer needs. Collaborate with the marketing team to create high-quality technical content for the company website and sales materials, demonstrating product capabilities, technical differentiation, and business value. Gather and synthesize customer insights through sales conversations, win/loss analyses, and field feedback, translating them into actionable recommendations for product development and positioning. Own customer education initiatives, including the development of an online academy, product release communications, and educational resources that support customer onboarding, adoption, and long-term engagement. Work cross-functionally with product, solutions engineering, sales, and marketing teams across international markets to ensure alignment between product capabilities, customer expectations, and go-to-market strategies. Requirements At least 3 years of experience in product marketing within a B2B software or technology company selling to large enterprise customers. Previous experience marketing technical products, ideally in data, analytics, artificial intelligence, or developer tools. Ability to translate complex technical concepts into clear and compelling messaging that demonstrates both technical capabilities and business value to different audiences. Proven experience managing product launches from strategy and positioning through execution, with measurable outcomes and results. Excellent writing and storytelling skills, with the ability to produce a wide range of content, from concise product messaging and sales presentations to detailed white papers and technical documentation. A hands-on approach to product marketing, with a willingness to explore and understand the product in depth before developing positioning, messaging, or marketing materials. Regular use of AI-powered tools to improve research, content creation, and everyday marketing workflows. Strong analytical skills and confidence working with data, evaluating market in",
+   "criteria": {}
   },
   {
    "id": "4501155088",
@@ -367,7 +400,9 @@
     "country manager@Spain",
     "chief operating officer@Spain [remote]"
    ],
-   "remote": true
+   "remote": true,
+   "description": "DIRECTOR/A GENERAL Sobre la empresa Somos un laboratorio consolidado con planta de fabricación propia en la provincia de Valencia. Producimos para el sector de consumo. Buscamos una Dirección General que lidere el negocio en su próxima etapa de crecimiento. Misión del puesto Dirigir la compañía de forma integral, desde la producción hasta la venta. Tu objetivo será que la operación sea eficiente y que el negocio crezca de forma rentable. Funciones principales Definir y ejecutar el plan estratégico junto a la propiedad. Dirigir la operación: producción, calidad, compras, logística y cadena de suministro. Liderar el área comercial: fijar la estrategia de ventas, abrir canales y clientes, negociar con la distribución y llevar la cuenta clave. Ser responsable de la cuenta de resultados, el presupuesto, los márgenes y la productividad. Impulsar la mejora continua y la eficiencia en planta. Liderar y desarrollar al comité de dirección. Requisitos Formación universitaria superior (ingeniería, química, ADE o similar). Se valorará un MBA. Experiencia en el sector de consumo, sea gran consumo, cuidado personal, droguería, alimentación u otro afín. Trayectoria en empresas industriales de tamaño medio con planta de fabricación. Experiencia en gestión operativa y comercial, con resultados demostrables en ambas áreas. Responsabilidad previa sobre una cuenta de resultados. Liderazgo, orientación a resultados y capacidad de negociación.",
+   "criteria": {}
   },
   {
    "id": "4503064251",
@@ -393,7 +428,8 @@
    "first_seen": "2026-12-16T10:40:13+00:00",
    "searches": [
     "head of product@Spain [remote]",
-    "chief product officer@Spain [remote]"
+    "chief product officer@Spain [remote]",
+    "head of product@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -421,7 +457,8 @@
    "searches": [
     "head of monetization@Spain [remote]",
     "head of growth@Spain [remote]",
-    "head of GTM@Spain [remote]"
+    "head of GTM@Spain [remote]",
+    "head of GTM@European Union [remote]"
    ],
    "remote": true
   },
@@ -434,7 +471,8 @@
    "url": "https://www.linkedin.com/jobs/view/4457792259",
    "first_seen": "2026-12-16T10:40:13+00:00",
    "searches": [
-    "head of growth@Spain [remote]"
+    "head of growth@Spain [remote]",
+    "head of growth@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -1007,7 +1045,8 @@
    "url": "https://www.linkedin.com/jobs/view/4501600606",
    "first_seen": "2026-12-16T18:40:22+00:00",
    "searches": [
-    "head of GTM@Spain [remote]"
+    "head of GTM@Spain [remote]",
+    "head of growth@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -1094,6 +1133,495 @@
    "searches": [
     "head of business development@Spain",
     "sales strategy@Spain"
+   ]
+  },
+  {
+   "id": "4491822305",
+   "title": "Head of Cli Sales",
+   "company": "bioMérieux",
+   "location": "Seoul, South Korea",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4491822305",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502134702",
+   "title": "Head of Sales – Lepas Brand",
+   "company": "Omoda | Jaecoo France",
+   "location": "Courbevoie, Île-de-France, France",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4502134702",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]",
+    "head of sales@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503076861",
+   "title": "Head of Sales (m/w/d)",
+   "company": "Zukunftsmotor GmbH",
+   "location": "Berlin, Germany",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503076861",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]",
+    "head of sales@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503219690",
+   "title": "Vice President of Sales",
+   "company": "Site Impact",
+   "location": "Coral Springs, FL",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503219690",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502123776",
+   "title": "Vice President of Sales (Americas)",
+   "company": "RED Digital Cinema",
+   "location": "Orange County, CA",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4502123776",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503040529",
+   "title": "Vice President, Sales",
+   "company": "Clear Channel Outdoor",
+   "location": "Minneapolis, MN",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503040529",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503044354",
+   "title": "VP Sales Flavors Europe",
+   "company": "ADM",
+   "location": "Heidelberg, Baden-Württemberg, Germany",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503044354",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503212401",
+   "title": "VP Sales, Hospice",
+   "company": "Indenovo Global Search & Selection",
+   "location": "Phoenix, AZ",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503212401",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500398767",
+   "title": "BFSI Vice present sales",
+   "company": "Voice India",
+   "location": "Mumbai, Maharashtra, India",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4500398767",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501623609",
+   "title": "Director, Sales",
+   "company": "Long View Systems",
+   "location": "Edmonton, Alberta, Canada",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501623609",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502116196",
+   "title": "Regional Sales Director",
+   "company": "Eagle Wireless",
+   "location": "Taipei–Keelung Metropolitan area",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4502116196",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501103649",
+   "title": "销售总监",
+   "company": "深圳市瑞益德电子有限公司",
+   "location": "Shenzhen, Guangdong, China",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501103649",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4474720957",
+   "title": "Lead Product Marketing Manager",
+   "company": "Appfire",
+   "location": "Toronto, Ontario, Canada",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4474720957",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4487250539",
+   "title": "GTM Lead, Verticals (Hybrid)",
+   "company": "Rippling",
+   "location": "New York, NY",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4487250539",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502100346",
+   "title": "Product Marketing Leader",
+   "company": "Yokogawa",
+   "location": "Ratingen, North Rhine-Westphalia, Germany",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4502100346",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4381714099",
+   "title": "GTM Engineer",
+   "company": "Netic",
+   "location": "San Francisco, CA",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4381714099",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4430388638",
+   "title": "GTM Engineer (m/f/d)",
+   "company": "Eye-Able",
+   "location": "Würzburg, Bavaria, Germany",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4430388638",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4487062130",
+   "title": "GTM Engineer",
+   "company": "Productboard",
+   "location": "San Francisco, CA",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4487062130",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503058529",
+   "title": "نبحث عن GTM Engineer للانضمام إلى فريقنا.",
+   "company": "Sky Light - سكاي لايت",
+   "location": "Egypt",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503058529",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503215029",
+   "title": "Go-To-Market (GTM) Engineer",
+   "company": "Infinityn: AI-Powered GTM",
+   "location": "Budapest, Hungary",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503215029",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501160747",
+   "title": "Head of Sales (m/w/d)",
+   "company": "Drevise",
+   "location": "Berlin, Berlin, Germany",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501160747",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "head of sales@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501149339",
+   "title": "Head of Sales",
+   "company": "Elevate",
+   "location": "Sofia, Sofia City, Bulgaria",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501149339",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "head of sales@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503080569",
+   "title": "Director SAP Sales Midmarket",
+   "company": "dr. Fuchs Personalberatung KG",
+   "location": "Stuttgart, Baden-Württemberg, Germany",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503080569",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "sales director@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4482072991",
+   "title": "Sales Director",
+   "company": "Future Electronics",
+   "location": "Stuttgart, Baden-Württemberg, Germany",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4482072991",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "sales director@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501197005",
+   "title": "Direttore/Direttrice Vendite Export",
+   "company": "PRAXI",
+   "location": "Genoa, Liguria, Italy",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501197005",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "sales director@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503214059",
+   "title": "Director of Sales",
+   "company": "Staycity Group",
+   "location": "Helsinki Metropolitan Area",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503214059",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "sales director@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502156708",
+   "title": "Commercial Director",
+   "company": "Jobgether",
+   "location": "Sweden",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4502156708",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "head of GTM@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502115349",
+   "title": "Directeur commercial/Directrice commerciale",
+   "company": "TRAD, Tests & Radiations",
+   "location": "Greater Toulouse Metropolitan Area",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4502115349",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "head of GTM@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501154796",
+   "title": "Head of Sales & Marketing AI (*gn)",
+   "company": "VIER",
+   "location": "Hannover, Lower Saxony, Germany",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501154796",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "head of GTM@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4457019210",
+   "title": "General Manager, DACH",
+   "company": "Notion",
+   "location": "Munich, Bavaria, Germany",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4457019210",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "head of GTM@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503082280",
+   "title": "Head of Games",
+   "company": "Mondia",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503082280",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "head of product@Madrid, Community of Madrid, Spain",
+    "head of growth@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4493429446",
+   "title": "Senior Product Manager",
+   "company": "Trading 212",
+   "location": "Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4493429446",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "product manager@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4493421892",
+   "title": "Product Manager",
+   "company": "Trading 212",
+   "location": "Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4493421892",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "product manager@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4493401169",
+   "title": "Product Manager Quality Digital Solutions",
+   "company": "Airbus Defence and Space",
+   "location": "Getafe, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4493401169",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "product manager@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4502156986",
+   "title": "Product Owner - MicroGrid Control",
+   "company": "Omterra",
+   "location": "Tres Cantos, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4502156986",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "product manager@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4502162674",
+   "title": "Growth Digital Marketing Director",
+   "company": "VML Enterprise Solutions",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4502162674",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "head of growth@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4503244196",
+   "title": "Revenue Analyst- Four Seasons Hotel Madrid",
+   "company": "Four Seasons",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503244196",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "pricing@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4431098409",
+   "title": "Revenue Growth Management Senior Analyst - SodaStream - South Europe Cluster - H/F",
+   "company": "PepsiCo",
+   "location": "Alcobendas, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4431098409",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "pricing@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -4647,7 +5175,8 @@
    "searches": [
     "growth lead@Spain",
     "head of monetization@Spain [remote]",
-    "head of growth@Spain [remote]"
+    "head of growth@Spain [remote]",
+    "head of growth@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -4674,7 +5203,8 @@
    "searches": [
     "fintech product manager@Spain",
     "senior product manager@Spain [remote]",
-    "growth product manager@Spain [remote]"
+    "growth product manager@Spain [remote]",
+    "product manager@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -4870,7 +5400,9 @@
    "url": "https://www.linkedin.com/jobs/view/4492685869",
    "first_seen": "2026-12-16T10:40:13+00:00",
    "searches": [
-    "product lead@Spain [remote]"
+    "product lead@Spain [remote]",
+    "head of product@Madrid, Community of Madrid, Spain",
+    "product manager@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -4896,7 +5428,8 @@
    "url": "https://www.linkedin.com/jobs/view/4502729772",
    "first_seen": "2026-12-16T10:40:13+00:00",
    "searches": [
-    "pricing@Spain [remote]"
+    "pricing@Spain [remote]",
+    "pricing@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -5271,6 +5804,108 @@
    "first_seen": "2026-12-16T18:40:22+00:00",
    "searches": [
     "sales enablement@Spain"
+   ]
+  },
+  {
+   "id": "4501485548",
+   "title": "Sales Head / VP Sales",
+   "company": "Ganesha Enterprises",
+   "location": "Delhi, India",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501485548",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502686517",
+   "title": "VP of Sales – Nordics, Benelux & Iberia",
+   "company": "HiBob",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502686517",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500347990",
+   "title": "Regional Sales Director, Majors (South Korea)",
+   "company": "Cognition",
+   "location": "Seoul, South Korea",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4500347990",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500760080",
+   "title": "Senior Manager- Product Marketing",
+   "company": "CleverTap",
+   "location": "Mumbai, Maharashtra, India",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4500760080",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503083511",
+   "title": "GTM Engineer",
+   "company": "Nixtla",
+   "location": "Colombia",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4503083511",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503093164",
+   "title": "GTM Engineer",
+   "company": "Nixtla",
+   "location": "Argentina",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4503093164",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4488246936",
+   "title": "GERENTE TECNOLOGIA DIGITAL MPA",
+   "company": "Movistar Prosegur Alarmas",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4488246936",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "head of product@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4501803802",
+   "title": "Market Access Operations & HEOR Specialist, España",
+   "company": "IQVIA",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501803802",
+   "first_seen": "2026-12-17T00:58:09+00:00",
+   "searches": [
+    "pricing@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -8053,7 +8688,8 @@
     "sales director@Barcelona, Catalonia, Spain",
     "GTM@Barcelona, Catalonia, Spain",
     "head of GTM@Spain [remote]",
-    "sales strategy@Spain"
+    "sales strategy@Spain",
+    "head of GTM@European Union [remote]"
    ],
    "remote": true
   },
@@ -8683,7 +9319,8 @@
    "url": "https://www.linkedin.com/jobs/view/4502236340",
    "first_seen": "2026-12-15T08:40:15+00:00",
    "searches": [
-    "head of product@Spain [remote]"
+    "head of product@Spain [remote]",
+    "head of product@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -10374,213 +11011,17 @@
    ]
   },
   {
-   "id": "4500904882",
-   "title": "Менеджер по продукту",
-   "company": "Alem.ai Foundation",
-   "location": "Astana, Kazakhstan",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4500904882",
-   "first_seen": "2026-12-13T18:51:10+00:00",
+   "id": "4499994397",
+   "title": "Director/a Regional de Ventas - Concepción",
+   "company": "ONE TALENT CONSULTORES",
+   "location": "Concepcion, Biobío Region, Chile",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/jobs/view/4499994397",
+   "first_seen": "2026-12-17T00:58:09+00:00",
    "searches": [
-    "product manager@Kazakhstan [remote]"
-   ],
-   "remote": true,
-   "description": "Ищем сильного практикующего Product Manager уровня Senior / Head of Product с опытом от 5 лет, который не просто управляет продуктами, а умеет создавать их с нуля, выводить на рынок и масштабировать, опираясь на реальные бизнес-результаты и продуктовые метрики. Нам особенно важны: - Сильный hands-on опыт и результаты развития цифровых продуктов. - Глубокая экспертиза в Product Discovery, Customer Development, аналитике, A/B-тестировании, юнит-экономике и продуктовом росте. - Опыт запуска продуктов с нуля — от идеи до MVP и масштабирования. - Умение выстраивать продуктовые команды и процессы. - Будет большим плюсом опыт разработки образовательных программ, менторства и обучения взрослых. Формат работы: временная, part-time, с возможностью совмещения с основной работой. Если у вас есть сильный продуктовый бэкграунд и желание передать свою экспертизу новому поколению — будем рады знакомству! Рекомендации также очень приветствуются! 🚀",
-   "criteria": {}
-  },
-  {
-   "id": "4475986879",
-   "title": "Senior Product Manager, Consumer Payments",
-   "company": "Affirm",
-   "location": "Atlanta, GA",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4475986879",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "product manager@Georgia [remote]"
-   ],
-   "remote": true,
-   "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About The Product Team The Product team listens to our customers’ needs and translates those insights into a clear product vision. The team works closely with design, engineering, and analytics to build scalable financial products that empower people to manage their money with confidence. We rely on empathy, curiosity, and business sense to prioritize features and improve experiences. Our role is to lead with clarity, support cross-functional execution, and champion the user in every decision. About The Role The Consumer Payments team powers how customers successfully make payments to Affirm. As a Senior Product Manager, you will create new payment experiences that make repaying easier, improve payment success, and define how payments are processed safely and cost-effectively. This is a highly cross-functional role that sits at the intersection of Product, Engineering, Analytics, Finance, Design, and Partnerships. What You’ll Do We are looking for a curious, collaborative Senior Product Manager to improve how customers pay with Affirm. We are looking for a curious, collaborative Senior Product Manager to improve how customers pay with Affirm Focus on the customer, uncovering where paying breaks down through research and data, and sharing those insights across the team Create new payment experiences that make repaying easier, working with Design and Analytics from discovery to launch Design and run experiments that improve conversion, payment success, and cost Shape how payments are processed safely and cost-effectively, weighing performance and risk Be a trusted partner to Product, Engineering, Finance, Design, and Partnerships, exploring new opportunities together, evaluating their impact, and defining sequencing Drive an ambitious roadmap that delivers customer and business outcomes by identifying the highest-impact bets and presenting strategy to senior leaders What We Look For 5+ years of product management experience Analytical rigor: you are comfortable in the data and use experiment results and customer research to make product decisions Curiosity about customers: you have strong instincts for where an experience breaks down and the drive to fix it Experience holding informed conversations with engineers about how systems work and the tradeoffs they carry A track record of taking products from discovery through launch and iteration, including turning ambiguous or conflicting inputs into a clear plan Clear communication and influence: you explain tradeoffs well and build trust and alignment across Product, Engineering, Finance, Design, and Partnerships, including senior leaders, without needing formal authority Bonus points for experience in payments, fintech, or e-commerce Base Pay Grade - N Equity Grade - 9 Employees new to Affirm typically come in at the start of the pay range . Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.) USA base pay range (CA, WA, NY, NJ, CT) per year: $195,000 - $255,000 USA base pay range (all other U.S. states) per year: $173,000 - $233,000 Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience. Benefits Designed For You Our benefits reflect our commitme",
-   "criteria": {}
-  },
-  {
-   "id": "4484881127",
-   "title": "Senior Product Manager, In-Person Giving",
-   "company": "Fundraise Up",
-   "location": "Cyprus",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4484881127",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "product manager@Cyprus [remote]"
-   ],
-   "remote": true,
-   "description": "About Fundraise Up We’re Fundraise Up - a global fundraising platform built to make donating to nonprofits fast, seamless, and accessible to all. Every month, our technology powers tens of millions of dollars in donations across the globe. We focus on innovation that directly impacts results: faster load times, higher conversion rates, global payment support, and accessibility-first design. Our platform is trusted by many of the world’s leading nonprofits, including UNICEF, the Alzheimer’s Association, and a wide range of global NGOs. With a 4.9/5 rating across top software review platforms, we’re recognized not just for our impact - but for the quality of the product we deliver. About The Role A donation made at a gala shouldn’t sit in a different system from one made online. In-Person Giving brings Fundraise Up’s fast, connected giving experience into physical fundraising moments, starting with Tap to Donate and Giving Station. As a hands-on Product Manager reporting to the Director of New Products, you’ll decide where the product goes next. That means improving what exists today, and deciding on evidence how far to expand into ticketing, galas, and complex fundraising events. All of it builds on one connected platform rather than another isolated event tool. This is an individual contributor role. It is not a people-management, event-planning, or sales role. Key Responsibilities Own the In-Person Giving product thesis and a sequenced roadmap. Turn customer research, market evidence, and commercial context into clear calls on what to build, integrate, partner on, defer, or leave out. Drive discovery directly with nonprofit fundraising teams, event operators, finance teams, volunteers, donors, and GTM partners. Map full workflows before, during, and after an event, and separate real adoption blockers from expectations set by incumbent event platforms. Own delivery end to end with Engineering, Design, Analytics, Research, and QA. That covers requirements, acceptance criteria, edge cases, state transitions, and decision records, and staying close to QA and post-launch issues. Design for real event conditions: staff-led and self-service flows, mobile and optional hardware, unreliable connectivity, high-volume peaks, and operational recovery. Reuse existing payments, campaign, donor, reporting, CRM, and identity infrastructure wherever possible. Partner with the Peer-to-Peer team so shared capabilities are built once, not twice. Launch through early access programs (EAPs) with clear entry criteria, success measures, and scope. Align Product Marketing, Sales, CSM, Support, Finance, Legal, and Operations on commitments and readiness. Own outcomes after launch. Connect product evidence to adoption, workflow completion, GPV, retention, and operational cost, then make an explicit recommendation: iterate, expand, change direction, partner, or stop. At Fundraise Up, AI is a default tool, not an experimental one. We expect every team member to actively use AI in their day-to-day work, identify where AI can change the shape of problems in their function, and grow their fluency as the tools evolve. In this role, that means using AI for research synthesis, workflow analysis, prototyping, spec quality, and data exploration, without handing over product judgment. Skills And Qualifications 5+ years of hands-on Product Management experience in a software product company, including independent end-to-end ownership of a customer-facing B2B SaaS product area with Engineering and Design. A track record of taking a new product or a meaningful expansion from an ambiguous problem through launch, adoption, and measurable customer and business results. You can explain your own decisions, not only the team’s output. Experience working directly with business customers, Sales, and CSM on enterprise requirements and commercial commitments, while keeping a coherent product direction. Strong judgment in narrowing a large problem space to a focused release usi",
-   "criteria": {}
-  },
-  {
-   "id": "4499587877",
-   "title": "Project Manager",
-   "company": "Baraka",
-   "location": "Tashkent, Uzbekistan",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4499587877",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "product manager@Uzbekistan [remote]"
+    "sales director@Worldwide [remote]"
    ],
    "remote": true
-  },
-  {
-   "id": "4476868039",
-   "title": "Country Commercial Manager",
-   "company": "Cummins Africa Middle East",
-   "location": "Kazakhstan",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4476868039",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "head of@Kazakhstan [remote]",
-    "country manager@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Country Commercial Manager - Kazakhstan In this key leadership role with full operational and P&L responsibility you will lead our Kazakhstan Commercial business and drive growth across the region. Embracing the talents of the team you will seek to develop a highly collaborative culture and ethical approach to all areas of our operations. Power your career, stepping into our global team and you will benefit from a highly connected peer group and advance your career to the next level as part of a multinational organization. Location: Cummins Inc. Karaganda, Karaganda Region, Kazakhstan (On-site) In this role, you will make an impact in the following ways: Growing the business profitably through planning and directing the operations across Kazakhstan, with full P&L and asset utilization responsibility. Collaborating with leaders and colleagues to develop and implement operating policies and procedures across multiple functions including customer service, finance, quality control, purchasing, materials management, and human resources. Developing globally aligned strategic business plans and translating them into actionable short-term business goals for the region. Anticipating, recognizing, and facilitating the resolution of cross-functional challenges that may impact organizational success. Building and maintaining successful customer relationships, continuously improving customer satisfaction and understanding future customer needs - identifying and developing new business opportunities. Recruiting, leading, and developing a high-functioning engaged team who will deliver future success. To be successful in this role you will need the following: Experience within a full operational leadership role, managing a wide range of departments from corporate through to sales and service. Proven leadership skills with a coaching and developmental approach to nurture local talent and culture. Experience within a complex product business working with a range of customers, ideally across the Oil, Gas and Mining sectors, knowledge of Cummins products would be beneficial. The ability to balance big picture strategic goals and the local details to develop effective working practices, organizational structures and processes through continuous improvement. Experience of working in a global organization with the ability to manage risk and compliance within a highly competitive marketplace. Language skills, Russian speaking due to the regional operational requirements alongside business English. Job General Management Organization Cummins Inc. Role Category On-site with Flexibility Job Type Exempt - Experienced ReqID 2426638 Relocation Package No 100% On-Site No",
-   "criteria": {}
-  },
-  {
-   "id": "4501786073",
-   "title": "Group Holding Director / ДИРЕКТОР ХОЛДИНГА",
-   "company": "Antal International",
-   "location": "Almaty, Kazakhstan",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4501786073",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "head of@Kazakhstan [remote]"
-   ],
-   "remote": true,
-   "description": "ВАКАНСИЯ : ДИРЕКТОР ХОЛДИНГА (GROUP MANAGING DIRECTOR) О компании Крупная диверсифицированная группа компаний в Казахстане приглашает опытного руководителя на позицию Директора холдинга. Группа уже фактически функционирует как единая бизнес-структура и объединяет компании, работающие в различных секторах экономики. В настоящее время перед группой стоит стратегическая задача перехода на следующий этап институционального развития: формирование полноценной юридической и корпоративной структуры холдинга, создание централизованной управляющей функции и построение единого Group Back Office. Мы ищем сильного управленца, который сможет возглавить этот процесс, создать эффективную систему корпоративного управления и обеспечить координацию и повышение эффективности всех бизнес-направлений группы. Основные задачи и ответственность 1. Формирование и институциональное развитие холдинга Разработка и реализация целевой организационной и юридической структуры холдинга. Организация юридического оформления холдинговой структуры с учётом законодательства Республики Казахстан. Оптимизация структуры владения активами и участия в дочерних и зависимых компаниях. Разработка системы корпоративного управления, распределения полномочий и ответственности между холдингом и операционными компаниями. 2. Создание централизованного Group Back Office Проектирование и запуск централизованной административно-управленческой инфраструктуры группы. Формирование единой системы финансового управления, бюджетирования и управленческой отчётности. Организация централизованных функций бухгалтерского учёта, казначейства, налогового сопровождения и финансового контроля. Развитие HR, юридической функции, IT, закупок, административной поддержки и других общегрупповых сервисов. Определение оптимальной модели централизации и распределения функций между холдингом и дочерними компаниями. Внедрение единых стандартов, регламентов, KPI и систем внутреннего контроля. 3. Стратегическое и операционное управление Разработка и реализация общей стратегии развития холдинга. Контроль достижения финансовых и операционных показателей бизнес-единиц. Повышение операционной эффективности и синергии между компаниями группы. Анализ инвестиционных проектов, новых направлений бизнеса и возможностей развития портфеля активов. Формирование консолидированной управленческой отчётности для акционеров. 4. Финансовое управление и контроль Внедрение единой системы финансового планирования и контроля. Управление ликвидностью, денежными потоками и распределением капитала внутри группы. Контроль бюджетов, финансовых результатов и инвестиционных программ. Разработка системы оценки эффективности дочерних компаний и руководителей. Управление финансовыми и корпоративными рисками группы. 5. Команда и организационное развитие Формирование профессиональной команды управляющей компании холдинга. Подбор и развитие руководителей ключевых функциональных направлений. Создание эффективной системы взаимодействия между центральным офисом и бизнес-единицами. Формирование единой корпоративной культуры и управленческих стандартов. Требования к кандидату Опыт работы на руководящих позициях уровня CEO, COO, CFO, Managing Director либо директора управляющей компании. Практический опыт управления диверсифицированной группой компаний, холдингом или крупной корпоративной структурой. Опыт создания, реструктуризации или институционального развития холдинговых структур. Глубокое понимание корпоративного управления, юридических и организационных моделей владения и управления бизнесом. Опыт построения централизованных управленческих функций и Shared Services / Group Back Office. Сильная финансовая экспертиза: консолидация, бюджетирование, управленческая отчётность, казначейство и финансовый контроль. Опыт взаимодействия с акционерами, советами директоров и топ-менеджментом. Знание законодательства и особенностей ведения бизнеса в Республике Казахстан. Системное мышление, стратегическое видение и высокая способность к практической реализа",
-   "criteria": {}
-  },
-  {
-   "id": "4500599832",
-   "title": "İŞLETME MÜDÜRÜ",
-   "company": "RÖNESANS HOLDİNG",
-   "location": "Kokshetau, Akmola Region, Kazakhstan",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4500599832",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "head of@Kazakhstan [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4467827883",
-   "title": "GRC Lead",
-   "company": "Salmon Group Ltd",
-   "location": "Kazakhstan",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4467827883",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "head of@Kazakhstan [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4501768389",
-   "title": "Sr. Engineering Manager/Leading P&C Engineer",
-   "company": "Alstom Grid",
-   "location": "Almaty, Almaty, Kazakhstan",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4501768389",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "head of@Kazakhstan [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4441202261",
-   "title": "Debt Capital Markets, Central Eurasia, Alvarez&Marsal",
-   "company": "Alvarez & Marsal",
-   "location": "Astana, Astana, Kazakhstan",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4441202261",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "head of@Kazakhstan [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4494505449",
-   "title": "QA Automation Lead",
-   "company": "Nexcess",
-   "location": "Cyprus",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4494505449",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4501788527",
-   "title": "Lider Comercial Call Center Lun a Vie",
-   "company": "Grupo Empresarial La Ofrenda S.A.",
-   "location": "Pereira, Risaralda, Colombia",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4501788527",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "head of@Armenia [remote]"
-   ],
-   "remote": true,
-   "description": "¡Estamos buscando un@ Líder Comercial Call Center, para unirse a nuestro equipo! 🔧 Funciones Principales Coordinar las campañas asignadas por la compañía. Realizar el cumplimiento mensual de la meta establecida. Acompañar y capacitar a los asesores a cargo. Manejo de kpi's Liderazgo, orientación a resultados, comunicación asertiva, toma de decisiones, enfoque comercial y persuasión, proactivo, estratégico, analítico. ✅ Requisitos Técnico, tecnólogo o profesional en áreas administrativas, mercadeo y ventas, negocios internacional, comunicación o afines. Experiencia mínima de dos años como líder o supervisor en Call Center manejando de equipos comerciales. Persona con alto liderazgo y capacidad para dirigir, motivar y desarrollar equipos comerciales, orientada al cumplimiento de metas y resultados Debe contar con pensamiento analítico para interpretar indicadores, tomar decisiones y optimizar la productividad. además de una marcada vocación de servicio, empatía y sensibilidad humana, alineada con la misión de La Ofrenda de brindar tranquilidad, protección y bienestar a las familias. 💰 Ofrecemos Salario mensual $2.300.000 + Auxilio de Rodamiento $300.000 + excelentes comisiones prestacionales sin techo + bonos no prestacionales por alcance de metas volantes. Incentivos adicionales por ventas. Todas las prestaciones sociales. Contratación directa por la empresa. Contrato a termino indefinido. Lunes a viernes de 8:30 am a 5:30 pm. Disponibilidad para laborar los sábados media jornada cuando se realice impulso comercial. 📍 Lugar de trabajo: Pereira (Maraya) 👉 Si cumples con el perfil, ¡postúlate ahora y haz parte de una compañía que valora tu esfuerzo y compromiso!",
-   "criteria": {}
-  },
-  {
-   "id": "4491951325",
-   "title": "Business Unit Director Reproductive Medicine",
-   "company": "Ferring Pharmaceuticals",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4491951325",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "commercial director@Spain",
-    "business unit director@Spain",
-    "head of revenue operations@Spain",
-    "country manager@Spain",
-    "associate general manager@Spain",
-    "head of sales@Madrid, Community of Madrid, Spain",
-    "head of GTM@Spain [remote]",
-    "head of business development@Spain",
-    "sales strategy@Spain",
-    "head of growth@Madrid, Community of Madrid, Spain",
-    "general manager@Madrid, Community of Madrid, Spain"
-   ],
-   "description": "Job Description: At Ferring Pharmaceuticals, we help people around the world build families and live better lives. We are entrepreneurial and innovative, with a global team focused on scientific advances in the areas of reproductive and women’s health, gastroenterology and urology. Ferring + You is all about working together and sharing ideas, so that we can bring science to life for patients around the world. Our Commercial teams collaborate as trusted partners with patient groups, clinicians, policy makers and the scientific community to identify and develop new opportunities to help patients. Customer centric, we offer an empowering, entrepreneurial culture – and a place to thrive and grow. Ferring+You As Business Unit Director , Reproductive Medicine, you will define sales and marketing strategy for in the Iberian market, in alignment with corporate strategy and lead the execution to ensure achievements of business unit commercial goals through management of sales and marketing functions. Your day at Ferring Unit P&L management. Achievement of sales budget and effective Opex Management. Lead the building and implementation of the 5-year Business Plan Develop the yearly budget and once approved, lead its implementation and deliver financial results Develop marketing plans and commercial strategies in alignment with corporate strategies, focusing on patient centricity Ensure resources allocation and execution as well as monitoring and potential corrective actions Build and adapt the BU organization ensuring commercial effectiveness through structure, processes optimization and KPIs Drive people development and engagement, effective performance management including talent pipeline Ensure a competitive marketing and sales team, by hiring, training, coaching, assessing and managing performance Ensure local access to market data, market intelligence to inform commercial strategy Build and maintain continuous customer contact, developing compliant relationships for mutual partnership Ensure collaboration and alignment with support functions and other local and international stakeholders including Medical Affairs and Compliance Behind our innovation…There’s you 5+ years of experience in managing sales and/or marketing functions, including direct team management. Strong understanding of the local healthcare environment, regulations, and market access. Proven experience working with private customers within the pharmaceutical sector. University degree. Fluency in English, both written and spoken. Strong presentation and written communication skills. Excellent marketing knowledge. Solid understanding of sales effectiveness. Strong negotiation skills. Strong analytical skills. People come first at Ferring Get inspired from our commitment to advocate for everyone’s right to build a family, no matter who you are, where you live or who you love Our inclusive support package – “Building Families at Ferring” provides equal and accessible policies for all employees. Extended support on family building journey. Making a difference in the life of millions of people means we succeed by working together. Our diverse backgrounds, experiences, expertise, and perspectives enable us to find solutions to even the most challenging problems, and our success is tied to each team member’s contributions. Imagine the power of your career when it’s Ferring + You. Behind our purpose… There’s you If our mission and your vision are aligned, please apply! We strive to build and maintain an inclusive and diverse workplace with equal opportunities and mutual respect for all employees regardless of their backgrounds and socioeconomic status. Location: Ferring Spain",
-   "criteria": {},
-   "remote": true
-  },
-  {
-   "id": "4477661091",
-   "title": "Executive Director of Clinical Business Development - Strategic Accounts",
-   "company": "Syneos Health Commercial Solutions",
-   "location": "Bilbao, Basque Country, Spain",
-   "date": "2026-12-13",
-   "url": "https://www.linkedin.com/jobs/view/4477661091",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "commercial director@Spain",
-    "sales strategy@Spain"
-   ],
-   "description": "Description Are you interested in becoming part of the new wave of business development leaders driving major growth here at Syneos Health? We are looking to build a best in class business development team after significant investment. Our range of roles are split between a focus on strategic pharma partners and the core to mid-market targets. If you are currently in a similar role for a major CRO managing multi-million-dollar deals then we are looking to speak with you via our executive search partners, TSP. EXECUTIVE DIRECTOR, BUSINESS DEVELOPMENT (STRATEGIC ACCOUNTS) The Exec Director, Strategic BD is responsible for driving Enterprise-level sales growth through global account strategy, strategic partnerships, and long-term client engagement. This role focuses on identifying and securing high-impact opportunities across the biopharmaceutical landscape by navigating complex procurement environments, leading preferred provider pursuits, negotiating master service agreements (MSAs), and orchestrating cross-functional solution development. With a strong understanding of the clinical development lifecycle and deep relationships within the pharmaceutical industry, the Exec Director, Strategic BD partners closely with internal stakeholders across therapeutic strategy, operations, legal, finance, and delivery to create client-centric growth strategies that support Syneos Health's global objectives. Core Responsibilities Leads global business development efforts across a portfolio of high-value accounts, driving strategic growth and revenue expansion. Identifies, evaluates, and pursues enterprise-level opportunities, including preferred provider arrangements, MSAs, and strategic alliances. Creates and maintains multi-year strategic growth plans for key global clients, aligned with Syneos Health’s commercial objectives. Serves as a strategic advisor and trusted partner to client executives by understanding their business priorities, development pipelines, and partnership expectations. Navigates complex global sourcing and procurement organizations to influence client decision making and streamline contracting processes. Collaborates cross-functionally with therapeutic leads, operations, delivery, and marketing to co-create compelling, client-tailored solutions. Leads and coordinates the development of high-impact proposals, RFP responses, and executive presentations. Maintains up-to-date and accurate records in CRM systems (e.g., Salesforce), including account strategy documentation, contacts, opportunities, and communications. Represents Syneos Health at key industry events, conferences, and client meetings to enhance brand visibility and cultivate new opportunities. Monitors market dynamics and competitor activity to inform strategic pursuits and continuously refine account strategies. Develops and implements an annual sales plan for assigned markets/accounts, including forecasting, objective setting, and quarterly reviews to adjust for evolving needs. Prioritizes accounts and territory focus using data-informed insights on client opportunity and market potential. Creates and executes monthly objectives aligned to the sales plan, effectively managing time and resources to achieve targets. Develops and maintains strategic account plans, proactively identifying client challenges and collaborating with internal teams to deliver solutions. Builds and nurtures strong relationships with key client stakeholders, including decision-makers and influencers, to expand account value. Leads the design and execution of tailored, multi-touchpoint sales strategies based on client needs, market dynamics, and strategic goals. Drives account expansion strategies, including therapeutic alignment, renewals, and next-phase opportunities. Collaborates with cross-functional teams—such as operations, therapeutic strategy, deal strategy, and delivery—to co-create customized, client-focused solutions. Maintains up-to-date records of client activity, pipeline",
-   "criteria": {}
   },
   {
    "id": "4449945602",
@@ -11428,49 +11869,6 @@
    "remote": true
   },
   {
-   "id": "4483068194",
-   "title": "Lead Product Manager, Veriff Network",
-   "company": "Veriff",
-   "location": "Atlanta, GA",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4483068194",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "product manager@Georgia [remote]"
-   ],
-   "remote": true,
-   "description": "About Veriff Veriff is building trust infrastructure for the internet. Our AI-powered identity verification and fraud prevention platform helps businesses across fintech, crypto, gaming, mobility and marketplaces know who their users are, and whether they can be trusted, in 230+ countries and territories. We build our own technology end to end, and every verification we run teaches us something about how fraud really works. The role Veriff sees fraud at a scale and breadth that no single platform can see on its own. Our job now is to turn that advantage into products customers can see, measure and act on, and to build the network that makes it compound. As Lead Product Manager for Fraud on the Veriff Network team, you will make the fraud detection, prevention and accuracy strengths of our product legible to customers. You will own the concrete product experiences that do this, such as a Feedback API that lets customers tell us what happened after a decision, fraud insights inside Station (our customer portal), and automated fraud reporting. You will also lead the customer engagement that turns those experiences into a feedback loop: customers share outcomes and signals, our detection gets sharper, and every platform on the network benefits. This is one of the first roles on the Veriff Network, and it directly shapes how we package, sell and grow our fraud offering. What Success Looks Like In your first 90 days, you will have assessed our fraud product roadmap and packaging and agreed a revised version with product and fraud leadership. You will have identified the top three to five fraud product improvements, with the highest-priority items shaped and in development. By six months, the first updated fraud product offering is live with a group of design and beta partners. By nine to twelve months, a shared-signal pilot is running with a set of platforms, as the first step toward a cross-platform fraud network. By twelve months, the improved fraud products are generally available and are measurably helping us attract and close deals with our core customer segments. What You'll Bring Fraud and risk expertise. You have shipped fraud or risk products, or you have been responsible for fighting fraud and managing risk at a scaled, digital-native company. You understand attack patterns, how fraud teams actually work day to day, and how the precision/recall trade-off plays out in the real world. Network product experience. You have worked on network-effect or marketplace data products, where aligning incentives between participants and building feedback loops are central to the product. Data and ML product craft. You can specify a signal, read a model evaluation, and ship and manage a rules engine. You know what to build yourself and what to leave to data science. Customer discovery with fraud teams. You can get fraud and trust leaders at platforms talking openly, and you turn what you learn into a clear roadmap. Nice to have Experience building with operations teams. Our fraud operations experts are the source of truth on what fraud looks like in practice, and the right person turns their judgment into product. If you haven't worked closely with an operations team before, you'll need to show strong cross-functional collaboration skills. Commercial packaging. You have shaped how a product is priced and sold, and worked deals alongside Sales. Why Veriff? We are the preferred identity verification platform partner for the world’s most innovative growth-driven organizations helping conveniently verify and safeguard users anywhere in the world. We support the broadest number of identity documents from nearly every country and territory in the world - and this is continually increasing! With a diverse team in the United States, United Kingdom, Spain, and Estonia, as well as robust backing and funding from investors including Accel, Alkeon, IVP, Tiger Capital, and Y Combinator, we’re dedicated to helping businesses and individuals build a sa",
-   "criteria": {}
-  },
-  {
-   "id": "4492954747",
-   "title": "Brand Manager 7Days & Milka Pastry EAM (fixed term contract)",
-   "company": "Mondelēz International",
-   "location": "Belgrade, Serbia",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4492954747",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "product manager@Serbia [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4485323856",
-   "title": "Senior Product Manager, API & Billing",
-   "company": "Fundraise Up",
-   "location": "Cyprus",
-   "date": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4485323856",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "product manager@Cyprus [remote]"
-   ],
-   "remote": true,
-   "description": "About Fundraise Up We’re Fundraise Up - a global fundraising platform built to make donating to nonprofits fast, seamless, and accessible to all. Every month, our technology powers tens of millions of dollars in donations across the globe. We focus on innovation that directly impacts results: faster load times, higher conversion rates, global payment support, and accessibility-first design. Our platform is trusted by many of the world’s leading nonprofits, including UNICEF, the Alzheimer’s Association, and a wide range of global NGOs. With a 4.9/5 rating across top software review platforms, we’re recognized not just for our impact - but for the quality of the product we deliver. About The Role The largest nonprofits don’t just use Fundraise Up anymore. They build on it. Enterprise customers connect us to their CRMs, data warehouses, mobile apps and in-house tools. Canvassing vendors, F2F agencies, P2P and OEM partners process donations through our API, and donation volume through it has grown roughly 5x in a year. You’ll own this surface end to end. You’ll set the API strategy, then relaunch and scale the API so every new product ships with it from day one. You’ll also expand the payment methods donors can use around the world. This is a technical role with a business goal: a strong API is a direct path to more money reaching the causes our customers serve. Key Responsibilities Own the API strategy and roadmap end to end. This covers the Public API, webhooks and events, the P2P API, write and bulk operations, versioning, limits, idempotency and key security. Turn the integration needs of enterprise customers and key partners into platform capabilities that work for every customer, not one-off customizations. Build the Partner API Program from scratch, including onboarding, access, documentation and success metrics. Also own the no-code and data connectors partners rely on: Zapier, Make.com, n8n and data warehouse exports. Drive API parity by partnering with New Products teams, so P2P, Tap to Donate, Gift Cart and every future launch ship with API and event support at launch. Act as the product counterpart for enterprise customers and the go-to-market team on integrations, through discovery calls, technical requirements and Customer Advisory Board sessions. Own developer experience (portal, docs, SDKs, observability) and the metrics behind it: donation volume through the API, active integrations, time to first successful call and webhook delivery rate. Expand how and where donors can pay, as a smaller, adjacent scope. This includes local payment methods and geographic coverage, recurring payment retries, payment infrastructure, DAF giving and compliance. Use AI as a default tool, not an experimental one. At Fundraise Up, we expect every team member to actively use AI in their day-to-day work. That means finding where AI can change the shape of problems in API and platform product work, from research and specs to prototypes and data analysis, and growing your fluency as the tools evolve. Skills And Qualifications 5+ years in Product Management in B2B SaaS, with at least 2 years owning a public API, an integrations platform or a payments product. Hands-on technical fluency with REST, OpenAPI, webhooks, OAuth and API keys. You read API docs and make test calls yourself. A track record with enterprise customers and technology partners, turning the requirements of a specific integration into platform capabilities. Comfort working with go-to-market teams and running customer interviews. You bring technical depth and business judgment together. Daily use of AI tools such as Claude, ChatGPT or Cursor for research, specs, prototypes and data analysis. Languages: Fluent Russian (required, as you’ll be working in a Russian-speaking team) and English at C1 level, both written and spoken. Nice to Have Payments experience, such as Stripe, local payment methods or recurring billing. You’ll Thrive Here If You… Get excited by an under-built pr",
-   "criteria": {}
-  },
-  {
    "id": "4492951900",
    "title": "Global Head of Technology, Business Unit Transformers",
    "company": "Hitachi Energy",
@@ -12009,239 +12407,6 @@
    "searches": [
     "head of product@Madrid, Community of Madrid, Spain"
    ]
-  },
-  {
-   "id": "4500166744",
-   "title": "Solution Architect - Integration",
-   "company": "EPAM Systems",
-   "location": "Kazakhstan",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500166744",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "product manager@Kazakhstan [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4492461195",
-   "title": "Senior Product Manager - Paper.io 2",
-   "company": "Voodoo",
-   "location": "Belgrade, Serbia",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4492461195",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "product manager@Serbia [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499182589",
-   "title": "Senior Product Manager, New Services",
-   "company": "Virtuozzo",
-   "location": "Belgrade City, Centralna Srbija, Serbia",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499182589",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "product manager@Serbia [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4501363589",
-   "title": "Junior Product Manager",
-   "company": "Playrix",
-   "location": "Serbia",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501363589",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "product manager@Serbia [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4466221408",
-   "title": "IT Demand Manager",
-   "company": "Deloitte",
-   "location": "Belgrade, Serbia",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4466221408",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "product manager@Serbia [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4484103694",
-   "title": "Reliability & Problem Management Lead",
-   "company": "Pollard Digital Solutions",
-   "location": "Belgrade, Serbia",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4484103694",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "product manager@Serbia [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4492005669",
-   "title": "e-book and e-commerce manager",
-   "company": "Akelius Languages GmbH",
-   "location": "Nicosia, Cyprus",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4492005669",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "product manager@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4493829363",
-   "title": "Cross-Functional Coordinator",
-   "company": "Tribe",
-   "location": "Limassol, Cyprus",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4493829363",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "product manager@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4492182471",
-   "title": "Product GTM Lead, Fraud Prevention",
-   "company": "Sumsub",
-   "location": "Limassol, Limassol, Cyprus",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4492182471",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "product manager@Cyprus [remote]",
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4501341060",
-   "title": "Business Analyst",
-   "company": "Infinity Quest",
-   "location": "Nicosia, Cyprus",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501341060",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "product manager@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4501354238",
-   "title": "Software Engineering_Managerial",
-   "company": "Bank of Cyprus",
-   "location": "Nicosia, Cyprus",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501354238",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "product manager@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499283790",
-   "title": "Affiliate Manager",
-   "company": "Ranger Technical Resources",
-   "location": "Cyprus",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499283790",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4501350872",
-   "title": "Deputy Head of Treasury",
-   "company": "FxPro",
-   "location": "Limassol, Cyprus",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501350872",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499155168",
-   "title": "Gerente de operaciones",
-   "company": "SELECCION & FORMACION",
-   "location": "Amurrio, Basque Country, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499155168",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "business operations@Spain"
-   ]
-  },
-  {
-   "id": "4499164026",
-   "title": "Product Operations Junior Analyst",
-   "company": "Sofinco España",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499164026",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "business operations@Spain"
-   ]
-  },
-  {
-   "id": "4500172612",
-   "title": "Senior Director, License Compliance, AMER and EMEA",
-   "company": "Autodesk",
-   "location": "Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500172612",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "commercial director@Spain"
-   ]
-  },
-  {
-   "id": "4501353596",
-   "title": "Director de Sucursal Gipuzcoa",
-   "company": "Allianz España",
-   "location": "San Sebastián, Basque Country, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501353596",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "business unit director@Spain"
-   ]
-  },
-  {
-   "id": "4501379016",
-   "title": "Responsable de Unidad de Negocio – Certificaciones TIC",
-   "company": "Salas Montalvo",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501379016",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "business unit director@Spain",
-    "chief product officer@Spain [remote]",
-    "chief operating officer@Spain [remote]"
-   ],
-   "remote": true
   },
   {
    "id": "4500152913",
@@ -12973,30 +13138,6 @@
     "revenue operations@Worldwide [remote]"
    ],
    "remote": true
-  },
-  {
-   "id": "4500874571",
-   "title": "FinOps and BPE Specialist",
-   "company": "A.P. Moller - Maersk",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4500874571",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "business operations@Spain"
-   ]
-  },
-  {
-   "id": "4501006107",
-   "title": "Continuous Improvement & Operational Excellence Manager",
-   "company": "gategroup",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-10",
-   "url": "https://www.linkedin.com/jobs/view/4501006107",
-   "first_seen": "2026-12-13T18:51:10+00:00",
-   "searches": [
-    "business operations@Spain"
-   ]
   },
   {
    "id": "4498105850",
