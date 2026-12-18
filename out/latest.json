@@ -1,23 +1,28 @@
 {
- "generated_utc": "2026-12-17T22:53:45+00:00",
+ "generated_utc": "2026-12-18T06:52:22+00:00",
  "jobage_days": 3,
- "stopped": "",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=general+manager&location=Madrid%2C+Community+of+Madrid%2C+Spain&f_TPR=r259200&start=0; saved what was collected",
  "searches_this_run": {
-  "head of business development@Spain": 10,
-  "sales strategy@Spain": 10,
-  "head of sales@Worldwide [remote]": 10,
-  "VP sales@Worldwide [remote]": 10,
-  "sales director@Worldwide [remote]": 10,
-  "GTM lead@Worldwide [remote]": 10,
-  "GTM engineer@Worldwide [remote]": 10,
-  "head of sales@European Union [remote]": 10,
-  "sales director@European Union [remote]": 10,
-  "head of GTM@European Union [remote]": 10,
-  "head of product@Madrid, Community of Madrid, Spain": 10,
-  "product manager@Madrid, Community of Madrid, Spain": 20
+  "head of growth@Madrid, Community of Madrid, Spain": 10,
+  "pricing@Madrid, Community of Madrid, Spain": 10,
+  "strategy and operations@Madrid, Community of Madrid, Spain": 10,
+  "head of operations@Madrid, Community of Madrid, Spain": 10,
+  "revenue operations@Madrid, Community of Madrid, Spain": 10
  },
- "next_search": 60,
+ "next_search": 65,
  "jobs": [
+  {
+   "id": "4502085102",
+   "title": "Revenue Operations Analyst",
+   "company": "Jobgether",
+   "location": "Spain",
+   "date": "2026-12-18",
+   "url": "https://www.linkedin.com/jobs/view/4502085102",
+   "first_seen": "2026-12-18T06:52:22+00:00",
+   "searches": [
+    "revenue operations@Madrid, Community of Madrid, Spain"
+   ]
+  },
   {
    "id": "4492122196",
    "title": "Head of Product",
@@ -1143,7 +1148,9 @@
    "url": "https://www.linkedin.com/jobs/view/4486307353",
    "first_seen": "2026-12-17T18:43:23+00:00",
    "searches": [
-    "associate general manager@Spain"
+    "associate general manager@Spain",
+    "strategy and operations@Madrid, Community of Madrid, Spain",
+    "head of operations@Madrid, Community of Madrid, Spain"
    ],
    "description": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states. Waymo Operations exists to deliver the Waymo Driver to the world. We are a global team building and scaling the world's first and leading autonomous fleet and operations platform. From component sourcing to end customer management, we enable and create value for Waymo through scaled and orchestrated deployment of the Waymo Driver. At Waymo, we are dedicated to building a culture that promotes collaboration and celebration. We value our team members' unique backgrounds, perspectives, and experiences and support and encourage all team members to share their ideas to help Waymo better serve the communities in which we operate. This role follows a hybrid work schedule and reports to the Director of Operations, Europe Lead You Will Transformational Leadership & Operations Vision: Define and drive the objectives for Spain's operational strategy; transform operational effectiveness by developing scalable teams, tools, and methods; own end-to-end fleet health, vehicle availability, efficiency, and daily/weekly operational cadences across Waymo’s Spain's operations. Holistic Safety Compliance and Accountability & Operational Resilience: Exercise end-to-end organizational accountability for safety standards, regulatory compliance (including autonomous vehicle operational permits and federal safety frameworks), and operational resilience, embedding a culture of safety and public trust across all Spanish sites and partner networks. Operational Scaling Playbook & Transformation: Architect and deploy a repeatable \"launch-to-scale\" operating framework and infrastructure blueprint across new cities in Spain; Workforce, Vendor & Partner Operations Ecosystem: Build, lead, and scale Waymo’s Spain operations workforce across partners; establish operational governance, training programs, and SLA accountability to drive safety, service quality, and productivity on the ground. Policy and Regulatory Partnership: support regulatory teams in multiple workstreams and effectively represent Waymo in high stake external meetings with government stakeholders policy teams. Cross-Functional Collaboration: Align Spain's regional operations with Global Product, Software/Hardware Engineering, Systems Safety, and Legal priorities; synthesize structured on-the-ground operational data (fleet reliability, failure modes, depot bottlenecks) so Engineering and Product teams can improve vehicle and platform performance. Executive Stewardship & People/Community Leadership: Oversee regional ride-hailing fleet supply execution to meet ride-hailing demand resource allocation, and budget to maximize long-term operational efficiency; actively nurture the regional and regional Operations talent talent pipeline, build and mentor high-performing leadership pipeline, and champion enterprise-wide operational citizenship. You Have Transformational Operational Leadership: 15+ years of experience leading large-scope, multi-facility operations, technology deployment, logistics, or transportation systems at an executive or senior program management level. Spain & European Market Entry in automotive or mobility industry: Proven track record of launching, scaling, and transforming complex operations within Spain, demonstrating experience working closely with local labor law aspects, municipal infrast",
    "criteria": {}
@@ -1321,7 +1328,8 @@
    "url": "https://www.linkedin.com/jobs/view/4493437501",
    "first_seen": "2026-12-17T18:43:23+00:00",
    "searches": [
-    "GTM engineer@Spain"
+    "GTM engineer@Spain",
+    "revenue operations@Madrid, Community of Madrid, Spain"
    ],
    "description": "Make is the platform to manage all your automations and AI agents in one visual landscape – for teams driving business impact without relying on developers. Part of Celonis, a global leader in process intelligence recognized on the Forbes Cloud 100 for seven consecutive years, we're headquartered in Prague, Czechia, with hubs in Madrid, Munich, Raleigh, and Pristina, and teams across the UK, France, India, and the Netherlands, among other locations. The Team The Solution Operations & Value Excellence team is a core, strategic function within Make's global Commercial Ops Organization. Our mission is to build a world-class, AI-led revenue operations engine — one that uses AI throughout to increase revenue per seller, eliminate administrative overhead, and give every rep and manager the tools they need to win consistently. This role reports to the Manager of Solution Operations. The Role We are seeking a GTM Engineer to work as the technical backbone of our RevOps team. This is a hands-on, high-impact role for someone who thinks in systems, builds in Clay and Make, and gets energized by connecting technical work directly to sales outcomes. You will own the AI and automation infrastructure that powers our entire GTM motion — from end-to-end data enrichment pipelines and AI-driven outreach personalization to sales coaching agents, forecasting tools, and the internal toolbox that lets the Revenue Programs team ship faster. Unlike roles focused solely on data or process, you will be both the architect and the builder: designing systems that work at scale, then executing them with precision. This role is for someone who takes full ownership of their initiatives and measures success not by what was launched, but by what was adopted and what moved the business. Key Areas of Responsibility Data Enrichment & CRM Data Quality Full ownership of the data enrichment lifecycle within Salesforce and Snowflake. You will architect and maintain end-to-end pipelines, utilizing Clay and AI, while managing campaign operations, credit budgeting, and re-enrichment logic. A critical component involves partnering with cross-functional teams like RevOps and Data to audit data accuracy, resolve field-level conflicts, and ensure Salesforce remains reliable for reporting and analytics. AI Agent Development & Automation Responsibility for engineering the team's AI ecosystem, ranging from building sales-specific tools like call scorecards and forecasting automations to managing the personalization infrastructure that drives outreach. A major focus is maintaining the \"Revenue Programs MCP Toolbox\", a library of reusable AI tools and Make scenarios, to accelerate the wider team's delivery. You will also oversee the critical context infrastructure (version control and governance) that powers these agents and serve as the technical lead across all revenue programs. Sales Efficiency & AI Adoption Responsibility for driving sales efficiency by ensuring the adoption of your AI tools, leading their implementation with sales leadership, automating repetitive tasks, and continuously monitoring their performance using data. Cross-Functional Collaboration & Program Management Lead high-impact, cross-functional initiatives from concept to adoption, focusing on tangible business outcomes rather than just delivery. You will provide technical support to program managers, proactively manage risks and architectural blockers for leadership, and adhere to a quarterly requirement to build automations for both personal and organizational efficiency Requirements 3+ years of experience in Revenue/Sales Operations, GTM Engineering, or a technical RevOps role within a B2B SaaS company. Deep technical knowledge in Clay, automation tools like Make (or comparable no-code/low-code automation platforms such as Zapier or n8n) and Salesforce. Hands-on familiarity with the modern GTM stack: SalesLoft (or Outreach), ZoomInfo, Qualified, Snowflake, and sales engagement platforms. Demonstrated ex",
    "criteria": {}
@@ -1371,7 +1379,9 @@
    "url": "https://www.linkedin.com/jobs/view/4502444368",
    "first_seen": "2026-12-17T18:43:23+00:00",
    "searches": [
-    "sales operations@Spain"
+    "sales operations@Spain",
+    "head of operations@Madrid, Community of Madrid, Spain",
+    "revenue operations@Madrid, Community of Madrid, Spain"
    ],
    "description": "About the Role: As a Director of Sales Operations , you will provide leadership to senior managers and high-level professionals, holding primary responsibility for the performance and results of the Sales Operations area. Your role is crucial in shaping strategic initiatives that drive operational efficiency and alignment with business goals. You will develop and implement comprehensive sales processes, support systems, and compensation programs to ensure the success and motivation of our sales force. Your leadership will be instrumental in achieving organizational excellence and growth. Responsibilities: Lead and manage senior managers and high-level sales operations professionals. Hold primary responsibility for the performance and results of the Sales Operations division. Drive strategic initiatives to enhance sales force efficiency and operational excellence. Develop and implement comprehensive sales processes and support systems. Oversee and innovate complex compensation programs for the sales team. Provide high-level leadership in data analysis and performance optimization. Ensure alignment of operational strategies with organizational business objectives. Lead high-level trend analysis and strategic insight generation. Ensure effectiveness and enhancement of sales information systems. Foster a culture of continuous improvement and excellence within the Sales Operations function. Skills Required: Executive Leadership: Exceptional leadership skills to manage senior managers and high-level professionals. Strategic Vision: Ability to drive strategic initiatives and align them with business objectives. Complex Data Analysis: Expertise in analyzing complex data to derive strategic insights. Advanced Sales Systems Integration: Proficiency in integrating and optimizing sales software and CRM systems. Comprehensive Compensation Strategy: Mastery in creating and managing intricate compensation programs. Operational Excellence: Ability to drive continuous improvement and operational excellence. Organizational Alignment: Skills in aligning Sales Operations functions with larger business goals. Executive Communication: Superior communication skills for executive-level interactions and decision-making. QUALIFICATIONS: Education: Bachelor’s degree from an accredited college or university Experience: 10+ years in Sales Operations/RevOps or related roles, 5+ years of experience leading and developing high-performing teams. Our Interview Practices To maintain a fair and genuine hiring process, we kindly ask that all candidates participate in interviews without the assistance of AI tools or external prompts. Our interview process is designed to assess your individual skills, experiences, and communication style. We value authenticity and want to ensure we’re getting to know you—not a digital assistant. To help maintain this integrity, we ask to remove virtual backgrounds and include in-person interviews in our hiring process. Please note that use of AI-generated responses or third-party support during interviews will be grounds for disqualification from the recruitment process. Applicants may be required to appear onsite at a Wolters Kluwer office as part of the recruitment process.",
    "criteria": {}
@@ -1838,6 +1848,78 @@
    "first_seen": "2026-12-17T22:53:45+00:00",
    "searches": [
     "product manager@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4501679986",
+   "title": "Senior Director - Performance Marketing (Remote)",
+   "company": "Puffy",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4501679986",
+   "first_seen": "2026-12-18T06:52:22+00:00",
+   "searches": [
+    "head of growth@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4503477823",
+   "title": "Ecommerce Director",
+   "company": "Duarte&Ayala Executive Search",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4503477823",
+   "first_seen": "2026-12-18T06:52:22+00:00",
+   "searches": [
+    "head of growth@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4502015296",
+   "title": "Senior Manager Pricing",
+   "company": "BNP Paribas Cardif",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4502015296",
+   "first_seen": "2026-12-18T06:52:22+00:00",
+   "searches": [
+    "pricing@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4502362055",
+   "title": "Pricing Associate Principal, Google Cloud",
+   "company": "Google",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4502362055",
+   "first_seen": "2026-12-18T06:52:22+00:00",
+   "searches": [
+    "pricing@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4502414665",
+   "title": "Associate Director Market Access, Rare Disease",
+   "company": "Shionogi Europe",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4502414665",
+   "first_seen": "2026-12-18T06:52:22+00:00",
+   "searches": [
+    "pricing@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4502464595",
+   "title": "Director Operaciones (Contact Center)",
+   "company": "Villarroel & Hunter",
+   "location": "Community of Madrid, Spain",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4502464595",
+   "first_seen": "2026-12-18T06:52:22+00:00",
+   "searches": [
+    "head of operations@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -5437,17 +5519,28 @@
    "remote": true
   },
   {
-   "id": "4502629134",
-   "title": "Regente de Farmacia Supernumerario Pereira",
-   "company": "Medipiel",
-   "location": "Pereira, Risaralda, Colombia",
-   "date": "2026-12-15",
-   "url": "https://www.linkedin.com/jobs/view/4502629134",
-   "first_seen": "2026-12-15T06:42:06+00:00",
+   "id": "4494184994",
+   "title": "Business Applications Specialist (Order to Cash)",
+   "company": "Pleo",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4494184994",
+   "first_seen": "2026-12-18T06:52:22+00:00",
    "searches": [
-    "head of@Armenia [remote]"
-   ],
-   "remote": true
+    "revenue operations@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4501897899",
+   "title": "Account & Optimization Manager",
+   "company": "Mize",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501897899",
+   "first_seen": "2026-12-18T06:52:22+00:00",
+   "searches": [
+    "revenue operations@Madrid, Community of Madrid, Spain"
+   ]
   },
   {
    "id": "4500380952",
@@ -8878,7 +8971,8 @@
    "first_seen": "2026-12-16T08:40:16+00:00",
    "searches": [
     "business operations@Spain",
-    "head of operations@Madrid, Community of Madrid, Spain"
+    "head of operations@Madrid, Community of Madrid, Spain",
+    "strategy and operations@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -9933,282 +10027,15 @@
    ]
   },
   {
-   "id": "4466214223",
-   "title": "Head of Programmatic",
-   "company": "Soft2Bet",
-   "location": "Limassol, Cyprus",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4466214223",
-   "first_seen": "2026-12-15T06:42:06+00:00",
+   "id": "4502689935",
+   "title": "Responsable de Pricing y Operaciones",
+   "company": "Catenon",
+   "location": "Leganés, Community of Madrid, Spain",
+   "date": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502689935",
+   "first_seen": "2026-12-18T06:52:22+00:00",
    "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499970265",
-   "title": "Head of Global Marketing",
-   "company": "HR Lab LTD",
-   "location": "Limassol, Cyprus",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4499970265",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500976278",
-   "title": "Financial Controller",
-   "company": "Tech Spectrum AI Solutions",
-   "location": "Cyprus",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4500976278",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500328272",
-   "title": "Head of Growth",
-   "company": "SerlinoLab",
-   "location": "Cyprus",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4500328272",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500982047",
-   "title": "Senior Logistics Manager",
-   "company": "Tech Spectrum AI Solutions",
-   "location": "Cyprus",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4500982047",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4501980866",
-   "title": "Group Financial Controller",
-   "company": "Axia Search",
-   "location": "Nicosia, Cyprus",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4501980866",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4452598341",
-   "title": "Gelirler ve Krediler Sorumlusu",
-   "company": "Concorde Luxury Resort",
-   "location": "İskele Belediyesi, Famagusta, Cyprus",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4452598341",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4501389280",
-   "title": "HV Electrical Engineering Lead (High Voltage | Electrical Systems | Maintenance & Projects)",
-   "company": "Antal International",
-   "location": "Limassol, Cyprus",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4501389280",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "head of@Cyprus [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4500354554",
-   "title": "CAPITAN DE EVENTOS",
-   "company": "GHL",
-   "location": "Pereira, Risaralda, Colombia",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4500354554",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "head of@Armenia [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4502232745",
-   "title": "Ingeniero Civil de Obra",
-   "company": "SICEM Ingenieros S.A.S.",
-   "location": "Pereira, Risaralda, Colombia",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4502232745",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "head of@Armenia [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499999714",
-   "title": "Account Manager de Operaciones de Cobranza",
-   "company": "Organízate",
-   "location": "Pereira, Risaralda, Colombia",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4499999714",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "head of@Armenia [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4502225048",
-   "title": "Coordinador Comercial de Libranza",
-   "company": "MISSION S.A.S.",
-   "location": "Pereira, Risaralda, Colombia",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4502225048",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "head of@Armenia [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4496276922",
-   "title": "Strategy & Operations",
-   "company": "Huspy",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4496276922",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "business operations@Spain",
-    "chief of staff@Spain",
-    "founder associate@Spain",
-    "strategy and operations@Madrid, Community of Madrid, Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4501997128",
-   "title": "Director/a de Operaciones | Ingeniería Industrial, Logística y Procesos",
-   "company": "Grupo Crit",
-   "location": "Alcantarilla, Región de Murcia, Spain",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4501997128",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "business operations@Spain",
-    "chief operating officer@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4501939048",
-   "title": "Business Operations Manager",
-   "company": "Shenzhen EVAT MASTER Technology Co., Ltd",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4501939048",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "business operations@Spain"
-   ]
-  },
-  {
-   "id": "4499997473",
-   "title": "Director de Operaciones",
-   "company": "Michael Page",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4499997473",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "business operations@Spain",
-    "chief operating officer@Spain [remote]",
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "head of operations@Barcelona, Catalonia, Spain"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4501966977",
-   "title": "BUSINESS & OPERATIONS MANAGER",
-   "company": "Solo Talento | RH Soluciones",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4501966977",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "business operations@Spain",
-    "strategy and operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4483116710",
-   "title": "Insurance Operations Manager",
-   "company": "InsurCEO",
-   "location": "Greater Palma de Mallorca Metropolitan Area",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4483116710",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "business operations@Spain"
-   ]
-  },
-  {
-   "id": "4502208235",
-   "title": "Strategic & Organizational Effectivenss Specialist",
-   "company": "Roche",
-   "location": "Sant Cugat del Vallès, Catalonia, Spain",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4502208235",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "business operations@Spain",
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4502216895",
-   "title": "Supply Chain Manager, ROCaaS Intermodal Strategy",
-   "company": "Amazon",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4502216895",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "business operations@Spain",
-    "strategy and operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4499991890",
-   "title": "Hospital Manager: AniCura Valencia Sur",
-   "company": "AniCura",
-   "location": "Silla, Valencian Community, Spain",
-   "date": "2026-12-14",
-   "url": "https://www.linkedin.com/jobs/view/4499991890",
-   "first_seen": "2026-12-15T06:42:06+00:00",
-   "searches": [
-    "business operations@Spain",
-    "associate general manager@Spain"
+    "pricing@Madrid, Community of Madrid, Spain"
    ]
   },
   {
