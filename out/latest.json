@@ -1,22 +1,13 @@
 {
- "generated_utc": "2026-12-18T16:15:20+00:00",
+ "generated_utc": "2026-12-18T18:40:20+00:00",
  "jobage_days": 3,
- "stopped": "",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=pricing&location=Barcelona%2C+Catalonia%2C+Spain&f_TPR=r259200&start=0; saved what was collected",
  "searches_this_run": {
-  "head of monetization@Spain [remote]": 10,
-  "head of growth@Spain [remote]": 10,
-  "growth product manager@Spain [remote]": 10,
-  "chief product officer@Spain [remote]": 10,
-  "founding team@Spain [remote]": 10,
-  "chief operating officer@Spain [remote]": 10,
-  "VP sales@Spain [remote]": 10,
-  "launch manager@Spain [remote]": 10,
-  "product manager@Barcelona, Catalonia, Spain": 20,
-  "strategy and operations@Barcelona, Catalonia, Spain": 20,
-  "head of operations@Barcelona, Catalonia, Spain": 10,
-  "head of product@Barcelona, Catalonia, Spain": 10
+  "head of sales@Barcelona, Catalonia, Spain": 10,
+  "head of growth@Barcelona, Catalonia, Spain": 10,
+  "general manager@Barcelona, Catalonia, Spain": 10
  },
- "next_search": 26,
+ "next_search": 29,
  "jobs": [
   {
    "id": "4502085102",
@@ -492,7 +483,8 @@
    "first_seen": "2026-12-18T14:40:20+00:00",
    "searches": [
     "business unit director@Spain",
-    "head of operations@Barcelona, Catalonia, Spain"
+    "head of operations@Barcelona, Catalonia, Spain",
+    "general manager@Barcelona, Catalonia, Spain"
    ],
    "description": "Overview We are looking for a Business Unit Lead – Food Ventures to drive the launch, execution, and expansion of innovative food business models within a designated territory. This role combines the agility of a startup environment with the scale and resources of a global organization.As the territory lead, you will act as the single-threaded owner of the business, leading everything from market entry and operational setup to commercial growth and financial performance. You will work at the intersection of strategy, operations, and innovation, transforming bold ideas into scalable, profitable ventures.This is a high-impact leadership opportunity for someone who thrives in fast-paced environments, embraces ambiguity, and is passionate about building new businesses. Responsibilities About us PepsiCo Food Ventures takes PepsiCo beyond snacks and into meals, with restaurant and delivery concepts built on brands people already love, such as [Doritos Loaded]. We work like a start-up, backed by one of the world's largest food companies. The role You own the venture business in your territory, from strategy down to the shop floor. You decide where the business goes, make it profitable and scale it. You also stay close enough to the detail to know why every number moves. Scope Reports to: Director, Venture Platform (Global) Owns: the territory P&L, run-rate target and growth plan Leads: the cross-functional team in the territory (Operations, Supply, Marketing, Finance, QA, Legal, HR), mostly through influence in a matrix What You'll Do Set the direction Build the territory strategy: where to play, with which concepts, channels and sites, and in what order Once the model is proven, make the case to scale and lead the roll-out Run the business, hands-on Own revenue, margin and unit economics, and know them by site, platform and product Spend time in the field every week: on the platforms, in the kitchens, with partners and customers Find the root cause of every significant change and act on it Deliver Launch on time, fully operational and within cost guardrails Fix whatever holds back unit economics, without waiting to be asked Get the cross-functional team behind one plan, and escalate only with a proposed fix Autonomy You have real decision rights over menu, pricing, promotions, marketing spend and local partners, within clear brand and margin guardrails. Decisions on expansion and major investments are taken with the global team. How You Operate Every update answers four questions: What happened? Why? So what? Now what? We value short, sharp updates over long reports, and decisions over descriptions. Success in year one Territory run rate and margin on target A clear, prioritised growth plan, approved and delivered Problems raised by you, with a fix, before anyone asks Decisions taken in the territory, not escalated Why join Build a new business from the ground up, inside PepsiCo Full P&L ownership and real autonomy from day one A small, senior, entrepreneurial team with global reach and resources Qualifications What you bring 8–15 years in business unit leadership, commercial or multi-site operations, with full P&L ownership Experience building or scaling a new business model, ideally in food service, restaurants or delivery A strategic thinker who still does the analysis and visits the sites Able to lead through influence in a matrix Decides fast with incomplete data, and changes course when the data says so Fluent Business Level English needed Compensation and Benefits: The expected starting compensation range for this position is 62,600 EUR annually (gross). Location, confirmed job-related skills, experience, and education will be considered in setting actual starting salary. This role is eligible for an annual bonus of 10% of annual salary, based on performance and eligibility. In addition to salary, PepsiCo offers a comprehensive benefits package to support our employees and their families, subject to elections and eligibility.",
    "criteria": {}
@@ -990,7 +982,8 @@
    "first_seen": "2026-12-18T16:15:20+00:00",
    "searches": [
     "strategy and operations@Barcelona, Catalonia, Spain",
-    "head of operations@Barcelona, Catalonia, Spain"
+    "head of operations@Barcelona, Catalonia, Spain",
+    "general manager@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -1002,7 +995,8 @@
    "url": "https://www.linkedin.com/jobs/view/4493835654",
    "first_seen": "2026-12-18T16:15:20+00:00",
    "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain"
+    "strategy and operations@Barcelona, Catalonia, Spain",
+    "head of growth@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -1039,6 +1033,42 @@
    "first_seen": "2026-12-18T16:15:20+00:00",
    "searches": [
     "head of product@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4501973516",
+   "title": "Director/a Comercial – Business Development | Sector Logístico",
+   "company": "Anem Advanced Logistics",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-18",
+   "url": "https://www.linkedin.com/jobs/view/4501973516",
+   "first_seen": "2026-12-18T18:40:20+00:00",
+   "searches": [
+    "head of sales@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4502516883",
+   "title": "Sales Manager Spain - Canal DIY/Mass Market",
+   "company": "Michael Page",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-18",
+   "url": "https://www.linkedin.com/jobs/view/4502516883",
+   "first_seen": "2026-12-18T18:40:20+00:00",
+   "searches": [
+    "head of sales@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4502941920",
+   "title": "Vice President of Clinical Operations",
+   "company": "Impress",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-18",
+   "url": "https://www.linkedin.com/jobs/view/4502941920",
+   "first_seen": "2026-12-18T18:40:20+00:00",
+   "searches": [
+    "general manager@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -2455,7 +2485,8 @@
    "url": "https://www.linkedin.com/jobs/view/4502488144",
    "first_seen": "2026-12-17T22:53:45+00:00",
    "searches": [
-    "sales strategy@Spain"
+    "sales strategy@Spain",
+    "head of sales@Barcelona, Catalonia, Spain"
    ],
    "description": "Lidera la estrategia comercial de uno de los hoteles de referencia para eventos y segmento corporativo en Barcelona En Hyatt Regency Barcelona Tower , buscamos un/a Director/a Comercial con visión estratégica, capacidad de liderazgo y una sólida orientación a resultados para impulsar el crecimiento de ingresos, fortalecer nuestro posicionamiento en el mercado y liderar la estrategia de ventas de uno de los hoteles más emblemáticos de la ciudad. Esta posición es clave para maximizar el rendimiento comercial en los segmentos Corporate, MICE, Groups, Events y Leisure , trabajando de forma transversal con Revenue Management, Marketing y Operaciones. Si cuentas con experiencia liderando equipos comerciales en hoteles de gran volumen y te apasiona el desarrollo de negocio, queremos conocerte. ¿Cuál será tu misión? Diseñar, liderar y ejecutar la estrategia comercial del hotel para maximizar ingresos, market share y rentabilidad, garantizando el cumplimiento de los objetivos de negocio y fortaleciendo la presencia de la marca en mercados nacionales e internacionales. Responsabilidades principales Estrategia Comercial y Business Development Diseñar e implementar el Plan Comercial anual alineado con los objetivos estratégicos del hotel. Identificar oportunidades de negocio, nuevos mercados y segmentos de crecimiento. Analizar tendencias de mercado, demanda, competencia y comportamiento del cliente. Desarrollar estrategias comerciales que impulsen ingresos y cuota de mercado. Liderar iniciativas de captación y fidelización de clientes clave. Ventas y Desarrollo de Cuentas Liderar la estrategia de ventas nacional e internacional. Gestionar y desarrollar relaciones con cuentas corporativas, agencias, DMCs, OTAs, tour operadores y partners estratégicos. Negociar acuerdos comerciales y contratos con clientes de alto valor. Supervisar el pipeline comercial, conversión de oportunidades y rendimiento del equipo. Impulsar el crecimiento de nuevas cuentas y mercados. MICE, Eventos y Grupos Definir e impulsar la estrategia comercial para Meetings, Incentives, Conferences & Exhibitions (MICE). Potenciar la captación de congresos, convenciones, reuniones y eventos corporativos. Consolidar relaciones con agencias especializadas y organizadores de eventos. Maximizar la comercialización de espacios y salones para eventos. Revenue Management y Distribución Trabajar conjuntamente con Revenue Management para optimizar ADR, RevPAR, ocupación y rentabilidad. Participar activamente en la estrategia de pricing y distribución. Analizar el mix de negocio y rentabilidad por segmento y canal. Identificar oportunidades de mejora en canales directos e indirectos. Marketing y Posicionamiento Colaborar con Marketing en el desarrollo de campañas comerciales y acciones de generación de demanda. Garantizar la coherencia entre la propuesta de valor, posicionamiento y estrategia comercial. Impulsar la notoriedad de la marca en mercados estratégicos. Liderazgo de Equipos Liderar, desarrollar y motivar al equipo comercial. Definir objetivos, realizar seguimiento de KPIs y promover una cultura de alto rendimiento. Detectar oportunidades de desarrollo y formación del equipo. Favorecer la colaboración entre Ventas, Marketing, Revenue y Operaciones. Análisis y Reporting Elaborar forecasts, presupuestos e informes comerciales para la Dirección General. Monitorizar indicadores clave de negocio y rentabilidad. Analizar producción, pickup, pipeline, conversión, market share y evolución de cuentas estratégicas. Apoyar la toma de decisiones mediante análisis de datos y benchmarking. ¿Qué buscamos? Requisitos imprescindibles ✅ Titulación universitaria en ADE, Turismo, Económicas, Marketing, Ingeniería o similar. ✅ Experiencia mínima de 5 años liderando equipos comerciales en hoteles de gran volumen o compañías del sector hospitality. ✅ Experiencia demostrable en: Hotel Sales Business Development Corporate Sales MICE Sales Revenue Strategy Account Management Hospitality Management ✅ Ni",
    "criteria": {}
@@ -3972,7 +4003,8 @@
    "searches": [
     "head of growth@European Union [remote]",
     "head of monetization@Spain [remote]",
-    "head of growth@Spain [remote]"
+    "head of growth@Spain [remote]",
+    "head of growth@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -4737,6 +4769,30 @@
    "searches": [
     "strategy and operations@Barcelona, Catalonia, Spain",
     "head of operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4503729940",
+   "title": "STORE MANAGER - ILLA KIDS",
+   "company": "MANGO",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4503729940",
+   "first_seen": "2026-12-18T18:40:20+00:00",
+   "searches": [
+    "general manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4503722549",
+   "title": "Responsable de Tienda Retail Alimentario",
+   "company": "Paul Marlex",
+   "location": "Masquefa, Catalonia, Spain",
+   "date": "2026-12-17",
+   "url": "https://www.linkedin.com/jobs/view/4503722549",
+   "first_seen": "2026-12-18T18:40:20+00:00",
+   "searches": [
+    "general manager@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -8094,7 +8150,8 @@
    "first_seen": "2026-12-17T14:40:16+00:00",
    "searches": [
     "strategy and operations@Barcelona, Catalonia, Spain",
-    "sales director@Barcelona, Catalonia, Spain"
+    "sales director@Barcelona, Catalonia, Spain",
+    "head of growth@Barcelona, Catalonia, Spain"
    ]
   },
   {
