@@ -1,22 +1,22 @@
 {
- "generated_utc": "2026-12-21T10:40:20+00:00",
+ "generated_utc": "2026-12-21T10:53:34+00:00",
  "jobage_days": 3,
- "stopped": "",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4502847382; saved what was collected",
  "searches_this_run": {
-  "product manager@Georgia [remote]": 10,
-  "product manager@Serbia [remote]": 10,
-  "product manager@Cyprus [remote]": 10,
-  "product manager@Uzbekistan [remote]": 2,
-  "head of@Kazakhstan [remote]": 10,
-  "head of@Cyprus [remote]": 10,
-  "head of@Armenia [remote]": 5,
-  "business operations@Spain": 20,
-  "commercial director@Spain": 20,
-  "business unit director@Spain": 20,
-  "growth lead@Spain": 10,
-  "fintech product manager@Spain": 10
+  "commercial excellence@Spain": 10,
+  "GTM transformation@Spain": 10,
+  "general manager@Spain": 10,
+  "head of revenue operations@Spain": 10,
+  "country manager@Spain": 10,
+  "senior product manager@Spain [remote]": 20,
+  "head of product@Spain [remote]": 10,
+  "product lead@Spain [remote]": 10,
+  "pricing@Spain [remote]": 10,
+  "head of monetization@Spain [remote]": 10,
+  "head of growth@Spain [remote]": 10,
+  "growth product manager@Spain [remote]": 10
  },
- "next_search": 5,
+ "next_search": 17,
  "jobs": [
   {
    "id": "4504557679",
@@ -594,7 +594,9 @@
    "first_seen": "2026-12-21T10:40:20+00:00",
    "searches": [
     "business operations@Spain",
-    "business unit director@Spain"
+    "business unit director@Spain",
+    "general manager@Spain",
+    "country manager@Spain"
    ],
    "description": "GERENTE | DIRECCIÓN GENERAL INDUSTRIAL Ubicación: Gipuzkoa Desde Hays estamos seleccionando un/a Gerente para una compañía industrial ubicada en Gipuzkoa, que busca incorporar un perfil con visión estratégica, orientación a negocio y capacidad de liderazgo para impulsar su crecimiento y consolidación en el mercado. Principales funciones y responsabilidades Definir e implementar la estrategia global de la compañía, garantizando su crecimiento sostenible y rentabilidad. Asumir la gestión integral de la cuenta de resultados (P&L), presupuestos, costes y márgenes. Liderar las diferentes áreas de negocio: Operaciones, Producción, Comercial, Compras, Finanzas y Recursos Humanos. Impulsar el desarrollo comercial, la captación de nuevas oportunidades y la expansión hacia mercados nacionales e internacionales. Supervisar la actividad industrial, optimizando procesos productivos, eficiencia operativa y cadena de suministro. Liderar equipos multidisciplinares, fomentando una cultura de mejora continua, innovación y orientación a resultados. Impulsar la digitalización, la innovación y la optimización de los procesos industriales. Requisitos del perfil Formación universitaria en Ingeniería Industrial, Administración y Dirección de Empresas (ADE) o similar. Se valorará formación complementaria en dirección y gestión empresarial. Experiencia consolidada en posiciones de Gerencia, Dirección de Planta o Dirección Comercial dentro de entornos industriales, preferiblemente vinculados al sector del packaging, cartón o artes gráficas. Sólidos conocimientos de gestión financiera, control de costes, procesos productivos y desarrollo de negocio. Experiencia en liderazgo de equipos, gestión de personas y relaciones laborales. Conocimientos de metodologías de mejora continua, Lean Manufacturing y sistemas ERP industriales. Nivel alto de inglés (C1). Se valorarán conocimientos de euskera y francés. Perfil estratégico, con capacidad de negociación, orientación a resultados y visión global de negocio. ¿Qué ofrecemos? Contratación indefinida. Posición de alta responsabilidad y autonomía en la gestión. Oportunidad de liderar el desarrollo estratégico y operativo de una compañía industrial. Proyecto estable con posibilidades de desarrollo profesional. Paquete retributivo competitivo, acorde con la experiencia aportada, incentivos y vehículo de empresa. ¿Te interesa esta oportunidad? Si cuentas con experiencia en dirección de negocios industriales y buscas asumir un nuevo reto profesional, estaremos encantados de conocer tu trayectoria. Inscríbete en la oferta o contacta directamente conmigo para conocer más detalles sobre el proyecto.",
    "criteria": {}
@@ -675,7 +677,10 @@
    "first_seen": "2026-12-21T10:40:20+00:00",
    "searches": [
     "commercial director@Spain",
-    "business unit director@Spain"
+    "business unit director@Spain",
+    "general manager@Spain",
+    "head of revenue operations@Spain",
+    "country manager@Spain"
    ],
    "description": "We are looking for an accomplished General Manager to lead our business in Spain. You will have full profit and loss responsibility for the country, setting the strategy and driving profitable growth across our business-to-business customer base. You will lead the local leadership team, build long-term customer relationships and make sure the operation runs efficiently, safely and in line with group standards. Key responsibilities Strategy and financial performance Own the country strategy, annual budget and business plan, with full P&L accountability. Deliver targets for revenue, margin, cash flow and cost control. Identify new market opportunities, partnerships and routes to growth. Commercial leadership Build and maintain senior relationships with key B2B customers, distributors and partners. Oversee pricing, contract negotiation and the sales pipeline to secure profitable, long-term business. Work closely with sales and marketing teams to turn customer insight into commercial plans. People and culture Lead, coach and develop the Spanish management team and wider workforce. Build a high-performance culture based on accountability, collaboration and engagement. Plan succession and attract strong talent to the business. Governance and compliance Ensure compliance with Spanish employment, tax, commercial and regulatory requirements. Provide clear, timely reporting to the regional and group leadership team. About you Proven track record as a General Manager, Managing Director or senior commercial leader with full P&L responsibility in a B2B environment. Strong commercial acumen, with experience of key account management, negotiation and growing profitable customer relationships. Experience leading and developing teams, with a clear, open and accountable leadership style. Strong financial skills, including budgeting, forecasting and performance management. Excellent communication and stakeholder management skills, comfortable engaging with senior customers and group leadership. Fluent Spanish and English Degree-level education in business, finance, engineering or a related field; an MBA is an advantage. Willingness to travel within Spain and occasionally internationally.",
    "criteria": {}
@@ -690,7 +695,9 @@
    "first_seen": "2026-12-21T10:40:20+00:00",
    "searches": [
     "commercial director@Spain"
-   ]
+   ],
+   "description": "Looking for We’re looking for a Head of Sales to lead Triple’s sales strategy, grow revenue and build a high-performing commercial team. This is a hands-on leadership role. You’ll work directly on strategic deals while building the team, processes and sales approach we need to scale internationally. About Triple Triple is building the intelligence layer for financial services. From our roots in merchant transaction data, we’ve expanded to solve one of the industry’s biggest challenges: payment disputes. We are deploying AI agents to fully automate this for top-tier card issuers. With $10M in funding and a global footprint spanning over 60 banks and fintechs, including Airwallex, Qonto, and Trade Republic, we are a fast-moving, experienced team. Join us to help shape the future of banking operations. What you will do Own sales performance across pipeline, forecasting and closed revenue Define and execute our sales strategy, prioritising markets, segments and accounts Lead, coach and grow the sales team, setting clear targets and helping people deliver Personally lead strategic enterprise deals with banks, issuers, acquirers and fintechs, from first conversation through procurement, security review and contract signature Build a repeatable outbound approach alongside the SDR and AE teams, while continuing to source opportunities yourself Establish clear sales processes, qualification criteria and reporting to improve visibility and conversion Work with the founders to refine pricing, positioning and the business case for Triple’s AI agents Build senior relationships across the banking and payments ecosystem Work closely with Partnerships to develop opportunities that accelerate distribution or shorten sales cycles Bring customer feedback into Product and Engineering to help shape what we build Represent Triple at industry events and strategic client meetings What you need Based in Madrid or able to work regularly from our Madrid office Fluent in English 7+ years of enterprise sales experience in banking technology, payments, fintech or a closely related space Experience leading and developing sales teams, with a track record of delivering revenue growth Strong experience selling into financial institutions; international experience is a plus An existing network across banking and payments A track record of personally closing complex enterprise deals, including opportunities you sourced yourself Strong understanding of how banks buy: long sales cycles, multiple stakeholders, procurement, security, compliance and legal Ability to build a sales strategy and translate it into clear priorities, targets and day-to-day execution Experience managing pipeline, forecasting accurately and coaching teams through complex deals Ability to sell to senior business stakeholders while being comfortable in technical conversations with product, engineering and architecture teams Good understanding of the payments ecosystem, including issuers, processors and card networks Experience in disputes, chargebacks or card operations is a strong plus High ownership, sound commercial judgement and a willingness to stay close to prospecting, customers and deals as the team grows Conditions Hybrid working, with an office in Madrid. Competitive salary and equity. Travel to client sites and industry events as needed. We are an AI-native company, and you will have access to the AI tools you need without usage limits. You’ll work closely with the founders, help build the commercial team and shape how the world’s largest banks run operations with AI. Join Triple and help us build the intelligence platform for banking operations. Please apply through LinkedIn.",
+   "criteria": {}
   },
   {
    "id": "4503653304",
@@ -714,7 +721,9 @@
    "first_seen": "2026-12-21T10:40:20+00:00",
    "searches": [
     "business unit director@Spain"
-   ]
+   ],
+   "description": "CEVA Logistics ofrece soluciones globales para la cadena de suministro conectando personas, productos y proveedores en todo el mundo. Con presencia en 170 países y más de 110.000 empleados distribuidos en más de 1.500 centros, estamos en camino de alcanzar nuestra visión: ser uno de los 5 principales operadores logísticos 3PL a nivel mundial. Creemos que nuestros empleados son la clave de nuestro éxito. Queremos involucrar y capacitar a nuestro equipo global y diverso para co-crear valor con nuestros clientes a través de nuestras soluciones en logística de contratos y transporte aéreo, marítimo, terrestre y de vehículos terminados. Es por eso que CEVA Logistics ofrece un entorno de trabajo dinámico y excepcional que fomenta el crecimiento personal, la innovación y la mejora continua. ¡Atrévete a crecer! Únete a CEVA Logistics y formarás parte de un equipo que valora la imaginación, fomenta la valentía y la ejemplaridad, y está comprometido con la excelencia en todo lo que hace. Únete a nuestra misión de dar forma al futuro de la logística global mientras nos convertimos en un líder mundial del sector. A medida que seguimos creciendo a un ritmo acelerado, ¿te atreves a crecer con nosotros? TU ROL ¿Te apasiona liderar la excelencia operativa, el control financiero y garantizar la satisfacción del cliente en una cuenta logística clave? ¿Te gustaría ser la figura estratégica que dirija las operaciones de almacén en nuestras instalaciones de Ontígola (Toledo) ? Si es así, tenemos la oportunidad perfecta para que te incorpores como Contract Manager en CEVA Logistics. ¿QUÉ VAS A HACER? Como máximo/a responsable de la cuenta, asumirás la dirección integral de las operaciones de almacén, liderando un equipo de entre 50 y 250 colaboradores (con un reporte directo de 5 a 10 responsables) y garantizando el rendimiento económico del contrato: • Supervisión y liderazgo operativo (360º): Dirigir la actividad diaria de la operativa, garantizando la continuidad del servicio y liderando a la estructura de mandos intermedios (Jefes de Operaciones, Jefes de Turno, Capataces/Team Leaders) y personal operativo. • Control financiero directo del P&L: Gestionar la cuenta de explotación del contrato, supervisando costes, identificación de ahorros, margen financiero y cumplimiento de objetivos económicos. • Interlocución ejecutiva con cliente: Actuar como el punto de contacto principal para la presentación periódica de indicadores clave (KPIs), reuniones de seguimiento y negociaciones ejecutivas. • Planificación de recursos: Diseñar la planificación estratégica de personal fijo y flexible (ETTs) para optimizar la productividad y adaptar la operativa a los picos de demanda. • Relaciones laborales y clima de equipo: Fomentar el desarrollo del talento interno y participar en la gestión de las relaciones laborales y negociaciones con el Comité de Empresa. ¿QUÉ BUSCAMOS? • Experiencia: Entre 3 y 5 años de trayectoria en puestos de idéntica responsabilidad (Contract Manager, Site Manager, Responsable de Operaciones) dentro del sector de la logística integral (Contract Logistics) o ámbito industrial. • Idiomas: Dominio del inglés a nivel avanzado con elevada fluidez verbal (requisito esencial para mantener videollamadas, reuniones continuas e interlocución directa con la cuenta internacional). • Gestión económica: Dominio técnico y responsabilidad demostrada en el control del P&L y seguimiento presupuestario. • Formación: Titulación Universitaria en ADE, Ingeniería en Organización Industrial o similar. Valorable posgrado o máster especializado en Cadena de Suministro (Supply Chain). • Competencias clave: Elevada capacidad analítica orientada al tratamiento de datos y resolución de problemas, liderazgo y desarrollo de equipos, visión estratégica orientada al cliente y capacidad de negociación. ¿QUÉ TENEMOS PARA OFRECERTE? Con una auténtica cultura de reconocimiento, queremos que nuestros empleados crezcan, se desarrollen y sean parte de nuestro recorrido: • Est",
+   "criteria": {}
   },
   {
    "id": "4504566690",
@@ -727,6 +736,160 @@
    "searches": [
     "growth lead@Spain"
    ]
+  },
+  {
+   "id": "4502884094",
+   "title": "Business Performance Senior Manager",
+   "company": "Fever",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4502884094",
+   "first_seen": "2026-12-21T10:53:34+00:00",
+   "searches": [
+    "commercial excellence@Spain",
+    "head of revenue operations@Spain",
+    "head of monetization@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4504580407",
+   "title": "Product Marketing Manager (área económico-financiera)",
+   "company": "Berger-Levrault",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4504580407",
+   "first_seen": "2026-12-21T10:53:34+00:00",
+   "searches": [
+    "GTM transformation@Spain"
+   ],
+   "description": "Información general Product Marketing Manager (área económico-financiera) 🌎 Madrid , ESPAÑA 👉 Teletrabajo : bajo la política de Berger-Levrault España 💸 Remuneración anual bruta: Fijo : 48000 - 52000 € Variable : 10000-15000 Tipo de contrato : CONTRATO INDEFINIDO Tiempo de trabajo : A tiempo completo BERGER-LEVRAULT: TU FUTURO ESTÁ CON NOSOTROS Berger-Levrault es una compañía internacional de software con sede en Francia, al servicio de las administraciones locales, los centros sanitarios, el mundo de la educación y la industria. El Grupo tiene oficinas en Europa, Marruecos y Canadá y cuenta con 40.000 clientes en los 5 continentes. Berger-Levrault es el proveedor líder de soluciones de gestión para la Gestión Financiera y la Gestión de Recursos Humanos en el sector público en Francia y España, así como el líder europeo en soluciones de gestión de mantenimiento. Berger-Levrault es un socio local sólido y duradero, que trabaja con sus clientes y partners para hacer que el mundo sea más sencillo y confiable gracias a un entorno digital seguro y accesible para todos. Comprometidos con la transformación digital responsable, los 2.000 empleados de Berger-Levrault trabajan a diario para responder a los retos sociales, económicos y medioambientales de sus clientes mediante la creación de soluciones digitales de confianza. https://www.berger-levrault.com 🎥 ¿Tienes curiosidad por saber más sobre nosotros? Pulsa aquí . ¿CUÁLES SERÁN TUS FUNCIONES? 🤩 Hay productos que se venden solos. Y hay productos que gestionan la contabilidad, el presupuesto y la tesorería de toda una administración pública . Estos últimos necesitan a alguien que sepa contar por qué importan. Buscamos un/a Product Marketing Manager que se encargue de definir, posicionar y poner en valor nuestras soluciones del ámbito financiero del sector público. Serás el puente entre producto, mercado y clientes institucionales. Tu trabajo será que cada solución tenga una propuesta de valor clara, diferenciada y relevante para las administraciones públicas. Es un puesto con visibilidad, con voz en la estrategia y con impacto directo en cómo nos ven nuestros clientes y en cómo vende nuestro equipo comercial. Tus funciones serán las siguientes: 🔎 Entender el mercado a fondo Investigar el mercado B2G y las tendencias del sector público. Analizar competidores, precios y oportunidades de crecimiento. Definir y mantener actualizada la propuesta de valor y el posicionamiento de nuestras soluciones financieras. 🎯 Diseñar la estrategia de marketing de producto Definir mensajes y argumentarios que comuniquen el valor del producto a cada público: comercial, clientes e institucional. Colaborar con los equipos de Producto, Ventas y Marketing en el diseño de campañas, contenidos y materiales de apoyo comercial. Alinear el discurso de producto con los objetivos de negocio y la estrategia de la compañía. 🤝 Poner el producto en manos de ventas Crear materiales de apoyo: presentaciones, fichas de producto, comparativas y casos de uso. Formar y acompañar a los equipos comerciales para garantizar un mensaje coherente y orientado a valor. Recoger el feedback del mercado y de los clientes para ajustar mensajes y detectar nuevas oportunidades. 📊 Medir, aprender y mejorar Medir el rendimiento de las acciones de marketing de producto: adopción, retención y satisfacción. Identificar mejoras en la oferta y en la experiencia de cliente. Aportar insights de mercado y competencia a la planificación estratégica de producto. ¿QUÉ BUSCAMOS? 🤭 Titulación en Marketing, ADE, Economía o similar. Mínimo 5 o 6 años de experiencia en funciones de Product Marketing o Gestión de Producto en entorno SaaS, preferiblemente en entornos B2B o B2G. Experiencia en software SaaS. Buen nivel de inglés. Capacidad para investigar y analizar mercados, competidores y precios, y convertir los datos en decisiones. Habilidad para contar historias de producto claras y diferenciadas, adaptadas a públicos distintos (comerciales, clientes, in",
+   "criteria": {}
+  },
+  {
+   "id": "4504573492",
+   "title": "Gerente de Supermercado Madrid",
+   "company": "Carrefour España",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4504573492",
+   "first_seen": "2026-12-21T10:53:34+00:00",
+   "searches": [
+    "general manager@Spain"
+   ],
+   "description": "Somos un equipo apasionado por el Cliente, siempre con ganas de ofrecerle la mejor experiencia de compra. Nos gusta aprender, crecer profesionalmente y desarrollar a nuestros equipos. Somos líderes en el sector retail y tenemos supermercados en todo el territorio nacional. Como GERENTE, te responsabilizarás de: - Dirigir tu tienda garantizando la estrategia comercial de la Compañía para alcanzar los objetivos de ventas, rentabilidad y servicios fijados, liderando un equipo humano motivado y dinámico. Para ello: - Asegurarás y vigilarás el cumplimiento de la política comercial (implantaciones, acciones, eventos, teatralización de las mismas y presencia del surtido). - Analizarás y realizarás seguimiento del cumplimiento de las previsiones de la tienda respecto a los criterios establecidos, proponiendo los planes de acción necesarios para la corrección de desviaciones. - Atenderás la respuesta a las sugerencias y reclamaciones de los clientes realizando un seguimiento continuado de las mismas, con las herramientas e indicadores establecidos para tal fin. - Serás el Animador/a de tu equipo, garantizando un buen clima dentro de la tienda, fomentando la opinión e iniciativa individual del equipo y asegurando dentro de las secciones una comunicación regular y eficaz. Si tienes: - Pasión por el Cliente - Experiencia profesional previa en puestos de responsabilidad en Atención al Cliente/ Sector Retail - Movilidad geográfica, con disponibilidad de movilidad entre tiendas en la Comunidad de Madrid. - Capacidad analítica y visión estratégica para garantizar la cuenta de resultados - Capacidad de liderazgo para gestionar un equipo de colaboradores -Ambición por desarrollarte profesionalmente en comercio Qué podemos ofrecerte La oportunidad de crecer y desarrollarte profesionalmente, gracias a que somos una compañía en constante expansión y evolución. Formar parte de una multinacional que apuesta por el uso de las últimas tecnologías, te permitirá trabajar en diversos proyectos y estar en continua formación. Un salario competitivo en el mercado, junto con ventajas y beneficios para los colaboradores/as. Posibilidad de trabajar en un ambiente dinámico. Valoraremos todas las candidaturas interesadas y si eres la persona seleccionada para avanzar en el proceso, nos pondremos en contacto contigo para darte más detalles del puesto y conocer tu perfil. ¡Muchas gracias!",
+   "criteria": {}
+  },
+  {
+   "id": "4503631684",
+   "title": "SaaS Co-Founder / COO (100 % remote) (m/f/d)",
+   "company": "EWOR",
+   "location": "Málaga, Andalusia, Spain",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4503631684",
+   "first_seen": "2026-12-21T10:53:34+00:00",
+   "searches": [
+    "country manager@Spain"
+   ],
+   "description": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul Müller (founder Adjust, €1.2B exit) and Petter Made (founder SumUp, €8B) who are eager to support outlier personalities and serial entrepreneurs to build €1B+ companies. Our offer: A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to €500k in funding. 1:1 sparring with unicorn founders on a weekly basis Community: Access to the top 0.1% of founders, peers and investors Team building: Hiring top notch talent supported through our network (over 50,000 professionals) Distribution: Support in reaching product-market-fit and building up a sales force / marketing machine Funding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > €2M after our Grand Pitch) One of our fellows set a record for Europe’s largest pre-seed round by a first-time founder, securing a €12M pre-seed investment. Tasks You will own, build, and run your startup in fields such as SaaS You will embark on an extensive personal development journey crafted by unicorn founders and follow a fully customised programme enhancing your goal, time, and energy management You will receive support in hiring through our network to over 50,000 professionals and advice as well as best practices from serial entrepreneurs You will receive intensive coaching to make your startup ready to raise millions in funding You will iterate your product with us until having reached product-market-fit and receive support in building up a sales force or creating a marketing engine respectively Requirements You are based in Europe or the Americas or open to relocate You are willing to take full responsibility for your own startup and scale it to €100M+ in revenues You have excellent communication skills in the English language Join us and build a €1B+ company with us!",
+   "criteria": {}
+  },
+  {
+   "id": "4504575021",
+   "title": "SW CRM Product Owner Lead",
+   "company": "HP",
+   "location": "Sant Cugat del Vallès, Catalonia, Spain",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4504575021",
+   "first_seen": "2026-12-21T10:53:34+00:00",
+   "searches": [
+    "senior product manager@Spain [remote]",
+    "product lead@Spain [remote]"
+   ],
+   "remote": true,
+   "description": "Description - Job Summary: SW CRM Product Owner Lead is the Salesforce estate that HP software runs on — how an order becomes an opportunity, how an entitlement is recognized, how a renewal is quoted, and how a subscription is billed. Several funded programs change parts of it at the same time, and each one assumes the others behave. This role sits above the projects and owns the business outcome across the portfolio: what the programs are for, what is in and what is out, and what good looks like when an increment ships. The decisions carry across programs and across functions, not within a single team. The holder is expected to say no, in writing, with a reason that holds. Кey Responsibilities Owns the business outcome for the SW CRM portfolio and sets priority between programs when they compete for the same engineering, data or test capacity. Holds the dependency line across data remediation, entitlements, lifecycle, and NxI, RIS CRM, recurrent billing and co-terming, compliance and master data, so a change in one does not surface as a defect in another. Leads the Product Owners who carry the individual products sets the standard for backlogs and acceptance criteria and arbitrates between them. Owns the portfolio backlog and the release sequence — distinct from the application backlog held by the Technology Lead. Decides scope within the funded envelope; escalates only what changes the envelope or the date. Translates business need into epics, features, and acceptance criteria an engineer can build from, and accepts or rejects each increment against criteria written before build started. Represents the portfolio to renewals, sales, channel and finance operations, runs the roadmap communication on an agreed cadence, and keeps the published roadmap honest when a date moves. Owns the functional specification and the decision log and contributes the portfolio input to the Capability Roadmap and Investment Profile owned by the Product Manager. Works inside the Jira flow with the rest of the value stream — estimated, tracked and visible — and raises risks and decisions in the RAID log while they are still cheap to resolve. Required Experience And Skills Ten or more years in product ownership or product management for enterprise CRM, order management or quote-to-cash, in a large organization. Backlog ownership at portfolio or program scale — not a single team — with the authority to accept and reject. Depth in at least two of: software entitlements, renewals, channel and indirect order flow, subscription and recurrent billing, CPQ. Salesforce fluency sufficient to challenge a design, size an impact, and recognize when a request is cheap or expensive. Works across distributed teams in EMEA, AMS and APJ with overlapping hours. Clear written English. The specifications and decisions this role writes are relied on by other programs. Nice To Have HP or Fortune 100 experience in software entitlements, renewals or channel order flow. Familiarity with enterprise customer and order master structures. Experience running a roadmap and a RAID log in Jira and Smartsheet. Fluency in Spanish, alongside English (both verbal and written). Education & Experience Recommended Graduate Degree from University in Computer Science, Software Engineering, Information Systems, or any other related discipline or commensurate work experience or demonstrated competence. Typically has 10+ years of work experience, preferably in product management, digital or software product development, or a related field. Preferred Certifications Certified Scrum Product Owner (CSPO) or Professional Scrum Product Owner (PSPO) SAFe Product Owner / Product Manager (POPM) Knowledge & Skills Product Management Product Ownership Backlog Management Requirements Definition Acceptance Criteria Roadmap Planning Stakeholder Management Agile Methodology Scrum (Software Development) Sprint Planning JIRA Risk Management Cross-Org Skills Effective Communication Results Orientation Learning A",
+   "criteria": {}
+  },
+  {
+   "id": "4503631687",
+   "title": "Fintech Co-Founder / Head of Product (100 % remote) (m/f/d)",
+   "company": "EWOR",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4503631687",
+   "first_seen": "2026-12-21T10:53:34+00:00",
+   "searches": [
+    "head of product@Spain [remote]"
+   ],
+   "remote": true,
+   "description": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul Müller (founder Adjust, €1.2B exit) and Petter Made (founder SumUp, €8B) who are eager to support outlier personalities and serial entrepreneurs to build €1B+ companies. Our offer: A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to €500k in funding. 1:1 sparring with unicorn founders on a weekly basis Community: Access to the top 0.1% of founders, peers and investors Team building: Hiring top notch talent supported through our network (over 50,000 professionals) Distribution: Support in reaching product-market-fit and building up a sales force / marketing machine Funding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > €2M after our Grand Pitch) One of our fellows set a record for Europe’s largest pre-seed round by a first-time founder, securing a €12M pre-seed investment. Tasks You will own, build, and run your startup in fields such as Fintech You will embark on an extensive personal development journey crafted by unicorn founders and follow a fully customised programme enhancing your goal, time, and energy management You will receive support in hiring through our network to over 50,000 professionals and advice as well as best practices from serial entrepreneurs You will receive intensive coaching to make your startup ready to raise millions in funding You will iterate your product with us until having reached product-market-fit and receive support in building up a sales force or creating a marketing engine respectively Requirements You are based in Europe or the Americas or open to relocate You are willing to take full responsibility for your own startup and scale it to €100M+ in revenues You have excellent communication skills in the English language Join us and build a €1B+ company with us!",
+   "criteria": {}
+  },
+  {
+   "id": "4493610849",
+   "title": "Project Leader de Patología Digital y Computacional",
+   "company": "Palex España",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4493610849",
+   "first_seen": "2026-12-21T10:53:34+00:00",
+   "searches": [
+    "head of product@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4504579100",
+   "title": "Project Leader de Patología Digital y Computacional",
+   "company": "Palex España",
+   "location": "Greater Madrid Metropolitan Area",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4504579100",
+   "first_seen": "2026-12-21T10:53:34+00:00",
+   "searches": [
+    "head of product@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502847382",
+   "title": "Digital Product Owner - Plant & Automation (m/f/d)",
+   "company": "BASF",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4502847382",
+   "first_seen": "2026-12-21T10:53:34+00:00",
+   "searches": [
+    "product lead@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4502866557",
+   "title": "Head of Paid Acquisition",
+   "company": "Click&Boat",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4502866557",
+   "first_seen": "2026-12-21T10:53:34+00:00",
+   "searches": [
+    "head of monetization@Spain [remote]",
+    "head of growth@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4504572525",
+   "title": "Product Manager | (45K–65K € brutos/año - remoto)",
+   "company": "Joinrs",
+   "location": "Spain",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4504572525",
+   "first_seen": "2026-12-21T10:53:34+00:00",
+   "searches": [
+    "growth product manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4457019210",
@@ -1006,7 +1169,8 @@
    "searches": [
     "chief product officer@Spain [remote]",
     "head of product@Barcelona, Catalonia, Spain",
-    "head of growth@Barcelona, Catalonia, Spain"
+    "head of growth@Barcelona, Catalonia, Spain",
+    "head of product@Spain [remote]"
    ],
    "remote": true,
    "description": "Location: Barcelona, Spain Are you excited by the opportunity to shape how Digital and AI accelerate business growth at a global scale? As Director, Growth Intelligence, you will lead a strategic capability that transforms business priorities into scalable digital solutions, helping teams make better decisions, move faster, and create measurable value. This is a unique opportunity to influence growth, efficiency, and innovation across Health, Nutrition & Care. Your Key Responsibilities Lead the vision, operating model, and portfolio strategy for Growth Intelligence, aligning Digital and AI investments with business priorities. Establish governance that identifies, prioritizes, funds, and measures opportunities based on business value and outcomes. Build and develop a high-performing Growth Intelligence capability, ensuring consistent product quality and delivery excellence. Sponsor Digital and AI solutions from discovery through adoption, ensuring clear ownership and measurable business impact. Partner with business leaders, regions, growth teams, and enabling functions to accelerate delivery and maximize value realization. Collaborate closely with Digital & Technology teams to align business requirements, technical delivery, and enterprise scaling opportunities. We offer A unique opportunity to shape the future of Digital and AI across a global business. Meaningful work that helps improve growth, efficiency, and decision-making at enterprise scale. The chance to collaborate with senior leaders, technology experts, and teams around the world. A science-led environment where innovation, creativity, and continuous improvement are encouraged. Growth opportunities that support your professional development, leadership journey, and career ambitions. A collaborative culture where your ideas, perspective, and expertise help create lasting impact. You bring A university degree or equivalent professional experience in a relevant field. Significant leadership experience in digital product management, AI-enabled transformation, portfolio governance, or enterprise technology delivery. Experience operating successfully within complex global and matrixed organizations. Strong understanding of Digital, AI, data, product management, and agile delivery approaches. The ability to influence senior stakeholders and build alignment across business and technology communities. Curiosity, accountability, collaboration, and a passion for creating measurable business outcomes. About Dsm-firmenich At dsm-firmenich, we don’t just meet expectations – we go beyond them. Join our global team powered by science, creativity, and a shared purpose: to bring progress to life. From elevating health to making fortified food and sustainable skincare, the impact of your work here will be felt by millions – every single day. Whether it’s fragrance that helps you focus, alternative meat that’s better for the planet, or reducing sugar without losing flavor, this is where you help shape the future of nutrition, health, and beauty for everyone, everywhere. And while you’re making a difference, we’ll make sure you’re growing too. With learning that never stops, a culture that lifts you up and the freedom to move across businesses, teams, and borders. Your voice matters here. And your ideas? They’re essential to our future. Because real progress only happens when we go beyond, together. Our application process Interested in this position? Please apply on-line by uploading your resume in English via our career portal. Due to data privacy reasons, we do not handle any applications sent by email. Please be so kind to use the link provided https://careers.dsm-firmenich.com/en/careers.html. Pre-employment screenings are part of our recruitment process. You will be informed during the process what is expected of you. Inclusion, belonging and equal opportunity statement At dsm-firmenich, we believe being a force for good starts with the way we treat each other. When people feel s",
@@ -1026,7 +1190,9 @@
     "head of growth@Madrid, Community of Madrid, Spain",
     "strategy and operations@Madrid, Community of Madrid, Spain",
     "chief of staff@Madrid, Community of Madrid, Spain",
-    "business unit director@Spain"
+    "business unit director@Spain",
+    "head of monetization@Spain [remote]",
+    "head of growth@Spain [remote]"
    ],
    "remote": true,
    "description": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. Every month, our platform inspires over 300 million people in +55 countries (and counting) to discover unforgettable experiences while also empowering event creators with our data and technology, helping them scale, innovate, and enhance their events to reach new audiences. Our results? We’ve teamed up with major industry leaders like Netflix, F.C. Barcelona, and Primavera Sound, presented international award-winning experiences, and are backed by several leading global investors! Impressive, right? To achieve our mission, we are looking for bar-raisers with a hands-on mindset who are eager to help shape the future of entertainment! Ready to be part of the experience? Now, let’s discuss this role and what you will do to help achieve Fever’s mission. Meet The Team Growth is the team responsible for driving Fever’s content portfolio across all verticals and markets, ensuring the successful execution of the company’s business plan. We act as strategic consultants, supporting both our partners and in-house projects to achieve their performance goals, while working closely with external and internal stakeholders. Our decisions are data-driven at every level, from strategy to execution, enabling us to deeply understand Fever’s business model and collaborate effectively across teams to guide the company’s growth in the right direction. The Role Own and build an entire business line, taking full responsibility for its strategy and performance Define and implement new growth strategies to improve key business metrics and enhance overall company performance Lead high-impact, end-to-end projects and initiatives Collaborate with teams and stakeholders across more than 40 international markets Report directly to the Global Growth Director, working closely with top management and founders Who You Are 8+ years of experience in analytics, strategy, or business-related roles Proven track record of building trust and effectively leading teams or key projects You have an Engineering bachelor's (Civil, Industrial, Telecommunications, or Aeronautics) or a Maths / Statistics / Data Analytics / Strategy background Strong data-driven mindset: you use numbers to inform strategic and business decisions Excellent interpersonal and communication skills, with the ability to work successfully across multiple disciplines and business areas Advanced English level; additional languages are a plus Hands-on, proactive, and solution-oriented Experience managing teams of skilled professionals Why You'll Love It Here Attractive compensation package consisting of base salary and the potential to earn a significant bonus for top performance Health insurance and other benefits such as Flexible remuneration with a 100% tax exemption through Cobee Opportunity to have a real impact in a high-growth global category leader 40% discount on all Fever events and experiences Work in a location in the heart of Madrid, with possible travel across our markets Home office friendly Responsibility from day one and professional and personal growth Great work environment with a young, international team of talented people to work with! English / Spanish lessons Wellhub (Gympass) membership Possibility to receive in advance part of your salary by Payflow Thank you for considering joining Fever. We cannot wait to learn more about you! If you want to learn more about us: Fever's Blog | Tech.Eu |TechCrunch Fever is committed to creating an inclusive and diverse workspace where everyone's background and ideas count. Our main goal is to find the best possible talent regardless of place of birth, racial or ethnic origin, gender, gender identity, religion, opinion, sexual orientation, disability, p",
@@ -1056,7 +1222,10 @@
    "searches": [
     "product manager@Barcelona, Catalonia, Spain",
     "growth product manager@Barcelona, Catalonia, Spain",
-    "senior product manager@European Union [remote]"
+    "senior product manager@European Union [remote]",
+    "senior product manager@Spain [remote]",
+    "product lead@Spain [remote]",
+    "growth product manager@Spain [remote]"
    ],
    "description": "Join Proton and build a better internet where privacy is the default Founded in 2014 by scientists who met at CERN, Proton was built on the belief that privacy is a fundamental human right . What started as an encrypted email service has grown into an ecosystem of privacy-first products, including Proton Mail, VPN, Drive, Pass, and Calendar, used by millions of people worldwide. We're profitable, independent, and building for the long term. Free from venture capital control and advertising-driven business models, we focus on what matters most: our users. Our work helps protect digital freedom, from everyday privacy to supporting journalists and activists in challenging environments. Today, we're an international team of 700+ people, with offices across 9 countries. We have high standards for the people we hire and the work we do. You'll work alongside talented, driven colleagues who challenge each other, take ownership, and care about getting things right. Explore our open-source projects. The ID Team The ID team owns three of Proton's most strategically important products: Proton Pass (password manager), Proton Authenticator , and SimpleLogin (alias and identity protection) — serving millions of users from individuals to businesses managing credentials at scale. We're looking for a Senior PM to lead the next stage of these products. Product at Proton sits at the intersection of Engineering, Growth, Data, and Design — your job is to grow engagement and retention by shipping experiences users love, while driving the freemium model that sits at the heart of how we grow. You'll set direction across Pass, Authenticator, and SimpleLogin, not execute someone else's roadmap. What You'll Own Define and drive the product roadmap for Pass, Authenticator, and SimpleLogin — from strategic vision through delivery — in close collaboration with senior leadership. Own the metrics that matter: active usage, user engagement, retention, revenue, and B2B conversion. Set the bar, track it, and course-correct fast. Identify and ship novel product features that expand the value proposition to new user segments and deepen defensibility against well-resourced competitors. Lead cross-functional execution across engineering, design, growth, and marketing — remove blockers, maintain velocity, and keep teams aligned on priorities. Anticipate growth ceilings before they hit. Define scaling strategies that go beyond pure product work — including infrastructure, tooling, and customer engagement platforms. Drive market research, competitive analysis, and direct customer feedback loops to ensure product decisions are grounded in real user needs. Who You Are 6–10 years of product management experience in B2C or B2B SaaS, with a track record of successful product and major feature launches. Analytically rigorous: you define success in numbers, run structured experiments, and make data-informed decisions without losing sight of user intuition. Experienced in product-led growth and freemium business models — you understand the mechanics of conversion, retention, and expansion revenue. A sharp eye for UX — you can tell good design from bad, and you won't ship experiences that fall short. Able to go deep with engineers: you understand technical trade-offs, participate meaningfully in architecture discussions, and earn credibility through substance, not title. Demonstrated experience building or scaling B2B product lines — you know what enterprise buyers need and how that differs from consumer. Nice to Have Experience in online privacy, security, or identity products. Familiarity with cryptographic concepts relevant to user data protection. Prior experience with a freemium model scaling into mid-market or enterprise. What we offer: Work that Matters: Millions of people trust Proton with their privacy. We answer only to our users — not advertisers, not investors with conflicting agendas, not governments. A Great Team: Diverse, collaborative, and tight-knit, with peopl",
    "criteria": {},
@@ -1199,7 +1368,8 @@
    "url": "https://www.linkedin.com/jobs/view/4470176405",
    "first_seen": "2026-12-20T18:43:22+00:00",
    "searches": [
-    "head of GTM@Spain [remote]"
+    "head of GTM@Spain [remote]",
+    "GTM transformation@Spain"
    ],
    "remote": true,
    "description": "About Veriff Veriff guarantees trust for some of the largest consumer platforms in the world. We're known for identity verification, but that is only where we started. Every verification we run strengthens the Veriff Network, a trust layer that gets smarter with each check. On top of it, we're building a portfolio of products that help platforms know who, and what, they're dealing with at global scale. The market hasn't caught up with that story yet. We need someone to change that. The role You'll lead product marketing at Veriff, and your first mandate is to reposition the company. Today we're seen mainly as an identity verification vendor. We need the market to see the truth: That Veriff is a trust platform behind the world's largest consumer brands. You'll own positioning, messaging, launches, and sales enablement across our portfolio. This is a hands-on role. You'll write much of the work yourself, including positioning docs, launch plans, pitch narratives, and battlecards, working closely with Product, Engineering, Sales, and Marketing. You'll start with a small team and grow it as our rebuilt sales organization gains traction. We're looking for someone who will push us. If you have a strong point of view, like to take smart risks, and would rather make a leadership team a little uncomfortable than blend into the category, keep reading. What You'll Do Lead Veriff's repositioning. Define how the company, the Veriff Network, and our portfolio are positioned, and get the leadership team, sales team, and market behind it. Run product launches end to end, making each one strengthen the company story. Work within a structured annual launch cadence and industry event calendar. Equip our sales team to win enterprise deals with pitch narratives, discovery guides, battlecards, and objection handling. Stay close enough to deals to know what's working, and fix what isn't. Build competitive and market intelligence, and turn win/loss insight into sharper positioning and better product strategy. Partner with Product on pricing, packaging, and roadmap narrative, and with Marketing and Communications on campaigns and external storytelling. Develop our PMM team, and shape when and how it grows. What We're Looking For 8+ years in product marketing, including time leading the function or a significant part of it, ideally in technical B2B businesses such as AI, SaaS, identity, fraud, payments, security, or API-first companies. A strong point of view, and a track record of acting on it. You've pushed a differentiated positioning through real internal resistance, and you can show what it achieved. Bold but honest. In a business where trust is the product, you make ambitious claims you can prove. Craft. You've personally written positioning for technical products that works for technical and business buyers alike, and you can make a complex trust topic land in one slide. Proven impact on sales outcomes. You've built enablement that measurably moved conversion, win rates, or deal velocity. Technical curiosity. You enjoy understanding how sophisticated AI products actually work, so you can explain them in a way nobody else can. A bias for action. You'd rather write the first draft than wait for direction, and you also enjoy developing the people around you. Nice to have Familiarity with regulated industries (financial services, gaming, marketplaces) or developer-led go-to-market motions. Why Veriff? We are the preferred identity verification platform partner for the world’s most innovative growth-driven organizations helping conveniently verify and safeguard users anywhere in the world. We support the broadest number of identity documents from nearly every country and territory in the world - and this is continually increasing! With a diverse team in the United States, United Kingdom, Spain, Brazil, and Estonia, as well as robust backing and funding from investors including Accel, Alkeon, IVP, Tiger Capital, and Y Combinator, we’re dedicated to he",
@@ -1414,8 +1584,10 @@
    "url": "https://www.linkedin.com/jobs/view/4502832521",
    "first_seen": "2026-12-20T22:33:58+00:00",
    "searches": [
-    "head of product@Madrid, Community of Madrid, Spain"
-   ]
+    "head of product@Madrid, Community of Madrid, Spain",
+    "head of product@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4461687199",
@@ -1426,8 +1598,10 @@
    "url": "https://www.linkedin.com/jobs/view/4461687199",
    "first_seen": "2026-12-20T22:33:58+00:00",
    "searches": [
-    "head of product@Madrid, Community of Madrid, Spain"
-   ]
+    "head of product@Madrid, Community of Madrid, Spain",
+    "head of product@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4426373381",
@@ -1451,7 +1625,8 @@
    "first_seen": "2026-12-20T22:33:58+00:00",
    "searches": [
     "product manager@Madrid, Community of Madrid, Spain",
-    "senior product manager@European Union [remote]"
+    "senior product manager@European Union [remote]",
+    "senior product manager@Spain [remote]"
    ],
    "description": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. Every month, our platform inspires over 300 million people in +55 countries (and counting) to discover unforgettable experiences while also empowering event creators with our data and technology, helping them scale, innovate, and enhance their events to reach new audiences. Our results? We’ve teamed up with major industry leaders like Netflix, F.C. Barcelona, and Primavera Sound, presented international award-winning experiences, and are backed by several leading global investors! Impressive, right? To achieve our mission, we are looking for bar-raisers with a hands-on mindset who are eager to help shape the future of entertainment! Ready to be part of the experience? Now, let’s discuss this role and what you will do to help achieve Fever’s mission. Behind the user-friendly iOS and Android apps and webpage that work across the world is the engineering team. We are in charge of creating, developing, improving, and maintaining all Fever services so that more people can have an amazing experience. About The Role Location: Madrid - we will only consider candidates already based in Madrid or open to relocation. Understand our business, our customers, our market and the data of our product, in order to delight our customers and achieve Fever’s goals. Communicate and collaborate with stakeholders across different departments: Engineering, Design, User Research, Marketing, Sales, Customer Support, and more. Break down broad opportunities into concrete and measurable actions to help us achieve our objectives. Analyze product performance, hypothesize, test and continuously improve product metrics. Develop product features from ideation to release: gathering data, hypothesizing, conducting experiments, defining goals & requirements, releasing and tracking features’ performance. Lead a product squad, manage its roadmap and prioritization, and run sprint planning, refinements, and retrospectives with your squad. Build a vision and strategy for your product. Display strong leadership, organizational, and execution skills. About You Basic skills and qualifications Bachelor's degree in Engineering or a related field. 5+ years of relevant experience in product management Work proficiency in English Proven experience managing ambiguity, complexity, and interdependencies within a product development cycle Ability to present complex technical information in a clear and concise manner to a variety of audiences Strong written communication skills Experience working closely with engineering and design teams, communicating with them and providing them feedback Strong quantitative and analytical skills - the ability to derive conclusions from data and clearly communicate findings is critical Ability to work independently and manage multiple concurrent projects from concept to completion Curiosity and desire to learn, with a demonstrated ability to adapt to new technologies High sense of ownership, urgency, and drive, in a fast-pace environment Persistence and a whatever-it-takes approach to ensure that your product and team are successful Preferred Skills And Qualifications Technically fluent; comfortable understanding and discussing architectural concepts, defining trade-offs and new opportunities with technical team members Experience in tech startups (alternatively, strong willingness to work in a leading and very fast-paced tech startup) Strong strategic aptitude; proven ability to define a winning business strategy Ability to earn trust across different levels and multiple groups of a large organization Proven experience of hypothesizing, building lean validations, conducting A/B tests and defining metrics and control metrics Experience in building a vi",
    "criteria": {},
@@ -1467,8 +1642,11 @@
    "first_seen": "2026-12-20T22:33:58+00:00",
    "searches": [
     "pricing@Madrid, Community of Madrid, Spain",
-    "revenue operations@Madrid, Community of Madrid, Spain"
-   ]
+    "revenue operations@Madrid, Community of Madrid, Spain",
+    "commercial excellence@Spain",
+    "pricing@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4502835294",
@@ -1479,8 +1657,11 @@
    "url": "https://www.linkedin.com/jobs/view/4502835294",
    "first_seen": "2026-12-20T22:33:58+00:00",
    "searches": [
-    "pricing@Madrid, Community of Madrid, Spain"
-   ]
+    "pricing@Madrid, Community of Madrid, Spain",
+    "commercial excellence@Spain",
+    "pricing@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4504529559",
@@ -1988,6 +2169,45 @@
    ]
   },
   {
+   "id": "4502829856",
+   "title": "Biz Ops",
+   "company": "Fever",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-20",
+   "url": "https://www.linkedin.com/jobs/view/4502829856",
+   "first_seen": "2026-12-21T10:53:34+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4452393629",
+   "title": "Lead Product Manager - Travel Tech",
+   "company": "BizAway",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-20",
+   "url": "https://www.linkedin.com/jobs/view/4452393629",
+   "first_seen": "2026-12-21T10:53:34+00:00",
+   "searches": [
+    "senior product manager@Spain [remote]",
+    "product lead@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503611811",
+   "title": "Lead/Staff Product Manager (Ai Automation) | Remote",
+   "company": "Mimica",
+   "location": "Málaga, Andalusia, Spain",
+   "date": "2026-12-20",
+   "url": "https://www.linkedin.com/jobs/view/4503611811",
+   "first_seen": "2026-12-21T10:53:34+00:00",
+   "searches": [
+    "product lead@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
    "id": "4503307900",
    "title": "Vice President of Sales",
    "company": "L.V. Enterprises",
@@ -2342,7 +2562,8 @@
     "GTM@Barcelona, Catalonia, Spain",
     "sales operations@Spain",
     "GTM transformation@Spain",
-    "head of GTM@Spain [remote]"
+    "head of GTM@Spain [remote]",
+    "commercial excellence@Spain"
    ],
    "description": "At Bynder, we don’t just store creative assets; we enable brands to deliver exceptional content experiences that drive business impact. In an era of exploding content volume and complexity, the world’s most iconic brands, including Spotify, Campari, and Lacoste , trust Bynder as their single source of truth for creative content . Our industry-leading DAM platform serves as the strategic engine for brand governance and control. We are leading the shift from management to AI-powered content orchestration . By integrating human-led, customizable AI Agents directly into our enterprise-grade infrastructure, we enable brands to augment their workforce and intelligently automate high-effort workflows without sacrificing brand integrity. We turn creative content into intelligent assets that accelerate personalization and drive measurable business outcomes. Ready to grow your career by helping the world’s leading brands deliver exceptional content experiences? Join our global team of 600+ ‘Byndies’ and help 4,000+ organizations work smarter with their content. Explore this opportunity and apply now to join our team. The role We are looking for our VP of Operations to bring our commercial engine, business systems and customer insights under one roof. Reporting to the Chief Financial Officer, you will lead a unified operations organisation of around 20 people across Revenue Operations (Sales, Customer Success, Marketing and Partner Operations), Business Applications and enterprise systems, and Customer Insights. This is a builder's mandate. As Bynder drives durable growth, margin expansion and a company-wide AI transformation, you will create the operating rigour, single source of truth and scalable go-to-market execution the business needs — and build a strong leadership bench beneath you. You will be a genuine partner to commercial leadership and a close partner to the wider Finance organisation on performance, planning and value creation. What Will You Do Lead one unified Operations function. Own Revenue Operations across Sales, Customer Success, Marketing and Partner Operations, together with Business Applications and Customer Insights. Build one operating model and consistent ways of working. Partner commercially. Be the operating partner to commercial leadership on pipeline, forecasting, enterprise segmentation, sales capacity and compensation design. Operationalise the growth architecture. Turn our growth levers — retention and GRR, the expansion engine, and new-logo generation — into owned, measurable motions with clear targets and reporting. Deliver Salesforce 2.0. Lead our CPQ implementation and the wider GTM enterprise application stack — Salesforce, Clari, Gong, Salesloft, Spiff, 6sense and their integrations — including a Customer Success platform migration to Planhat and the selection and rollout of a new PSA platform. Own the single source of truth. Govern data and metric definitions jointly with Finance and Internal Analytics so the business runs on one set of numbers. Drive AI in operations. Embed AI and agentic tooling across the commercial stack and internal workflows to lift productivity, sharpen forecasting and decision-making, and support Bynder's AI Transformation Office alongside our Chief Strategy Officer. Turn insight into action. Work with Product and commercial leadership to translate usage, risk and opportunity data into concrete expansion and retention actions. Build and grow the team. Develop and calibrate the leadership bench, attract senior analytics and transformation talent, and raise the standard of work across the function. Support value creation. Provide the clean operational data and operating rigour that underpin margin and EBITDA delivery. What Will You Bring 12+ years in Revenue Operations, commercial operations or business operations within high-growth B2B SaaS, including several years in senior leadership. A proven multi-function leader who has run two or more of Sales, Customer Success, Market",
    "criteria": {},
@@ -2496,7 +2717,8 @@
     "chief product officer@Spain [remote]",
     "founding team@Spain [remote]",
     "chief operating officer@Spain [remote]",
-    "founder associate@Spain"
+    "founder associate@Spain",
+    "country manager@Spain"
    ],
    "remote": true,
    "description": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul Müller (founder Adjust, €1.2B exit) and Petter Made (founder SumUp, €8B) who are eager to support outlier personalities and serial entrepreneurs to build €1B+ companies. Our offer: A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to €500k in funding. 1:1 sparring with unicorn founders on a weekly basis Community : Access to the top 0.1% of founders, peers and investors Team building : Hiring top notch talent supported through our network (over 50,000 professionals) Distribution : Support in reaching product-market-fit and building up a sales force / marketing machine Funding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > €2M after our Grand Pitch) One of our fellows set a record for Europe’s largest pre-seed round by a first-time founder, securing a €12M pre-seed investment. Tasks You will own, build, and run your startup in fields such as SaaS You will embark on an extensive personal development journey crafted by unicorn founders and follow a fully customised programme enhancing your goal, time, and energy management You will receive support in hiring through our network to over 50,000 professionals and advice as well as best practices from serial entrepreneurs You will receive intensive coaching to make your startup ready to raise millions in funding You will iterate your product with us until having reached product-market-fit and receive support in building up a sales force or creating a marketing engine respectively Requirements You are based in Europe or the Americas or open to relocate You are willing to take full responsibility for your own startup and scale it to €100M+ in revenues You have excellent communication skills in the English language Join us and build a €1B+ company with us!",
@@ -2526,7 +2748,8 @@
    "searches": [
     "launch manager@Spain [remote]",
     "GTM transformation@Spain",
-    "sales enablement@Spain"
+    "sales enablement@Spain",
+    "commercial excellence@Spain"
    ],
    "remote": true,
    "description": "Who We Are VOIS (Vodafone Intelligent Solutions) is a strategic arm of Vodafone Group Plc, creating value for customers by delivering intelligent solutions through Talent, Technology & Transformation. As the largest shared services organisation in the global telco industry with 30,000 FTE, our portfolio of next-generation solutions and services are designed in partnership with customers across Vodafone Group, local markets, and partner markets to simplify and drive growth. With our strategic partner Accenture, we work alongside our Vodafone customers, other Telco and tech companies to drive transformation, meet the challenges of our industry and ensure we stay relevant and resilient. This partnership is a unique, industry-first model which brings together the best of in-house and 3rd party capability. We work with customers across 28 countries from 10 VOIS locations: Albania, Egypt, Hungary, India, Romania, Spain, Turkey, UK, Germany, Ireland, and with a network of teams in Czech Republic, Italy, Greece, and Portugal. #VOIS #BeUnrivalled #CreateTheFuture About This Role We are seeking an experienced product activation professional to support the Global Vodafone Business Portfolio from Madrid, Spain. The portfolio spans Fixed Connectivity, Mobility, Security, Unified Communications, SD-WAN and Cloud solutions. You will be responsible for launching solutions and maximising their commercial impact across markets, customer segments and channels. Working collaboratively across Product, Portfolio Marketing, Sales Enablement, Sales, Commercial and local OpCos, you will develop and execute go-to-market strategies designed to accelerate portfolio growth. What You’ll Do Define overarching go-to-market strategies for key Vodafone Business portfolios and customer segments, informed by customer needs, market dynamics, sales drivers and propositions Define, design and prioritise sales motions across propositions, segments and channels, including the appropriate KPIs Drive the timely execution of go-to-market strategies across key OpCos and markets Collaborate with strategic partners to develop and implement joint growth plans. Work closely with Product, Sales, Marketing and Commercial teams across Group and OpCos to enable sustainable growth Partner with Portfolio, Commercial and OpCo leads to establish quarterly priorities and longer-term ambitions Contribute to successful product launches, revenue performance, OpCo engagement and wider Product Enablement success measures Who You Are You bring experience across go-to-market strategy, product or portfolio management, commercial management and marketing You understand different customer segments, including SOHO, SME, large corporate and multinational customers. You have strong customer focus and commercial acumen You are confident working collaboratively with strategic partners You can build effective relationships within complex matrix organisations and communicate confidently with internal and external stakeholders. You have excellent written and verbal communication skills. You are self-motivated, ambitious and interested in innovation and continuous improvement You have excellent English language skills and significant experience within telecommunications, IT managed services and/or SaaS organisations A degree or postgraduate business qualification is desirable Not a perfect fit? Concerned you may not meet every requirement? Vodafone is committed to creating an inclusive workplace where everyone can thrive. If you are excited about this role but your experience does not align exactly with every aspect of the job description, you are encouraged to apply. You may be the right candidate for this or another opportunity, and the recruitment team will support you in exploring where your skills fit best. What's In It For You This role offers the opportunity to contribute to one of Vodafone’s fastest-growing business areas, working across an evolving international portfolio that includes connect",
@@ -2557,7 +2780,8 @@
    "searches": [
     "head of operations@Barcelona, Catalonia, Spain",
     "general manager@Barcelona, Catalonia, Spain",
-    "associate general manager@Spain"
+    "associate general manager@Spain",
+    "general manager@Spain"
    ]
   },
   {
@@ -2895,10 +3119,12 @@
    "first_seen": "2026-12-20T06:50:14+00:00",
    "searches": [
     "head of growth@Madrid, Community of Madrid, Spain",
-    "growth lead@Spain"
+    "growth lead@Spain",
+    "head of growth@Spain [remote]"
    ],
    "description": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. Every month, our platform inspires over 300 million people in +55 countries (and counting) to discover unforgettable experiences while also empowering event creators with our data and technology, helping them scale, innovate, and enhance their events to reach new audiences. Our results? We’ve teamed up with major industry leaders like Netflix, F.C. Barcelona, and Primavera Sound, presented international award-winning experiences, and are backed by several leading global investors! Impressive, right? To achieve our mission, we are looking for bar-raisers with a hands-on mindset who are eager to help shape the future of entertainment! Ready to be part of the experience? Now, let’s discuss this role and what you will do to help achieve Fever’s mission. Meet the Team As Fever continues its rapid global expansion into new markets, bringing more products and experiences to life, the organic growth department is evolving to sustain this growth. We are scaling the team to meet the increasing demands of our dynamic landscape. If you're eager to shape the future of demand generation in a fast-evolving industry, we’d love to have you on board! At Fever, we’re building something exceptional—combining strategy, creativity, and the power of advanced technology to redefine what’s possible in organic search. By partnering with world-class Product, Engineering, Data and Marketing teams, we leverage cutting-edge tools and data-driven insights to deliver exceptional performance and measurable impact across major search engines and dynamic digital ecosystems The Role Enhance the overall company performance focused on increasing market penetration through organic channels Define and establish new growth strategies to improve key business metrics Take full ownership of decisions made in your business line Lead a cross-functional squad of 4+ people. Work with people and projects across all different markets and teams, in a big international atmosphere (up to 40 countries) Who You Are +6 years of experience in an analytics & business role. Proven experience in building trust to lead teams or key projects effectively Experience in demand generation through search engines is a plus, as is familiarity with marketplaces. You have a bachelor's in engineering (civil, industrial, telecommunications, or aeronautics) or a background in maths, statistics, data analytics, or strategy. Data-driven person who brings numbers to strategic and business decisions Excellent interpersonal skills with the ability to work successfully across many disciplines, departments and business cases Advanced English speaker. Other languages are a plus. Proactive problem-solver and an opportunities-seeker Why You'll Love it Here Attractive compensation package Opportunity to have a real impact in a high-growth global category leader 40% discount on all Fever events and experiences Work in a location in the heart of Madrid Home office friendly Responsibility from day one and professional and personal growth Great work environment with a young, international team of talented people to work with! Health insurance Flexible remuneration with a 100% tax exemption through Cobee English & Spanish Lessons WellHub membership We have free snacks, drinks, and fruit at the office! Possibility to receive in advance part of your salary by Payflow Thank you for considering joining Fever. We cannot wait to learn more about you! If you want to learn more about us: Fever's Blog | Tech.Eu |TechCrunch Fever is committed to creating an inclusive and diverse workspace where everyone's background and ideas count. Our main goal is to find the best possible talent regardless of place of birth, racial or ethnic ori",
-   "criteria": {}
+   "criteria": {},
+   "remote": true
   },
   {
    "id": "4435544701",
@@ -3422,7 +3648,8 @@
    "url": "https://www.linkedin.com/jobs/view/4462864416",
    "first_seen": "2026-12-20T16:15:17+00:00",
    "searches": [
-    "associate general manager@Spain"
+    "associate general manager@Spain",
+    "general manager@Spain"
    ]
   },
   {
@@ -3502,7 +3729,8 @@
    "first_seen": "2026-12-20T18:43:22+00:00",
    "searches": [
     "head of business development@Spain",
-    "business unit director@Spain"
+    "business unit director@Spain",
+    "country manager@Spain"
    ]
   },
   {
@@ -3929,7 +4157,8 @@
    "searches": [
     "fintech product manager@Spain",
     "founding team@Spain [remote]",
-    "product manager@Madrid, Community of Madrid, Spain"
+    "product manager@Madrid, Community of Madrid, Spain",
+    "senior product manager@Spain [remote]"
    ],
    "remote": true,
    "description": "Product & Tech · L5 · Madrid Product Manager (Assets + Opportunities) PropHero is an AI-driven marketplace transforming property investment. Backed by global VCs and founded by McKinsey alumni, we’re expanding our team. Join our thriving, and flexible culture, surrounded by ambitious individuals driving change. At PropHero, we’re making property investment as simple as shares or ETFs—be part of the future we’re building! We are value-driven! BELIEVE: We lead with passion and optimism, inspiring others to share in PropHero’s vision and mission. CONNECT: We foster a one-team spirit with kindness, fairness, and integrity, making everyone feel valued and confident. OWN IT: We act as owners, putting customers first, making informed decisions, and maximizing every opportunity. DELIVER: We strive for impactful outcomes with rigor, accountability, and a relentless focus on execution. RAISING THE BAR: We strive for excellence, innovate boldly, and invest in long-term success for our people and our business. Do these values resonate with you? Keep reading! Key Responsibilities Own the product strategy and roadmap for the Assets + Opportunities squad, whose mission is that every property we sell is onboarded and launched from Vistral, our back-office platform, and investors see it in the Investor Portal with the right information. Work hand in hand with the Product Lead, the squad's Tech Lead, Design and Engineering to define, prioritize, and ship features across both Vistral and the Investor Portal, so that back-office operations and the investor experience move forward together. Own the squad's measurable end-to-end goal, from property onboarding to launch, defining key product metrics (e.g., time to launch, listing data quality and completeness, investor engagement with new opportunities) and using data to measure the impact of shipped features. Partner with the Acquisitions, Operations, and Sales teams to streamline how properties are sourced, analyzed, onboarded, and published, reducing manual work and ensuring the accuracy of key data such as pricing, rental yield, and documentation. Conduct investor and internal user research to understand what information investors need to evaluate an opportunity with confidence, and turn those insights into a clear, compelling experience in the Investor Portal. Requirements Experience: 7+ years of hands-on Product Management experience, ideally in proptech, real estate, marketplaces, or investment platforms, with a track record of owning a product area end-to-end, including data-heavy back-office workflows and customer-facing experiences. True Product Management: We're looking for a Product Manager, not a Product Owner or Project Manager profile. You bring real experience building products, working as the bridge between business and tech teams, and you're equally comfortable understanding technical requirements and business definitions. Education: Bachelor's degree in Business, Engineering, Economics, or a related field (or equivalent practical experience); an MBA or related master's is a plus. General Skills: Strong analytical mindset and attention to detail on data quality, with excellent communication and stakeholder management skills, comfortable balancing operational needs with a great investor experience. Tools: Experience with product management tools (e.g., Jira, Linear, Notion), analytics platforms (e.g., Amplitude, Mixpanel, SQL), and listing, catalog, or content management products. Advanced English, as all our teams are distributed globally and we use English for all internal communications. Professional Spanish is a strong plus. Perks & Benefits Growth Mindset: We believe in pushing boundaries and embracing challenges. Whether it’s exploring new tools, improving processes, or taking on uncharted projects, we support a culture of curiosity and innovation where learning never stops. A Diverse, Collaborative Team: Join a global team that celebrates diversity and thrives on collaboratio",
@@ -4128,7 +4357,8 @@
    "first_seen": "2026-12-18T14:40:20+00:00",
    "searches": [
     "product lead@Spain [remote]",
-    "product manager@Madrid, Community of Madrid, Spain"
+    "product manager@Madrid, Community of Madrid, Spain",
+    "senior product manager@Spain [remote]"
    ],
    "remote": true,
    "description": "A Snapshot of Your Day Join us in shaping the future of renewable energy! In this pivotal role, you will own the product from start to finish, translating customer and business needs into a clear vision, actionable features, and a robust technical architecture. You will guide the delivery process from idea inception to acceptance, ensuring that both customer value and technical integrity are upheld. Imagine collaborating with talented cross-functional teams, leading development efforts, and engaging with stakeholders to drive innovation in the OHC flex product line. How You’ll Make An Impact You will define and prioritize the product backlog for OHC flex, ensuring it aligns with Controls Solutions Standards and meets customer requirements. Collaborate with engineering teams to translate business needs into actionable user stories and technical specifications. Lead the development team in designing and implementing software and hardware solutions, providing technical guidance to ensure alignment with engineering standards. Facilitate agile ceremonies, including sprint planning and daily stand-ups, to drive execution and maintain momentum. Engage with stakeholders to gather feedback and communicate product roadmap updates, aligning the OHC flex strategy with the broader Omnivise Portfolio & Products roadmap. What You Bring You hold a Bachelor’s or Master’s degree in Electrical Engineering, Automation, Computer Science, or a related technical field. With 5-8 years of experience in industrial controls, digitalization, or software engineering, you have spent at least 2-3 years in a Product Owner or Development Lead role. You possess certifications such as Certified Scrum Product Owner (CSPO) or Professional Scrum Product Owner (PSPO). Your expertise includes agile product management, user story creation, and a strong understanding of industrial control systems and renewable energy concepts. You excel in leadership, collaboration, and stakeholder management, thriving in cross-functional environments. About The Team The Gas Services team is dedicated to delivering innovative solutions that enhance the efficiency and reliability of gas infrastructure. With a focus on collaboration and technical excellence, we drive advancements in gas technology to support sustainable energy transitions. Who is Omterra? At Omterra, we are more than just an energy technology company. With +100,000 dedicated employees in more than 90 countries, we develop the energy systems of the future, ensuring that the growing energy demand of the global community is met reliably and sustainably. The technologies created in our research departments and factories drive the energy transition and provide the base for one sixth of the world’s electricity generation. Our global team is committed to making sustainable, reliable, and affordable energy a reality by pushing the boundaries of what is possible. We uphold a 150-year legacy of innovation that encourages our search for people who will support our focus on decarbonization, new technologies, and energy transformation. Find out how you can make a difference at Omterra: https://www.omterra.com/employeevideo Our Commitment to Diversity Lucky for us, we are not all the same. Through diversity, we generate power. We run on inclusion, and our combined creative energy is fueled by over 130 nationalities. Omterra celebrates character—no matter what ethnic background, gender, age, religion, identity, or disability. We energize society, all of society, and we do not discriminate based on our differences. Rewards/Benefits Here are examples of the rewards and benefits Siemens Energy offers: Opportunities to work with a global team Opportunities to work on and lead a variety of innovative projects Medical benefits Remote/Flexible work Time off/Paid holidays and parental leave Continual learning through the Learn@Omterra platform Access to a variety of employee resource groups https://jobs.siemens-energy.com/en_US/jobs",
@@ -4223,7 +4453,8 @@
     "founding team@Spain [remote]",
     "product manager@Madrid, Community of Madrid, Spain",
     "growth product manager@Spain [remote]",
-    "fintech product manager@Spain"
+    "fintech product manager@Spain",
+    "senior product manager@Spain [remote]"
    ],
    "remote": true,
    "description": "Product Manager (Property Management) Product & Tech · L5 · Madrid PropHero is an AI-driven marketplace transforming property investment. Backed by global VCs and founded by McKinsey alumni, we’re expanding our team. Join our thriving, and flexible culture, surrounded by ambitious individuals driving change. At PropHero, we’re making property investment as simple as shares or ETFs—be part of the future we’re building! We are value-driven! BELIEVE: We lead with passion and optimism, inspiring others to share in PropHero’s vision and mission. CONNECT: We foster a one-team spirit with kindness, fairness, and integrity, making everyone feel valued and confident. OWN IT: We act as owners, putting customers first, making informed decisions, and maximizing every opportunity. DELIVER: We strive for impactful outcomes with rigor, accountability, and a relentless focus on execution. RAISING THE BAR: We strive for excellence, innovate boldly, and invest in long-term success for our people and our business. Do these values resonate with you? Keep reading! How you will shape PropHero Own the product strategy and roadmap for the Property Management squad, whose mission is that, once an investor has bought, every property is managed end-to-end from Vistral, our back-office platform (from handover, renovation and furnishing to tenant placement, rent collection and maintenance), and investors can follow their property's status and performance in the Investor Portal. Work hand in hand with the Product Lead, the squad's Tech Lead, Design and Engineering to define, prioritize, and ship features across both Vistral and the Investor Portal, so that back-office operations and the investor experience move forward together. Own the squad's measurable end-to-end goal, defining key product metrics (e.g., time to rent, occupancy, incident resolution time, investor satisfaction) and using data to inform prioritization and measure the impact of shipped features. Partner with Operations, Customer Success, and Finance to understand their day-to-day workflows, remove manual work, and automate the processes that keep our investors' properties performing. Conduct user and market research with investors, tenants, and internal users to identify pain points and opportunities across the post-purchase property lifecycle. What you will bring to our team Experience: More than 7 years of Product Management experience, ideally in proptech, real estate, property management, or marketplace businesses, with a track record of owning a product area end-to-end, including both back-office tools and customer-facing products. Education: Bachelor's degree in Business, Engineering, Economics, or a related field (or equivalent practical experience); an MBA or related master's is a plus. General Skills: Strong analytical and communication skills, with an outcome-driven approach and the ability to translate operational and investor needs into a clear product roadmap and align Operations, Engineering, and Design around shared goals. Tools: Experience with product management tools (e.g., Jira, Linear, Notion), analytics platforms (e.g., Amplitude, Mixpanel, SQL), and workflow automation; familiarity with property management or CRM systems is a plus. Advanced English, as all our teams are distributed globally and we use English for all internal communications. Professional Spanish is a strong plus. What can we offer you Growth Mindset We believe in pushing boundaries and embracing challenges. Whether it’s exploring new tools, improving processes, or taking on uncharted projects, we support a culture of curiosity and innovation where learning never stops. A Diverse, Collaborative Team Join a global team that celebrates diversity and thrives on collaboration. With team members from all over the world, we bring together unique perspectives, ideas, and experiences to create meaningful impact and drive innovation. Continuous Learning & Development No matter your background or field of study,",
@@ -4240,7 +4471,8 @@
    "searches": [
     "chief operating officer@Spain [remote]",
     "strategy and operations@Madrid, Community of Madrid, Spain",
-    "head of operations@Madrid, Community of Madrid, Spain"
+    "head of operations@Madrid, Community of Madrid, Spain",
+    "country manager@Spain"
    ],
    "remote": true,
    "description": "A leading international organization is seeking an accomplished and results-driven VP Logistics Operations (EMEA, USA & North Africa) to provide strategic leadership and operational oversight across a large-scale, geographically diversified logistics network. This senior executive will be responsible for driving operational excellence, business performance, and sustainable growth across 100+ logistics facilities spanning multiple international markets . The successful candidate will bring a strong combination of strategic vision, operational expertise, and transformational leadership, with a demonstrated ability to manage complex, decentralized organizations and deliver measurable business results. Reporting directly to the Executive Committee, this position will play a pivotal role in shaping the company's international logistics strategy, strengthening operational capabilities, and ensuring a scalable, efficient, and high-performing logistics network. KEY RESPONSIBILITIES Strategic Leadership & Business Performance Provide executive leadership and strategic direction across a network of 100+ logistics facilities throughout EMEA, the United States, and North Africa . Develop and execute a comprehensive international logistics strategy aligned with corporate priorities, business growth, profitability, and customer expectations. Drive operational performance, cost efficiency, and service excellence across multiple countries and business units. Establish strategic priorities, performance objectives, and accountability frameworks to support sustainable business growth. Identify and capitalize on opportunities to enhance operational capabilities, network scalability, and competitive positioning. Operational Excellence & Network Optimization Ensure operational consistency, standardized processes, and best-in-class performance across the international logistics network. Lead initiatives focused on productivity improvement, capacity optimization, cost reduction, and operational efficiency. Define and implement robust KPIs, performance management frameworks, and operational governance models . Drive continuous improvement programs and operational transformation initiatives across all logistics facilities. Promote operational synergies, best-practice sharing, and cross-border collaboration to maximize network performance. Transformation, Expansion & Innovation Lead strategic initiatives involving international expansion, new facility launches, network optimization, and operational transformation. Identify opportunities to leverage technology, automation, and process innovation to improve operational performance. Drive organizational transformation and the implementation of scalable operating models across geographically diverse markets. Support business growth through effective capacity planning, operational readiness, and network development. Executive Leadership & Talent Development Lead, inspire, and develop high-performing, multicultural leadership teams across multiple geographies. Build a strong culture of ownership, accountability, operational discipline, and results-driven execution . Establish clear leadership expectations and performance standards across regional and local management structures. Develop leadership capabilities, succession planning, and talent development strategies to support long-term organizational growth. Foster collaboration and alignment between corporate, regional, and local leadership teams. Financial & Executive Accountability Oversee operational budgets, cost structures, productivity targets, and service-level commitments across the international network. Drive financial discipline, resource optimization, and operational profitability. Monitor and communicate key business performance indicators, operational risks, and strategic priorities. Provide executive-level reporting, business insights, and strategic recommendations to the Executive Committee . Ensure operational execution remains aligned with ",
@@ -4359,8 +4591,10 @@
    "first_seen": "2026-12-18T16:15:20+00:00",
    "searches": [
     "product manager@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain"
-   ]
+    "growth product manager@Barcelona, Catalonia, Spain",
+    "senior product manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4502935536",
@@ -4451,7 +4685,8 @@
     "head of growth@Barcelona, Catalonia, Spain",
     "head of operations@Barcelona, Catalonia, Spain",
     "general manager@Barcelona, Catalonia, Spain",
-    "chief operating officer@Spain [remote]"
+    "chief operating officer@Spain [remote]",
+    "head of growth@Spain [remote]"
    ],
    "description": "Overview We are looking for a Business Unit Lead – Food Ventures to drive the launch, execution, and expansion of innovative food business models within a designated territory. This role combines the agility of a startup environment with the scale and resources of a global organization.As the territory lead, you will act as the single-threaded owner of the business, leading everything from market entry and operational setup to commercial growth and financial performance. You will work at the intersection of strategy, operations, and innovation, transforming bold ideas into scalable, profitable ventures.This is a high-impact leadership opportunity for someone who thrives in fast-paced environments, embraces ambiguity, and is passionate about building new businesses. Responsibilities About us PepsiCo Food Ventures takes PepsiCo beyond snacks and into meals, with restaurant and delivery concepts built on brands people already love, such as [Doritos Loaded]. We work like a start-up, backed by one of the world's largest food companies. The role You own the venture business in your territory, from strategy down to the shop floor. You decide where the business goes, make it profitable and scale it. You also stay close enough to the detail to know why every number moves. Scope Reports to: Director, Venture Platform (Global) Owns: the territory P&L, run-rate target and growth plan Leads: the cross-functional team in the territory (Operations, Supply, Marketing, Finance, QA, Legal, HR), mostly through influence in a matrix What You'll Do Set the direction Build the territory strategy: where to play, with which concepts, channels and sites, and in what order Once the model is proven, make the case to scale and lead the roll-out Run the business, hands-on Own revenue, margin and unit economics, and know them by site, platform and product Spend time in the field every week: on the platforms, in the kitchens, with partners and customers Find the root cause of every significant change and act on it Deliver Launch on time, fully operational and within cost guardrails Fix whatever holds back unit economics, without waiting to be asked Get the cross-functional team behind one plan, and escalate only with a proposed fix Autonomy You have real decision rights over menu, pricing, promotions, marketing spend and local partners, within clear brand and margin guardrails. Decisions on expansion and major investments are taken with the global team. How You Operate Every update answers four questions: What happened? Why? So what? Now what? We value short, sharp updates over long reports, and decisions over descriptions. Success in year one Territory run rate and margin on target A clear, prioritised growth plan, approved and delivered Problems raised by you, with a fix, before anyone asks Decisions taken in the territory, not escalated Why join Build a new business from the ground up, inside PepsiCo Full P&L ownership and real autonomy from day one A small, senior, entrepreneurial team with global reach and resources Qualifications What you bring 8–15 years in business unit leadership, commercial or multi-site operations, with full P&L ownership Experience building or scaling a new business model, ideally in food service, restaurants or delivery A strategic thinker who still does the analysis and visits the sites Able to lead through influence in a matrix Decides fast with incomplete data, and changes course when the data says so Fluent Business Level English needed Compensation and Benefits: The expected starting compensation range for this position is 62,600 EUR annually (gross). Location, confirmed job-related skills, experience, and education will be considered in setting actual starting salary. This role is eligible for an annual bonus of 10% of annual salary, based on performance and eligibility. In addition to salary, PepsiCo offers a comprehensive benefits package to support our employees and their families, subject to elections and eligibility.",
    "criteria": {},
@@ -4608,7 +4843,8 @@
     "revenue operations@Barcelona, Catalonia, Spain",
     "commercial excellence@Spain",
     "pricing@Barcelona, Catalonia, Spain",
-    "sales operations@Spain"
+    "sales operations@Spain",
+    "head of revenue operations@Spain"
    ],
    "description": "About Thunes Thunes is the Smart Superhighway to move money around the world. Thunes’ proprietary Direct Global Network allows Members to make payments in real-time in over 140 countries and more than 90 currencies. Thunes’ Network connects directly to over 12 billion mobile wallets, stablecoin wallets and bank accounts worldwide, as well as 15 billion cards via more than 220 different payment methods, such as GCash, M-Pesa, Airtel, MTN, Orange, JazzCash, Easypaisa, AliPay, WeChat Pay and many more. Thunes’ Direct Global Network differentiates itself through its worldwide reach, in-house SmartX Treasury System and Fortress Compliance Platform, ensuring Members of the Network receive unrivaled speed, control, visibility, protection, and cost efficiencies when making real-time payments, globally. Members of Thunes’ Direct Global Network include gig economy giants like Uber and Deliveroo, super-apps like Grab and WeChat, MTOs, fintechs, PSPs and banks. Headquartered in Singapore, Thunes has offices in 14 locations, including Barcelona, Beijing, Dubai, Hong Kong, Johannesburg, London, Manila, Nairobi, New York, Paris, Riyadh, San Francisco and Shanghai. For more information, visit: https://www.thunes.com/ Location: Barcelona, Spain Position Overview We are looking for a Revenue Analytics Lead for our Revenue Operations team who speaks fluent data but thinks like a commercial leader. You’ll sit at the center of our revenue engine -connecting Sales, Account Management, GTM, and Finance- to turn messy, complex datasets into clear signals that drive growth, with a deep understanding of our business model, commercial levers, and revenue economics. We don’t just want someone to report on what happened yesterday; we need someone to show leadership exactly where we need to go tomorrow. If you thrive in a fast-paced environment, view ambiguity as a blank canvas to build on, and care more about driving revenue than just building dashboards, this is the role for you. What You’ll Own All reporting on revenue and revenue drivers, getting the right information to the right people at the right time. Commercial performance analyses, identifying underlying business drivers, growth opportunities, and revenue risks, providing recommendations to commercial leadership before they even know they need them. Source-of-truth revenue datasets and definitions for our key metrics, making sure our numbers are right and consistent - all the time. Strategic support for cross-functional revenue initiatives, challenging business assumptions, quantifying commercial impact, providing the data and strategic insights to ensure we make our decisions with confidence. Revenue modeling using a combination of revenue, pipeline, and sales capacity data to assess growth potential, commercial productivity, and the financial impact of strategic decisions. Executive narratives, synthesizing the weekly and quarterly noise into clear, actionable stories for our C-suite, connecting performance trends to business implications and recommended actions. Who You Are You measure the success of reporting by its impact on business decisions. You are naturally curious about revenue drivers, commercial performance, and growth opportunities. You challenge assumptions, ask the right questions, and prioritize based on business impact. You can both hack a quick analysis and automate large-scale reporting. You turn complex data into “aha!” moments that shape business strategy. You switch seamlessly between legacy and AI-first reporting tools. You are obsessive about data accuracy and consistency. You feel directly responsible for the success of our commercial teams. What You Bring 5+ years of experience in Revenue Operations, Sales Operations, Business Operations, Strategy, or related analytical roles Strong business and financial acumen, with a solid understanding of revenue drivers, profitability, commercial KPIs, and GTM motions. Proven ability to translate complex data into actionable busin",
    "criteria": {}
@@ -5004,7 +5240,8 @@
    "first_seen": "2026-12-19T06:49:48+00:00",
    "searches": [
     "head of GTM@Spain [remote]",
-    "commercial director@Spain"
+    "commercial director@Spain",
+    "head of growth@Spain [remote]"
    ],
    "remote": true,
    "description": "FORGASA Pertenecemos a la División de Nutrición y Protección Vegetal de Grupo Samca y contamos con la fábrica más tecnológica y automatizada de producción de fertilizantes especiales granulados de toda Europa y un importante centro de I+D+i que ha creado los Leo fertilizantes a base de leonardita, capaces de regenerar el suelo y satisfacer las necesidades de la planta en un solo producto. Si te motiva aportar tu visión y experiencia a la estrategia de negocio, esta posición te va a gustar, ¡únete a nuestro equipo! CUÁL SERÁ TU MISIÓN Como Director/a Comercial & Marketing, tu misión será desarrollar y liderar la ejecución de las estrategias comerciales y de marketing a nivel nacional en línea con los objetivos de crecimiento, cuota de mercado y rentabilidad del negocio. Acompañarás y supervisarás el equipo de delegados comerciales y product managers. Prepararás y ejecutarás los presupuestos, estrategia y política comercial y de marketing. Planificarás las campañas comerciales, las acciones de marketing y de desarrollo. Gestionarás y continuarás desarrollando la red de distribución de Forgasa. Contribuirás a la evolución del portfolio de productos a futuro, proponiendo nuevas líneas de negocio. Estarás atento/a al mercado, a sus novedades y a las estrategias de la competencia. El equipo de trabajo Formarás parte del Comité de Dirección , reportando al Gerente de la empresa y liderando el equipo Comercial de 8 delegados comerciales 2 product manager y con previsión de seguir creciendo. QUÉ TE HARÁ TRIUNFAR COMO DIRECTOR/A COMERCIAL & MARKETING Formación universitaria en Ingeniería Agrónoma, o similar. Experiencia de al menos 5 años en gestión de equipos comerciales de agroinsumos. Buen manejo de herramientas CRM; además valoraremos manejo de herramientas de análisis y visualización de datos. Buen nivel de inglés. NUESTRA PROPUESTA Te incorporarás en la División de Nutrición y Protección Vegetal en plena fase de expansión, crecimiento e inversiones a nivel nacional e internacional, que forma parte de un grupo industrial de referencia en sus sectores de actividad, con una facturación cercana a los 1.500 millones de euros y con un gran equipo humano formado por aproximadamente 4.000 personas. Formarás parte de un proyecto atractivo y a largo plazo que favorecerá tu crecimiento profesional. Disfrutarás de autonomía y tendrás la confianza de la Dirección para tomar decisiones y proponer mejoras. TRABAJAR EN GRUPO SAMCA Somos uno los grupos empresariales más importantes y diversificados de España. Operamos y tenemos presencia en sectores tan diversos como los de Energías renovables, Minería, Polímeros plásticos y fibras sintéticas, Promoción inmobiliaria, Cerámica, Nutrición vegetal, Agricultura e industria alimentaria. En Grupo SAMCA creemos en la capacidad de las personas para desarrollar todo su potencial cuando se les ofrece un entorno de trabajo seguro, saludable y sostenible que fomente la colaboración, la innovación y la creatividad. Nuestro compromiso es que todas las candidaturas sean analizadas y evaluadas basándose en criterios objetivos, garantizando el máximo respeto a la igualdad de oportunidades.",
@@ -5422,7 +5659,8 @@
     "product lead@Spain [remote]",
     "founding team@Spain [remote]",
     "senior product manager@Spain [remote]",
-    "product manager@Madrid, Community of Madrid, Spain"
+    "product manager@Madrid, Community of Madrid, Spain",
+    "growth product manager@Spain [remote]"
    ],
    "description": "About Fundraise Up We’re Fundraise Up - a global fundraising platform built to make donating to nonprofits fast, seamless, and accessible to all. Every month, our technology powers tens of millions of dollars in donations across the globe. We focus on innovation that directly impacts results: faster load times, higher conversion rates, global payment support, and accessibility-first design. Our platform is trusted by many of the world’s leading nonprofits, including UNICEF, the Alzheimer’s Association, and a wide range of global NGOs. With a 4.9/5 rating across top software review platforms, we’re recognized not just for our impact - but for the quality of the product we deliver. About The Role The best product leads don’t choose between building and coaching. They do both, in the same week. Online Donations is how donors give to nonprofits through Fundraise Up: Checkout Modal & Elements, Campaign Pages, and Gift Cart. As Lead Product Manager, you own the long-term direction of this product line, run a product area yourself, and make a team of 2–4 Product Managers stronger. Your work shapes how fast and easily millions of donors can give, and how much more nonprofits raise because of it. About 70% of your time is hands-on product work; the other 30% is leading people and the team. Key Responsibilities Own the long-term strategic roadmap for Online Donations, built together with your PMs, and make sure their quarterly plans ladder up to it. Present and defend it with the Director of Core Products & Platform, the VP of Product, and cross-functional partners. Own a product area end to end: discovery, specs, delivery, and metrics (conversion, adoption, GPV, reliability). Write the cross-team specifications no single PM can own alone, making scope, dependencies, sequencing, and risks explicit, and set the bar for spec quality on your team. Step in for any PM during vacation, overload, or a critical launch so their area keeps moving at the same quality. Coach 2–4 Product Managers through weekly 1:1s, concept and spec reviews, growth plans, and performance reviews, and take part in hiring and onboarding new PMs. Build a continuous discovery culture: talk to nonprofits and donors regularly, run market and competitor analysis, and make sure roadmap decisions trace back to evidence. Own your team’s operating rhythm (planning, spec reviews, demos, retros) and improve predictability, cycle time, and review rounds over time. Help your PMs align across Engineering, Design, Analytics, and neighbouring teams, and set up how they work with GTM (Marketing, Sales, Customer Success, Support) on launch readiness, enablement, and feedback loops. At Fundraise Up, AI is a default tool, not an experimental one. We expect every team member to actively use AI in their day-to-day work, identify where AI can change the shape of problems in their function, and grow their fluency as the tools evolve. In this role, that means using AI for research, synthesis, spec writing, and communication, and helping your PMs adopt AI-enabled workflows. Skills And Qualifications 6+ years in Product Management 2+ years leading or mentoring Product Managers, ideally including running performance reviews A strong individual track record: products you owned end to end, with measurable results Excellent spec writing, including complex specs that span several teams or systems Hands-on continuous discovery: regular customer interviews, market and competitor analysis, and turning insights into decisions Experience building and managing a long-term strategy and roadmap across several related products Proven ability to drive cross-team initiatives without formal authority, including work with GTM teams on launches and enablement Experience setting up team processes (planning, rituals, delivery tracking) and improving them based on results Strong analytical mindset: you define metrics and make data-informed decisions Clear written and verbal communication with engineers, designers, ",
    "criteria": {},
@@ -5497,7 +5735,8 @@
    "searches": [
     "product manager@Madrid, Community of Madrid, Spain",
     "fintech product manager@Spain",
-    "senior product manager@Spain [remote]"
+    "senior product manager@Spain [remote]",
+    "growth product manager@Spain [remote]"
    ],
    "description": "Senior Product Manager – Banca Digital & Fintech Descripción del puesto En Vortech PCI Group buscamos incorporar un/a Senior Product Manager con al menos 8 años de experiencia profesional en gestión de productos digitales para colaborar en un proyecto del sector bancario y financiero, en modalidad 100 % remota desde España . La persona seleccionada será responsable de definir, desarrollar y optimizar productos financieros digitales, gestionando todo el ciclo de vida del producto, desde el descubrimiento y la estrategia hasta su lanzamiento, adopción y mejora continua. Buscamos un perfil con una sólida visión de producto, conocimientos tecnológicos, capacidad analítica y experiencia en la gestión de retos relacionados con clientes, comercios y plataformas digitales. Responsabilidades Liderar la gestión de productos de principio a fin, desde el discovery y la definición de la estrategia hasta su entrega, lanzamiento, adopción y optimización continua. Definir propuestas de valor, hipótesis, MVP y roadmaps basados en las necesidades de clientes y comercios, los datos de producto y el valor de negocio. Colaborar estrechamente con los equipos de Ingeniería, Diseño, Datos y Operaciones para transformar procesos financieros complejos en experiencias digitales sencillas e intuitivas. Trabajar con los equipos de Riesgos, Legal, Compliance y Finanzas para integrar los requisitos regulatorios en el diseño de productos. Impulsar el desarrollo de funcionalidades reutilizables y plataformas escalables que puedan dar servicio a diferentes partners y mercados. Aplicar inteligencia artificial y automatización para optimizar los procesos de onboarding, toma de decisiones, atención al cliente, operaciones y desarrollo de productos. Definir métricas y KPIs, establecer mecanismos de medición y tomar decisiones basadas en datos. Gestionar prioridades, dependencias y alineación entre diferentes equipos y stakeholders. Impulsar la calidad de producto, la agilidad en la entrega y la responsabilidad dentro del equipo. Requisitos Mínimo 8 años de experiencia profesional en Product Management o posiciones similares relacionadas con productos digitales. Experiencia demostrable en la gestión integral del ciclo de vida de productos digitales. Experiencia en Product Discovery, Product Strategy y Technical Product Management. Experiencia en desarrollo de productos digitales B2B y B2C. Conocimientos de productos y procesos bancarios. Conocimientos de Buy Now, Pay Later (BNPL) y financiación al consumo (Consumer Lending). Experiencia con productos basados en integraciones mediante APIs. Experiencia en Data-Driven Product Management: KPIs, funnels de conversión, experimentación y análisis del rendimiento de producto. Capacidad para definir hipótesis, MVP, prioridades y criterios de éxito medibles. Sólidos conocimientos tecnológicos y capacidad para trabajar estrechamente con equipos de Ingeniería. Experiencia trabajando con equipos multidisciplinares de Ingeniería, UX/UI y Datos. Experiencia en la gestión de stakeholders de diferentes áreas de negocio y tecnología. Conocimientos avanzados de metodologías Agile. Conocimientos de inteligencia artificial y automatización. Manejo de Jira y Confluence. Inglés: nivel B2. Español: nivel nativo. Requisitos valorables Experiencia profesional en financiación al consumo, BNPL, tarjetas, medios de pago, banca, fintech, marketplaces o productos dirigidos a comercios. Experiencia en productos orientados a comercios, procesos de merchant onboarding y comercio electrónico. Conocimientos de principios UX aplicados a ecosistemas de productos financieros. Experiencia práctica en la aplicación de inteligencia artificial y automatización a productos y procesos operativos. Experiencia trabajando en entornos internacionales y multiculturales. Competencias personales Visión estratégica de producto, orientación al cliente y mentalidad de negocio. Capacidad de autonomía, iniciativa, responsabilidad y resiliencia. Excelentes habilidades de",
    "criteria": {},
@@ -5572,7 +5811,8 @@
    "first_seen": "2026-12-19T08:52:32+00:00",
    "searches": [
     "pricing@Madrid, Community of Madrid, Spain",
-    "pricing@Spain [remote]"
+    "pricing@Spain [remote]",
+    "head of monetization@Spain [remote]"
    ],
    "description": "Desde W Executive – Sales & Marketing buscamos un Director de Pricing para incorporarse a una multinacional líder mundial en distribución B2B de material eléctrico, soluciones y servicios relacionados. Buscamos un profesional que quiera dar un salto a una posición estratégica de primer nivel y asumir un reto apasionante: liderar la evolución del modelo de Pricing de una gran compañía, impulsando la transformación hacia una gestión omnicanal, más automatizada y orientada a maximizar la rentabilidad del negocio. Con más de 2 millones de referencias, más de 100 familias de productos y más de 1.500 fabricantes, la compañía ofrece un entorno de gran complejidad y un proyecto con un importante recorrido de transformación. ¿Cuál será tu misión? Liderar la estrategia de Pricing en España, trabajando directamente con la Vicepresidencia de Sales & Marketing y convirtiendo los datos y el conocimiento del mercado en decisiones que impulsen las ventas, optimicen los márgenes y mejoren la competitividad. Tus principales responsabilidades: Definir e impulsar la estrategia de Pricing, alineada con los objetivos de negocio. Liderar la evolución del modelo de precios omnicanal: online, puntos de venta y canal comercial. Impulsar la automatización y digitalización de los procesos y herramientas de Pricing, presentando y defendiendo propuestas de transformación ante la alta dirección. Optimizar precios, descuentos y márgenes comerciales. Liderar y desarrollar un equipo de tres profesionales. Trabajar estrechamente con las áreas de Ventas, Marketing, Compras y Finanzas. Participar activamente en comités internacionales de Pricing, presentando planes, propuestas y resultados ante interlocutores C-Level. ¿Qué buscamos? (H/M/D) Formación superior en Ingeniería, Matemáticas, Finanzas o disciplinas afines, con especialización en negocio. Experiencia en Pricing, preferiblemente en entornos B2B industriales, distribución o sectores con modelos de negocio complejos. Idealmente, entre 6 y 12 años. Experiencia liderando equipos y proyectos de transformación. Sólida visión comercial, capacidad analítica y orientación a resultados. Capacidad de influencia, comunicación e interlocución con diferentes niveles de la organización, especialmente alta dirección. Inglés fluido. Se valorará experiencia con SAP y herramientas especializadas de Pricing como Pricefx o Vendavo. ¿Qué ofrece el proyecto? Una oportunidad para asumir una posición estratégica de primer nivel, trabajando directamente con la Vicepresidencia de Sales & Marketing, liderando un equipo de tres profesionales y participando en comités internacionales de Pricing, con interlocución directa con la alta dirección. Un proyecto de transformación con gran visibilidad, responsabilidad y capacidad de impacto en el negocio. 📍 Ubicación: Leganés (Madrid).",
    "criteria": {},
@@ -8229,7 +8469,8 @@
    "first_seen": "2026-12-20T14:40:18+00:00",
    "searches": [
     "head of sales@Barcelona, Catalonia, Spain",
-    "sales director@Barcelona, Catalonia, Spain"
+    "sales director@Barcelona, Catalonia, Spain",
+    "head of revenue operations@Spain"
    ]
   },
   {
@@ -8313,7 +8554,8 @@
    "url": "https://www.linkedin.com/jobs/view/4502741379",
    "first_seen": "2026-12-20T18:43:22+00:00",
    "searches": [
-    "GTM@Madrid, Community of Madrid, Spain"
+    "GTM@Madrid, Community of Madrid, Spain",
+    "GTM transformation@Spain"
    ]
   },
   {
@@ -8583,8 +8825,10 @@
    "url": "https://www.linkedin.com/jobs/view/4504139843",
    "first_seen": "2026-12-20T22:33:58+00:00",
    "searches": [
-    "head of product@Madrid, Community of Madrid, Spain"
-   ]
+    "head of product@Madrid, Community of Madrid, Spain",
+    "product lead@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4495558382",
@@ -9226,6 +9470,18 @@
    ]
   },
   {
+   "id": "4504167341",
+   "title": "Sr. Commercial Finance Analyst Iberia",
+   "company": "Bacardi",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-18",
+   "url": "https://www.linkedin.com/jobs/view/4504167341",
+   "first_seen": "2026-12-21T10:53:34+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
    "id": "4502420472",
    "title": "City Manager - Málaga",
    "company": "Huspy",
@@ -9469,7 +9725,8 @@
    "first_seen": "2026-12-18T14:40:20+00:00",
    "searches": [
     "product lead@Spain [remote]",
-    "head of product@Barcelona, Catalonia, Spain"
+    "head of product@Barcelona, Catalonia, Spain",
+    "senior product manager@Spain [remote]"
    ],
    "remote": true
   },
@@ -11245,10 +11502,13 @@
     "head of monetization@European Union [remote]",
     "revenue strategy@European Union [remote]",
     "head of revenue operations@Spain",
-    "commercial director@Spain"
+    "commercial director@Spain",
+    "pricing@Spain [remote]",
+    "head of monetization@Spain [remote]"
    ],
    "description": "En Port Hotels seguimos creciendo y queremos incorporar a una persona que lidere nuestra estrategia de Revenue Management, Distribución, Call Center y Grupos.🏨🌊 Una posición clave para transformar la estrategia comercial en decisiones de precio, inventario y distribución que impulsen el RevPAR y el GOPPAR de nuestra cartera. ¿Cuál será tu misión? Liderar las áreas de Revenue, Distribución, Call Center y Grupos, desarrollando un equipo sénior ya consolidado y optimizando el rendimiento de una cartera hotelera inmersa en un ambicioso plan de expansión. 💼 Funciones principales: Estrategia de revenue: pricing, restricciones e inventario por hotel y segmento. Optimizar el mix entre canal directo, OTAs, turoperación y grupos. Forecast y presupuesto: preparar y seguir el budget de ingresos de la cartera, el forecast mensual y los análisis de desplazamiento de grupos y contratos. Dirección de equipo: fijar objetivos, KPIs y autonomía para cada responsable, organizar polivalencias y backups, evaluar el desempeño y desarrollar al equipo. Coordinación entre áreas: resolver los conflictos entre Revenue, Call Center, Reservas y Grupos con datos. Trabajar con los directores de hotel, Comercial y Marketing. Distribución y canal directo: parity, channel manager, rendimiento de la web y del call center, y coste de distribución. Reporting: pickup, OTB vs SDLY y presentación de resultados a la Dirección Comercial y al comité. Herramientas y procesos: sacar el máximo partido al RMS y al BI, y automatizar informes. 🔍 Requisitos imprescindibles Al menos 3 años gestionando un equipo propio de forma demostrable en el puesto actual. 8 años o más en revenue hotelero multi-hotel. Se valora mucho la experiencia en vacacional y en turoperación. Experiencia en presupuesto y forecast de cartera, con responsabilidad real sobre los resultados. Inglés alto. Se valora alemán u otro idioma de mercado emisor. Manejo avanzado de RMS, PMS, channel manager y Excel/Power BI. Disponibilidad para trabajar de forma presencial en Alicante. 👤 Perfiles objetivo Senior, Area o Corporate Revenue Manager que esté liderando un equipo y busque dar el salto a dirigir el departamento. Director o directora de Revenue regional de una gran cadena. Profesionales que trabajen en el extranjero y quieran volver a España, sobre todo a Alicante. 📈 Competencias Liderazgo con equipos sénior, capacidad de tomar decisiones con autonomía, visión de negocio por encima de lo técnico, comunicación con dirección y con los hoteles, y orientación a resultados. 🌟 Ofrecemos Retribución competitiva con bonus por objetivos. Un proyecto en expansión, con autonomía real y un equipo ya consolidado. Si quieres asumir un reto estratégico, liderar un equipo sénior y participar activamente en el crecimiento de Port Hotels , nos encantará conocerte.",
-   "criteria": {}
+   "criteria": {},
+   "remote": true
   },
   {
    "id": "4495458172",
