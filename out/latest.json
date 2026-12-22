@@ -1,22 +1,22 @@
 {
- "generated_utc": "2026-12-22T14:40:19+00:00",
+ "generated_utc": "2026-12-22T16:15:18+00:00",
  "jobage_days": 3,
  "stopped": "",
  "searches_this_run": {
-  "monetization@Barcelona, Catalonia, Spain": 10,
-  "revenue operations@Barcelona, Catalonia, Spain": 10,
-  "chief of staff@Barcelona, Catalonia, Spain": 10,
-  "growth product manager@Barcelona, Catalonia, Spain": 10,
-  "chief of staff@Spain": 10,
-  "chief of staff@European Union [remote]": 10,
-  "founder associate@Spain": 10,
-  "associate general manager@Spain": 10,
-  "head of sales@Spain": 10,
-  "sales director@Spain": 10,
-  "head of sales@Madrid, Community of Madrid, Spain": 10,
-  "sales director@Barcelona, Catalonia, Spain": 10
+  "GTM@Barcelona, Catalonia, Spain": 10,
+  "GTM@Madrid, Community of Madrid, Spain": 10,
+  "head of GTM@Spain [remote]": 10,
+  "GTM engineer@Spain": 10,
+  "sales enablement@Spain": 10,
+  "sales operations@Spain": 10,
+  "head of business development@Spain": 10,
+  "sales strategy@Spain": 10,
+  "head of sales@Worldwide [remote]": 10,
+  "VP sales@Worldwide [remote]": 10,
+  "sales director@Worldwide [remote]": 10,
+  "GTM lead@Worldwide [remote]": 10
  },
- "next_search": 42,
+ "next_search": 54,
  "jobs": [
   {
    "id": "4505107943",
@@ -71,7 +71,10 @@
    "first_seen": "2026-12-22T01:37:32+00:00",
    "searches": [
     "revenue operations@Madrid, Community of Madrid, Spain",
-    "head of revenue operations@Spain"
+    "head of revenue operations@Spain",
+    "sales enablement@Spain",
+    "sales operations@Spain",
+    "sales strategy@Spain"
    ]
   },
   {
@@ -597,7 +600,8 @@
    "first_seen": "2026-12-22T10:29:48+00:00",
    "searches": [
     "commercial director@Spain",
-    "sales director@Spain"
+    "sales director@Spain",
+    "sales strategy@Spain"
    ]
   },
   {
@@ -612,7 +616,8 @@
     "commercial director@Spain",
     "VP sales@Spain [remote]",
     "head of sales@Spain",
-    "sales director@Spain"
+    "sales director@Spain",
+    "sales strategy@Spain"
    ],
    "description": "Empresa internacional referente en el sector de la iluminación precisa incorporar un/a Director/a de Ventas Nacional para liderar, desarrollar e impulsar la organización comercial en España, reportando directamente a la Dirección General de Iberia. Funciones y responsabilidades: Estrategia comercial y desarrollo de negocio Definir e implementar la estrategia comercial para el mercado español, en coordinación con la Dirección General. Elaborar los planes comerciales anuales, presupuestos y previsiones de ventas. Identificar nuevas oportunidades de negocio y desarrollar los canales de distribución existentes y potenciales. Diseñar e implementar planes de crecimiento por cliente, canal y territorio. Analizar la evolución del mercado, las tendencias de consumo y el posicionamiento de la competencia. Liderazgo y desarrollo del equipo comercial Dirigir, motivar y desarrollar al equipo comercial, formado por Key Account Managers, Account Managers y agentes externos. Establecer objetivos individuales y colectivos, realizar seguimiento de resultados y evaluar el desempeño. Acompañar al equipo en visitas a clientes, negociaciones y desarrollo de oportunidades comerciales. Optimizar la cobertura territorial, la asignación de clientes y los recursos comerciales. Participar en la selección, incorporación y desarrollo de nuevos profesionales. Gestión de grandes cuentas y clientes estratégicos Gestionar directamente una cartera seleccionada de clientes estratégicos. Desarrollar planes de negocio específicos para las principales cuentas. Liderar negociaciones comerciales, acuerdos anuales y condiciones de colaboración. Identificar oportunidades de crecimiento mediante ampliación de surtidos, nuevas referencias y acciones promocionales. Construir y consolidar relaciones a largo plazo con los principales interlocutores de retail y distribución. Gestión de resultados y rentabilidad Asegurar el cumplimiento de los objetivos de facturación, margen y rentabilidad. Analizar los resultados comerciales por cliente, canal, territorio y categoría de producto. Supervisar precios, descuentos y condiciones comerciales dentro del marco establecido. Identificar desviaciones respecto al presupuesto y establecer planes de acción correctivos. Garantizar la calidad y precisión de las previsiones de ventas y los informes de gestión. Excelencia y eficacia comercial Implantar metodologías y procesos homogéneos de gestión comercial. Mejorar la planificación de visitas, la cobertura de clientes y el seguimiento de oportunidades. Impulsar el uso de herramientas de reporting y establecer rutinas de seguimiento de resultados. Mejorar la productividad y eficiencia de la organización comercial. Producto, mercado y colaboración interna Identificar tendencias y oportunidades en el mercado de iluminación decorativa. Analizar la competencia y trasladar información relevante sobre clientes, productos y mercado a la Dirección General y al equipo central de producto. Participar en el desarrollo de campañas comerciales, lanzamientos y propuestas de surtido específicas por cliente. Trabajar estrechamente con Atención al Cliente, Logística, Finanzas y Marketing para garantizar un servicio excelente. Colaborar con el equipo comercial de Portugal y compartir buenas prácticas dentro de la organización ibérica. Se requiere: Experiencia consolidada en dirección comercial y liderazgo de equipos de ventas. Trayectoria en iluminación decorativa o sectores de consumo similares. Conocimiento de los canales DIY, retail, especialista y online en España. Experiencia demostrable en negociación y gestión de grandes cuentas. Sólidos conocimientos de distribución, pricing, márgenes y rentabilidad. Español e inglés fluidos. Perfil con visión estratégica, capacidad analítica, liderazgo cercano y fuerte orientación a resultados. Se ofrece: Incorporación a una compañía internacional en crecimiento. Una posición de responsabilidad y liderazgo, con impacto directo en la estrategia y los resultados del ne",
    "criteria": {},
@@ -810,7 +815,8 @@
    "first_seen": "2026-12-22T10:29:48+00:00",
    "searches": [
     "commercial excellence@Spain",
-    "revenue operations@Barcelona, Catalonia, Spain"
+    "revenue operations@Barcelona, Catalonia, Spain",
+    "sales operations@Spain"
    ]
   },
   {
@@ -966,7 +972,9 @@
    "searches": [
     "VP sales@Spain [remote]",
     "head of sales@Spain",
-    "head of sales@Madrid, Community of Madrid, Spain"
+    "head of sales@Madrid, Community of Madrid, Spain",
+    "head of GTM@Spain [remote]",
+    "head of business development@Spain"
    ],
    "remote": true,
    "description": "About Applivery Applivery is the next-generation, AI-driven Unified Endpoint Management (UEM) and app distribution platform. We empower IT and security teams worldwide to secure, automate, and scale their digital workplaces across Apple, Android, and Windows. Our software is trusted globally by market leaders including Mercedes-Benz, Starbucks, Snapchat, Supercell, and BNP Paribas. We are a high-velocity, product-first scale-up. We don’t do bloated hierarchies or corporate bureaucracy; we thrive on extreme autonomy, speed, and pride in execution. Here, you won’t be a cog in a machine—every person has a direct, visible impact on our product, our culture, and our trajectory. As we enter our next phase of hyper-growth, we are looking for builders who want to leverage AI, take extreme ownership, and help us scale a product that shapes how the world works. This is the perfect time to hop on board. About the role We are looking for our New Business Master . This is an international role for someone hungry to grow the business, ready to pivot fast, and excited to join a team that is changing the rules of the game in endpoint management. As Head of Sales, you will lead our existing sales team from day one and own Applivery's new customer ARR. Based in Madrid and reporting to our CRO, you will cover deals globally across Europe, LATAM, North America and APAC. You will set the sales strategy, choose the private enterprises we go after and lead the team that wins them. This is a true player-coach role: you will carry your own quota, close your own deals and lead by example. We work channel-first with telcos, system integrators, distributors and MSPs. When a partner brings an opportunity, your team takes it to close. Where they don't, your team goes out and builds its own pipeline. We are looking for someone who knows our market from the inside and has the track record to prove it. What you will do Account Mapping & Outbound: Build and own the map of target accounts: who they are, what they can buy, when, and how we get in. Turn it into clear account plans for each Account Executive and lead the team's direct prospecting. Team Leadership: Lead, coach and grow the sales team through 1:1s, deal reviews and call coaching. Set clear goals, hold the team to them, and hire and ramp new team members. Hands-on Selling: Own your personal new customer ARR target across enterprise and strategic accounts. Partner Collaboration: Work with our Channel team to align on target accounts and the partners present in them, and take partner-sourced opportunities through to close. Forecasting & Process: Keep pipeline discipline and run a reliable weekly forecast in HubSpot. Cross-Functional Impact: Bring market and competitive insight to Product and Marketing. What you will need 10+ years in B2B technology sales in Unified Endpoint Management, endpoint security, Digital Employee Experience or SaaS for IT. You know this market inside out. Experience leading and coaching sales teams while carrying a personal quota. Experience building or scaling a SaaS go-to-market team. A proven, measurable track record of meeting or exceeding your sales targets, including closing large deals with private enterprises of 20,000+ employees. A structured approach to account planning, segmentation and deal qualification (MEDDPICC or similar). Experience selling with or through channel partners, and a strong network among partners and IT and security decision makers. A hunter mindset: you go after new business with energy and persistence, love closing, and hold yourself to ambitious goals. Fluent English. Spanish is a plus, and other languages are welcome. Based in Madrid or willing to relocate, with willingness to travel. Experience with HubSpot or a similar CRM. Nice to have Experience at a scale-up or fast-growing company. Benefits Be Part of a Rocketship: : You’ll get the chance to position yourself as a go-to reference in the rapidly growing Digital Employee Experience (DEX) sp",
@@ -981,7 +989,8 @@
    "url": "https://www.linkedin.com/jobs/view/4505144239",
    "first_seen": "2026-12-22T12:40:17+00:00",
    "searches": [
-    "VP sales@Spain [remote]"
+    "VP sales@Spain [remote]",
+    "head of business development@Spain"
    ],
    "remote": true
   },
@@ -1251,7 +1260,8 @@
    "url": "https://www.linkedin.com/jobs/view/4487934343",
    "first_seen": "2026-12-22T14:40:19+00:00",
    "searches": [
-    "monetization@Barcelona, Catalonia, Spain"
+    "monetization@Barcelona, Catalonia, Spain",
+    "GTM@Barcelona, Catalonia, Spain"
    ],
    "description": "At Amenitiz, we help more than 15,000 independent hotels, B&Bs, and guesthouses across Spain, Portugal, France, and Italy compete with the chains and the OTAs. We have an established sales team and customers who love what we do for their business. What we don't have yet is an affiliate or a referral program. As our Senior Affiliate & Referral Growth Manager, you'll build both from zero. And you'll be measured on one thing: paying customers. This is a role with real ownership and real impact. The channels are yours: your strategy, your partners, your playbook. Your results show up directly in new MRR, and you'll work with Sales, Customer Success, Product and Finance from day one. You're joining a well-funded scale-up at the right moment: big enough to have the customers and data to build on, small enough that what you build becomes how Amenitiz grows. Your mission Launch an affiliate and partner channel with the consultants, agencies, industry creators, publishers, and communities that independent hoteliers already trust. Build a customer referral motion with our Account Managers: the right moment to ask, the right incentive, and the proof that it works. Set up tracking and commissions for deals that close through Sales, so every partner-sourced and referred customer is attributed and paid correctly. Own the numbers for both channels: CAC, payback, and new MRR. Win your first customers through these channels in your first 90 days, and grow new MRR every month after that. About You You've launched, or materially scaled, an affiliate or partner channel, and you can show the customers and revenue it produced. You've recruited partners who closed paying customers, not just partners who signed up. You know a B2B, sales-assisted funnel inside out: CRM attribution, pipeline, CAC, and payback. You're a builder: you're comfortable starting from a blank page and turning it into a channel that delivers. You speak professional English, and you're based in Barcelona. Bonus points if you have experience in hospitality tech or SMB SaaS, speak Spanish or another European language, or have worked with PartnerStack, Impact.com or Rewardful.",
    "criteria": {}
@@ -1326,7 +1336,8 @@
    "url": "https://www.linkedin.com/jobs/view/4503193757",
    "first_seen": "2026-12-22T14:40:19+00:00",
    "searches": [
-    "revenue operations@Barcelona, Catalonia, Spain"
+    "revenue operations@Barcelona, Catalonia, Spain",
+    "sales operations@Spain"
    ]
   },
   {
@@ -1490,10 +1501,409 @@
    "url": "https://www.linkedin.com/jobs/view/4503129841",
    "first_seen": "2026-12-22T14:40:19+00:00",
    "searches": [
-    "sales director@Barcelona, Catalonia, Spain"
+    "sales director@Barcelona, Catalonia, Spain",
+    "GTM@Barcelona, Catalonia, Spain"
    ],
    "description": "ADP Marketplace International (ESI) is searching a Sales Channel Manager for EMEA Digital Sales. In this position, you'll provide direction and leadership to achieve ADP Marketplace sales goals and implement strategic plan objectives at the business unit level. This role has responsibility for sales growth of assigned Business Units to drive ADP Marketplace results. Planning, executing and leading by influence are key functions of the role. A significant amount of collaboration with leaders of all levels is needed to ensure desired outcomes. Interaction across sales will require strong acumen, influencing skills and change management expertise. Responsibilities Develop a sales plan with strategies and tactics leveraging ADP Marketplace to achieve specified Business Units sales objectives Drive activity to meet Sales quotas and increase participation rates within Business Units Communicate effectively with VPs, SEs and DMs in assigned Business Units Develop and maintain relationships with key stakeholders within assigned geography to help drive partnerships and increase sales within assigned Business Units Lead training and awareness programs to influence stakeholders and DMs Assist with coordination of marketing and learning activity for assigned channels working in conjunction with various parties across ADP and in some cases external to the business. Participate in presentations and field calls to promote ADP Marketplace Communicate and take relevant action related to market information, competitive intelligence, sales inhibitors, and successes in the field. Regularly provide progress updates to senior sales leadership. Create and drive sales initiatives to drive growth and competitive advantage. Qualifications Required Bachelor’s Degree preferred or equivalent in education and experience 8-12 years’ experience in sales with a solid track record and/or channel marketing is desirable. Preferred Qualifications Proven ability to effectively lead with influence Excellent planning skills and ability to implement successful sales strategies Ability to communicate effectively, anticipate potential objections and persuade others, often at senior levels, to adopt a different point of view. Strong verbal, written, presentation and listening skills Strong work ethic, self-starter and go-getter, creative, flexible, open to change, coaching and collaboration A little about ADP: We are a comprehensive global provider of cloud-based human capital management (HCM) solutions that unite HR, payroll, talent, time, tax and benefits administration and a leader in business outsourcing services, analytics, and compliance expertise. We believe our people make all the difference in cultivating a down-to-earth culture that embraces our core values, welcomes ideas, encourages innovation, and values belonging. We've received recognition for our work by many esteemed organizations, learn more at ADP Awards and Recognition. Diversity, Equity, Inclusion & Equal Employment Opportunity at ADP: ADP is committed to an inclusive, diverse and equitable workplace, and is further committed to providing equal employment opportunities regardless of any protected characteristic including: race, color, genetic information, creed, national origin, religion, sex, affectional or sexual orientation, gender identity or expression, lawful alien status, ancestry, age, marital status, protected veteran status or disability. Hiring decisions are based upon ADP’s operating needs, and applicant merit including, but not limited to, qualifications, experience, ability, availability, cooperation, and job performance. Ethics at ADP: ADP has a long, proud history of conducting business with the highest ethical standards and full compliance with all applicable laws. We also expect our people to uphold our values with the highest level of integrity and behave in a manner that fosters an honest and respectful workplace. Click https://jobs.adp.com/life-at-adp/ to learn more about ADP’s ",
    "criteria": {}
+  },
+  {
+   "id": "4505179611",
+   "title": "Partner Marketing Manager",
+   "company": "Payhawk",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4505179611",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4505182374",
+   "title": "Product Marketing Manager",
+   "company": "CPL Aromas",
+   "location": "Vilassar de Dalt, Catalonia, Spain",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4505182374",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM@Barcelona, Catalonia, Spain"
+   ],
+   "description": "As the largest fragrance only fragrance house in the world, we take pride in proactively shaping the future of the fragrance industry. We focus all our creativity, innovation, and energy into making fragrances and nothing else. CPL Aromas is home to some of the world’s leading perfumers, and we’re trusted by top brands to translate their creative vision into beautiful scents. We provide career and development opportunities for talented individuals across a range of disciplines – from all support functions to customer facing roles. A job at CPL Aromas promises a unique career path for anyone with a passion for the world of fragrance. With operations all over the world, we celebrate a diverse range of cultures at CPL Aromas and, we offer equal opportunities and flexibilities. Reports To Deputy General Manager Job Purpose The role aims to lead and coordinate regional marketing activities, ensuring high‑quality delivery of insights, presentations, and customer support. It adapts global marketing tools to local needs while strengthening customer relationships and overseeing team performance. Additionally, it drives efficient project management and contributes to strategic market understanding and innovation. Tasks And Responsibilities Regional Marketing Leadership & Strategy: Act as the main marketing contact for the region, supporting commercial strategy and customer needs. Translate regional business objectives into targeted marketing actions and priorities. Serve as the bridge between global marketing and the local market, ensuring adaptation and implementation of global tools, assets, and guidelines. Build deep understanding of the region’s categories, customer needs, and market trends. Produce or delegate market reviews, competitive monitoring, launches tracking, and strategic insights. Feed relevant local insights back to global marketing and adapt global insights for local relevance. Represent the region in global marketing meetings and cross‑regional collaborations. Project & Workflow Management Ensure all marketing requests raised by Sales, Perfumery, Evaluation, or Management are captured, prioritised, and distributed. Monitor project progress and remove obstacles for smooth execution, especially for complex briefs. Maintain efficient processes for project tracking, event management, reporting, and internal communication. Ensure product requests, sampling needs, and market materials are managed efficiently (centralised or delegated). Manage communication flow with internal departments to align on customer expectations. Customer Engagement & Account Support Lead marketing delivery for regional and key local accounts (presentations, concepts, storytelling, analysis). Support customer meetings, workshops, visits, and scented sessions as the marketing lead. Maintain strong relationships with local customers, organisations, and industry partners. Communicate regional needs upward to global marketing and cascade information to the local team. Content Creation & Brand Stewardship Lead the development and delivery of high‑quality presentations for key regional customers. Ensure all local materials (presentations, events, documents) follow CPL brand guidelines. Work with global marketing and local teams to adapt global content for regional customers. Support PR, media, and social media efforts when relevant, in partnership with global teams. Innovation, Trends & Technology Sharing Share relevant innovations, technologies, and new launches with Sales, Evaluation, and Perfumers. Support the rollout of new CPL technologies locally and tailor content to regional customers. Events, Trade Shows & Regional Activations Oversee planning and execution of local and regional events, trade shows, and customer activities. Coordinate with global teams for major events and ensure regional presence aligns with CPL’s brand direction. Ensure event reporting, insights, and best practices are shared internally after activations. Ensure clear ownership",
+   "criteria": {}
+  },
+  {
+   "id": "4505181908",
+   "title": "Trade Marketing Manager (Pharma)",
+   "company": "Page Executive",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4505181908",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4470179116",
+   "title": "Senior Director of Product Marketing",
+   "company": "Veriff",
+   "location": "Spain",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4470179116",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM@Madrid, Community of Madrid, Spain"
+   ],
+   "description": "About Veriff Veriff guarantees trust for some of the largest consumer platforms in the world. We're known for identity verification, but that is only where we started. Every verification we run strengthens the Veriff Network, a trust layer that gets smarter with each check. On top of it, we're building a portfolio of products that help platforms know who, and what, they're dealing with at global scale. The market hasn't caught up with that story yet. We need someone to change that. The role You'll lead product marketing at Veriff, and your first mandate is to reposition the company. Today we're seen mainly as an identity verification vendor. We need the market to see the truth: That Veriff is a trust platform behind the world's largest consumer brands. You'll own positioning, messaging, launches, and sales enablement across our portfolio. This is a hands-on role. You'll write much of the work yourself, including positioning docs, launch plans, pitch narratives, and battlecards, working closely with Product, Engineering, Sales, and Marketing. You'll start with a small team and grow it as our rebuilt sales organization gains traction. We're looking for someone who will push us. If you have a strong point of view, like to take smart risks, and would rather make a leadership team a little uncomfortable than blend into the category, keep reading. What You'll Do Lead Veriff's repositioning. Define how the company, the Veriff Network, and our portfolio are positioned, and get the leadership team, sales team, and market behind it. Run product launches end to end, making each one strengthen the company story. Work within a structured annual launch cadence and industry event calendar. Equip our sales team to win enterprise deals with pitch narratives, discovery guides, battlecards, and objection handling. Stay close enough to deals to know what's working, and fix what isn't. Build competitive and market intelligence, and turn win/loss insight into sharper positioning and better product strategy. Partner with Product on pricing, packaging, and roadmap narrative, and with Marketing and Communications on campaigns and external storytelling. Develop our PMM team, and shape when and how it grows. What We're Looking For 8+ years in product marketing, including time leading the function or a significant part of it, ideally in technical B2B businesses such as AI, SaaS, identity, fraud, payments, security, or API-first companies. A strong point of view, and a track record of acting on it. You've pushed a differentiated positioning through real internal resistance, and you can show what it achieved. Bold but honest. In a business where trust is the product, you make ambitious claims you can prove. Craft. You've personally written positioning for technical products that works for technical and business buyers alike, and you can make a complex trust topic land in one slide. Proven impact on sales outcomes. You've built enablement that measurably moved conversion, win rates, or deal velocity. Technical curiosity. You enjoy understanding how sophisticated AI products actually work, so you can explain them in a way nobody else can. A bias for action. You'd rather write the first draft than wait for direction, and you also enjoy developing the people around you. Nice to have Familiarity with regulated industries (financial services, gaming, marketplaces) or developer-led go-to-market motions. Why Veriff? We are the preferred identity verification platform partner for the world’s most innovative growth-driven organizations helping conveniently verify and safeguard users anywhere in the world. We support the broadest number of identity documents from nearly every country and territory in the world - and this is continually increasing! With a diverse team in the United States, United Kingdom, Spain, Brazil, and Estonia, as well as robust backing and funding from investors including Accel, Alkeon, IVP, Tiger Capital, and Y Combinator, we’re dedicated to he",
+   "criteria": {}
+  },
+  {
+   "id": "4504448685",
+   "title": "Market Development Specialist. Urología Intervencionista",
+   "company": "Coloplast",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4504448685",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4487448502",
+   "title": "Alliances & Channels Leader",
+   "company": "Canonical",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4487448502",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM@Madrid, Community of Madrid, Spain"
+   ],
+   "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder led, profitable and growing. We have new senior leadership opportunities in our Global Alliances and Channels organisations, to lead business development and partnership with some of the most important actors in the global technology sector. As the publisher of Ubuntu and a leading provider of open source to major technology firms globally, Canonical works across a broad partner ecosystem that includes global system integrators, value-added resellers, regional distributors, independent software vendors, independent hardware vendors, silicon companies, public clouds and other strategic technology brands. These partners shape the platforms, solutions, marketplaces, hardware and delivery motions through which enterprises adopt open source at scale. We are looking for exceptional partner leaders who can build durable, mutually valuable relationships, develop joint solutions, drive global go-to-market programmes, and convert partner potential into measurable customer impact, revenue growth and market expansion for Canonical. Opportunities are available for both people leaders and senior individual contributors. In these roles, you will lead, build or scale one or more strategic partner motions for Canonical, either by managing a team or by directly driving high-impact partner initiatives. You will work closely with partners throughout their sales, product, delivery and executive planning cycles to make Canonical their trusted partner for enterprise open source solutions. Depending on your experience and Canonical’s business priorities, your focus may include Channels, GSI, ISV, IHV/OEM, Silicon, Cloud or cross-ecosystem partnerships. Our Alliances and Channels teams build trusted relationships with partners at executive level, increase Canonical market share and attach rate, evangelise the partnership, and lead business interactions from engineers to CxO level. This role will own strategy, sell-to, sell-through and sell-with motions across assigned partners or sectors, as well as promotion of partner-related activities, from campaigns, enablement and executive engagement, to strategic opportunities and partner events. Location: These are globally remote positions. The role entails Own and drive partner strategy, forecast, bookings and revenues for Canonical across one or more indirect routes to market Lead and evolve a team or strategic partner portfolio towards accelerated revenue growth and market impact Build strategic relationships with global and regional partners at executive levels Design and execute joint go-to-market plans with partners, sales, product management, product marketing and engineering teams Develop partner capability through sales engagement, technical enablement, joint marketing and disciplined business planning Guide our offering from product management, to product marketing, and scale it through the support of our global sales organisation Establish operating cadence, pipeline governance and data-driven accountability across complex partner relationships What We Are Looking For In You 10+ years of experience in alliance, channel, partner, ecosystem or indirect sales management roles Experience in one or more of GSIs, VARs, distributors, ISVs, IHVs/OEMs, silicon, public cloud, marketplaces or strategic technology alliances Deep commercial ex",
+   "criteria": {}
+  },
+  {
+   "id": "4487925629",
+   "title": "Sales Programs Manager",
+   "company": "Wolters Kluwer",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4487925629",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM@Madrid, Community of Madrid, Spain",
+    "sales enablement@Spain",
+    "sales operations@Spain"
+   ],
+   "description": "Wolters Kluwer is a global leader in information services and solutions for professionals in the finance, tax and accounting, risk and compliance, health and legal sectors. We help our customers make critical decisions every day by providing expert solutions that combine deep domain knowledge with specialized technology and services. We are looking for a Sales Programs Manager to join our team. About the Role: The Sales Programs Manager will accelerate pipeline growth and seller productivity by designing, launching and scaling strategic sales programs across European markets. Operating at the intersection of sales strategy, pipeline generation, field execution and enablement, the role will partner with senior cross-functional stakeholders to translate business priorities and performance insights into measurable programs that improve pipeline creation, conversion and revenue growth, with a primary focus on supporting the commercial objectives of Wolters Kluwer's Tax & Accounting division. Responsibilities: Sales program strategy and execution Design, launch and manage structured sales programs that drive pipeline creation, opportunity progression and revenue growth across markets. Partner with Sales Leaders to identify priority segments, territories, industries, products or customer cohorts where targeted programs can improve performance. Build program plans from concept through execution, including objectives, target audience, messaging, seller actions, enablement needs, success metrics and reporting cadence. Own the operating rhythm for key initiatives, ensuring programs are delivered on time, adopted by sales teams and continuously improved based on results. Pipeline generation and performance management Analyze pipeline, activity, conversion and sales productivity data to identify gaps, trends and growth opportunities. Translate insights into practical sales plays, demand-generation initiatives, account targeting and seller actions. Monitor program impact against KPIs such as pipeline generated, pipeline influenced, opportunity conversion, ACV, win rate, sales activity and seller engagement. Create clear reporting and dashboards to communicate performance, risks and recommendations to sales leadership. Sales leader partnership Act as a trusted advisor and business partner to regional and country-level Sales Leaders. Participate in sales leadership meetings to provide program updates, pipeline insights and recommendations. Help sales teams prioritize where to focus, which plays to run and how to execute with consistency. Support quarterly and annual planning by identifying pipeline-generation priorities and building associated program calendars. Cross-functional collaboration Work closely with Sales Strategy, Revenue Operations, Marketing, Business Development, Enablement, Product Marketing and Customer Success to align programs with broader go-to-market priorities. Coordinate sales and marketing execution to ensure campaigns translate into actionable seller motions. Partner with Enablement to equip sales teams with talk tracks, assets, training, account targeting, dashboards and follow-up guidance. Share best practices across markets and scale successful programs regionally. Governance, communication and continuous improvement Establish program governance, including stakeholder ownership, timelines, communication plans, inspection points and retrospectives. Track adoption and outcomes, gather feedback from sellers, and refine program based on lessons learned. Prepare concise executive communications, readouts and recommendations. Promote a culture of experimentation, accountability and continuous improvement across sales programs. Qualifications: Education Bachelor’s degree required. Experience 5+ years of experience in Sales Programs, Sales Strategy, Revenue Operations, Sales Operations, Business Development, Demand Generation, Field Marketing or Sales Enablement. Strong understanding of B2B sales motions, ideally in SaaS,",
+   "criteria": {}
+  },
+  {
+   "id": "4443287292",
+   "title": "Business Development | Growth Lead",
+   "company": "Gamma Recruitment",
+   "location": "Greater Madrid Metropolitan Area",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4443287292",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM@Madrid, Community of Madrid, Spain"
+   ],
+   "description": "An IPP is looking for a Growth Lead to support the company's growth strategy across existing and selected new European markets. The successful candidate will play a key role in identifying, assessing and advancing growth opportunities in the renewable energy sector, with a particular focus on developing market-entry strategies, building investment theses, originating opportunities and establishing strategic relationships with local stakeholders. This position requires a combination of strategic thinking, commercial acumen, market knowledge and strong relationship-building capabilities. The ideal candidate will have a deep understanding of renewable energy markets and be comfortable evaluating opportunities, challenging assumptions and presenting recommendations to senior management. Key Responsibilities Identify and assess growth opportunities across existing and selected new European markets. Develop and defend investment and market-entry theses based on regulatory, commercial, competitive and development considerations. Monitor market dynamics, regulatory developments and industry trends to identify attractive opportunities and emerging markets. Build and maintain strong relationships with developers, utilities, advisors, investors and other relevant industry stakeholders. Originate opportunities through local networks and strategic partnerships. Evaluate renewable energy opportunities across solar PV, wind and BESS technologies. Coordinate internal assessments with technical, legal, regulatory and financial teams. Prepare business cases, market assessments and strategic recommendations for senior management. Support negotiations with developers and partners to advance identified opportunities. Contribute to the company's geographic expansion strategy and long-term growth plans. Maintain an active pipeline of opportunities and market intelligence across target geographies. Experience 10+ years of experience in business development, strategic growth, project development or related roles within the renewable energy sector. Strong understanding of European renewable energy markets and their regulatory frameworks. Proven experience assessing new markets and identifying growth opportunities. Established network of relationships with developers and industry stakeholders in one or more European renewable energy markets. Experience in markets such as Romania, Greece, the Baltics and/or Southeast Europe will be highly valued. Previous experience within renewable energy developers, IPPs, utilities, infrastructure platforms or energy-focused advisory firms is preferred. Demonstrated ability to build and present investment or market-entry cases to senior decision-makers. Skills & Competencies Strong commercial and strategic mindset. Ability to assess opportunities from regulatory, development, commercial and investment perspectives. Excellent stakeholder management and relationship-building skills. Strong communication and presentation capabilities. Ability to work independently and drive initiatives across multiple geographies. Entrepreneurial mindset with a strong focus on execution and results. Comfortable operating in international and multicultural environments. Education Bachelor's degree in Engineering, Business Administration, Economics or a related discipline. Postgraduate education or relevant specialization is considered a plus. Languages Exceptional English and Spanish communication and presentation skills are essential. Additional European languages are considered a plus.",
+   "criteria": {}
+  },
+  {
+   "id": "4505423004",
+   "title": "EMEA Commercial Director",
+   "company": "Confidencial",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4505423004",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "head of GTM@Spain [remote]",
+    "sales strategy@Spain"
+   ],
+   "remote": true,
+   "description": "Buscamos incorporar un/a Director/a Comercial EMEA que lidere el desarrollo y crecimiento del negocio en Europa, Oriente Medio y África, definiendo e implementando la estrategia comercial de la compañía en los diferentes mercados. La persona seleccionada será responsable de impulsar las ventas, desarrollar nuevas oportunidades de negocio, consolidar las relaciones con clientes y distribuidores estratégicos y garantizar el cumplimiento de los objetivos comerciales y de rentabilidad. Liderará directamente un equipo de tres profesionales, combinando visión estratégica, orientación a resultados y una elevada capacidad de ejecución comercial . Principales responsabilidades Estrategia y desarrollo comercial Definir e implementar la estrategia comercial de la región EMEA, alineada con los objetivos globales de la compañía. Elaborar y ejecutar el plan comercial anual, estableciendo objetivos de ventas, crecimiento y rentabilidad por país, mercado y cliente. Identificar nuevas oportunidades de negocio, mercados potenciales y canales de distribución. Impulsar la expansión internacional y la penetración en mercados estratégicos. Analizar tendencias del sector farmacéutico, evolución de la competencia y oportunidades de posicionamiento. Desarrollar estrategias de pricing, negociación y posicionamiento comercial. Gestión de clientes y desarrollo de negocio Gestionar y desarrollar las relaciones con los principales clientes, distribuidores y socios comerciales de la región. Liderar negociaciones estratégicas y acuerdos comerciales internacionales. Identificar y captar nuevos clientes y partners comerciales. Desarrollar relaciones comerciales sostenibles y de largo plazo. Participar directamente en negociaciones complejas y oportunidades de negocio de alto valor. Supervisar la evolución de las cuentas estratégicas y garantizar su rentabilidad. Liderazgo y gestión del equipo Liderar, coordinar y desarrollar un equipo comercial de tres profesionales. Establecer objetivos individuales y colectivos, asegurando su alineación con la estrategia comercial. Realizar seguimiento periódico de resultados, actividad comercial y oportunidades de negocio. Impulsar una cultura de alto rendimiento, responsabilidad y orientación al cliente. Acompañar al equipo en negociaciones estratégicas y situaciones comerciales complejas. Fomentar la autonomía, el desarrollo profesional y la colaboración. Gestión económica y resultados Asumir la responsabilidad sobre el presupuesto comercial y la rentabilidad de la región EMEA. Elaborar previsiones de ventas y realizar el seguimiento del pipeline comercial. Monitorizar indicadores de negocio: facturación, margen, crecimiento, captación y retención de clientes. Identificar desviaciones respecto a los objetivos y definir planes de acción correctivos. Optimizar las condiciones comerciales y la rentabilidad de los acuerdos. Elaborar informes de actividad y resultados para la Dirección. Coordinación interna y conocimiento del sector Colaborar estrechamente con las áreas de Marketing, Operaciones, Supply Chain, Finanzas, Regulatory Affairs y Calidad. Coordinar las necesidades comerciales con las capacidades productivas y logísticas de la compañía. Garantizar que las actividades comerciales respeten los requisitos regulatorios y de compliance aplicables en los distintos mercados. Participar en ferias, congresos y encuentros internacionales del sector farmacéutico. Trasladar a la organización información relevante sobre clientes, mercados y oportunidades de desarrollo. Perfil requerido Titulación universitaria superior, preferiblemente en Ciencias de la Salud, Farmacia, Química, ADE, Economía o similar. Se valorará formación de posgrado en Dirección Comercial, International Business o MBA. Experiencia consolidada de 8-10 años en posiciones comerciales internacionales , preferiblemente dentro de la industria farmacéutica. Experiencia mínima orientativa de 3-5 años en posiciones de dirección comercial, gestión regional o desarrollo",
+   "criteria": {}
+  },
+  {
+   "id": "4494525815",
+   "title": "Corporate Sales Engineer (Barcelona)",
+   "company": "CrowdStrike",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4494525815",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM engineer@Spain"
+   ]
+  },
+  {
+   "id": "4505105617",
+   "title": "Preventa Cloud",
+   "company": "Aire",
+   "location": "Elche, Valencian Community, Spain",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4505105617",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM engineer@Spain"
+   ]
+  },
+  {
+   "id": "4505193196",
+   "title": "COMMERCIAL EXCELLENCE AND FORECASTING MANAGER",
+   "company": "MCR International | Executive Search",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4505193196",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "sales enablement@Spain",
+    "sales operations@Spain"
+   ],
+   "description": "The Opportunity: MCR International is recruiting a Senior Forecasting and Commercial Excellence for an international pharmaceutical contract development and manufacturing organisation (CDMO). Joining the global Commercial Excellence function, this role will be instrumental in commercial planning, sales forecast reliability and the continuous improvement of processes and tools. We are looking for a hands-on professional who combines business acumen, analytical rigour and strong execution skills, going well beyond reporting or CRM administration. Key Responsibilities: Sales Operations, Pipeline & Forecasting: Manage and improve pipeline quality, identifying opportunities, risks, trends and conversion rates. Coordinate short-, medium- and long-term sales forecasts, including the Long-Term Rolling Forecast (LTRF), working closely with commercial teams and cross-functional stakeholders. Establish consistent opportunity-management practices and provide clear visibility to support commercial decisions. Business Performance & Commercial Execution: Analyse performance against targets, anticipate deviations and translate complex data into clear, actionable business recommendations. Develop dashboards, KPIs and executive reports; prepare high-quality presentations for international senior management. Turn business reviews and insights into concrete action plans with clear owners, deadlines and measurable outcomes, ensuring follow-through. Assess commercial initiatives and drive continuous improvement across processes, ways of working and tools. Salesforce CRM Management: Take hands-on ownership of Salesforce administration and ongoing development, ensuring alignment with commercial processes. Manage users, permissions, fields, stages, workflows, automations, validations and reporting, collaborating with external providers where needed. Train and support commercial teams, drive CRM adoption and maintain reliable data quality. Your Profile: Approximately 8–12 years of solid experience in Sales Operations, Commercial Excellence, commercial planning or related functions, with direct responsibility for forecasting and business performance. Demonstrable hands-on experience administering and configuring Salesforce CRM, beyond being an end user or coordinating external vendors. Advanced Excel and business intelligence skills, including tools such as Power BI, with the ability to produce robust reporting and compelling executive presentations. Fluent English (minimum C1) and Spanish, both written and spoken. Degree in Business Administration, Economics, Engineering, Business Analytics or a related discipline. Strong commercial mindset, analytical thinking, autonomy, results orientation and the ability to influence and align cross-functional stakeholders internationally. Experience in pharmaceuticals, biotech or CDMO/CMO is an advantage; backgrounds in B2B manufacturing, industrial consumer goods or business consulting will also be considered. Salesforce Administrator certification and experience in commercial transformation or process improvement are valued. What makes this opportunity attractive? Contribute to the growth and development of a global Commercial Excellence function within an expanding international organisation. Take on a highly visible, cross-functional role with exposure to senior leadership and the opportunity to influence commercial decisions. Join a collaborative, high-performing environment with meaningful opportunities for professional development. Madrid-based position with a hybrid working arrangement and regular office presence. If this opportunity matches your experience and ambitions, we would be delighted to hear from you.",
+   "criteria": {}
+  },
+  {
+   "id": "4478603192",
+   "title": "Global Corporate Demand Leader",
+   "company": "SAP",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4478603192",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "sales operations@Spain"
+   ]
+  },
+  {
+   "id": "4489175796",
+   "title": "Partner Sales Director - IHV Alliances",
+   "company": "Canonical",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4489175796",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "sales strategy@Spain"
+   ]
+  },
+  {
+   "id": "4486125495",
+   "title": "Head of Cli Sales",
+   "company": "bioMérieux",
+   "location": "Seoul, Seoul, South Korea",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4486125495",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "Primary Purpose and Overall Objective of the Job: Achieve the country sales budget (sales, margin, contribution) driving successfully the implementation of bioMérieux Commercial Operations strategy and optimizing the sales performance by developing the sales team competences & challenging the sales organization. Main Accountabilities: Implement the company Commercial Operations strategy to achieve sales, revenue & profit targets and lead the development of strategic lines across market segments, through direct selling or distributors. Monitor prices policy, conditions of sale, expenses budget and manage sales team performance with rigor. Manage territory sales managers and Sales Acceleration & Administration team to ensure seamless sales operation with clear understanding of their area of responsibility and game plan. Lead the annual sales budget process, the Long Range Plan & sales reports by consolidating sales force country data & forecasts. Coordinate with the Marketing Manager the most adequate business approach, by ensuring prioritization of targeted markets / accounts profiles and commercial action for budget revenues achievement. Work closely with other departments including marketing, commercial operation excellence, service, supply chain and finance to facilitate execution of sales strategies and processes. Form and lead cross-functional team as necessary to maximize collaboration within the company and solve problems. Optimize the sales organization. Participate in the recruitment, selection, development and retention of top sales talent. Manage and develop the sales team by ongoing monitoring & coaching, organizing SBO meetings, implementing relevant sales training according to Sales Capabilities Curriculum and Check & Sell Assessment. Propose variable plan in line with company guidelines. Monitor sales forecast / achievement regularly (M/Q/Y’ly) and device action plans for any negative trend. Build strong relationships with Key Opinions Leaders and manage national Key Accounts. Ensure that market data are routinely and accurately tracked & updated in the customer relationship management tool. Ensure that the company quality procedures are followed by sales staff and that the company quality objectives are understood & respected. Typical Studies-Experience, Skills and Qualifications: 3.1 Studies-Experience Bachelor of Science Degree (Medical technology, Life Science, Pharmacy or other relevant area) and double competence in business (Management, Sales, Marketing) appreciated. Commercial IVD experience, business to business and/or corporate account sales experience or management, excellent business acumen with excellent sales analysis and number skills. 10 + years sales and marketing experience in the relevant market (IVD or medical device) with team management capacity. 3.2 Skills And Qualifications Team leadership in recruitment, engagement, retention & people development. Management skills : proficient at coaching the sales teams according to the principle of Effective Sales planning & Sales Platform, ability to analyze sales team performance from multiple angles to guide and motivate the team. Good understanding of the company strategy and national management, good Integrated Management System understanding & use. Thorough knowledge of the product lines, market trends & competitors is required. Agile in changing environment, being active in proposing adjustments of processes, tools, organizations and policies. Scope and Resources Accountability, Typical Performance Indicators: Scope and Resources Accountability: National revenues and gross margin. Operating budget, headcounts, direct/indirect sales, customers portfolio. Financial Indicators (revenue, budget, etc.): Budget A/B territory, Budget A/B strategic lines, forecasting accuracy. Key Performance Indicators (KPIs): Profitability, margin, contribution; DSO, Market shares, Market Penetration rate, people and organization development. Key Contacts (internal/ex",
+   "criteria": {}
+  },
+  {
+   "id": "4495178777",
+   "title": "Head of Sales",
+   "company": "Oyster Recruitment Limited",
+   "location": "Bournemouth, England, United Kingdom",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4495178777",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "Head of Sales Our client, a leading provider of healthcare equipment and patient care solutions, is looking for an experienced Head of Sales to lead and develop its care sector sales function. This is a newly created role driven by company growth, offering the opportunity to lead an established team of internal and external sales professionals. Based at the company's purpose-built offices, this is a hands-on leadership position focused on coaching, performance management, sales strategy and continued business growth. You'll build on the team's existing success, driving revenue and profitability while developing talent, strengthening customer relationships and ensuring a robust pipeline for future growth. Responsibilities Lead, coach and develop a team of sales professionals, setting targets and managing performance. Deliver revenue, profitability and growth objectives across the care sector. Drive new business acquisition, account development and customer retention. Grow sales across infection control equipment, moving and handling solutions and service agreements. Support tenders, proposals and commercial negotiations. Develop key account plans and strengthen customer relationships. Monitor sales pipelines, forecasts and performance through CRM and data analysis. Conduct regular one-to-ones, performance reviews and joint customer visits. Requirements Proven experience leading B2B sales or account management teams. Strong coaching, mentoring and performance management skills. Commercially minded, with the ability to turn sales data and strategy into practical actions. Experience negotiating commercial agreements and managing sales pipelines. Willingness to travel nationally on occasion, with a full UK driving licence. Right to work in the UK. Experience in healthcare equipment, care homes, moving and handling or technical services would be advantageous. Benefits Competitive salary plus performance-related bonus. 25 days' annual leave, increasing with service. Private medical cover and employee assistance programme. Company pension. Birthday vouchers and long-service rewards. Health cashback plan and gym membership discounts. Life insurance and death-in-service cover. Paid volunteering day. If you're an experienced sales leader with a passion for developing teams and driving commercial growth, we'd love to hear from you. NOTE: Applications will be reviewed to the 23 rd December and thereafter on the 4 th January.",
+   "criteria": {}
+  },
+  {
+   "id": "4505108996",
+   "title": "Head of Sales - Global MedTech",
+   "company": "Heng & Hurst",
+   "location": "Sydney, New South Wales, Australia",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4505108996",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "An exciting time for this global company in its evolution as an independent, global organisation. Backed by decades of European engineering heritage, the business is transforming innovative delivery systems and digital healthcare solutions. Combining the strength of an established global business with an entrepreneurial mindset, this is an opportunity to influence its next phase of growth, drive commercial excellence and make a meaningful difference to the lives of people living with this disease and their families. Reporting To The General Manager, Your Responsibilities Will Include Based in Sydney Lead national sales strategy, execution, and performance across Australia and New Zealand. Drive commercial excellence by developing strategic business plans, setting sales targets, and aligning efforts with broader business objectives. Manage and coach a team of field sales representatives, ensuring consistent implementation of best practices and high-performance standards. Strengthen field force effectiveness through structured coaching and continuous skill development. Build and maintain senior-level relationships with key customers, government bodies, and procurement stakeholders. Monitor market trends and competitor activity to inform strategic decisions and drive market share growth. Collaborate with your local and global leadership team in medical, regulatory, finance and quality. To be considered for this role, you must have: Tertiary qualifications in a business or science-related field. Proven track record in building high performance teams. Proven sales leadership experience within the medical devices or aligned industries. Strong people management capabilities, including coaching and fostering sales excellence. Deep understanding of healthcare systems. Willingness to travel and be hands-on in execution. This is a rare opportunity to take a leadership role with a company that is transforming the way hospitals and clinicians deliver care. Here you will own the sales function and lead a team of seasoned sales professionals. If you are a commercially astute leader with a passion for healthcare innovation, this is your chance to join a global organisation that blends purpose with performance. To apply for this role please submit your application in WORD format by clicking 'apply'; or contact Georgie MacKenzie on 0438 005 111 for further queries. Confidentiality is assured.",
+   "criteria": {}
+  },
+  {
+   "id": "4505133808",
+   "title": "Head of Sales PSS (Passive Safety and Sensorics) Japan",
+   "company": "AUMOVIO",
+   "location": "Yokohama, Kanagawa, Japan",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4505133808",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "企業概要 Aumovio Corporation 求人内容 Manage All PSS products sales for JOEM Global and Aumovio Japan, ASEAN (JOEM) and leading sales team. Leading Sales Figure( Revenue / Price inc.CPC / CDP / OI / Reimbursement ) Management including Sales management systems. People management of sales team ( Organization management, retention, Career and Skill management) Leading customer relationship ( Monitor improvement team member and each customer intimacy level ) Manage sales strategy planning with alignment of each region and stakeholder to achieve future growth Manage Product promotion with sales team and product management team to promote right product, right customer, right time 資格 Automotive business experience (Sales, Strategy) : >3 years Team leading experience : >3 years Work experience of interculture team : >3years Financial knowledge : Basic Problem Solving : Advanced Language : Japanese : Fluent, English : Fluent その他の情報 None Ready to take your career to the next level? The future of mobility isn’t just anyone’s job. Make it yours! Join AUMOVIO. Own What’s Next.",
+   "criteria": {}
+  },
+  {
+   "id": "4493628989",
+   "title": "Head of Sales Schweiz (m/w/d)",
+   "company": "wenglor sensoric group",
+   "location": "Winterthur, Zurich, Switzerland",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4493628989",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "Deine Aufgaben Strategische und operative Führung sowie Weiterentwicklung der Schweizer Vertriebsorganisation. Verantwortung für Umsatz, Auftragseingang, Margen, Budget und Vertriebsziele. Aktive Steuerung der Vertriebspipeline, Forecasts, CRM-Aktivitäten und relevanter KPIs; Ableitung konkreter Massnahmen bei Zielabweichungen. Fachliche und disziplinarische Führung, Coaching und Entwicklung des Vertriebsteams sowie Aufbau einer proaktiven, leistungsorientierten Vertriebskultur. Enge Zusammenarbeit mit der Geschäftsführung, Applikation, Produktmanagement und Marketing. Proaktive Kontaktaufnahme mit bestehenden und potenziellen Neukunden, auch bevor konkrete Anfragen oder Projekte vorliegen. Entwicklung kundenspezifischer Lösungsansätze gemeinsam mit dem Applikationsteam, inklusive Machbarkeitsanalysen und Demonstrationen. Aufbau und Entwicklung von Key Accounts sowie persönliche Begleitung wichtiger Projekte und Vertragsverhandlungen. Dein Profil Hands-on-Mentalität und Freude daran, selbst aktiv auf Kunden zuzugehen. Hohe Kommunikationsfähigkeit, Eigeninitiative und unternehmerische Ergebnisorientierung. Erfahrung im technischen B2B-Vertrieb. Erste Vertriebsführungserfahrung und Kompetenz in strategischer Marktentwicklung, Neukundengewinnung und kennzahlenbasierter Vertriebssteuerung. Erfahrung in der industriellen Bildverarbeitung (Machine Vision), Robotik sowie im Umgang mit Profilsensoren von Vorteil. Ausgeprägtes technisches Verständnis und die Fähigkeit, komplexe Anwendungen schnell zu erfassen und Lösungen überzeugend zu vermitteln. Das bieten wir Dir Verantwortungsvolle Führungsposition mit strategischem Gestaltungsspielraum. Gestaltung nachhaltigen Unternehmenswachstums. Einsatz innovativer Technologien. Freiraum für eigene Ideen und neue Vertriebsansätze. Mittelfristige Entwicklungsperspektive: Übernahme der Position des Länderleiters Schweiz, bei sehr guter persönlicher und geschäftlicher Entwicklung",
+   "criteria": {}
+  },
+  {
+   "id": "4505158566",
+   "title": "Head of Sales – BU Hospitality & FMR (H/F)",
+   "company": "Levertech",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4505158566",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "Levertech est un cabinet de conseil, spécialisé dans la transformation numérique et industrielle des entreprises. recrute pour l'un de ses clients un Head of Sales (H/F) pour piloter les BU Hospitality (bars, clubs, restaurants, groupes CHR) et FMR (activations éphémères de 2 à 12 semaines). L'entreprise conçoit, fabrique et exploite plusieurs centaines de cabines photo implantées dans des lieux de vie, de fête et d'événementiel en France et en Europe. Autofinancée et rentable, elle affiche une croissance annuelle supérieure à 50 % depuis 2021. Rattaché(e) directement au Chief Revenue Officer (CRO), vous prenez la direction de deux verticales représentant près de 50 % du chiffre d'affaires, dans le cadre d'une création de poste à fort impact. Votre mission : structurer l'organisation, accélérer la croissance et ouvrir de nouveaux relais de développement en France et à l'international. Ce que vous allez faire : Stratégie & pilotage : co-construire le plan commercial de vos BU avec la direction, porter l'exécution, vous engager sur le forecast et allouer les moyens. Management & structuration : encadrer une équipe mixte (BizDev et Account Managers) à faire passer de 6 à 9 personnes (majoritairement juniors, avec des profils seniors en relais). Mettre en place le playbook, les rituels d'équipe, la qualification des leads, le pilotage des KPI dans Pipedrive, le recrutement et le coaching individuel. Conquête, rétention & expansion : piloter l'acquisition de nouveaux partenaires, développer les accords stratégiques et accompagner l'Account Management sur la rétention et l'upsell (cycles de vente courts à moyens : 1 à 4 mois). International & nouveaux relais : ouvrir un premier marché européen avec vos équipes et identifier en continu de nouvelles opportunités de croissance. Coordination transverse & budget : collaborer avec la Production, la Logistique et les Ops, piloter votre budget et présenter votre feuille de route et votre reporting au Codir. Caps clés attendus : À 6 mois : équipe au complet, rituels et playbook en place, pilotage Pipedrive fiable, plan de formation lancé et feuille de route présentée au Codir. À 12 mois : +50 % de CA sur vos BU, rétention en progression, poids accru de l'expansion et lancement d'un premier marché européen. Ce que l'on vous offre Rémunération : 70 k€ fixe + 20 k€ variable déplafonné (objectifs trimestriels) Avantages : intéressement, forfait 214 jours, titres-restaurant, mutuelle prise en charge à 50 %, remboursement du Pass Navigo à 100 % Cadre de travail : bureaux à Paris Profil recherché : Expérience : 8 à 10 ans en vente B2B, dont au moins 3 ans en management à temps plein d'équipes combinant chasse et account management. Impact & pilotage : expérience d'un objectif de CA de plusieurs millions d'euros, capacité à construire vos outils de pilotage et historique avéré de structuration d'équipe là où rien n'existait. Secteur : une expérience dans le CHR (Cafés, Hôtels, Restaurants), l'événementiel ou un secteur avec une forte part de logistique est un plus. Langues : anglais courant (niveau C1) obligatoire ; l'espagnol ou l'allemand est un vrai plus. Posture : à la fois stratège et opérationnel, orienté résultats, structuré et moteur pour son équipe. Nos étapes de recrutement Échange avec notre équipe recrutement levertech et client Test de personnalité - Outil Assess First Entretien avec le CRO (en partie en anglais) Cas pratique Échange avec DRH Prise de références Rencontre avec CEO",
+   "criteria": {}
+  },
+  {
+   "id": "4504466244",
+   "title": "Head of Sales Marine APAC",
+   "company": "VOITH MALAYSIA SDN BHD",
+   "location": "Chemor, Perak, Malaysia",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4504466244",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "About the role Responsibility to develop, direct and coordinate all activities of the Marine Division across the Asia-Pacific (APAC) region, driving profitable growth and strengthening Voith Marine's market position in both new build and aftermarket business. We are seeking the best-qualified candidate for this role, regardless of location. Applications from candidates based outside Malaysia, including Korea, are welcomed. Location: Flexible. Candidates may be based in Malaysia or overseas, including South Korea. Key responsibilities Leading and coordinating all customer-facing activities in the region for the Marine Division, covering both new build and aftermarket business Building, leading and developing an international sales team consisting of Voith employees and/or sales agents, while setting clear targets and frameworks regarding sales activities, pipeline development and order intake Defining, implementing and executing a profitable growth strategy for the Marine segment in the APAC region in alignment with global business objectives Tracking and reporting progress against the regional business plan and implementing corrective actions as required to achieve or exceed defined objectives Coaching, training and supporting sales representatives across the region in product knowledge, sales excellence, company policies, compliance requirements and relevant legal guidelines Mentoring and motivating the regional Marine sales organization and providing leadership and guidance to ensure the achievement of business targets and sustainable growth Contributing to regional business development initiatives, innovation programs and product strategy activities for the Marine segment Coordinating closely with regional sales, business development and other relevant functions to ensure a consistent and customer-focused market approach Building and maintaining strong relationships with customers, business partners and other key stakeholders throughout the region Identifying and pursuing opportunities to increase customer value through innovative products, solutions and service offerings",
+   "criteria": {}
+  },
+  {
+   "id": "4496780109",
+   "title": "National Vice President, Health Plan Sales",
+   "company": "Hello Heart",
+   "location": "Menlo Park, CA",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4496780109",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "About Hello Heart Hello Heart is on a mission to make heart attacks a thing of the past. We’re an AI company focused exclusively on heart health, building a platform that predicts and prevents cardiac events before they happen—identifying risk up to 10 days in advance versus 10 years in traditional clinical models. This is already working at scale. Hello Heart has been shown to reduce inpatient hospital days by 47% and deliver ~$1,800 in annual savings per member. Hello Heart is the cardiac prevention partner to over 80% of large U.S. health plans and serves hundreds of public and private employers. We’re defining how the #1 cause of death—heart disease—is managed in the AI era. Join us. About The Role Hello Heart is seeking a National Vice President, Health Plan Sales to lead our health plan sales team. Reporting into our Commercial President, you will guide experienced sales professionals as they build relationships with health plans and their partners across the country. You will be accountable for the team’s sales performance, pipeline development and forecast. You will coach sellers through complex buying processes and help them communicate the value of heart health to health plan leaders and their partners. You will also work across Hello Heart to build a disciplined, collaborative sales organization that brings our solutions to more health plan members. Responsibilities Lead, coach and develop the health plan sales team through regular one-on-one meetings, opportunity reviews and field engagement. Drive team performance against bookings goals by building qualified pipeline, advancing strategic opportunities and helping sellers develop credible paths to quota. Guide territory and account planning, prioritizing opportunities and supporting effective coverage across the health plan market. Lead forecast and pipeline reviews, assess opportunity risks and communicate an evidence-based manager forecast to sales leadership. Support sellers in complex health plan engagements, including executive presentations, procurement processes, negotiations and partnerships with health plan leaders and other stakeholders. Recruit, onboard and retain sales talent, setting clear expectations and supporting new team members as they build their territories. Partner with marketing, sales development, customer success, clinical, finance and other teams to support market development, deal execution and a strong customer experience. Represent Hello Heart with health plans and partners at relevant industry events. Qualifications 10+ years of sales experience (with at least 5+ in sales leadership) in digital health solutions, healthcare, health plans, employee benefits, technology or a related field, including experience leading and developing sales professionals. A track record of achieving sales goals and building pipeline in complex, consultative sales environments. Experience selling to health plans or similarly complex healthcare organizations, including navigating multiple stakeholders and formal procurement processes. Ability to coach experienced sellers on account strategy, executive relationships, opportunity qualification and negotiations. Experience developing forecasts and using Salesforce to inspect pipeline, assess risk and guide decisions. Experience building relationships with health plan leaders and other healthcare partners. Fluency in using artificial intelligence agents for multi-step work, such as account research or deal preparation, and reviewing their output to improve team effectiveness. Strong communication, presentation and cross-functional collaboration skills. The United States base salary range for this full-time position is $200,000.00 to $240,000.00. Salary ranges are determined by role and level. Individual compensation is based on job-related skills, experience, and relevant education or training. Compensation details listed in United States job postings reflect annual salary and bonus only and do not include equity",
+   "criteria": {}
+  },
+  {
+   "id": "4494584004",
+   "title": "Vice President of Sales",
+   "company": "Talener",
+   "location": "New York, NY",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4494584004",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503183646",
+   "title": "Director, Sales, EEMEA (RSD)",
+   "company": "Thermo Fisher Scientific",
+   "location": "Riyadh, Riyadh, Saudi Arabia",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4503183646",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4504478195",
+   "title": "Director of Sales",
+   "company": "Sofitel",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4504478195",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4504096257",
+   "title": "GTM lead",
+   "company": "Ecair",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4504096257",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4504442049",
+   "title": "Technical Marketing Manager APAC - Robotics",
+   "company": "MELEXIS",
+   "location": "Gyeonggi, South Korea",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4504442049",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4496582366",
+   "title": "Regional Marketing Lead, APAC",
+   "company": "Heidi",
+   "location": "Sydney, New South Wales, Australia",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4496582366",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4503514324",
+   "title": "Sr. Product Marketing Manager",
+   "company": "Confidential",
+   "location": "Greater Toronto Area, Canada",
+   "date": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4503514324",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4504557679",
@@ -3549,7 +3959,8 @@
    "url": "https://www.linkedin.com/jobs/view/4504070904",
    "first_seen": "2026-12-22T01:37:32+00:00",
    "searches": [
-    "head of sales@European Union [remote]"
+    "head of sales@European Union [remote]",
+    "head of sales@Worldwide [remote]"
    ],
    "remote": true,
    "description": "SkyVisor is a tech startup that provides software solutions to renewable energy operators worldwide. Founded in 2018, SkyVisor enables its customers across 45 countries to digitalise and maximise the maintenance of their energy infrastructures to scale predictive maintenance. Thanks to its solutions based on disruptive technologies such as autonomous drones and machine learning, SkyVisor has quickly become a key player in the wind turbine and photovoltaic plant inspection across the world. The company is now looking to accelerate its international growth, develop new digitalization solutions and increase its technological lead. The role Following its international growth and an internal promotion, SkyVisor is looking for its Head of Sales, based in Paris and fluent in English. In this role you will be leading a team of 5 sales manager driving our commercial development across Europe, America and the Apac region. You have had experience in B2B sales for 7+ years? You are English native? You speak German or Spanish? You have sales management experience? You have a strong interest in new technologies? You would like to contribute to the development of renewable energies by reducing their operating costs? You want to be part of a highly dynamic and close-knit team, and take over high responsibility within your projects? Then let's meet! Missions Reporting to the CEO of the company you will be responsible for driving and expanding our sales across the world (currently 45 countries) by leading a team of 5 sales managers. This role is strategic and evolving, offering full ownership of our European sales activities. The main missions will be: Manage and further develop existing key customer accounts Lead and support a team of 5 Sales Managers covering France, Germany, Southern Europe & LATAM, North America and APAC Identify and develop new business opportunities within the wind and solar energy sectors Build and grow the sales pipeline, and oversee the entire sales cycle from lead generation to closing Represent the company at major international trade shows (Intersolar, WindPower, WindEurope, Energaïa, etc.) Contribute to the definition and execution of the sales strategy for our innovative digital solutions Work environment You will join a dynamic and friendly international team based in France (Paris & Rennes), USA (Dallas, TX) and Japan (Tokyo). The role includes regular field engagement, with direct meetings with customers and hands-on use of our products in real-world conditions. You will play a key role in a fast-growing company at the heart of the renewable energy transition, with a high level of autonomy and impact. The ideal profile 7+ years of full-time experience in B2B Business Development. Fluent in English Proficient in German or Spanish Speaking French is a plus Must have already led and signed deals with long sales cycles Must have already led a sales team Organised, autonomous with clear reporting skills. Knowledge about the renewable energy or the construction industry is highly appreciated Driving licence mandatory Recruitment process Video-call with HR assistant Video-call with our CEO Case study in our Parisian office Offer",
@@ -3607,7 +4018,8 @@
    "url": "https://www.linkedin.com/jobs/view/4504052713",
    "first_seen": "2026-12-22T01:37:32+00:00",
    "searches": [
-    "sales director@European Union [remote]"
+    "sales director@European Union [remote]",
+    "sales director@Worldwide [remote]"
    ],
    "remote": true,
    "description": "Är du redo att ta dig an en nyckelroll i ett internationellt teknikbolag med ambitiösa tillväxtplaner? Har du en gedigen bakgrund inom teknisk B2B-försäljning och drivs av att utveckla affärer, bygga långsiktiga kundrelationer och identifiera nya marknader? Kemtrak söker nu en Sales Director Europe som vill ansvara för att driva och utveckla företagets europeiska försäljning och vara en viktig del av företagets fortsatta tillväxtresa. Om företaget Kemtrak är ett svenskt teknikbolag som grundades 2006 och har sitt huvudkontor och produktion i Täby, norr om Stockholm. Företaget utvecklar och tillverkar avancerade optiska mätinstrument som används för kontinuerlig övervakning och kontroll av koncentration, färg och grumlighet i industriella processer. Kemtraks lösningar används av över 1 000 kunder och finns installerade på fler än 5 000 anläggningar i över 100 länder. Bland kunderna finns ledande internationella företag inom kemi, petrokemi och biofarmaceutisk industri. Kemtrak befinner sig i en expansiv fas och har nyligen utvecklat en ny produktplattform, Spectra, som möjliggör mer avancerad realtidsmätning direkt i kundernas produktionsprocesser. Med en etablerad produktportfölj, stark teknisk kompetens och ett växande internationellt nätverk ser företaget stora möjligheter att stärka sin position på den europeiska marknaden. Här blir du en del av ett entreprenöriellt bolag med korta beslutsvägar, nära samarbete med ledningen och stora möjligheter att påverka företagets fortsatta utveckling. Arbetsuppgifter Som Sales Director Europe har du det övergripande ansvaret för att utveckla och driva Kemtraks försäljning på den europeiska marknaden. I nära samarbete med VD får du en nyckelroll i att etablera en mer strukturerad säljorganisation, utveckla befintliga affärer och identifiera nya kommersiella möjligheter. Rollen kombinerar ett strategiskt försäljningsansvar med ett tydligt operativt fokus. Du förväntas själv driva kunddialoger, identifiera nya affärsmöjligheter och bygga relationer, samtidigt som du utvecklar och stöttar ett växande nätverk av säljrepresentanter och distributörer. Du rapporterar direkt till VD och är placerad i Täby. Tjänsten innebär regelbundna internationella resor, uppskattningsvis cirka 100 resdagar per år, främst inom Europa. Eftersom säljprocesserna ofta är komplexa och kan sträcka sig över flera år är det viktigt att du trivs med att bygga relationer och utveckla affärer på lång sikt. Dina Huvudsakliga Arbetsuppgifter Driva Kemtraks försäljning på den europeiska marknaden, med särskilt fokus på lanseringen av den nya produktplattformen Spectra. Utveckla befintliga kundrelationer och identifiera nya affärsmöjligheter inom bland annat kemi-, petrokemi- och biofarmaceutisk industri. Bygga upp, utveckla och leda företagets europeiska säljorganisation samt stötta befintliga säljrepresentanter och distributörer. Utveckla OEM-affären och etablera långsiktiga samarbeten med strategiskt viktiga kunder och partners. Ansvara för försäljningspipeline, ta fram försäljningsprognoser och följa upp resultat i förhållande till uppsatta försäljningsmål. Skaffa en djup förståelse för kundernas verksamheter, identifiera kommande investeringsprojekt och positionera Kemtraks lösningar i ett tidigt skede av inköpsprocessen. Förmedla kundernas behov och återkoppling till företagets produktutvecklingsteam och ledning. Utbildning, erfarenhet och personliga egenskaper Vi Söker Dig Som Har En akademisk examen inom biokemi, kemi eller kemiteknik. Minst 8 års erfarenhet av teknisk B2B-försäljning, gärna inom analys- eller processinstrument, varav minst 5 år i en ledande säljroll med ansvar för flera länder, inklusive distributörer eller återförsäljare. Erfarenhet av komplexa försäljningsprocesser inom tillverkningsindustrin och förmåga att navigera mellan olika beslutsfattare och intressenter, från produktionspersonal till företagsledning. Mycket goda kunskaper i engelska, både i tal och skrift. Det Är Meriterande Om Du Även Ha",
@@ -3905,7 +4317,8 @@
     "head of growth@Spain [remote]",
     "founding team@Spain [remote]",
     "VP sales@Spain [remote]",
-    "head of sales@Madrid, Community of Madrid, Spain"
+    "head of sales@Madrid, Community of Madrid, Spain",
+    "head of GTM@Spain [remote]"
    ],
    "remote": true,
    "description": "li]:list-[lower-alpha] \" data-controller=\"careersite--responsive-video\"> About Formalize Formalize is a Danish B2B SaaS company and one of the fastest-growing scale-ups in Europe. Founded in 2021 and backed by a Series A and, most recently, a €30M Series B, we are 200+ people from 30+ nationalities across local offices in Copenhagen, Aarhus, Madrid, Milan, Munich and Paris. Starting with the award-winning Whistleblower Software, we have grown into a platform covering whistleblowing, data privacy, information security and risk. In this role, you will help us become the leading Governance, Risk, and Compliance (GRC) platform, empowering organisations to streamline compliance and operate safely, fairly, and efficiently. Why this role exists Formalize is already a known name in Spain, with a local team, customers who know our brand and a clear strategy for 2027. What we are missing is a leader on the ground who puts that strategy into practice, proves it in the numbers and steers it from the second half of the year: someone who takes a team that works and turns it into one that wins. What you will deliver in your first year Revenue: Own Spain's go-to-market and double new-logo revenue in 2027. You localise our proven commercial playbook, forecast the pipeline and close deals yourself, from inbound opportunities to cross-selling existing Whistleblower Software customers into the wider Formalize GRC platform. Partners: Grow our partner channel to bring in half of the new revenue across consultancies, law firms, auditors and GRC associations. Team: Build a self-driven team that hits its targets. You grow account executives through weekly coaching, pipeline reviews and a real onboarding and training plan, and set the example for ownership, customer focus and transparency. Customers and brand: Grow retention together with customer success, turn local regulations into clear priorities for product and GTM, and represent Formalize at events and webinars. Strategy and sales process: Put the 2027 strategy into practice, move to qualification-first selling, and build the 2028 plan from what you learn. Who is the Spanish team? The Commercial Team drives our strategic mission to expand Formalize's footprint and accelerate growth across key markets. Reporting to our Regional Director for Southern Europe, you lead the account executives in Madrid and work in a matrix organisation alongside the local SDRs, field marketing, partnerships and customer success. You own end-to-end performance across revenue, partner networks, brand positioning and team development, in close collaboration with colleagues across our offices. What you bring 6+ years of senior revenue leadership in a similar B2B SaaS role, with a proven sales track record across SME or mid-market customers. Expertise in GRC, compliance, RegTech, LegalTech or cybersecurity is preferred. Proven people leadership of a sales team of up to 15, developing account executives through coaching, pipeline reviews, and clear onboarding. Cross-functional leadership in a matrix organisation, aligning local SDRs, marketing, customer success and partners to drive market success. Strong commercial judgment, with ownership of forecasts, KPIs and P&L, and a track record of taking over and growing a market or team while balancing hands-on selling with strategy. An entrepreneurial, hands-on mindset: you close deals yourself, build what's missing and co-sell with partners such as consultancies, law firms and advisory firms. Professional fluency in Spanish and English, and an office-first work style in our Madrid office. Nice to have: A network among Spanish consultancies, law firms or the Big Four. How we hire A 30-minute online interview with our Talent Acquisition team. A 45-minute online interview with Laura Santeusanio, our Regional Director for Southern Europe. A 30-minute online interview with another stakeholder from the team. A 60-minute in-person case presentation with Laura Santeusanio and Stuart Wyn",
@@ -4129,7 +4542,8 @@
    "url": "https://www.linkedin.com/jobs/view/4504067865",
    "first_seen": "2026-12-22T01:37:32+00:00",
    "searches": [
-    "revenue operations@Madrid, Community of Madrid, Spain"
+    "revenue operations@Madrid, Community of Madrid, Spain",
+    "GTM engineer@Spain"
    ]
   },
   {
@@ -5827,7 +6241,8 @@
    "searches": [
     "commercial director@Spain",
     "head of revenue operations@Spain",
-    "head of growth@Spain [remote]"
+    "head of growth@Spain [remote]",
+    "head of GTM@Spain [remote]"
    ],
    "remote": true
   },
@@ -5850,7 +6265,9 @@
     "head of growth@Barcelona, Catalonia, Spain",
     "general manager@Barcelona, Catalonia, Spain",
     "chief of staff@Barcelona, Catalonia, Spain",
-    "sales director@Barcelona, Catalonia, Spain"
+    "sales director@Barcelona, Catalonia, Spain",
+    "head of GTM@Spain [remote]",
+    "head of business development@Spain"
    ],
    "remote": true
   },
@@ -5902,7 +6319,9 @@
    "first_seen": "2026-12-22T10:29:48+00:00",
    "searches": [
     "commercial excellence@Spain",
-    "GTM transformation@Spain"
+    "GTM transformation@Spain",
+    "GTM@Madrid, Community of Madrid, Spain",
+    "sales enablement@Spain"
    ]
   },
   {
@@ -5914,7 +6333,8 @@
    "url": "https://www.linkedin.com/jobs/view/4500782011",
    "first_seen": "2026-12-22T10:40:35+00:00",
    "searches": [
-    "GTM transformation@Spain"
+    "GTM transformation@Spain",
+    "sales strategy@Spain"
    ]
   },
   {
@@ -6276,7 +6696,8 @@
     "head of sales@Barcelona, Catalonia, Spain",
     "general manager@Barcelona, Catalonia, Spain",
     "associate general manager@Spain",
-    "sales director@Barcelona, Catalonia, Spain"
+    "sales director@Barcelona, Catalonia, Spain",
+    "GTM@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -6324,7 +6745,8 @@
    "url": "https://www.linkedin.com/jobs/view/4504042429",
    "first_seen": "2026-12-22T14:40:19+00:00",
    "searches": [
-    "revenue operations@Barcelona, Catalonia, Spain"
+    "revenue operations@Barcelona, Catalonia, Spain",
+    "sales operations@Spain"
    ]
   },
   {
@@ -6388,6 +6810,134 @@
    "searches": [
     "head of sales@Madrid, Community of Madrid, Spain"
    ]
+  },
+  {
+   "id": "4454283471",
+   "title": "Ingeniero Comercial Equipos Zona Cataluña",
+   "company": "Trane Technologies",
+   "location": "Sant Andreu de la Barca, Catalonia, Spain",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4454283471",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM engineer@Spain"
+   ]
+  },
+  {
+   "id": "4504847844",
+   "title": "Principal Commercial Learning & Development Specialist, EMEA",
+   "company": "Boston Scientific",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4504847844",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "sales enablement@Spain"
+   ]
+  },
+  {
+   "id": "4484709101",
+   "title": "HEAD OF SALES ITALIA",
+   "company": "LINKLAB SRL Società di Ricerca e Selezione",
+   "location": "Bolzano, Trentino-Alto Adige, Italy",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4484709101",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4504055770",
+   "title": "VP Sales - Fintech",
+   "company": "AutoTrader.ca",
+   "location": "Toronto, Ontario, Canada",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4504055770",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4505105519",
+   "title": "Vice President of Bulk Sales",
+   "company": "Airgas",
+   "location": "Charlotte, NC",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4505105519",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4504073770",
+   "title": "Vice President of Sales",
+   "company": "The Ōnin Group",
+   "location": "Birmingham, AL",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4504073770",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4473553744",
+   "title": "Lead Product Marketing Manager",
+   "company": "Appfire",
+   "location": "London, England, United Kingdom",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4473553744",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4490747253",
+   "title": "Senior Go-to-Market Manager:in (d/m/w)",
+   "company": "Haufe",
+   "location": "Freiburg, Baden-Württemberg, Germany",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4490747253",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4478687502",
+   "title": "Go-to-Market (GTM) Manager",
+   "company": "Papaya Global",
+   "location": "London Area, United Kingdom",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4478687502",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4504054280",
+   "title": "Quantum Leap Go To Market Leader",
+   "company": "Carrier",
+   "location": "Kennesaw, GA",
+   "date": "2026-12-21",
+   "url": "https://www.linkedin.com/jobs/view/4504054280",
+   "first_seen": "2026-12-22T16:15:18+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4457019210",
@@ -8046,76 +8596,6 @@
    "remote": true
   },
   {
-   "id": "4440151762",
-   "title": "Manager, Revenue Strategy & Operations",
-   "company": "Airwallex",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-19",
-   "url": "https://www.linkedin.com/jobs/view/4440151762",
-   "first_seen": "2026-12-19T14:50:08+00:00",
-   "searches": [
-    "commercial excellence@Spain",
-    "GTM transformation@Spain",
-    "head of revenue operations@Spain",
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "revenue operations@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain",
-    "GTM@Barcelona, Catalonia, Spain",
-    "pricing@Barcelona, Catalonia, Spain",
-    "chief of staff@Spain",
-    "business operations@Spain"
-   ],
-   "description": "About Airwallex Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own. We started in Melbourne in 2015 to build the infrastructure global commerce runs on. We're the regulated backbone behind global payments: not by accident, but by design. A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific. We're co-headquartered in San Francisco and Singapore, with more than 2,700 people across 27 offices. We hire builders with founder-level energy, people who move fast with good judgment, dig in with real curiosity, and make calls from first principles rather than waiting to be told what to do. Read our operating principles to see it in full. How you'll make impact You’ll own the operational backbone for Airwallex’s Spain commercial teams, building the systems, insights and processes that support sustainable growth across Spain and Southern Europe. You’ll partner with commercial leadership as the local strategy and operations expert, providing performance and forecasting support, running country QBRs and identifying opportunities to improve execution. You’ll lead revenue strategy and go-to-market initiatives across EMEA, including product-market-fit assessment, product localisation, competitor analysis, win-rate analysis and vertical experimentation. You’ll align stakeholders across Sales, Marketing, Product, Operations, Compliance and Legal, while using AI-driven tools and automation to improve commercial workflows, reporting and decision-making. You’ll work from our Barcelona office three days a week. What we're looking for Essentials 5+ years of experience, ideally combining top-tier strategy consulting and/or high-growth startup experience with meaningful experience in commercial strategy or revenue operations Strong analytical skills, including data modelling and working with data reporting tools Experience building and running operational processes, systems or tooling end to end Experience partnering with senior commercial stakeholders and influencing without authority Excellent written, verbal and presentation skills Native or near-native Spanish, with the ability to speak, read, write and understand Spanish A track record of taking ownership, working with data and driving tangible outcomes Preferred Experience in a high-growth fintech, financial services or technology environment Experience with complex, cross-functional commercial operations and scaling go-to-market processes Experience using AI tools or automation to improve commercial workflows and reporting An outstanding record of academic achievement You'll thrive here if You're comfortable owning the roadmap yourself. You like defining your own space rather than staying in one narrow lane. You're comfortable making decisions with incomplete information and moving quickly anyway. You connect dots across functions and hold the big picture without losing grip on the details. You’re comfortable operating across time zones with a globally distributed team, including colleagues based in APAC and EMEA. Learn more about your team Most strategy roles hand you a slide deck. This one hands you the keys. Strategy & Operations finds the next point of leverage in a hyper-growth fintech, then builds the system to capture it. We spot opportunities early, design how Airwallex scales into them, and turn that vision into the machinery that drives revenue across markets and products. You'll get the kind of access most people wait a decade for: a direct line to the growth engine, work that spans every function, and the freedom to own ambiguous, high-stakes problems end to end. And you won't do it the old way. We arm our people with AI to move faster than teams ten tim",
-   "criteria": {}
-  },
-  {
-   "id": "4416270278",
-   "title": "Senior Data Scientist - Pricing",
-   "company": "Back Market",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-19",
-   "url": "https://www.linkedin.com/jobs/view/4416270278",
-   "first_seen": "2026-12-19T14:50:08+00:00",
-   "searches": [
-    "pricing@Spain [remote]",
-    "pricing@Barcelona, Catalonia, Spain",
-    "monetization@Barcelona, Catalonia, Spain"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4503328894",
-   "title": "South/Spain Senior Marketing Lead - Food & Beverage United Europe",
-   "company": "Ecolab",
-   "location": "Sant Joan Despí, Catalonia, Spain",
-   "date": "2026-12-19",
-   "url": "https://www.linkedin.com/jobs/view/4503328894",
-   "first_seen": "2026-12-19T14:50:08+00:00",
-   "searches": [
-    "head of growth@Spain [remote]",
-    "head of growth@Barcelona, Catalonia, Spain",
-    "head of GTM@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4504308069",
-   "title": "Product Manager",
-   "company": "GamblingCareers.com",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-19",
-   "url": "https://www.linkedin.com/jobs/view/4504308069",
-   "first_seen": "2026-12-19T14:50:08+00:00",
-   "searches": [
-    "growth product manager@Spain [remote]",
-    "product manager@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain"
-   ],
-   "remote": true,
-   "description": "Como Responsable de Producto en Product Madness, aportarás una pasión por los juegos y un enfoque basado en datos para crear experiencias atractivas para los jugadores y generar un impacto empresarial medible. Desarrollarás una comprensión profunda de las motivaciones de los jugadores, investigarás las tendencias de rendimiento y convertirás las oportunidades en iniciativas de producto bien definidas. Colaborando con un equipo multifuncional, guiarás las características y mejoras desde el descubrimiento hasta el lanzamiento. Usarás métricas de éxito claras y experimentación estructurada para mejorar la interacción del usuario, el compromiso y la generación de ingresos. Lo Que Harás Gestionar el ciclo de vida completo de las características y las iniciativas de producto asignadas, desde la conceptualización y especificación hasta el lanzamiento y la optimización post-lanzamiento, contribuyendo al plan general del producto. Analizar el comportamiento de los jugadores y las tendencias de rendimiento en el juego para diagnosticar cambios de rendimiento, medir la salud de las características e informar decisiones sobre el producto. Colaborar estrechamente con nuestro equipo de Player Insights para realizar investigaciones de jugadores y estudios de UX, recopilando hallazgos cualitativos para descubrir puntos de fricción y nuevas áreas de mejora del producto. Definir hipótesis claras y métricas de éxito, diseñar e implementar pruebas A/B, y traducir los resultados en iteraciones accionables que mejoren el compromiso, la retención y la monetización. Traducir los conocimientos cuantitativos y cualitativos en conceptos de producto claros, redactando PRDs completos con requisitos definidos, flujos de usuario y criterios de aceptación. Contribuir al equilibrio y ajuste de las economías de características, monitoreando los principales factores económicos y métricas críticas para apoyar la progresión saludable de los jugadores y la monetización. Colaborar estrechamente con Diseño, UX, Ingeniería, Ciencia de Datos y Operaciones de Juegos para entregar lanzamientos puntuales y de alta calidad, equilibrando el valor para el jugador, el impacto empresarial y el esfuerzo técnico. Apoyar las operaciones diarias de la aplicación en vivo, monitoreando las métricas de salud diarias, gestionando problemas en vivo y coordinando entre equipos para asegurar una experiencia fluida e ininterrumpida para los jugadores. Gestionar configuraciones de backend y lanzamientos de características en vivo, asegurando una configuración precisa y un despliegue sin problemas. Comunicar las especificaciones del producto, prioridades, compensaciones y hallazgos post-lanzamiento claramente a los compañeros y colaboradores, fomentando la alineación y una entrega fluida en todo el equipo. Lo Que Buscamos Título universitario o experiencia práctica equivalente, preferiblemente en ciencias, negocios, ingeniería o un campo equivalente. Mínimo de 3 años de experiencia en gestión de productos, con un historial demostrado de generar impacto medible en productos o servicios digitales orientados al consumidor, preferiblemente en juegos móviles gratuitos. Fuertes habilidades analíticas y numéricas, con competencia en herramientas de visualización de datos (por ejemplo, Looker, Tableau) y análisis de cohortes, junto con una comprensión de las metodologías de pruebas A/B; conocimientos básicos de SQL son una ventaja. Experiencia sólida gestionando características a lo largo del ciclo de vida completo del producto, desde la recopilación de información de los jugadores y la redacción de requisitos detallados hasta el lanzamiento y la optimización en vivo. Experiencia demostrable trabajando con economías de juegos o características, utilizando datos e información de los jugadores para ajustar la progresión, el compromiso o los mecanismos de monetización. Pensador estructurado y organizado, capaz de descomponer problemas ambiguos en requisitos y prioridades de producto claros y accionab",
-   "criteria": {}
-  },
-  {
    "id": "4504191487",
    "title": "SaaS Co-Founder / COO (100 % remote) (m/f/d)",
    "company": "EWOR",
@@ -9733,48 +10213,6 @@
    "searches": [
     "founder associate@Spain"
    ]
-  },
-  {
-   "id": "4504131240",
-   "title": "General Manager - Ibiza",
-   "company": "SmartRental Group",
-   "location": "Ibiza, Balearic Islands, Spain",
-   "date": "2026-12-18",
-   "url": "https://www.linkedin.com/jobs/view/4504131240",
-   "first_seen": "2026-12-19T14:50:08+00:00",
-   "searches": [
-    "general manager@Spain",
-    "associate general manager@Spain"
-   ],
-   "description": "li]:list-[lower-alpha] \" data-controller=\"careersite--responsive-video\"> ¡Únete a nuestro equipo de SmartRental! SmartRental Group, es una compañía joven, dinámica y en constante crecimiento, especializada en la operación y gestión de inmuebles de activos turísticos, residenciales y de restauración. Nuestro portafolio reúne marcas como SmartRental Collection, Akeah, Malacuna, Live It, Suio, Evoca y Lemonade, con presencia en diferentes segmentos de Living y Hospitality. Con más de 10 años de experiencia, nuestra actividad se centra en hoteles, apartamentos, hostels, residencias de estudiantes y residencias de lujo para la tercera edad. Nuestra visión es ser el líder europeo en el mercado, proporcionando soluciones diversas y adaptadas a todas las necesidades de alojamiento. Contamos con un Equipo internacional que reúne talento de Europa y Latinoamérica, enriquecido por diferentes culturas, experiencias y perspectivas. Actualmente, buscamos incorporar un/a General Manager para nuestro hotel Akeah Rosamar Ibiza , que será responsable de liderar la gestión integral del establecimiento, garantizando la excelencia operativa, la rentabilidad del activo y una experiencia diferencial para nuestros huéspedes. ¿Cuáles serán tus funciones? Gestión Operativa Liderar y coordinar las operaciones diarias: Recepción, Housekeeping, Mantenimiento, Alimentos y Bebidas y demás servicios. Cumplir los estándares de calidad, procedimientos y políticas del grupo. Optimizar recursos según la ocupación y la estacionalidad, y preparar el hotel para los picos de demanda. Liderar los preparativos y la apertura al inicio de la temporada y coordinar el cierre al final. Experiencia Del Huésped Asegurar una experiencia diferencial con altos estándares de calidad y servicio. Seguir la satisfacción del cliente y la reputación online, con acciones de mejora continua. Resolver incidencias y reclamaciones con eficacia y profesionalidad. Gestión y Liderazgo De Equipos Liderar, motivar y desarrollar a los equipos con una cultura de excelencia y resultados. Planificar la plantilla según la actividad y la estacionalidad. Colaborar con People en selección, incorporación, formación y desarrollo. Supervisar el desempeño y promover un ambiente positivo y colaborativo. Gestión Financiera y Rentabilidad Gestionar el presupuesto anual y el P&L, controlando costes y optimizando recursos. Analizar los KPIs hoteleros (ocupación, ADR, RevPAR, GOP). Elaborar informes periódicos con planes de acción para cumplir objetivos. Detectar oportunidades para aumentar ingresos y rentabilidad. Gestión Comercial y Posicionamiento Trabajar con Revenue Management, Comercial y Marketing para maximizar ingresos y ocupación. Detectar oportunidades de negocio y reforzar el posicionamiento del hotel en el mercado de Ibiza. Analizar tendencias, competencia y segmentos de clientes. Fomentar relaciones con colaboradores y socios locales. Mantenimiento, Seguridad y Normativa Supervisar el estado de las instalaciones y el mantenimiento preventivo y correctivo. Cumplir la normativa turística, sanitaria, de seguridad y de PRL. Gestionar proveedores y servicios externos, garantizando calidad y eficiencia. ¿Qué buscamos? Formación universitaria en Turismo, Dirección Hotelera, Administración y Dirección de Empresas o similar. Experiencia mínima de 3 años como General Manager, Hotel Manager, Director/a de Hotel o en posiciones similares de dirección hotelera. Experiencia en gestión integral de establecimientos hoteleros y liderazgo de equipos multidisciplinares. Experiencia en gestión presupuestaria, análisis de P&L, control de costes e indicadores de rendimiento hotelero. Se valorará especialmente la experiencia en establecimientos vacacionales y destinos con alta estacionalidad. Se valorará el conocimiento del mercado turístico de Ibiza o de las Islas Baleares. Nivel alto de inglés. Se valorará el conocimiento de otros idiomas. Conocimiento de herramientas de gestión hotelera (PMS). Capacidad de liderazgo,",
-   "criteria": {}
-  },
-  {
-   "id": "4502954475",
-   "title": "Store Manager – Moda deportiva | San Vicente del Raspeig (Alicante)",
-   "company": "Retail Academy",
-   "location": "Alicante, Valencian Community, Spain",
-   "date": "2026-12-18",
-   "url": "https://www.linkedin.com/jobs/view/4502954475",
-   "first_seen": "2026-12-19T14:50:08+00:00",
-   "searches": [
-    "general manager@Spain"
-   ]
-  },
-  {
-   "id": "4504124807",
-   "title": "Technical Product Manager - Treasury",
-   "company": "Johnson & Johnson Innovative Medicine",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-18",
-   "url": "https://www.linkedin.com/jobs/view/4504124807",
-   "first_seen": "2026-12-19T14:50:08+00:00",
-   "searches": [
-    "product lead@Spain [remote]",
-    "head of product@Madrid, Community of Madrid, Spain",
-    "product manager@Madrid, Community of Madrid, Spain"
-   ],
-   "remote": true
   },
   {
    "id": "4502973245",
@@ -11805,22 +12243,6 @@
    ]
   },
   {
-   "id": "4431099404",
-   "title": "Revenue Growth Management Senior Analyst - SodaStream - South Europe Cluster - H/F",
-   "company": "PepsiCo",
-   "location": "Alcobendas, Community of Madrid, Spain",
-   "date": "2026-12-17",
-   "url": "https://www.linkedin.com/jobs/view/4431099404",
-   "first_seen": "2026-12-19T14:50:08+00:00",
-   "searches": [
-    "commercial excellence@Spain",
-    "pricing@Spain [remote]",
-    "pricing@Madrid, Community of Madrid, Spain",
-    "revenue operations@Madrid, Community of Madrid, Spain"
-   ],
-   "remote": true
-  },
-  {
    "id": "4498723223",
    "title": "Responsable Comercial B2B",
    "company": "Marlex",
@@ -12300,18 +12722,6 @@
     "sales director@European Union [remote]"
    ],
    "remote": true
-  },
-  {
-   "id": "4503225141",
-   "title": "Plant Manager",
-   "company": "Sodecia",
-   "location": "Almusafes, Valencian Community, Spain",
-   "date": "2026-12-16",
-   "url": "https://www.linkedin.com/jobs/view/4503225141",
-   "first_seen": "2026-12-19T14:50:08+00:00",
-   "searches": [
-    "general manager@Spain"
-   ]
   },
   {
    "id": "4503241087",
