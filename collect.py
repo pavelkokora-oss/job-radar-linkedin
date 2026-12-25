@@ -93,6 +93,8 @@ def detail(jid):
         raw = html.unescape(m.group(1))
         q = urllib.parse.parse_qs(urllib.parse.urlparse(raw).query)
         crit["apply_url"] = q.get("url", [raw])[0]
+    if not page or re.search(r"closed-job|No longer accepting applications", page):
+        crit["closed"] = "yes"
     return text[:4000], crit
 
 
