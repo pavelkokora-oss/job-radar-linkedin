@@ -1,22 +1,22 @@
 {
- "generated_utc": "2026-12-28T06:40:14+00:00",
+ "generated_utc": "2026-12-28T08:51:51+00:00",
  "jobage_days": 3,
  "stopped": "",
  "searches_this_run": {
-  "head of sales@Spain": 10,
-  "sales director@Spain": 10,
-  "head of sales@Madrid, Community of Madrid, Spain": 10,
-  "sales director@Barcelona, Catalonia, Spain": 10,
-  "GTM@Barcelona, Catalonia, Spain": 10,
-  "GTM@Madrid, Community of Madrid, Spain": 10,
-  "head of GTM@Spain [remote]": 10,
-  "GTM engineer@Spain": 10,
-  "sales enablement@Spain": 10,
-  "sales operations@Spain": 10,
-  "head of business development@Spain": 10,
-  "sales strategy@Spain": 10
+  "head of sales@Worldwide [remote]": 10,
+  "VP sales@Worldwide [remote]": 10,
+  "sales director@Worldwide [remote]": 10,
+  "GTM lead@Worldwide [remote]": 10,
+  "GTM engineer@Worldwide [remote]": 10,
+  "head of sales@European Union [remote]": 10,
+  "sales director@European Union [remote]": 10,
+  "head of GTM@European Union [remote]": 10,
+  "head of product@Madrid, Community of Madrid, Spain": 10,
+  "product manager@Madrid, Community of Madrid, Spain": 20,
+  "head of growth@Madrid, Community of Madrid, Spain": 10,
+  "pricing@Madrid, Community of Madrid, Spain": 10
  },
- "next_search": 50,
+ "next_search": 62,
  "jobs": [
   {
    "id": "4504781168",
@@ -29,7 +29,8 @@
    "searches": [
     "head of sales@Spain",
     "sales director@Spain",
-    "head of sales@Madrid, Community of Madrid, Spain"
+    "head of sales@Madrid, Community of Madrid, Spain",
+    "head of growth@Madrid, Community of Madrid, Spain"
    ],
    "description": "En HomeServe buscamos un/a Director/a de Ventas para dirigir nuestras plataformas de venta a distancia, internas y externas. Queremos a una persona con sólida trayectoria en telemarketing, que domine la gestión económica del canal y sepa llevarlo al siguiente nivel con IA, VoiceBots, analítica avanzada y nuevos canales de comercialización. ¿Cuáles serán tus funciones? Estrategia y operativa de ventas: Diseñar y optimizar la estrategia comercial combinando inbound, outbound, telemarketing y atención al cliente. Analizar el rendimiento de cada canal y redistribuir cargas y recursos según su eficacia. Coordinar los contact centers internos y externos, con protocolos y flujos por canal, campaña y objetivo. Impulsar la mejora continua de la eficiencia y la productividad comercial. Plataformas internas y externas: Dirigir las plataformas propias: dimensionamiento, organización, mandos intermedios y desarrollo de equipos. Seleccionar, contratar y gestionar call centers externos: licitaciones, contratos, modelos de retribución, SLAs y penalizaciones. Establecer el gobierno de proveedores: comités, auditorías de calidad, benchmarking y planes de mejora. Optimizar el mix interno/externo según coste, calidad y capacidad. Gestión económica y control: Elaborar el budget anual: ventas, ingresos, volumen de agentes y costes directos e indirectos. Construir el forecast mensual y semanal, con análisis de desviaciones y planes de acción. Controlar los costes directos (coste por hora, por venta y por contacto), la productividad y la ocupación. Definir y seguir los KPIs: conversión, ventas por hora, contactabilidad, calidad, churn y valor de vida del cliente. Diseñar los incentivos y variables de equipos internos y proveedores. Transformación e innovación: Incorporar IA al proceso de venta: VoiceBots y agentes conversacionales, IA generativa, agent assist, speech analytics y scoring predictivo de leads. Liderar pilotos de automatización, medir su impacto en conversión, coste y calidad, y escalar los que funcionen. Evolucionar la plataforma de contact center con IT, Data y proveedores: CCaaS, marcadores predictivos, CRM y omnicanalidad. Nuevos canales: Lanzar y desarrollar venta digital asistida, WhatsApp y mensajería, chat, venta híbrida, partners y alianzas (B2B2C), afiliación y marketplaces. Construir modelos omnicanal que conecten teléfono y digital en todo el ciclo de venta. ¿Qué necesitas? Titulación universitaria en ADE, Económicas, Ingeniería o similar. Al menos 8–10 años de experiencia en venta a distancia o telemarketing, 5 o más en dirección o gerencia comercial. Experiencia gestionando a la vez plataformas internas y call centers externos, con equipos de más de 100 agentes. Dominio de budget, forecast, costes directos y cuenta de resultados del canal. Experiencia negociando contratos con proveedores de contact center y diseñando modelos de retribución variable. Participación en proyectos de IA o automatización aplicados a la venta, con resultados medibles. Manejo avanzado de Excel y herramientas de BI (Power BI, Tableau o similares). Conocimiento de la normativa de venta a distancia y protección de datos. Se valorará: Experiencia en seguros, servicios para el hogar, utilities, telecomunicaciones o servicios financieros. Haber lanzado un canal de venta desde cero. Conocimiento de plataformas CCaaS (Genesys, Five9, NICE, Talkdesk) y CRM (Salesforce, Dynamics). Conocimiento de IA conversacional y generativa para contact center, y capacidad para evaluar proveedores. Formación en análisis de datos, tests A/B o metodologías ágiles. MBA, máster o programa de dirección general. Inglés avanzado. Buscamos una persona con orientación a resultados, liderazgo de equipos grandes, visión estratégica y de transformación, pensamiento analítico, capacidad de negociación e influencia, y agilidad para probar, medir y escalar. Qué ofrecemos: Un puesto clave en el comité de Operaciones y Ventas, con capacidad real de decisión y presupuesto para innovar. Con",
    "criteria": {}
@@ -59,6 +60,105 @@
    ],
    "description": "About our company Power a New World OUR VISION The world is at the intersection of major paradigm shifts toward renewable energy, electrification, and new energy. ‘Power a New World’ is a call to the future amid these changes. EcoFlow believes in an aspirational, eco-friendly, and technologically driven future that every individual can own. EcoFlow’s meaningfully innovative power solutions are designed to bring a positive impact on individuals, families and society at large. OUR MISSION To lead as a reliable and trusted energy companion for families and individuals around the world. We aim to empower our users with meaningful innovation, helping people across the world to live, dream, and explore without limits. How It All Started In 2017, a multidisciplinary team of engineers, with vast experience and expertise in the battery industry, formed EcoFlow. United in the belief that access to power is a fundamental human right, the group began developing solutions to relieve global populations from power insecurity. Today, as an eco-friendly energy solutions company, EcoFlow leads the way with industry- defining portable power stations, solar technology, the world’s first portable home battery with an expandable ecosystem and various smart devices. Who are we? We are a young, aspirational and diversified team with a global vision. We aim to empower EFers at the outset, to empower our users through our innovative products and services, and to eventually empower the whole ecosystem and the world. Embracing these ideals, we believe the possibilities of the future are endless as we move, promote, and evolve. We will work with a devoted, open, passionate, and brave mindset to create innovative and reliable products and services driven by clean energy. We do this in an effort to transcend limitations and explore the infinite possibilities in life for millions of families across the world, which will ultimately facilitate the fulfillment of our ecological responsibilities and commitment to the world’s sustainability. Each and every EFer's skills can be honed to perfection in the ocean of diversified opportunities and challenges in this process. We welcome and appreciate all EFers who are ambitious, pragmatic, and bold to deliver our goals as a team. Together, Let's Power a New World！ Your Challenges: Identify new business opportunities for sales of products and implement business development initiatives to expand sales channel, by analyzing industrial development, identifying prospects, and evaluating their position in the industry to define sales options for EcoFlow; Responsible for the organization and conduction of offline sales events , attending exhibitions, business forum, events at our customers' brick-and mortar in the states; Build and maintain solid and long-lasting client relationships by maintaining existing sales channels and developing new sales channels in local markets; Plan and deliver sales and marketing activities in order to capture business opportunities; Develop and implement strategies to increase the scale of EcoFlow's market share and complete the sales target; Proactively follow up with clients to learn their thoughts and provide feedback to the internal team to make sales strategy. Your profile includes: Bachelor's Degree holder or above; With 5 years' or above relevant experience in sales and business development, new energy(solar/battery/wind), power equipment tools, RV field experience a plus; Proven experience in dealing with customers in retail sales,distribution channels preferred; Self-motivated, team player with excellent communication, interpersonal and presentation skills; Business travel is required. Why EcoFlow: \"EcoFlow is among a number of tech startups that have a particular strength that can make them competitive on the global stage.\" ---- Bloomberg \"The EcoFlow BLADE represents a new generation of mowers that dispense with the need for an electronic fence.\" ---- The Wall Street Journal \"The prod",
    "criteria": {}
+  },
+  {
+   "id": "4505559437",
+   "title": "Head of Sales",
+   "company": "Vardan AI",
+   "location": "Jaipur, Rajasthan, India",
+   "date": "2026-12-28",
+   "url": "https://www.linkedin.com/jobs/view/4505559437",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "Head of Sales – B2B SaaS & AI Company: Vardan.ai Location: Jaipur, Rajasthan (On-site) Employment Type: Full-time Experience: 6–10 years Reporting To: Founder & CEO About Vardan.ai Vardan.ai is building the next generation of Agentic CRM, bringing together AI Voice Agents, intelligent sales automation, cloud telephony, WhatsApp and customer relationship management into a unified platform. Our vision is to transform how businesses acquire, engage, convert and retain customers through AI-powered systems that can independently execute business processes and drive measurable outcomes. As we enter our next phase of growth, we are looking for an exceptional Head of Sales who can build, lead and scale our sales organisation. The Opportunity This is a foundational leadership role with direct access to the founders and ownership of the company's sales strategy, execution and revenue growth. You will have the opportunity to build your own team, establish scalable sales processes, influence product strategy and shape the commercial direction of a growing AI company. We are looking for someone with an entrepreneurial mindset, strong commercial instincts and the ability to lead from the front. Key ResponsibilitiesRevenue & Growth Own monthly, quarterly and annual sales revenue targets. Develop and execute scalable B2B sales and go-to-market strategies. Drive customer acquisition across SMB, mid-market and enterprise segments. Identify new markets, industries and revenue opportunities. Personally lead strategic negotiations and high-value deal closures. Team Building & Leadership Recruit, train, mentor and scale a high-performing sales organisation. Establish individual and team-level KPIs, targets and performance benchmarks. Conduct regular pipeline reviews, call audits and performance coaching. Build a culture of ownership, accountability and consistent execution. Develop future sales leaders within the organisation. Sales Excellence & Operations Build and optimise the complete sales funnel, from lead generation to revenue realisation. Improve lead-to-demo, demo-to-closure and overall sales conversion rates. Establish sales playbooks, qualification frameworks and objection-handling strategies. Implement accurate revenue forecasting and pipeline management. Ensure effective CRM utilisation and disciplined follow-up processes. Strategic Collaboration Work closely with the founders on growth strategy, pricing and market positioning. Collaborate with marketing to improve lead quality and customer acquisition efficiency. Work with product and technology teams to translate customer feedback into product improvements. Develop channel partnerships and strategic business alliances. What We Are Looking For 6–10 years of experience in B2B sales, including at least 3 years in sales leadership. Proven experience in SaaS, CRM, AI solutions, cloud telephony, CPaaS or enterprise technology sales. Demonstrated experience managing and scaling teams of 10 or more sales professionals. Strong track record of achieving and exceeding revenue targets. Experience managing high-volume inbound sales and outbound business development. Strong understanding of SaaS metrics, including MRR, ARR, CAC, LTV, churn and sales velocity. Excellent negotiation, communication, presentation and relationship-building skills. Ability to operate in a fast-paced, founder-led startup environment. A hands-on approach to selling, coaching and problem-solving. Why Join Vardan.ai? Work directly with the founding team. Own the sales function and influence key business decisions. Build and scale a sales organisation with significant autonomy. Work at the intersection of Generative AI, Voice AI and Agentic CRM. Competitive compensation with performance-linked incentives. Opportunity to grow into a broader executive leadership role as the company scales. Who Should Apply? If you have successfully built sales teams, consistently delivered revenue growth and are ready to take complete ownership",
+   "criteria": {}
+  },
+  {
+   "id": "4506685523",
+   "title": "Head of Sales - Energy Solutions",
+   "company": "Hamdan Al Mansoori Group & Investment",
+   "location": "United Arab Emirates",
+   "date": "2026-12-28",
+   "url": "https://www.linkedin.com/jobs/view/4506685523",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4506684415",
+   "title": "Vice President of Sales",
+   "company": "Zycus",
+   "location": "Melbourne, Victoria, Australia",
+   "date": "2026-12-28",
+   "url": "https://www.linkedin.com/jobs/view/4506684415",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "Zycus is seeking an experienced VP of Sales to lead and grow our Australia business. This leadership role is responsible for driving enterprise sales, acquiring net new customers, leading and developing the local sales organization, and executing the go-to-market strategy to accelerate revenue growth across the region. The ideal candidate is a proven enterprise sales leader with deep experience selling complex SaaS solutions into large enterprises. They will inspire a high-performing sales team, build executive customer relationships, and work cross-functionally to consistently exceed revenue targets. Key Responsibilities Own the overall sales strategy and revenue performance for the Australian market. Lead, coach, and develop a high-performing enterprise sales team. Sales management, Sales Leader - managing a team of 2 sales rep focused on acquiring new enterprise customers. Drive consistent achievement of quarterly and annual revenue targets. Build and execute territory and account strategies to maximize market penetration across Australia's largest enterprises. Personally engage with C-level executives and support strategic enterprise opportunities throughout the sales cycle. Ensure a strong pipeline through collaboration with Marketing, Business Development, Alliances, and Partner teams. Drive disciplined pipeline management, forecast accuracy, and sales governance. Foster a high-performance sales culture built on accountability, coaching, and execution excellence. Partner closely with Solution Consulting, Customer Success, Product, Legal, and Professional Services to deliver exceptional customer experiences. Develop and strengthen relationships with strategic consulting, technology, and channel partners to accelerate market growth. Monitor competitive trends, customer needs, and market dynamics to refine sales strategy and identify new growth opportunities. Represent Zycus at executive forums, customer meetings, and industry events across Australia. Required Qualifications 15+ years of enterprise technology sales experience, including at least 5 years leading enterprise sales teams. Proven experience leading sales teams selling enterprise SaaS or cloud software into Australia's largest organizations. Demonstrated success consistently exceeding multi-million-dollar annual sales targets. Strong track record of winning complex, multi-stakeholder enterprise deals with C-suite executives. Experience building and coaching high-performing enterprise sales teams. Excellent executive communication, negotiation, and strategic selling skills. Strong understanding of value-based and consultative enterprise sales methodologies. Why Zycus? At Zycus, we're redefining the future of procurement with AI at the core. As one of the pioneers in Source-to-Pay technology, we are leading the next wave of innovation through autonomous AI agents that help global enterprises transform procurement into a strategic business function. Joining Zycus means you'll have the opportunity to: Lead growth in a strategic market with the autonomy to shape and scale the Australia business. Sell market-leading AI-powered solutions that address mission-critical challenges for some of the world's largest enterprises. Work with a globally recognized brand trusted by leading Fortune 500 and Global 2000 organizations. Be part of an AI-first innovation journey , backed by continuous investment in product development and cutting-edge technology. Collaborate with high-performing global teams in Sales, Product, Engineering, and Customer Success to deliver meaningful customer outcomes. Accelerate your leadership career in a fast-growing global SaaS company where performance, innovation, and customer success are at the heart of everything we do.",
+   "criteria": {}
+  },
+  {
+   "id": "4504783427",
+   "title": "Director Sales Nordics (f/m/d)",
+   "company": "cflox GmbH",
+   "location": "Stockholm, Stockholm County, Sweden",
+   "date": "2026-12-28",
+   "url": "https://www.linkedin.com/jobs/view/4504783427",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "sales director@European Union [remote]"
+   ],
+   "remote": true,
+   "description": "Who We Are Looking For You want to start a new journey and make the difference? You would like to make an impact for us, help cflox grow in the Nordics? Here we go! We are looking for a highly accomplished sales professional to join us as Director Sales (f/m/d) focussing on clients in Sweden, Norway, Finland and Denmark and help us doing the next step in this area. With your existing network, financial expertise, and professionalism, you are exactly the reinforcement our sales team needs to further expand our international presence and achieve our ambitious goals. As the market leader, we aim to win important clients in every region and further increase our market share. Your main tasks Expanding cflox's presence in the Nordic countries Acquisition of new clients in your individual sales approach Utilizing existing contacts to place our solutions and building on the existing network Engaging with C-Level decision-makers or Head of Finance/Treasury to position cflox solutions through market and company analysis, strategic value-based selling, specific visionary POV, references, and analyst data Responsibility for the entire sales cycle: needs analysis, argumentation, presentation, negotiations, and contract conclusion Close collaboration with cflox departments such as Sales, Business Development, Client & Bank Integration, Marketing, Operations, and our partners to ensure customer success Representing cflox at national and international trade fairs and events Your Skills You are an enthusiastic sales personality and have a passion for winning over the owners and managers of our potential clients for the cflox solutions and supporting them in long-term partnerships. For that, you leverage your quick grasp of complex information as well as strong communication skills to understand client needs and challenges, and to offer tailored solutions. In addition, you bring: A successfully completed degree, e.g. in economics, business administration, or a comparable field Consistent track record of selling software, finance or technology solutions to C-level executives within upper mid-market and Enterprise-size accounts Experience in corporate finance, working capital or trade finance, financial or treasury software, or in the treasury function of a company Ability to tap into new markets, develop and implement a go-to-market strategy High degree of personal responsibility and independent work Eager to win new clients Client focused, good analytical skills, persuasiveness, and high self-motivation Ability to deliver accurate Sales forecasts and consistently achieves revenue goals Fluency in English as well as Swedish or Danish is required What We Offer Impact: You will have the opportunity to make an impact to our international growth by building your own market and establish cflox in the Nordic countries Cross-functional collaboration: Engaging, cross-departmental projects enrich your day-to-day work and give you the opportunity to actively shape your role and work environment Continuous Growth: Regular, structured feedback meetings, individual training opportunities, and an annual development budget that you can manage independently Flexibility meets team spirit: Flexible working hours allow you to balance your professional and personal life - without missing out close collaboration with the team Attractive and appreciative benefits: Fair compensation based on your experience and 30 days of annual leave About Us cflox is an international payment institution that combines payment transactions with working capital and financing to create unique solutions. With a focus on working capital, cflox offers customers the optimization of payment terms and cash flow. They can choose between early payment to suppliers or additional payment terms without involving suppliers. In cooperation with numerous established, international financing partners such as Deutsche Bank, Commerzbank, ING and UniCredit as well as 200 active client programs with clien",
+   "criteria": {}
+  },
+  {
+   "id": "4504782519",
+   "title": "Director nacional de ventas",
+   "company": "Randstad España",
+   "location": "Tarragona, Catalonia, Spain",
+   "date": "2026-12-28",
+   "url": "https://www.linkedin.com/jobs/view/4504782519",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "sales director@European Union [remote]"
+   ],
+   "remote": true,
+   "description": "🚀 ¡Buscamos responsable de ventas – Iberia! En Randstad Professionals estamos gestionando una excelente oportunidad profesional para una destacada compañía internacional líder en el desarrollo de soluciones innovadoras para el gran consumo y el bienestar del hogar. Buscamos un/a líder comercial estratégico/a, dinámico/a y con alta capacidad de negociación para asumir el reto de consolidar y expandir el negocio en el mercado ibérico. 🎯 ¿Cuál será tu misión? En dependencia directa de la Dirección General, serás el/la máximo/a responsable de liderar la relación con las grandes cuentas del sector y coordinando a un equipo de ventas de alto rendimiento. 📝 Principales responsabilidades: Liderar de forma directa la negociación con cuentas clave de la Gran Distribución (FMCG / Retail / B2B). Dirigir, motivar y desarrollar al equipo comercial a tu cargo. Gestionar el presupuesto, control de márgenes y optimización del P&L de la región. Coordinar con las áreas de Marketing, Logística y Operaciones para garantizar la excelencia en el servicio. 💼 ¿Qué perfil buscamos? Formación Universitaria Superior (valorable Máster o MBA). Experiencia mínima de 5 años en Dirección Comercial o National KAM, idealmente en sectores de Gran Consumo (FMCG), cuidado del hogar o sectores afines. Experiencia real y demostrable gestionando de manera directa los mercados de España y Portugal . Dominio fluido de Español e Inglés (imprescindible). El portugués será un plus muy valorado. Visión estratégica, orientación a resultados y liderazgo de equipos. 🎁 ¿Qué se ofrece? Incorporación a una compañía sólida, innovadora y en pleno crecimiento. Paquete retributivo muy competitivo (Fijo + Variable atractivo). Vehículo de empresa y herramientas de trabajo de primer nivel. 📥 ¿Te apasiona el reto y cumples con los requisitos? Envía tu perfil o postúlate directamente respondiendo a esta publicación. ¡Queremos conocerte! #Empleo #DireccionComercial #SalesDirector #IberiaJobs #FMCG #Retail #RandstadProfessionals #OportunidadLaboral",
+   "criteria": {}
+  },
+  {
+   "id": "4501223818",
+   "title": "Product Manager - Fraud",
+   "company": "Triple",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-28",
+   "url": "https://www.linkedin.com/jobs/view/4501223818",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "product manager@Madrid, Community of Madrid, Spain"
+   ],
+   "description": "Looking for A product manager who wants to take on fraud. You will own Triple’s fraud agents: the AI agents banks and fintechs use to stop and resolve fraud. About Triple Triple is building the intelligence layer for financial services. From our roots in merchant transaction data, we’ve expanded to solve two of the industry’s biggest challenges: payment disputes and fraud. We deploy AI agents that automate them for top-tier card issuers. With $10M in funding and a global footprint spanning over 60 banks and fintechs (including Airwallex, Qonto and Trade Republic), we are a fast-moving, experienced team. What you will do • Build Triple’s fraud agents • Work directly with fraud teams at banks and fintechs to find the problems most worth solving • Turn what works for one client into product every client can use • Decide what the agents handle and where a person steps in, so they stop fraud without blocking good customers • Set the success metrics with each client before go-live, and use the results to decide what to build next • Ship in short cycles with engineers What you need • 4+ years in product management, in fintech, payments, or financial services • English proficiency required • Experience building fraud or risk products, across cards, payments, scams, or account takeover • Data fluency: you write your own SQL on transaction and case data, and you can tell why an agent got a case wrong • Experience shipping AI products • Comfort in front of clients: you can run a working session with a bank’s fraud team • Technical fluency: you can follow an API spec and work directly with engineers • Ownership mindset: you own the product end to end, and you do not wait for someone to unblock you Conditions Hybrid, based in our Madrid office. Competitive salary and equity. We are an AI-native company: everyone here works with AI tools daily, and you will have the AI tools you need without usage limits. We build client-led, which means you will sit close to the banks using what you ship. The chance to shape how the world's largest banks run operations with AI. Join Triple and help us build the intelligence platform for banking operations. Please apply through LinkedIn.",
+   "criteria": {}
+  },
+  {
+   "id": "4504786345",
+   "title": "Técnico/a de Licitaciones - Sector sanitario",
+   "company": "Claire Joster",
+   "location": "Alcobendas, Community of Madrid, Spain",
+   "date": "2026-12-28",
+   "url": "https://www.linkedin.com/jobs/view/4504786345",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "pricing@Madrid, Community of Madrid, Spain"
+   ]
   },
   {
    "id": "4506623641",
@@ -208,7 +308,8 @@
    "first_seen": "2026-12-27T10:30:27+00:00",
    "searches": [
     "head of product@Madrid, Community of Madrid, Spain",
-    "head of product@Spain [remote]"
+    "head of product@Spain [remote]",
+    "product manager@Madrid, Community of Madrid, Spain"
    ],
    "description": "Country: Spain IT STARTS HERE Santander (www.santander.com) is evolving from a global, high-impact brand into a technology-driven organization, and our people are at the heart of this journey. Together, we are driving a customer-centric transformation that values bold thinking, innovation, and the courage to challenge what’s possible. This is more than a strategic shift. It’s a chance for driven professionals to grow, learn, and make a real difference. Our mission is to help more people and businesses prosper. We embrace a strong risk culture, and all our professionals at every level are expected to take a proactive and responsible approach toward risk management. THE DIFFERENCE YOU MAKE As part of our journey to become an AI-First bank, we are looking for an AI Product & IT Project Management Manager to drive the transformation of customer service experiences across Santander’s assisted interaction channels — including voice, chat, and conversational AI platforms. In this role, you will lead the end-to-end adoption of AI-driven capabilities in our global Contact Center ecosystem, working closely with local CDAIOs, technology teams, and business units to improve customer experience, optimize operations, and unlock new sources of value. You will combine deep technical expertise with strategic leadership to accelerate the integration of conversational AI, automation, and analytics across our global service operations — enabling truly intelligent, personalized, and efficient customer engagement at scale. What You’ll Do AI Transformation in Assisted Channels Lead the global AI transformation roadmap for voice and chat-based service channels, aligning initiatives with Santander’s AI strategy. Identify, design, and deploy AI-powered solutions for customer service (e.g., LLM-powered agents, speech analytics, smart routing, real-time transcription, and voice biometrics). Collaborate with product and platform teams to integrate AI capabilities into Genesys Cloud, Salesforce, and other customer engagement systems. Translate customer and business needs into scalable, secure, and compliant AI use cases that deliver measurable value. Technology & Architecture Leadership Provide technical direction for conversational platforms, ensuring architectural consistency across cloud environments (AWS, GCP, Azure). Evaluate and pilot new AI technologies, working with partners such as OpenAI, Google, and Genesys to accelerate innovation. Champion best practices in CI/CD, DevOps, and MLOps to ensure reliable, agile delivery of AI capabilities. Define technical standards, interfaces, and performance KPIs to ensure operational excellence across countries. Cross-Functional Collaboration & Change Enablement Work with country teams, risk, compliance, and customer service leaders to enable adoption of AI-assisted contact solutions. Build business cases and value frameworks to prioritize and scale AI use cases globally. Support communication and training efforts to ensure smooth adoption of new technologies and processes. Serve as a trusted advisor to business and technology leaders, translating technical innovation into business impact. What You’ll Bring Professional Experience 10+ years of experience in technology or engineering roles, with at least 5 years leading transformation in contact center or customer engagement platforms is required. Demonstrated leadership managing multi-disciplinary teams in agile environments is preferred. Hard Skills Deep knowledge of Contact Center technologies (Genesys Cloud, Salesforce Service/Marketing Cloud, CRM integration). Strong understanding of AI integration architectures, data flows, and performance optimization. Familiarity with prompt engineering, voice analytics, and AI model evaluation. Hands-on experience with cloud environments (AWS, GCP, Azure), APIs, and CI/CD pipelines (Jenkins, Terraform, Docker) is preferred. Fluent English (required); Spanish highly valued is required. Soft Skills Strategic mindset with",
    "criteria": {},
@@ -641,7 +742,8 @@
     "head of sales@Madrid, Community of Madrid, Spain",
     "GTM@Madrid, Community of Madrid, Spain",
     "head of GTM@Spain [remote]",
-    "head of business development@Spain"
+    "head of business development@Spain",
+    "head of growth@Madrid, Community of Madrid, Spain"
    ],
    "description": "Descripción de la empresa INETUM Somos una Consultora digital, internacional y ágil. En la era de la post-transformación digital, nos esforzamos para que cada uno de nuestros 29.000 profesionales pueda renovarse continuamente. Cada uno de ellos puede diseñar su itinerario profesional de acuerdo a sus preferencias, emprender junto a sus clientes para construir en la práctica un mundo más positivo, innovar en cada uno de los 27 países y conciliar su carrera profesional con su bienestar personal. Nuestros 29.000 profesionales digitales están orgullosos de haberse certificado Top Employer Europe 2026. Descripción del empleo Propósito del rol Liderar el desarrollo y la estrategia de mercado de la propuesta de valor de Activos Digitales y Pagos en Iberia / Latam, impulsando crecimiento rentable , posicionamiento de marca y alianzas . Dependiendo directamente del director del mercado de Banca, reforzará el posicionamiento de la compañía ante el ecosistema financiero orquestando soluciones que resuelvan retos de negocio relacionados con criptoactivos, stablecoins, CBDCs, tokenización, custodia y wallets, mercados e infraestructuras digitales, finanzas descentralizadas y toda la regulación específica en este ámbito. Responsabilidades clave Go‑to‑Market y crecimiento Acompañar en la definición y ejecución de la estrategia de mercado para los servicios y propuesta de valor de Inetum en el ámbito de los Activos Digitales y Pagos. Generación y cierre de oportunidades junto con el equipo comercial: identificar necesidades del cliente, diseñar propuestas de valor diferenciadas, liderar deal shaping y negociaciones complejas de gran volumen (incluyendo presales ejecutiva, solución y pricing) Verticalizar ofertas y servicios: adaptar el portfolio de servicios (consultoría, tecnología, operaciones) a los retos concretos del sector. Contribuir a la creación de capacidades y el desarrollo de activos y aceleradores que respalden el éxito comercial y crecimiento del negocio en este ámbito de la oferta de valor. Orquestar ecosistema de partners que complementen la oferta de valor con servicios o soluciones complementarias. Influencia en el mercado y generación de marca Ser parte del equipo ejecutivo de Banca en la representación de Inetum ante el mercado (eventos, asociaciones, medios,…); publicar insights y contribuciones sobre tendencias en el ámbito de los Activos y Pagos Digitales. Requisitos Perfil y requisitos Experiencia y credenciales 10+ años en consultoría/tecnología/servicios TI y/o roles de liderazgo en entidades financieras, con experiencia contrastable en transformación e innovación financiera y sólido background en el ámbito de los activos digitales y pagos: criptoactivos, stablecoins, CBDCs, tokenización, custodia y wallets, mercados e infraestructuras digitales, finanzas descentralizadas. Conocimiento sólido de los principales retos de negocio de las entidades financieras y capacidad para traducirlos en soluciones basadas en tecnologías habilitadoras, entre ellas: cloud, blockchain y DLT; tokenización y smart contracts, APIs y open banking, data e inteligencia artificial, criptografía, identidad digital, ciberseguridad y prevención del fraude e integración e interoperabilidad con infraestructuras financieras y redes de activos digitales. Se valorará experiencia en liderar programas complejos en el ámbito financiero. Capacidad de relación con el C-level de los clientes del sector, interlocución eficaz, presentando mensajes claros, estructurados y adaptados a cada audiencia. Éxito en definición de soluciones innovadoras, consultoría y go‑to‑market: shaping de soluciones y cierre de oportunidades complejas; ownership de la P&L en su ámbito de actuación. Habilidades clave Estrategia y visión de mercado: capacidad para crear propuestas de valor y hojas de ruta. Dominio técnico–funcional del ámbito. Liderazgo, comunicación y negociación a nivel C‑Suite; capacidad de influencia en entornos organizativos multidisciplinares. Información adic",
    "criteria": {},
@@ -675,7 +777,8 @@
    "first_seen": "2026-12-27T16:26:09+00:00",
    "searches": [
     "growth lead@Spain",
-    "founder associate@Spain"
+    "founder associate@Spain",
+    "head of growth@Madrid, Community of Madrid, Spain"
    ],
    "description": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. Every month, our platform inspires over 300 million people in +55 countries (and counting) to discover unforgettable experiences while also empowering event creators with our data and technology, helping them scale, innovate, and enhance their events to reach new audiences. Our results? We’ve teamed up with major industry leaders like Netflix, F.C. Barcelona, and Primavera Sound, presented international award-winning experiences, and are backed by several leading global investors! Impressive, right? To achieve our mission, we are looking for bar-raisers with a hands-on mindset who are eager to help shape the future of entertainment! Ready to be part of the experience? Now, let’s discuss this role and what you will do to help achieve Fever’s mission. Meet the Team Growth is the team managing the engine responsible for driving the Fever growth ambition across all markets. Our goal is to ensure our partners thrive by leveraging Fever’s world-leading data, marketing, and product technology. We aim to fully understand the Fever business and work collaboratively with other teams to achieve the growth ambitions of Fever and our partners. The Role As a Growth Strategy Manager, you will be a key architect of Fever’s expansion across India. You won't just execute projects; you will own the growth roadmap, defining how we build our business model and partner portfolio. Working at the intersection of data, marketing, and business development, you will lead key projects and partners that drive our success in APAC. What You'll Do You will be responsible for: Market Growth and Leadership: Define and lead the business plan for key expansion areas and partners in India. While driving projects with key impact on product prioritization and localized revenue optimization. Strategic leadership: Act as a lead advisor to our top-tier strategic partners. Leverage Fever’s proprietary data and technology to help our partners succeed and grow. Strategic Impact: Move beyond analysis to implementation. Lead projects that turn complex data into actionable business cases, and take full accountability for moving key business metrics (CAC, LTV, ROI). Operational Excellence: Optimize new business streams and cross-functional workflows. You will ensure that as we scale, our operations remain lean, efficient, and capable of supporting rapid growth across diverse markets. Global Stakeholder Management: Work closely with key regional stakeholders (i.e. Country and Regional General Managers) across our key India market to help them build business cases for local marketing and technology needs within Fevers global product and marketing capabilities. Who You Are Experience: At least 4-6 years of experience in an analytical business role with experience in strategy consulting, fast growing startups, or investment banking, a plus, including a proven track record of leading complex projects and delivering measurable business growth. Background: Bachelor's degree in Engineering, Maths, Statistics, Data Analytics, or Strategy. Analytical skills: Ability to leverage data, make strategic business decisions, and craft convincing narratives for senior stakeholders. Communication skills: Excellent interpersonal skills and a demonstrated ability to manage, influence, and align diverse stakeholders across different cultures and disciplines. Mindset: Proactive problem-solver who can handle ambiguity and make high-stakes decisions. Passionate about industry trends and eager to explore new growth opportunities in a fast-paced, evolving environment. Languages: Fluency in English and Hindi is a must. Technical Skills: Proficiency in SQL, Python, or R is preferred. Why You'll Love it Here At",
    "criteria": {}
@@ -693,7 +796,8 @@
     "commercial excellence@Spain",
     "GTM transformation@Spain",
     "GTM@Madrid, Community of Madrid, Spain",
-    "sales strategy@Spain"
+    "sales strategy@Spain",
+    "head of growth@Madrid, Community of Madrid, Spain"
    ],
    "description": "We're looking for a Senior Growth Lead to drive business expansion and revenue growth across new and existing markets for TUI Spain, Portugal & Americas. You'll play a critical role in identifying, validating, and scaling new commercial opportunities while supporting our diversification into emerging channels and priority markets. We expect a high volume of applications for this role and may close the vacancy early. We encourage you to apply as soon as possible. About Our Offer Personal benefits: Attractive remuneration, discretionary bonus schemes, generous travel benefits, extensive health & well-being support, and more. Flexible working: Work is something you do, not somewhere you go. We encourage a healthy work-life balance with a dynamic working environment. A career to shape: Access the TUI Learning Hub to level-up and reach your ambitions. Broaden your network: We champion intercultural collaboration and provide opportunities to work on global projects and teams. Community: Get involved with incredible local charity and sustainability initiatives like the TUI Care Foundation. About The Job You'll identify and evaluate new market opportunities across Spain, Portugal, Americas & Italy, with a particular focus on high-growth potential regions like Latin America. Leading market entry initiatives will be key, as you develop business cases, go-to-market strategies, and execution plans that are both scalable and sustainable. We need you to develop and grow new distribution channels, including partnerships, affiliates, marketplaces, and digital channels, whilst onboarding strategic partners to expand our reach. You'll design and execute growth initiatives that deliver incremental revenue beyond our core business, building financial models to support investment decisions. Establishing a strong experimentation mindset is essential—you'll run pilots and proof-of-concept initiatives, analysing results and scaling successful models. Working closely with Sales, Product, Marketing, Revenue Management, and Digital teams, you'll act as a connector to remove barriers and accelerate delivery. About You Proven experience in growth, business development, commercial strategy, or digital channels is essential, preferably within travel, e-commerce, or digital marketplaces. Able to travel to Latin America once up to every two months. You've successfully launched new markets, channels, or products and have a strong track record of driving revenue growth through innovative initiatives. Your analytical skills are exceptional, with experience in data-driven decision-making, building business cases, and creating financial models. You're fluent in both English and Spanish (written and spoken), enabling you to work effectively across our diverse markets. A growth mindset with an entrepreneurial and hands-on approach defines you—you're comfortable with ambiguity, change, and managing multiple initiatives simultaneously. Strong stakeholder management and collaboration skills come naturally to you, along with the ability to think strategically whilst executing effectively. From a workplace to a place to belong. At TUI we embrace diversity, equity, and inclusion, encouraging everyone to come as you are, because together, our potential is limitless. We are committed to supporting candidates with disabilities and impairments so if you require any support, please do let us know.",
    "criteria": {}
@@ -758,7 +862,8 @@
    "url": "https://www.linkedin.com/jobs/view/4454185701",
    "first_seen": "2026-12-27T16:26:09+00:00",
    "searches": [
-    "senior product manager@Spain [remote]"
+    "senior product manager@Spain [remote]",
+    "product manager@Madrid, Community of Madrid, Spain"
    ],
    "remote": true,
    "description": "About Frontiers At Frontiers, our purpose is simple yet ambitious: to make science open. We believe open science empowers the global scientific community to accelerate discovery and develop the solutions needed for healthy lives on a healthy planet. We are one of the world's largest and most influential open-access research publishers. Every article we publish is peer-reviewed and quality-certified, ensuring research is accessible to everyone, everywhere. To date, Frontiers research has been viewed over 4 billion times, demonstrating the real-world impact of science without barriers. Joining Frontiers means being part of a global, mission-driven organization at the intersection of science, technology, and innovation — working alongside passionate colleagues who care deeply about advancing knowledge for the benefit of society. To learn more about our impact and culture, please watch this video. The Mission At Frontiers, we are rewriting the rules of scientific publishing. Behind every product team sit the shared technical services that the whole publishing platform depends on. Today these are Identity & Access Management (IAM) and Messaging (transactional email and GDPR-compliant consent) — representative examples of this kind of shared service, with the portfolio expected to grow over time. They are owned by our Platform Shared Services team, and we are looking for a Platform Product Manager to own their strategy and roadmap. This is not an end-user product role. Your customers are Frontiers' own engineering teams (and, increasingly, the services and agents they build): you run IAM and Messaging as products, measured by adoption, developer experience, reliability, integration time, security posture and cost — not user-facing metrics. You'll form a delivery triad with the team's Platform Engineering Manager and Senior Engineers: you own the What and Why, they own the How. The Technical Context You will own the roadmap for the team's shared-service lines — today IAM and Messaging. IAM: OAuth 2.0 / OIDC (Ory Hydra), JWT authorization, fine-grained authz via a Permission API (Ory Keto), Azure APIM at the edge, OAuth client tooling, shared .NET libraries Messaging: transactional/outreach email at scale (SendGrid, Mailgun), templating and A/B testing, deliverability (Everest, Uriports, Postmaster, SNDS), and a central GDPR consent authority (Subscription Management) Core stack: C#/.NET services on Microsoft Azure + Kubernetes (AKS); event-driven with RabbitMQ and Kafka; SQL Server, PostgreSQL, Redis, Elasticsearch Contracts as the product: REST + async APIs, JWT shape and scopes, consent semantics, versioning and backward compatibility — high blast radius, consumed org-wide Observability & AI: New Relic, Prometheus/Grafana; the sub-department's AI-First Delivery tooling (Cursor, MCP, the Technology Framework as executable context) is available to the team What You'll Do Own and evolve the roadmap for IAM and Messaging — prioritising against internal engineering demand, security/compliance requirements and platform scalability, and slicing big initiatives into iterative, valuable releases Turn engineering needs into clear specs and a prioritised backlog — translate requirements from stream-aligned teams into well-shaped work (PRDs/SDDs in git, following our Spec-Driven / AI-First Delivery practice) Co-design with engineering — work lock-step with the Platform Engineering Manager and Senior Engineers on architecture trade-offs, API contracts and service-level requirements. This needs genuine technical fluency, not just business↔engineering translation Own the service/API lifecycle — versioning strategy, deprecation planning and backward-compatibility decisions for services many teams depend on Be the primary point of contact for internal \"customers\" integrating with IAM and Messaging — a developer-facing product function: discovery, onboarding, support model, and a feedback loop that actually changes the roadmap Define and track succe",
@@ -809,7 +914,9 @@
    "first_seen": "2026-12-27T16:26:09+00:00",
    "searches": [
     "head of product@Spain [remote]",
-    "chief product officer@Spain [remote]"
+    "chief product officer@Spain [remote]",
+    "head of product@Madrid, Community of Madrid, Spain",
+    "product manager@Madrid, Community of Madrid, Spain"
    ],
    "remote": true,
    "description": "Veeva is the industry cloud for Life Sciences. We are enabling agentic biopharma through applications, agents, data, and consulting working together. Learn more about our products, vision, values, and status as a Public Benefit Corporation (PBC) on our website. Consulting is changing, and Veeva Business Consulting is not like other firms. Launched in 2019, we’ve grown quickly and organically to over 500 global experts who combine deep industry knowledge and unique insights to accelerate drug development and commercialization for our customers. We are growing aggressively and seeking great people to help Life Sciences work in a more efficient and connected way, shaping the future of the industry with the world’s leading AI applications, agents, and data at their back. The Role As Senior Director, Product Management for EU, you will be Veeva Nitro's senior product presence in Europe. Nitro is our AI-native data platform that democratizes life sciences data for non-technical commercial teams, turning fragmented HCP/HCO, prescription, and industry data into decisions the field can act on. Europe is a critical and complex market for Nitro, with multi-country field operations, strict data privacy requirements, and sophisticated customers who expect a platform that understands their world. You will deeply understand EU customers, advocate for their needs in the global product roadmap, and partner with engineering to deliver on those needs. You'll work across product, engineering, sales, services, legal, and compliance to ensure Nitro is built for Europe and wins in Europe. You are an AI-native product leader who thinks about what the platform should decide and recommend, not just what it should store or display. You measure success with outcomes — product adoption, customer satisfaction, deal velocity, renewals, expansions. You are equally credible in a customer boardroom in Paris and in a roadmap review with engineering. You are energized by working at startup speed inside a global enterprise. What You'll Do EU Customer Discovery & Advocacy: Own the EU customer relationship pipeline, from discovery interviews to exec briefings to conference presence. You are the primary feedback loop between European pharma and the global roadmap EU Product Delivery: Set priorities for the dedicated EU engineering workstream and own the outcomes of those features Regulatory & Data Compliance: Own the product's compliance posture in Europe. Partner with legal and security to ensure Nitro meets GDPR, data residency, and EMA requirements, and turn compliance into a competitive strength Go-to-Market Partnership: Get in the room early on EU deals. Partner with sales and services to position Nitro, handle product objections, and accelerate time-to-value for new customers Market Intelligence: Know the EU competitive landscape, regulatory pipeline, and local data ecosystem, and use it to influence product strategy AI-Native Product Leadership: Push the product toward innovative capabilities and ways of working, rather than automating existing processes. Be the voice in EU customer rooms that articulates what AI-native analytics actually means for commercial teams Cross-Functional Collaboration: Connect the dots across engineering, legal, security, compliance, services, and consulting so EU commitments land Executive Alignment: Represent the EU market and customer perspective to Veeva and Nitro leadership. Bring a clear point of view on where to invest, what's working, and what needs to change Requirements Leadership: 8+ years in product management with demonstrated success on enterprise SaaS or data platforms Domain Expertise: Deep life sciences commercial, medical, and regulatory expertise including HCP/HCO data, Rx/prescription data, claims, and field force operations, ideally across multiple EU markets EU Market Expertise: Strong understanding of the European life sciences market, multi-country dynamics, and EU regulatory and data-privacy requirements in",
@@ -825,7 +932,9 @@
    "first_seen": "2026-12-27T16:26:09+00:00",
    "searches": [
     "head of product@Spain [remote]",
-    "product lead@Spain [remote]"
+    "product lead@Spain [remote]",
+    "head of product@Madrid, Community of Madrid, Spain",
+    "product manager@Madrid, Community of Madrid, Spain"
    ],
    "remote": true,
    "description": "Inetum es líder europeo en servicios digitales. El equipo de Inetum, formado por 28.000 consultores y especialistas, se esfuerza cada día por generar un impacto digital en las empresas, las entidades del sector público y la sociedad. Las soluciones de Inetum tienen como objetivo contribuir al desempeño y la innovación de sus clientes, así como al bien común. Presente en 19 países con una densa red de sitios, Inetum se asocia con los principales editores de software para afrontar los desafíos de la transformación digital con proximidad y flexibilidad. Impulsado por su ambición de crecimiento y escala, Inetum generó unas ventas de 2.400 millones de euros en 2024. 🏅 Top Employer Europe 2025 🏅 Top Employer Spain 2025 Descripción del empleo Únete a Inetum para participar en la transformación tecnológica y digital de las principales organizaciones nacionales e internacionales. Estamos comprometidos con generar un impacto positivo en nuestros clientes, sus procesos y tecnología, pero también en ti. Objetivo del puesto Liderar la definición, gobierno y evolución del servicio EDR/XDR, siendo responsable de su propuesta de valor, catálogo de capacidades, niveles de servicio (Tiers), entregables, modelo operativo y hoja de ruta tecnológica. Apoyándose en un equipo de especialistas, asegurará la mejora continua del servicio y su alineamiento con las necesidades de los clientes, garantizando una cobertura eficaz frente a las amenazas y la incorporación de las capacidades más relevantes proporcionadas por los fabricantes estratégicos. Perfil del candidato Profesional con visión estratégica y orientación a la gestión de servicios, capaz de actuar como responsable de la evolución y posicionamiento de la oferta EDR/XDR y MDR, garantizando tanto la adecuación del catálogo de capacidades como su correcta implantación y adopción operativa. Deberá colaborar estrechamente con el Service Manager y los distintos equipos del SOC para asegurar la alineación entre la estrategia del servicio, las necesidades de los clientes y las capacidades tecnológicas disponibles. Combinará un conocimiento sólido de las principales plataformas EDR/XDR del mercado con capacidades de diseño de servicios, gobierno tecnológico, definición de roadmaps y mejora continua. Su éxito se medirá por la madurez, diferenciación, adopción y generación de valor del servicio, así como por su capacidad para impulsar su evolución de forma sostenible y alineada con los objetivos del negocio. Responsabilidades principales Definición y gobierno del servicio Estrategia tecnológica y roadmap Gestión del catálogo de capacidades Definición de Tiers y modelos de servicio Definición y control de entregables Gobierno de detección y respuesta Mejora continua del servicio Soporte a áreas de negocio y preventa Actividades a desarrollar Gestionar el ciclo de vida completo del servicio EDR/XDR. Definir y actualizar la estrategia de producto. Revisar periódicamente el catálogo de capacidades. Mantener el roadmap de evolución tecnológica. Evaluar nuevas capacidades de CrowdStrike, Microsoft, Palo Alto y Trend Micro. Coordinar iniciativas de mejora de cobertura de detección. Realizar análisis comparativos entre plataformas y soluciones. Definir estándares operativos y técnicos. Participar en comités de servicio y revisiones periódicas con clientes. Establecer KPIs y métricas de adopción del servicio. Identificar oportunidades de automatización y optimización operativa. Liderar iniciativas para mejorar la experiencia de cliente y el valor percibido del servicio. Requisitos Requisitos | Experiencia requerida Más de 8 años de experiencia en ciberseguridad operacional. Experiencia demostrable en la definición, evolución y gobierno de servicios de seguridad gestionada y con conocimiento profundo de plataformas EDR/XDR, especialmente: CrowdStrike Falcon. Microsoft Defender XDR. Palo Alto Cortex XDR/XSIAM. Trend Vision One. Conocimiento avanzado de metodologías de detección y respuesta ante amenazas. Experienci",
@@ -855,7 +964,8 @@
    "url": "https://www.linkedin.com/jobs/view/4454752280",
    "first_seen": "2026-12-27T16:26:09+00:00",
    "searches": [
-    "pricing@Spain [remote]"
+    "pricing@Spain [remote]",
+    "pricing@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -1262,7 +1372,8 @@
    "url": "https://www.linkedin.com/jobs/view/4505527569",
    "first_seen": "2026-12-28T06:40:14+00:00",
    "searches": [
-    "sales operations@Spain"
+    "sales operations@Spain",
+    "pricing@Madrid, Community of Madrid, Spain"
    ]
   },
   {
@@ -1278,6 +1389,200 @@
    ],
    "description": "Our Mission: Why Lighthouse? At Lighthouse, we’re on a mission to revolutionize commercial strategy as hospitality’s most powerful AI platform. We take the world's largest hotel data network and transform it into real-time intelligence that drives action. We don't just deliver insights; we empower businesses to make decisions that move revenue. With $370M in Series C funding and over $100M in ARR, we are scaling at lightspeed. Our 850+ teammates across 35 countries aren't just building software—they are leveraging cutting-edge AI to help hoteliers be the first to act. Tens of thousands of hotels across 185 countries trust Lighthouse to execute their commercial strategy, including every one of the top 15 global chains and thousands of independent hotels that consistently outperform their markets. With Lighthouse AI, the intelligence gets deeper. Decisions get smarter. Actions get faster. We help hoteliers be first to act. Lighthouse Values: Our guiding light We are Lumineers . Our shared values keep us on a collaborative path fostering a cultural and customer centric environment Pursuit of greatness: We’re innovators who care deeply about our customers’ success. Our team brings their best work, stays curious, and delivers excellence through attention to detail Meaningful work matters: We make every moment count by knowing what to deliver, why it matters, and how it drives Lighthouse forward Elevate each other: We don’t just work together - we grow together. What unites us is understanding each other as people and working toward shared goals We’re more than just a workplace – we’re a community. Collaborative, fun, and deeply committed, we work hard together to revolutionize the hospitality sector. Are you ready to join us and shine brighter in the industry’s most exciting rocket-ship? 🚀 Job Details 💼 Revenue Team 📍 Barcelona, Spain 🕜 Full-Time/Hybrid or Remote 📑 Applicable collective agreement: Convenio colectivo de empresas de consultoría y estudios de mercado y de la opinión pública (agreement code 99001355011983) 💰 Base Salary: €69.724–€83.669 + uncapped commission (65/35 split) What You Will Do You'll lead our sales teams across most important hospitality markets and you'll be accountable for one thing above all: a team that hits its ARR quota, quarter after quarter. This is a hands-on leadership role with a big regional remit. You'll set the strategy, build the plans, inspect the pipeline, step into the deals that matter, and coach your reps until quota is the floor, not the ceiling. What makes this different: you won't run it on gut feel. Lighthouse is deploying an agent AI infrastructure (Enablement, Pre-Sales, and Coaching agents) alongside a modern revenue stack. AI handles the prep, the inspection, and the pattern recognition, so you can spend your time where it counts: coaching, deal strategy, and building teams that win. Where you will have impact Own the team’s number. Set targets, build short- and long-term growth plans with every rep, and make sure each one knows exactly what success looks like and where they stand against it. Run a forecast people can trust. Lead weekly forecast calls that deliver accurate monthly and quarterly numbers. Call it straight, flag risk early, and keep surprises off the table. Show up in the deals that matter. Work side by side with your reps on deal execution and coach them to run MEDDPICC with discipline: qualify hard, and move deals forward on proof, not hope. Bring your market knowledge and product expertise to demos and calls with partners and prospects, and help get key opportunities over the line. Make pipeline a habit. Make sure every rep understands how much funnel it takes to sustain success, and drive demand creation activities with them. Partner with field and corporate marketing to get the most out of the lead funnel. Enable your team with AI. We build the AI tooling; you make it count. Our Enablement, Pre-Sales, and Coaching agents are ready to use, and you'll drive adopt",
    "criteria": {}
+  },
+  {
+   "id": "4475430285",
+   "title": "Head of Sales - Bauzulieferindustrie",
+   "company": "look4U Consulenza Risorse Umane",
+   "location": "Merano, Trentino-Alto Adige, Italy",
+   "date": "2026-12-27",
+   "url": "https://www.linkedin.com/jobs/view/4475430285",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]",
+    "head of sales@European Union [remote]",
+    "head of GTM@European Union [remote]"
+   ],
+   "remote": true,
+   "description": "Unser Auftraggeber ist die italienische Gesellschaft einer international führenden Unternehmensgruppe der technischen Bauzulieferindustrie mit Sitz im Großraum Meran. Das Unternehmen zählt zu den führenden Anbietern auf dem italienischen Markt und beliefert industrielle und handwerkliche Verarbeiter in Italien sowie in ausgewählten Exportmärkten in Südeuropa und Übersee mit technischen Systemkomponenten. Was es auszeichnet, ist ein technischer Vertrieb, der weit über den klassischen Produktverkauf hinausgeht: von der technischen Beratung über die Daten- und Softwareintegration bis zur Anbindung an die Fertigungssysteme der Kunden. Liefersicherheit, Pünktlichkeit und eine marktnahe Produktentwicklung sind die Grundlage langfristiger Kundenbeziehungen – Kundenorientierung ist im Unternehmen ein gelebter Wert. Im Zuge einer internen Nachfolgeregelung suchen wir eine erfahrene Vertriebsführungskraft, die diese Organisation in die nächste Phase führt. HEAD OF SALES - BAUZULIEFERINDUSTRIE (F/M/D) Die Aufgaben Der Head of Sales trägt die strategische und operative Gesamtverantwortung für die Entwicklung der Märkte und der Vertriebsorganisation – im Einklang mit den Zielen und Werten des Unternehmens und der Gruppe. Er/Sie verantwortet die Umsatz- und Margenziele, definiert und genehmigt die kommerziellen Konditionen und führt die Vertriebsmannschaft: in Italien 3 Teamleiter mit 20 Vertriebsagenten, 11 technische Vertriebsmitarbeiter und 4 Product & Sales Manager, dazu die Länderverantwortlichen für die Exportmärkte (4 Direct Reports). Berichtslinie: Geschäftsführung. Das Mandat: Umsatz und Marge in den Kernmärkten weiter ausbauen, die Vertriebs- und Technikorganisation enger verzahnen, Kundenprojekte professionell steuern und das Unternehmen als aktive Schnittstelle zur Muttergesellschaft neben der Geschäftsführung repräsentieren. Die Hauptverantwortlichkeiten Strategische und operative Planung: kommerzielle Richtlinien je Vertriebskanal, Umsatz-, Mengen- und Margenplanung, Budget- und Kostenverantwortung für die Vertriebsstruktur, Planung und Erfolgskontrolle von Verkaufs- und Marketingkampagnen. Marktentwicklung und Key-Account-Management: A/B/C-Klassifizierung der Kunden, Besuchspläne, persönliche Begleitung von Teamleitern und Schlüsselkunden bei Akquisition und Umstellungen; Beobachtung von Wettbewerb, Preisentwicklung und Kundenzufriedenheit. Verträge und Konditionen: Verhandlung, strukturierte Dokumentation und Genehmigung von Kundenvereinbarungen – Zahlungsbedingungen, Kreditlimits, Marketingbeiträge, Umstellungskosten – gemäß den Richtlinien von Unternehmen und Gruppe. Projektleitung Kundenintegration: Steuerung der Daten- und Softwareintegration beim Kunden (Produktdaten, Fertigungssteuerung) inklusive Beauftragung externer Dienstleister und Kostenkontrolle; standardisierte Migrationspfade und Checklisten für Systemumstellungen; klare Prozesse von der Bemusterung über den Einbau bis zum Feedback. Führung und Entwicklung: Auswahl, Steuerung und Entwicklung von Agenten, Teamleitern, technischem Vertrieb und Product & Sales Managern; Zielvereinbarungen, Schulungs- und Entwicklungspläne, Lösung von Konfliktsituationen. Steuerung über Daten: CRM, Budget- und Opportunity-Planung, KPI-Set (Abschlussquote, Zeit bis Einbau/Freigabe), quartalsweiser Markt- und Preisbericht an Geschäftsführung und Muttergesellschaft. Schnittstelle zur Muttergesellschaft: Aufbau und Pflege einer aktiven Beziehung zum Mutterhaus, Abstimmung und Umsetzung der kommerziellen Strategien, konsistente Rückspiegelung von Marktfeedback in die Produktentwicklung. Das ideale Profil Wir suchen eine gestandene Vertriebsführungskraft aus dem technischen B2B-Vertrieb an industrielle Verarbeiter – idealerweise aus der Bauzulieferindustrie oder einer verwandten technischen Branche. Gesucht ist eine Person, die Menschen führen, Verträge abschließen und Projekte zu Ende bringen kann – mit Blick auf eine langfristige Zusammenarbeit. Erfahrung, persönliche Reife und Stabil",
+   "criteria": {}
+  },
+  {
+   "id": "4482792095",
+   "title": "Sales Director",
+   "company": "Pacific Talent Partners",
+   "location": "Sydney, New South Wales, Australia",
+   "date": "2026-12-27",
+   "url": "https://www.linkedin.com/jobs/view/4482792095",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "head of sales@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "The Opportunity: Pacific Talent Partners has been exclusively retained to appoint a Sales Director for a market-leading manufacturer and distributor of essential infrastructure solutions. Recognised as a premier organisation within the electrical, residential construction, and building products sectors, this business is focused on delivering sustainable revenue growth, profitability, and increased market share across its residential and trade segments. The Role: The Sales Director is a crucial member of the Executive Leadership Team and will hold full strategic and operational accountability for the national sales organisation. You will serve as the primary commercial driver for the business, shaping the national sales strategy, managing key customer relationships, and leading pricing and sales capability to achieve ambitious top-line growth and market-share targets. Key Responsibilities: Strategic & Commercial Leadership: Develop and execute the national sales and commercial strategy aligned with business and Group objectives to identify market opportunities and drive profitable growth. Sales Performance & Growth: Lead national sales performance across the company's portfolio, establishing annual budgets, forecasts, and growth plans to drive revenue, margin, and customer retention. Customer & Key Account Leadership: Build and maintain strong executive-level relationships with major customers, wholesalers, distributors, and strategic partners while driving long-term key account development. Pricing & Commercial Governance: Lead pricing strategies and major commercial negotiations—including contracts, trading agreements, and rebates—to balance revenue growth, profitability, and commercial risk. National Team Leadership: Lead, coach, and develop a high-performing national sales organisation, building capability through talent development, succession planning, and performance management. Cross-Functional Alignment: Partner collaboratively with Finance, Marketing, Product Management, and the Executive Leadership Team to optimise margins, develop go-to-market strategies, and strengthen customer-focused solutions. Market Development & Reporting: Maintain effective pipeline governance, provide the Executive Leadership Team with meaningful performance analysis, and identify emerging customer needs. Core Competencies: Executive Sales Leadership: Significant sales leadership and commercial management experience, with a proven track record of delivering profitable growth, building high-performing teams, and developing future leaders. Customer & Market Expertise: Demonstrated experience managing key customers and strategic channel partnerships, with a background in the electrical, residential construction, or building products industry being highly desirable. Commercial & Analytical Acumen: Strong capability in sales strategy, forecasting, pipeline management, and business planning, paired with deep commercial acumen across pricing, margin management, and complex negotiations. Strategic Stakeholder Management: Exceptional strategic, analytical, communication, and influencing skills to navigate internal cross-functional relationships and represent the company with industry associations and regulatory bodies. To Apply: We anticipate a high volume of interest and encourage all expressions of interest to apply directly. All applications will be handled with the strictest confidence and will be acknowledged upon receipt. Further details, including a comprehensive position briefing, will be provided to qualified candidates upon application. Applicants must hold unrestricted Australian working rights. This search is led by Lachlan Kanaan, who can be contacted at lachlankanaan@ptpaustralia.com",
+   "criteria": {}
+  },
+  {
+   "id": "4472817467",
+   "title": "VP, Sales",
+   "company": "Triple Whale",
+   "location": "New York, NY",
+   "date": "2026-12-27",
+   "url": "https://www.linkedin.com/jobs/view/4472817467",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "What Do We Do? Triple Whale is the AI operating system built for modern commmerce. We help you see what's actually working in your business, what's not, and what to do next. Then we take action for you — pausing the underperforming ad, generating the next batch of creative, flagging the inventory risk before it hurts your bottom line. We pull every signal in your business into one place, and put it on the most trusted measurement foundation in the industry. And on top of that, we give you the only AI harness in commerce — Moby — letting you tap any LLM you want, grounded in the full context of your business. Moby doesn't just surface insights, it executes decisions for you, with automations that make the rest of your stack smarter. The result: more than 65,000 brands like Kitsch, OUAI, and True Classic turn mountains of complex data into actions that actually grow profit, at a speed and scale that is not humanly possible. What You're Applying For Triple Whale is looking for a VP of Sales to lead our next phase of growth as we redefine how ecommerce brands use data and AI to run their businesses. We’re looking for a sales leader who is genuinely fluent in AI, someone who understands how it’s changing the way brands operate and buy software and is already using it to build smarter, faster, and more effective sales teams. In this role, you’ll lead and develop a high-performing sales organization, strengthen our go-to-market strategy, and bring greater consistency and predictability to how we generate pipeline, win new customers, and drive expansion. What You’ll Do Directly manage five sales leaders; the Head of Mid-Market Sales, two SDR Managers, an Expansion Sales Manager, and an SMB Sales Manager while providing leadership and strategic oversight for the broader 30+ person sales organization Recruit, coach, and develop sales leaders while creating a culture of ownership, collaboration, and high performance Own pipeline generation, new logo acquisition, and expansion revenue across Triple Whale’s SMB and Mid-Market ecommerce segments Build repeatable sales motions and playbooks, including strong SDR-to-AE handoffs and effective multi-threaded deal cycles Partner with the CRO, Marketing, Revenue Operations, and Agency Partnerships on quota setting, territory design, compensation planning, demand generation, forecasting, and channel strategy Identify and address process, enablement, and systems gaps as the organization continues to grow Demonstrate a track record of scaling high-performing sales organizations, ideally within ecommerce, AI, data, or a fast-growing SaaS environment What You’ll Bring 8+ years of SaaS or technology sales experience, including 4+ years leading sales managers or directors across SDR, Mid-Market, and Expansion teams. Ideally, you’ll also bring 2+ years of sales leadership experience at an AI-focused software company. Manager-of-managers experience preferred. A proven track record of building and scaling high-performing sales organizations in a fast-growing environment A strong understanding of how AI is reshaping modern sales, with experience using AI-powered tools to improve prospecting, accelerate pipeline, automate repetitive work, and create more relevant customer experiences Experience owning pipeline, forecasting, territory planning, and quota targets across multiple customer segments A data-driven approach to improving pipeline velocity, rep productivity, quota attainment, and revenue predictability A highly collaborative leadership style and experience partnering directly with Marketing, Revenue Operations, Product, Customer Success, and executive leadership A strong coaching mindset, with a history of developing managers and building future sales leaders A strategic, hands-on leader who is comfortable navigating change and building structure within a fast-moving, growth-stage organization Experience in ecommerce, marketing technology, AI, data, or analytics is strongly preferred Our compensation",
+   "criteria": {}
+  },
+  {
+   "id": "4437548745",
+   "title": "VP of Sales APAC",
+   "company": "Creatio",
+   "location": "Sydney, New South Wales, Australia",
+   "date": "2026-12-27",
+   "url": "https://www.linkedin.com/jobs/view/4437548745",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "Creatio is an AI CRM and workflow platform where people and AI agents work together — with no limits on users, agents, or scale. We help midsize and large organizations run customer workflows in the AI era. Headquartered in Boston, MA, with a global team and a large ecosystem of partners, Creatio serves thousands of customers in over 100 countries and automates tens of millions of workflows daily. Genuine care for our clients and partners is at the heart of our DNA. We’re proud to be recognised by top industry analysts as a Leader and Strong Performer in multiple Gartner and Forrester reports. In 2025, Creatio was named to Inc.’s Best Workplaces list, recognising our commitment to employee wellbeing and a strong workplace culture. Who We Are Looking For We are seeking a Vice President of Sales, APAC to lead and scale our business across all customer segments and key APAC markets, including Australia and New Zealand, Southeast Asia and Japan. Reporting directly to the Chief Revenue Officer, this executive will own regional revenue growth, lead high-performing sales teams, expand strategic enterprise relationships, and drive market expansion across APAC. This role will be based in our Sydney Office. Responsibilities Lead, coach, and develop high-performing sales leaders and Account Executives across the APAC region. Own the regional sales strategy and execution to achieve ambitious revenue and growth targets. Build and foster a high-performance culture focused on accountability, customer success, and continuous improvement. Drive enterprise new-logo acquisition while expanding strategic relationships with existing customers. Lead forecasting, pipeline management, territory planning, and business reviews to ensure predictable growth. Partner closely with Marketing, Customer Success, Solution Consulting, Alliances, and regional partners to maximise market opportunities. Represent Creatio with executive customers, partners, and at industry events across APAC. Requirements 10+ years of successful enterprise SaaS sales experience, including 5+ years leading high-performing sales teams. Proven track record of consistently exceeding regional revenue targets and scaling enterprise sales organisations. Strong experience selling complex SaaS platforms to large enterprises and building relationships with C-level executives. Demonstrated ability to develop and execute go-to-market strategies across diverse APAC markets. Experience managing long, complex sales cycles and multi-million-dollar opportunities. Strong leadership, coaching, and talent development capabilities. Deep understanding of the APAC enterprise software market and an established executive network across the region. Experience in CRM, workflow automation, no-code/low-code, or adjacent enterprise software markets is a strong advantage. What You Should Expect From Us Growth & Development: Clear career paths, mentorship opportunities, and access to continuous learning to help you reach your full potential. Flexibility & Well-Being: We provide flexible work arrangements and initiatives that empower you to manage your schedule effectively, stay productive, and thrive both personally and professionally. Recognition & Impact: A culture that celebrates achievements, values your ideas, and empowers you to make real contributions from day one. Innovative Culture: Be part of a company that embraces new ideas, modern technologies, and bold thinking to stay ahead of the curve. Benefits & Rewards Package: We provide competitive compensation and benefits designed to support you and your family. Our rewards approach goes beyond salary, recognizing your contributions and commitment. The exact package may vary depending on your country of residence and employment type.",
+   "criteria": {}
+  },
+  {
+   "id": "4504052713",
+   "title": "Sales Director Europe till Kemtrak",
+   "company": "Bravura Sverige",
+   "location": "Stockholm, Stockholm County, Sweden",
+   "date": "2026-12-27",
+   "url": "https://www.linkedin.com/jobs/view/4504052713",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]",
+    "sales director@European Union [remote]"
+   ],
+   "remote": true,
+   "description": "Är du redo att ta dig an en nyckelroll i ett internationellt teknikbolag med ambitiösa tillväxtplaner? Har du en gedigen bakgrund inom teknisk B2B-försäljning och drivs av att utveckla affärer, bygga långsiktiga kundrelationer och identifiera nya marknader? Kemtrak söker nu en Sales Director Europe som vill ansvara för att driva och utveckla företagets europeiska försäljning och vara en viktig del av företagets fortsatta tillväxtresa. Om företaget Kemtrak är ett svenskt teknikbolag som grundades 2006 och har sitt huvudkontor och produktion i Täby, norr om Stockholm. Företaget utvecklar och tillverkar avancerade optiska mätinstrument som används för kontinuerlig övervakning och kontroll av koncentration, färg och grumlighet i industriella processer. Kemtraks lösningar används av över 1 000 kunder och finns installerade på fler än 5 000 anläggningar i över 100 länder. Bland kunderna finns ledande internationella företag inom kemi, petrokemi och biofarmaceutisk industri. Kemtrak befinner sig i en expansiv fas och har nyligen utvecklat en ny produktplattform, Spectra, som möjliggör mer avancerad realtidsmätning direkt i kundernas produktionsprocesser. Med en etablerad produktportfölj, stark teknisk kompetens och ett växande internationellt nätverk ser företaget stora möjligheter att stärka sin position på den europeiska marknaden. Här blir du en del av ett entreprenöriellt bolag med korta beslutsvägar, nära samarbete med ledningen och stora möjligheter att påverka företagets fortsatta utveckling. Arbetsuppgifter Som Sales Director Europe har du det övergripande ansvaret för att utveckla och driva Kemtraks försäljning på den europeiska marknaden. I nära samarbete med VD får du en nyckelroll i att etablera en mer strukturerad säljorganisation, utveckla befintliga affärer och identifiera nya kommersiella möjligheter. Rollen kombinerar ett strategiskt försäljningsansvar med ett tydligt operativt fokus. Du förväntas själv driva kunddialoger, identifiera nya affärsmöjligheter och bygga relationer, samtidigt som du utvecklar och stöttar ett växande nätverk av säljrepresentanter och distributörer. Du rapporterar direkt till VD och är placerad i Täby. Tjänsten innebär regelbundna internationella resor, uppskattningsvis cirka 100 resdagar per år, främst inom Europa. Eftersom säljprocesserna ofta är komplexa och kan sträcka sig över flera år är det viktigt att du trivs med att bygga relationer och utveckla affärer på lång sikt. Dina Huvudsakliga Arbetsuppgifter Driva Kemtraks försäljning på den europeiska marknaden, med särskilt fokus på lanseringen av den nya produktplattformen Spectra. Utveckla befintliga kundrelationer och identifiera nya affärsmöjligheter inom bland annat kemi-, petrokemi- och biofarmaceutisk industri. Bygga upp, utveckla och leda företagets europeiska säljorganisation samt stötta befintliga säljrepresentanter och distributörer. Utveckla OEM-affären och etablera långsiktiga samarbeten med strategiskt viktiga kunder och partners. Ansvara för försäljningspipeline, ta fram försäljningsprognoser och följa upp resultat i förhållande till uppsatta försäljningsmål. Skaffa en djup förståelse för kundernas verksamheter, identifiera kommande investeringsprojekt och positionera Kemtraks lösningar i ett tidigt skede av inköpsprocessen. Förmedla kundernas behov och återkoppling till företagets produktutvecklingsteam och ledning. Utbildning, erfarenhet och personliga egenskaper Vi Söker Dig Som Har En akademisk examen inom biokemi, kemi eller kemiteknik. Minst 8 års erfarenhet av teknisk B2B-försäljning, gärna inom analys- eller processinstrument, varav minst 5 år i en ledande säljroll med ansvar för flera länder, inklusive distributörer eller återförsäljare. Erfarenhet av komplexa försäljningsprocesser inom tillverkningsindustrin och förmåga att navigera mellan olika beslutsfattare och intressenter, från produktionspersonal till företagsledning. Mycket goda kunskaper i engelska, både i tal och skrift. Det Är Meriterande Om Du Även Ha",
+   "criteria": {}
+  },
+  {
+   "id": "4505524525",
+   "title": "Sales Director",
+   "company": "Mada Properties | KSA",
+   "location": "Riyadh, Saudi Arabia",
+   "date": "2026-12-27",
+   "url": "https://www.linkedin.com/jobs/view/4505524525",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "Job Summary Mada Properties is seeking a highly confident, strategic, and results-driven Sales Director to lead a large B2C sales department, overseeing sales managers, team leaders, and sales representatives. Key Responsibilities Develop and execute sales strategies to achieve revenue targets. Lead and manage sales managers, team leaders, and sales teams. Establish KPIs, analyze performance, and drive sales productivity. Lead client meetings and deliver presentations to senior management. Coach and develop sales teams while maintaining high performance standards. Enforce accountability and make decisive decisions regarding persistent underperformance. Prepare sales forecasts and performance reports for executive management. Requirements 7+ years of sales experience, including leadership or management. Proven ability to lead large sales teams and drive revenue growth. Strong strategic thinking, analytical, negotiation, and presentation skills. High confidence, executive presence, and the ability to lead managers and team leaders. B2C sales experience; real estate experience is preferred but not mandatory.",
+   "criteria": {}
+  },
+  {
+   "id": "4480574347",
+   "title": "Staff GTM Engineer",
+   "company": "1Password",
+   "location": "Canada",
+   "date": "2026-12-27",
+   "url": "https://www.linkedin.com/jobs/view/4480574347",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive digital future. Our mission is to unleash employee productivity by helping organizations discover and secure identities and credentials, establish just-in-time access, and protect every interaction across humans, machines, and AI agents. What began as the leading enterprise password manager has grown into something bigger: a modern approach to identity security built for the way people and AI agents work today. As one of the most loved brands in cybersecurity, we take a human-centric approach in everything from product strategy to user experience. Over 200,000 businesses, from Fortune 100 leaders to the world’s most innovative AI companies, trust 1Password to help their teams protect the secrets and credentials they need to do their best work. If you're excited about the opportunity to contribute to the digital safety of millions, to work alongside a team of curious, driven individuals, and to solve hard problems in a fast-paced, dynamic environment, then we want to hear from you. Come join us and help shape a safer, simpler digital future. At 1Password, we want our Go-To-Market teams to have the best tools, data, and AI available. We're looking for a Staff GTM Engineer to join Revenue Operations and own the architecture, development, and operation of the AI applications, agents, and data pipelines across our sales, marketing, and customer success stack. This is a hands-on, cross-functional engineering role. You'll write and ship production code, set the technical direction for AI in GTM, and bring engineering rigor to the work: architecture reviews, testing, CI/CD (Continuous Integration/Continuous Delivery), and observability. You'll work closely with operations, systems, analytics, engineering, and security teams to turn ideas into reliable services that help revenue teams work faster and smarter. Reporting into the Senior Director, GTM Engineering, this role is a remote opportunity within Canada and the USA. How We’re Using AI Today Across GTM, we’re transforming the way we work with AI. We expect every seller, CSM, and team member to become a power user, using it daily to work smarter and move faster. AI is already embedded in how we operate – from real-time coaching that sharpens how we sell and interact with customers, to surfacing insights that help us anticipate needs – creating more time for meaningful customer engagement. If you’re excited to reshape how you think, make decisions, and drive growth with AI, you’ll feel right at home here. Note: All go-to market roles will have an in-person onboarding in Toronto. What We're Looking For Bring 6 or more years of engineering experience, including ownership of production tools from initial design through deployment and ongoing operation. Work directly with GTM workflows and systems such as Salesforce, Clay, HubSpot, Outreach, Gong, and Gainsight, including their application programming interfaces (APIs) and data models. Build production agentic applications using prompt and context engineering, retrieval-augmented generation (RAG), vector databases, tool calling, evaluation frameworks, and observability. Translate business goals and pain points into clear technical requirements, explain tradeoffs in plain language, and collaborate effectively with non-technical GTM leaders and cross-functional partners. Write clean, tested, maintainable code and apply strong engineering practices, including version control, code review, debugging, and consistent coding standards. Deploy and operate production services on Amazon Web Services (AWS) or Google Cloud Platform (GCP), using containers or serverless infrastructure, infrastructure as code, continuous integration and continuous delivery (C",
+   "criteria": {}
+  },
+  {
+   "id": "4480581153",
+   "title": "Staff GTM Engineer",
+   "company": "1Password",
+   "location": "United States",
+   "date": "2026-12-27",
+   "url": "https://www.linkedin.com/jobs/view/4480581153",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive digital future. Our mission is to unleash employee productivity by helping organizations discover and secure identities and credentials, establish just-in-time access, and protect every interaction across humans, machines, and AI agents. What began as the leading enterprise password manager has grown into something bigger: a modern approach to identity security built for the way people and AI agents work today. As one of the most loved brands in cybersecurity, we take a human-centric approach in everything from product strategy to user experience. Over 200,000 businesses, from Fortune 100 leaders to the world’s most innovative AI companies, trust 1Password to help their teams protect the secrets and credentials they need to do their best work. If you're excited about the opportunity to contribute to the digital safety of millions, to work alongside a team of curious, driven individuals, and to solve hard problems in a fast-paced, dynamic environment, then we want to hear from you. Come join us and help shape a safer, simpler digital future. At 1Password, we want our Go-To-Market teams to have the best tools, data, and AI available. We're looking for a Staff GTM Engineer to join Revenue Operations and own the architecture, development, and operation of the AI applications, agents, and data pipelines across our sales, marketing, and customer success stack. This is a hands-on, cross-functional engineering role. You'll write and ship production code, set the technical direction for AI in GTM, and bring engineering rigor to the work: architecture reviews, testing, CI/CD (Continuous Integration/Continuous Delivery), and observability. You'll work closely with operations, systems, analytics, engineering, and security teams to turn ideas into reliable services that help revenue teams work faster and smarter. Reporting into the Senior Director, GTM Engineering, this role is a remote opportunity within Canada and the USA. How We’re Using AI Today Across GTM, we’re transforming the way we work with AI. We expect every seller, CSM, and team member to become a power user, using it daily to work smarter and move faster. AI is already embedded in how we operate – from real-time coaching that sharpens how we sell and interact with customers, to surfacing insights that help us anticipate needs – creating more time for meaningful customer engagement. If you’re excited to reshape how you think, make decisions, and drive growth with AI, you’ll feel right at home here. Note: All go-to market roles will have an in-person onboarding in Toronto. What We're Looking For Bring 6 or more years of engineering experience, including ownership of production tools from initial design through deployment and ongoing operation. Work directly with GTM workflows and systems such as Salesforce, Clay, HubSpot, Outreach, Gong, and Gainsight, including their application programming interfaces (APIs) and data models. Build production agentic applications using prompt and context engineering, retrieval-augmented generation (RAG), vector databases, tool calling, evaluation frameworks, and observability. Translate business goals and pain points into clear technical requirements, explain tradeoffs in plain language, and collaborate effectively with non-technical GTM leaders and cross-functional partners. Write clean, tested, maintainable code and apply strong engineering practices, including version control, code review, debugging, and consistent coding standards. Deploy and operate production services on Amazon Web Services (AWS) or Google Cloud Platform (GCP), using containers or serverless infrastructure, infrastructure as code, continuous integration and continuous delivery (C",
+   "criteria": {}
+  },
+  {
+   "id": "4482898994",
+   "title": "GTM Engineer - Growth",
+   "company": "Gorgias",
+   "location": "Toronto, Ontario, Canada",
+   "date": "2026-12-27",
+   "url": "https://www.linkedin.com/jobs/view/4482898994",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "We believe conversations will become the #1 way to shop. At Gorgias, we’re building the platform that makes this real: a unified AI agent that sells, supports, and re-engages customers across the entire journey. Conversational Commerce is the future of ecommerce, and we’re leading that shift. Our mission is to turn every interaction between a brand and its customers into a relationship: personal, seamless, and intelligent. By combining deep product expertise with the latest in AI, we’re making shopping feel more natural, human, and connected than ever before. To win, we focus relentlessly on: Quality: conversations that feel authentic and on-brand. Experience: effortless shopping from chat to checkout. Re-engagement: personal, 1-1 dialogue instead of noisy marketing. The opportunity is massive. As AI reshapes how people buy, Gorgias is building the foundation for the next decade of ecommerce, where every brand has its own intelligent agent and every customer feels understood. Join us to make Conversational Commerce real. About The Team GTM Engineers builds the AI product layer for Gorgias's go-to-market teams: AI agents, internal cockpits, and the automations underneath them, all running on one shared context layer (Cortex). We work across Sales, Marketing, Customer Success, and Partnerships. We build and maintain the agents, the business teams own the outputs, and humans review exceptions. About The Role You'll own the AI agents that run Gorgias's GTM workflows, taking them from manual process to reviewed agent. The goal is to optimize as much GTM work as possible without losing quality. A strong fit ships working agents quickly, debugs a broken workflow in Cargo, HubSpot, or another GTM tool without waiting for help, and cares whether the business actually uses what gets built. What You'll Do Navigate between our context layer, our app and service repositories, MCPs, and our automation tools to build and improve end-to-end GTM workflows. Build custom agents and reusable agent skills on our agent stack (Cortex) , and on custom builds when the stack can't do the job. Build and maintain agents for lead and account work: outbound reply handling, audience and call-list building, enrichment, event follow-up, and referral routing. Map the Sales and Marketing workflow backlog, decide Agent vs. Automation vs. Manual for each workflow, and deliver the chosen option with a reviewable output for the business owner. Improve live agents: tune prompts and skills, read conversation and performance data, fix regressions, and document edge cases. Debug broken workflows fast across Cargo, HubSpot, Customer.io, and other GTM tools, and fix the root cause. Connect agents to our systems through APIs and workflows (n8n, Clay, custom code), with credentials managed centrally rather than on personal accounts. Help Sales (BDRs and AEs) and CS adopt agents: learn their daily work, design flows with them, and train them to supervise outputs. Work with the other GTM Engineers (cockpit, data, systems) so agents run on clean CRM data. Who You Are You need to be passionate about AI. Claude Code, Conductor, or another AI coding harness is where you spend most of your time building—not something you only experiment with occasionally. 3+ years in a technical GTM, RevOps, or growth engineering role, with production automations you can point to. Hands-on with LLM applications: prompt design, tool or function calling, and reviewing output quality. Experience building custom agents is a plus. Familiarity with a modern data stack (BigQuery, dbt, Segment, Airbyte, Hightouch) is a plus. Solid SQL and Python or JavaScript, and comfortable working with REST APIs. Working knowledge on outbound or engagement tool (Cargo, Dust, Apollo, Lemlist, Instantly, Customer.io, or similar). Experience with n8n, Clay, or a similar automation tool is a plus. Good business judgment: you know when an agent should draft and when it should act. Ownership: you take a workflow from idea t",
+   "criteria": {}
+  },
+  {
+   "id": "4495965818",
+   "title": "GTM Engineer",
+   "company": "Aspire",
+   "location": "Singapore, Singapore",
+   "date": "2026-12-27",
+   "url": "https://www.linkedin.com/jobs/view/4495965818",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "GTM engineer@Worldwide [remote]"
+   ],
+   "remote": true,
+   "description": "About the company Founders today are building global companies from day one — but the systems that manage their money were built for a different era. Aspire exists to change that! We’re building the financial operating system for global founders, bringing banking, software, and automation into a single platform so businesses can move faster across borders and stay focused on building. Aspire is built by people who think from first principles, care deeply about solving hard problems, and take real ownership of their work. Our team brings global experience from leading fintech and technology companies, and many of us are former founders and operators who understand what it takes to build thoughtfully, make trade-offs, and deliver at scale in a global environment. Backed by leading global investors including Y Combinator, Peak XV, and Lightspeed, Aspire has been trusted by more than 50,000 startups and growing businesses worldwide to manage their finances since 2018. Together with partners like J.P. Morgan, Visa, and Wise, we’re building for the next generation of global companies. About the Team GTM Engineering sits within Aspire's Commercial organization. In APAC, we're building a direct outbound motion from scratch, targeting finance leaders at mid-market companies of 25 to 200 employees and founders at high-growth startups across the region. About The Role You'll sit with the people who own growth in APAC, understand what they're trying to achieve, and build the systems that make it happen. You'll think about how data moves between tools rather than tool by tool, and judge success by pipeline impact. There's no existing machine to optimize. The territory is open, the motion is being written now, and the infrastructure you build is what the sales team in APAC will sell on. You'll be the person who turns a list of companies into a repeatable, measurable source of qualified pipeline. What you'll own Design and build the data, tooling, and workflow infrastructure to identify, prioritize, and activate high-value target accounts across APAC Own how the stack fits together (CRM, sales intelligence, enrichment, sequencing) and the account data model everything downstream depends on Replace manual list building, research, enrichment, qualification, and routing with automated workflows, returning selling hours to reps Design the signal layer and own sequencing infrastructure and deliverability Deploy AI workflows for account intelligence, personalization, and prioritization, judged on measured conversion impact rather than novelty Decide where an agent runs unsupervised and where a human stays in the loop, and build the guardrails to match Establish GTM metrics and dashboards, track conversion at every stage, find where pipeline leaks, and ship the fix Success measured by qualified pipeline sourced from the systems you build, speed to lead, stage-by-stage conversion, and selling hours returned to reps. What you need to be successful 5+ years inside a GTM function (Sales, Marketing, or RevOps) A background in GTM Engineering, Growth Engineering, Marketing Ops, or Sales Ops, as a builder rather than an analyst or reporter Experience at a fintech scale-up or a B2B SaaS company Hands-on experience with a modern CRM shaped around a team's needs, ideally HubSpot Hands-on experience with sales intelligence and enrichment tools (e.g. Apollo, Firmable, Clay, ZoomInfo) Experience with sequencing infrastructure and/or building with AI Experience in B2B fintech or financial services, across multiple markets in APAC and the US, is a plus Familiarity with payments, cross-border, and FX is a plus Being an ex-founder or early-stage operator is a plus Being an ex-SDR is a plus Has a strong grasp of artificial intelligence concepts and the ability to apply AI tools (e.g. Claude, n8n, etc.) and frameworks to solve real-world problems at Aspire Disclaimer By submitting this application, I confirm that all the information given by me in this application fo",
+   "criteria": {}
+  },
+  {
+   "id": "4506661400",
+   "title": "Head of Sales",
+   "company": "Arsis Global Consulting",
+   "location": "Budapest Metropolitan Area",
+   "date": "2026-12-27",
+   "url": "https://www.linkedin.com/jobs/view/4506661400",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "head of sales@European Union [remote]",
+    "head of GTM@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4505522644",
+   "title": "Chief Sales Officer to UMS Skeldar in Linköping",
+   "company": "UMS SKELDAR",
+   "location": "Linköping, Östergötland County, Sweden",
+   "date": "2026-12-27",
+   "url": "https://www.linkedin.com/jobs/view/4505522644",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "head of sales@European Union [remote]",
+    "head of GTM@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4474188032",
+   "title": "GLOBAL HEAD OF STRATEGIC MARKETING (F/M)",
+   "company": "LIMAGRAIN",
+   "location": "Saint-Beauzire, Auvergne-Rhône-Alpes, France",
+   "date": "2026-12-27",
+   "url": "https://www.linkedin.com/jobs/view/4474188032",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "head of GTM@European Union [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4506376444",
@@ -1417,7 +1722,8 @@
    "url": "https://www.linkedin.com/jobs/view/4506388507",
    "first_seen": "2026-12-26T10:40:17+00:00",
    "searches": [
-    "head of sales@European Union [remote]"
+    "head of sales@European Union [remote]",
+    "head of sales@Worldwide [remote]"
    ],
    "remote": true,
    "description": "Vi går fra 425 til 1.200 enheder på to år. Som vores første Head of Sales bygger du salgsfunktionen, der skal sørge for, at erhvervskunderne følger med. Om Nord Collection Nord Collection driver hoteller og hotellejligheder i København og Aarhus – helt uden fysiske receptioner. Vores drift er opbygget omkring en fuldt digitaliseret gæsterejse med nøglefri adgang, automatiseret check-in og digital gæsteservice i realtid. Vi er på under ti år blevet Danmarks hurtigst voksende operatør af hoteller og hotellejligheder. Det er vi blevet af én grund: Vi har opbygget en forretningsmodel, der leverer i absolut topklasse på både gæstetilfredshed, margin og profit pr. enhed. Nu gearer vi op til næste kapitel. Vi er i en markant vækstfase, hvor vi over de næste to år skalerer fra 425 til 1.200 enheder. Vi forventer at nå 1.000 enheder allerede inden for det næste år. Det bringer vores omsætning op på omkring en halv milliard kroner, og vi forventer at fortsætte ekspansionen herfra. Vi er fri for tunge forretningsgange og forældet hotelbureaukrati. Hos os er der kort fra idé til eksekvering. For at sikre, at vores erhvervssegment vokser i takt med porteføljen, søger vi en Head of Sales, der vil bygge vores salgsfunktion op fra bunden. Rollen og opgaverne Du bliver den første i en ny salgsfunktion, og du former den selv. Du lægger strategien, sætter målene og etablerer processer og værktøjer, og du sælger selv fra første dag: Du bygger pipelinen, holder møderne og lukker aftalerne. Du får det samlede ansvar for at vinde nye erhvervskunder på tværs af hele porteføljen i København, Aarhus og Nærum. Det gælder både korte forretningsophold og længere ophold som relocation, genhusning og projektophold. En Corporate Sales Coordinator refererer til dig og håndterer reservationer, tilbud og den daglige service for de kunder, du henter ind. Du refererer til vores CFO, Simon Wandt. Dine primære opgaver bliver at: Etablere salgsfunktionen: strategi, mål, processer, CRM og salgsmateriale. Identificere, kontakte og lukke nye firmakunder og rammeaftaler med virksomheder, hvis medarbejdere og gæster har brug for korte ophold i København, Aarhus og Nærum. Udbrede vores firmaaftaler til hele porteføljen, herunder de hoteller, der åbner i 2027. Opbygge samarbejder med relocation-bureauer og HR-afdelinger, der skal huse nye internationale medarbejdere. Indgå aftaler med forsikringsselskaber, skadeservicefirmaer, boligselskaber og kommuner, der har brug for genhusning. Sælge længere ophold til projektfolk, konsulenter og entreprenører. Arbejde tæt sammen med vores Head of Revenue om prissætning, spidsbelastninger og minimumspriser. Lede og udvikle vores Corporate Sales Coordinator og udvide afdelingen, når resultaterne er der. Rapportere på pipeline og B2B-omsætning til ledelsen. Din profil Du har flere års erfaring med B2B-salg fra hotel, serviced apartments, corporate housing, relocation eller en tilsvarende branche, og du har selv forhandlet og lukket rammeaftaler. Du har lyst til selv at bygge noget op, og du er ikke afhængig af et etableret team eller faste processer omkring dig. Du har et netværk blandt rejseindkøbere, relocation-bureauer, forsikringsselskaber eller HR-afdelinger i Danmark, eller du ved, hvordan du bygger det op. Du er opsøgende af natur og har det godt med selv at tage den første kontakt til nye kunder. Du arbejder struktureret og følger op, både på din pipeline og på det enkelte tilbud. Du har kommerciel forståelse og ved, hvordan pris, sæson og kapacitet påvirker værdien af en aftale. Du taler og skriver flydende dansk og har engelsk på professionelt niveau. Vi tilbyder En nøglerolle, hvor du selv former salgsfunktionen hos Danmarks hurtigst voksende hoteloperatør. Fast arbejdsplads på vores kontor på Landemærket 29, 1. sal i Indre By. Praktisk Send dit CV og en kort motivation senest søndag den 10. januar 2027. Du søger via vores karriereside, hvor du kan skrive motivationen direkte i ansøgningsformularen eller vedhæfte den som fil:",
@@ -3207,7 +3513,8 @@
    "url": "https://www.linkedin.com/jobs/view/4441983217",
    "first_seen": "2026-12-27T10:30:27+00:00",
    "searches": [
-    "head of sales@European Union [remote]"
+    "head of sales@European Union [remote]",
+    "sales director@European Union [remote]"
    ],
    "remote": true,
    "description": "Gestalte Vertrieb mit Wirkung – in einem Markt, der zählt. STERIS ist ein weltweit führendes MedTech‑Unternehmen in den Bereichen Infektions- und Kontaminationsprävention sowie Keimreduktion . Unsere Produkte und Lösungen tragen täglich dazu bei, Patientensicherheit zu erhöhen und Leben zu schützen – im Gesundheitswesen ebenso wie in der Pharmaindustrie. Mit über 18.000 Mitarbeitenden in mehr als 100 Ländern und einem Jahresumsatz von über 5 Mrd. USD verbinden wir globale Stärke mit unternehmerischem Denken. In der DACH‑Region arbeiten über 600 Kolleg:innen an 14 Standorten . Unsere Mission: Die Welt gesünder und sicherer machen – durch Technologie, Expertise und Innovation. Ihre Rolle: Wegbereiter:in für den deutschen Reprocessing-Markt Diese Position ist kein „weiter so“, sondern ein echter Gamechanger. Sie gestalten den Markteintritt aktiv mit, bauen Strukturen auf, entwickeln Prozesse und setzen strategische Impulse – mit einem starken internationalen Portfolio, einer klaren Vision und einem Leadership-Team, das Sie unterstützt. Ihr Beitrag ist entscheidend für unseren Erfolg in Deutschland. Diese Position ist deutschlandweit zu besetzen und ideal für erfahrene, leitende Vertriebsprofis, die im AEMP- bzw. Wiederaufbereitungs-Markt bereits tief verwurzelt sind – und bereit sind, die führenden Stimme im Vertrieb zu sein. Sie haben fundierte Management-Erfahrungen und kennen die Mechanik des Capital-Geschäfts, verstehen Klinikprozesse und haben das Zeug, Verantwortung für Markt, Menschen und Strategie zu übernehmen. Ihre Aufgaben im Überblick Aufbau, Entwicklung und Führung des deutschen Reprocessing-Vertriebsteams (Account Manager:innen & Tender-Spezialist:innen) Entwicklung und Umsetzung einer skalierbaren Vertriebsstrategie für Investitionsgüter, Verbrauchsmaterialien und Softwarelösungen Direkter Austausch mit Entscheidungsträger:innen in Kliniken und Krankenhausverbünden Verantwortung für Umsatz, Wachstum und Marktanteile im deutschen Gesundheitsmarkt Enge Zusammenarbeit mit Geschäftsführung, Marketing, Service und internationalen Kolleg:innen Das bringen Sie mit Wir suchen keine perfekte Vita, sondern eine Persönlichkeit mit strategischem Weitblick, Vertriebsstärke und Menschlichkeit. Sie verstehen, wie man neue Märkte erschließt – mit Fokus, Energie, Überzeugungskraft und einer guten Mannschaft. Das Wünschen Wir Uns 10 Jahre Erfahrung im MedTech-Vertrieb mit Schwerpunkt AEMP Erfahrung in der Führung, Entwicklung und Skalierung leistungsstarker Vertriebsteams Fundierte Kenntnisse des Klinikmarkts und der Beschaffungsprozesse Unternehmerisches Denken, analytische Stärke und Umsetzungsorientierung Fließende Deutsch- und gute Englischkenntnisse Hohe Reisebereitschaft innerhalb Deutschlands, insbesondere an unseren Healthcare Standort in Hamburg Was wir Ihnen bieten Wir glauben nicht an vorgefertigte Karrieren, sondern an individuelle Entwicklung. Bei uns bekommen Sie die Bühne, auf der Sie sich beweisen können – und ein Team, das Sie dabei unterstützt. Die Rolle ist eingebettet in ein kleines, sehr eng verzahntes Leadership-Team mit klarer Entwicklungsperspektive. Eine zentrale Rolle mit hoher Sichtbarkeit und großem Gestaltungsspielraum Ein wachsendes, global vernetztes Unternehmen mit Innovationskraft und Rückhalt Ein echtes Team: offen, klar, menschlich Flache Hierarchien, echtes Miteinander Attraktives Gesamtpaket inkl. Firmenwagen, flexibler Arbeitsgestaltung und Entwicklungsmöglichkeiten Neugierig geworden? Dann freuen wir uns auf Ihre Bewerbung auf Englisch über unser Karriereportal. careers.steris.com 🤝 Vielfalt macht uns stärker Bei STERIS zählen Persönlichkeit, Kompetenz und Haltung. Wir begrüßen Bewerbungen von Menschen aller Hintergründe – denn Vielfalt macht uns erfolgreicher.",
@@ -4514,42 +4821,56 @@
    ]
   },
   {
-   "id": "4506332101",
-   "title": "Senior Product Manager",
-   "company": "GamblingCareers.com",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-25",
-   "url": "https://www.linkedin.com/jobs/view/4506332101",
-   "first_seen": "2026-12-25T06:51:59+00:00",
+   "id": "4497541274",
+   "title": "VP, Judi Care Sales",
+   "company": "Judi Health",
+   "location": "Denver, CO",
+   "date": "2026-12-26",
+   "url": "https://www.linkedin.com/jobs/view/4497541274",
+   "first_seen": "2026-12-28T08:51:51+00:00",
    "searches": [
-    "senior product manager@Spain [remote]",
-    "growth product manager@Spain [remote]",
-    "product manager@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain",
-    "senior product manager@European Union [remote]"
+    "VP sales@Worldwide [remote]"
    ],
-   "remote": true,
-   "description": "El puesto Como Senior Product Manager en Product Madness, aportarás tu pasión por los videojuegos y un enfoque basado en datos para crear experiencias atractivas para los jugadores y lograr resultados empresariales medibles. Comprenderás qué motiva a los jugadores, analizarás las tendencias de rendimiento y convertirás las oportunidades en prioridades claras para la hoja de ruta. En estrecha colaboración con el equipo multidisciplinar, liderarás iniciativas desde la fase de análisis inicial hasta el lanzamiento y la optimización. Para evaluar su impacto en la participación, la retención y la monetización, utilizarás métricas de éxito claras y experimentación rigurosa. Qué harás Serás responsable de la hoja de ruta de funcionalidades. Te centrarás en mejorar las existentes y liderarás nuevas iniciativas durante todo su ciclo de vida, desde la concepción hasta el lanzamiento y la optimización. Establecerás prioridades en función del valor para los jugadores, los datos, el impacto en el negocio y el esfuerzo necesario para llevarlas a cabo, y contribuirás a la hoja de ruta general del producto. Analizarás el comportamiento de los jugadores, el rendimiento del juego y sus comentarios para detectar oportunidades y orientar las decisiones sobre el producto. Definirás métricas de éxito, impulsarás pruebas A/B de forma sistemática y convertirás los resultados en acciones concretas para mejorar la participación, la retención y la monetización. Transformarás los datos obtenidos en propuestas de producto concretas y redactarás documentos de requisitos del producto (PRD) claros y épicas bien estructuradas, con requisitos y criterios de aceptación definidos. Colaborarás con los equipos de Diseño, Ingeniería, Analítica y Operaciones del juego para ofrecer experiencias de calidad a los jugadores en los plazos previstos. Incorporarás sus opiniones y necesidades al diseño y la optimización de las funcionalidades. Comunicarás con claridad tus recomendaciones, prioridades, compensaciones y resultados a las partes interesadas, y fomentarás el consenso entre los equipos. Facilitarás una comunicación clara y la coordinación entre equipos para garantizar lanzamientos puntuales y de calidad. Orientarás a responsables de producto con menos experiencia y promoverás una cultura de producto colaborativa y basada en datos, con la posibilidad de gestionar y desarrollar a personas a tu cargo con el tiempo. Qué buscamos Titulación universitaria o experiencia práctica equivalente, preferiblemente en ciencias, empresa o un ámbito relacionado. Al menos 6 años de experiencia en gestión de producto y experiencia logrando un impacto medible en juegos en funcionamiento o productos con experiencias gamificadas; se valorará especialmente la experiencia en juegos para móviles gratuitos. Sólidas aptitudes analíticas y experiencia con consultas SQL básicas, pruebas A/B y análisis de cohortes. Sabrás utilizar los resultados para priorizar oportunidades y medir su impacto. Experiencia gestionando el ciclo de vida completo de un producto, desde su concepción hasta el lanzamiento y la optimización continua. Experiencia demostrable en la mejora de las economías del juego y de sus funcionalidades, utilizando las opiniones y necesidades de los jugadores para aumentar de forma medible la retención y la monetización. Capacidad estratégica y metódica para transformar problemas complejos en planes de producto claros. Gran capacidad de organización, atención al detalle y habilidad para gestionar prioridades simultáneas y coordinar el trabajo de equipos multidisciplinares en un entorno dinámico. Sólidas habilidades de comunicación y gestión de partes interesadas, así como capacidad para fomentar la colaboración, coordinar equipos multidisciplinares y cuestionar supuestos de forma constructiva. Experiencia diseñando funcionalidades y mecánicas de juego teniendo en cuenta las capacidades del sistema, las limitaciones técnicas y el esfuerzo de desarrollo. También contarás con experienc",
-   "criteria": {}
+   "remote": true
   },
   {
-   "id": "4506329280",
-   "title": "Product Principal Manager",
-   "company": "GamblingCareers.com",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-25",
-   "url": "https://www.linkedin.com/jobs/view/4506329280",
-   "first_seen": "2026-12-25T06:51:59+00:00",
+   "id": "4504283426",
+   "title": "全国销售总监",
+   "company": "Sweet Life Ltd.",
+   "location": "Guangzhou, Guangdong, China",
+   "date": "2026-12-26",
+   "url": "https://www.linkedin.com/jobs/view/4504283426",
+   "first_seen": "2026-12-28T08:51:51+00:00",
    "searches": [
-    "product lead@Spain [remote]",
-    "head of product@Barcelona, Catalonia, Spain",
-    "chief product officer@Spain [remote]",
-    "senior product manager@Spain [remote]",
-    "head of product@Spain [remote]"
+    "sales director@Worldwide [remote]"
    ],
-   "remote": true,
-   "description": "El puesto Contribuirás a dar forma al futuro de una experiencia de juego móvil en directo, combinando una visión de producto a largo plazo con un liderazgo práctico. Transformarás ideas en resultados relevantes para los jugadores y para el negocio. Como Responsable principal de producto en Aristocrat, en Barcelona, trabajarás en estrecha colaboración con la Dirección de Operaciones de Juego y la persona responsable del juego. Juntos definiréis el rumbo, reforzaréis las buenas prácticas de producto y ayudaréis a los responsables de producto a dar lo mejor de sí. Valoraremos tu perspectiva sobre qué hace que los juegos sean atractivos, equilibrados y rentables. También valoraremos tu capacidad para reunir a colaboradores de Producto, Diseño, Ingeniería, Ciencia de Datos, Analítica y Operaciones de Juego en torno a objetivos comunes. Esta es una oportunidad para influir tanto en la estrategia de un juego como en la forma en que aprende el conjunto del catálogo. Ayudarás a los equipos a tomar decisiones meditadas, elevar la calidad de las funcionalidades y las economías del juego, y convertir datos complejos en próximos pasos claros. Apoyaremos las ideas ambiciosas que se basen en pruebas, colaboración y un buen conocimiento de los jugadores. Qué harás Marcarás Un Rumbo Claro Y, Al Mismo Tiempo, Ayudarás Al Equipo a Cumplir Sus Objetivos De Forma Fiable y a Aprender Con Cada Lanzamiento. Entre Tus Responsabilidades Estarán Visión y estrategia: Colaborarás con la persona responsable del juego para definir la estrategia de producto para un periodo de hasta seis meses y traducirla en objetivos concretos y resultados medibles. Hoja de ruta y entrega: Asumirás la responsabilidad de la hoja de ruta del equipo y establecerás prioridades a medida que evolucionen las necesidades de los jugadores y los objetivos del negocio. Coordinarás las iniciativas desde la planificación hasta el lanzamiento, gestionarás los riesgos relacionados con la carga de trabajo y tomarás decisiones durante la clasificación de errores y las revisiones previas al lanzamiento para garantizar una publicación impecable. Liderazgo de personas: Acompañarás y orientarás a otros responsables de producto, apoyarás su desarrollo profesional y reforzarás las prácticas de producto. Revisarás requisitos de producto, modelos económicos y enfoques analíticos, y fomentarás la seguridad psicológica y el debate constructivo. Funcionalidades y experiencia de juego: Detectarás pronto las carencias de desarrollo, incluidos los problemas relacionados con el contexto de los jugadores, el acompañamiento y los ciclos de juego principales. Ayudarás a los equipos a perfeccionar las mecánicas y las configuraciones antes del lanzamiento. Economía del juego: Aplicarás tus profundos conocimientos sobre los factores económicos de las compras dentro de la aplicación para evaluar y mejorar los modelos de los equipos, y contribuirás a un progreso equilibrado, a la participación y a la monetización. Análisis y recomendaciones: Liderarás investigaciones complejas y transversales sobre cambios en los indicadores de referencia y el comportamiento de los jugadores. Orientarás los planes de análisis, interpretarás los resultados y presentarás recomendaciones prácticas a la dirección. Conocimiento del mercado y conclusiones para el catálogo: Seguirás la evolución de los mercados de casinos sociales y de otros ámbitos relacionados con los juegos para móviles, evaluarás las mecánicas de la competencia y convertirás las tendencias relevantes en conceptos de producto. Compartirás con el conjunto del catálogo las funcionalidades, campañas y conclusiones que hayan dado buenos resultados. Comunicación y alineación: Explicarás con claridad y de forma convincente las prioridades, las concesiones y los cambios de rumbo, y ayudarás a los colaboradores a compartir los motivos y el impacto previsto. Qué buscamos Buscamos a Una Persona Con Criterio y Capacidad De Liderazgo En Producto, Que Combine Una Sólida Visión Co",
-   "criteria": {}
+   "remote": true
+  },
+  {
+   "id": "4463900297",
+   "title": "GTM Product Marketing Manager EMEA",
+   "company": "Cato Networks",
+   "location": "United Kingdom",
+   "date": "2026-12-26",
+   "url": "https://www.linkedin.com/jobs/view/4463900297",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4480675595",
+   "title": "UK & Ireland Country Manager",
+   "company": "Transaction Network Services (TNS)",
+   "location": "Dublin, County Dublin, Ireland",
+   "date": "2026-12-26",
+   "url": "https://www.linkedin.com/jobs/view/4480675595",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "head of GTM@European Union [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4489974666",
@@ -7537,195 +7858,55 @@
    ]
   },
   {
-   "id": "4504207245",
-   "title": "B2B Growth Marketing Manager (Inbound & Automation)",
-   "company": "Fever",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-24",
-   "url": "https://www.linkedin.com/jobs/view/4504207245",
-   "first_seen": "2026-12-25T06:51:59+00:00",
+   "id": "4474324993",
+   "title": "Senior Manager, Product Marketing",
+   "company": "Kantata",
+   "location": "Bengaluru, Karnataka, India",
+   "date": "2026-12-25",
+   "url": "https://www.linkedin.com/jobs/view/4474324993",
+   "first_seen": "2026-12-28T08:51:51+00:00",
    "searches": [
-    "growth lead@Spain",
-    "revenue operations@Madrid, Community of Madrid, Spain"
+    "GTM lead@Worldwide [remote]"
    ],
-   "description": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. Every month, our platform inspires over 300 million people in +55 countries (and counting) to discover unforgettable experiences while also empowering event creators with our data and technology, helping them scale, innovate, and enhance their events to reach new audiences. Our results? We’ve teamed up with major industry leaders like Netflix, F.C. Barcelona, and Primavera Sound, presented international award-winning experiences, and are backed by several leading global investors! Impressive, right? To achieve our mission, we are looking for bar-raisers with a hands-on mindset who are eager to help shape the future of entertainment! Ready to be part of the experience? Now, let’s discuss this role and what you will do to help achieve Fever’s mission. Meet The Team The Marketing & Growth team is one of the largest and most dynamic at Fever, playing a central role in driving visibility, engagement, and business impact across the company. We work closely with nearly every department, combining strategy, creativity, and data to connect millions of people with unforgettable experiences. Join us if you want to drive global impact, master data-driven creativity, and help millions of people discover their next unforgettable experience. The Role Grow traffic to Fever's B2B website and turn it into leads, through multichannel initiatives across the full B2B funnel and Fever's verticals, executed end to end and measured with data. What You’ll Do Multichannel growth: plan and run initiatives across SEO/GEO and paid to bring more qualified visitors to the B2B website. Verticals and buyer personas: work across Fever's verticals (music, sports, festivals and more) to understand each buyer persona, attract new audiences and scale the B2B business model. Lead-generation assets: co-create with the Copywriter ebooks, checklists and market reports aligned with the SEO/GEO objectives defined and promote them to capture inbound marketing leads. Full-funnel initiatives: understand the B2B marketing funnel and create initiatives that cover every stage, from awareness to conversion. Marketing campaign execution: plan, launch and monitor campaigns end to end, coordinating the Copywriter, Designer, Website team, SEO and B2B CRM Manager. Performance tracking and reporting: use marketing and sales dashboards and analytics tools to track traffic, page views, engagement, content usage and keyword rankings, and share insights and next steps. Who You Are 8+ years in digital marketing, ideally B2B, SaaS or marketplaces, with hands-on multichannel experience across the full funnel. Native Spanish and fluent English. Analytical mindset: digs into data to make and support decisions. Solid project management: plans, executes and monitors several initiatives at once and prioritises well. Problem-solving: spots obstacles early and finds practical solutions. Strategic thinking: links campaigns to short- and long-term marketing goals. Hands-on with marketing tools: Semrush or Ahrefs, Google Analytics, Search Console, Google Ads or LinkedIn Ads, Hubspot, Salesforce and AI tools such as Claude. Experience with marketing automation and lead nurturing. Why You’ll Love It Here Attractive compensation package with room to grow. 40% discount on all Fever events and experiences + free Candlelight voucher. Flexible remuneration with Cobee: meals, transport, training, and nursery support (tax-exempt). Payflow: option to access part of your salary in advance. Taxdown: help optimizing and filing your taxes. Private health & dental insurance with Cigna: 100% covered by Fever. You can also add your family members via flexible remuneration. Wellhub membership for gym and wellness access: 10",
-   "criteria": {}
-  },
-  {
-   "id": "4506195798",
-   "title": "Growth Marketing & MarTech Lead",
-   "company": "Santander",
-   "location": "Boadilla del Monte, Community of Madrid, Spain",
-   "date": "2026-12-24",
-   "url": "https://www.linkedin.com/jobs/view/4506195798",
-   "first_seen": "2026-12-25T06:51:59+00:00",
-   "searches": [
-    "growth lead@Spain",
-    "head of growth@Madrid, Community of Madrid, Spain",
-    "head of growth@Spain [remote]",
-    "head of monetization@Spain [remote]"
-   ],
-   "description": "Country: Spain Openbank is looking for a Growth Marketing & MarTech Lead to join the new Global Marketing Strategy & Planning team. Openbank is building a new Global Marketing Strategy & Planning function to take its marketing model to the next level. The team will create reusable capabilities, operating standards and decision tools that help markets move faster, learn from one another and improve the return on existing marketing investment. Local markets will retain execution ownership. The global team will build, test, measure and scale the capabilities that create leverage across Openbank and Santander Consumer Finance. Mission Build the Growth Marketing and MarTech capability system that enables Openbank to evolve from predominantly paid, CPA-led acquisition toward diversified, lifecycle-driven growth optimized for long-term customer value. You will connect growth marketing expertise, MarTech product thinking and rigorous experimentation to define global standards, prioritize high-impact use cases and turn market learning into reusable capabilities that can scale across countries. Key Responsibilities Build Growth Marketing capability roadmap. Assess gaps across priority markets in acquisition, CRM/lifecycle, digital channels, conversion, MarTech, personalization and experimentation, and translate them into a phased roadmap based on value and market readiness. Shape and scale Openbank's MarTech foundation. Define priority Marketing use cases and business requirements for customer interaction platforms, audience/data capabilities, automation, personalization and AI-driven decisioning; partner with Technology, Product and Data on delivery. Establish acquisition and channel best practices. Create reusable standards for full-funnel acquisition, audiences, value-based optimization, paid and owned channels, web/app conversion and CRM/lifecycle activation. Build the experimentation operating system. Set a common method for hypotheses, prioritization, test design, learning and scale-or-stop decisions, supported by a transparent cross-market experiment backlog. Accelerate lifecycle marketing and personalization. Enable greater use of first-party data, audiences, triggers and customer signals to move from campaign-based communications toward personalized engagement and optimization against customer value. Scale AI and emerging growth use cases. Build pragmatic use cases across AI decisioning, personalization, automation, LLM/GEO discoverability, creator/influencer acquisition and content-driven growth, partnering with Brand on content and creative ownership. Turn pilots into reusable global assets. Launch lighthouse use cases with priority markets and convert proven interventions into playbooks, templates, requirements and implementation guides that other markets can adopt quickly. Bridge Marketing, Technology and Data. Translate commercial opportunities into clear technology/data requirements, help prioritize the Marketing backlog and surface integration, tracking, privacy or infrastructure gaps. Build capability, not dependency. Create global/local decision rights, standards, training and communities of practice that strengthen local teams while avoiding duplicated specialist structures. Work hands-on. Personally produce diagnostics, playbooks, experiment charters, use-case maps, channel reviews, requirements and executive recommendations; this is not a coordination-only role. THE DIFFERENCE YOU WILL MAKE A more scalable growth engine. Openbank moves from isolated campaign optimization toward a repeatable system connecting acquisition, lifecycle, personalization and customer value. Better use of technology. MarTech investment is anchored in prioritized Marketing use cases, adoption and measurable outcomes. Faster learning velocity. A common experimentation system turns local tests into a cross-market learning portfolio with explicit scale, adapt or stop decisions. Stronger growth economics. Markets improve channel, conversion and ",
-   "criteria": {},
    "remote": true
   },
   {
-   "id": "4504994670",
-   "title": "Senior Product Marketer",
-   "company": "Board",
+   "id": "4506371110",
+   "title": "Regional Business Development Manager, Artificial Lift Solutions (ALS), MEA",
+   "company": "ABB",
+   "location": "Al Fath, Masqaţ, Oman",
+   "date": "2026-12-25",
+   "url": "https://www.linkedin.com/jobs/view/4506371110",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4443629317",
+   "title": "General Manager, Denmark",
+   "company": "Shine",
+   "location": "Copenhagen, Capital Region of Denmark, Denmark",
+   "date": "2026-12-25",
+   "url": "https://www.linkedin.com/jobs/view/4443629317",
+   "first_seen": "2026-12-28T08:51:51+00:00",
+   "searches": [
+    "head of GTM@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4506338817",
+   "title": "Proposals & Estimations Coordinator",
+   "company": "Zelestra",
    "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-24",
-   "url": "https://www.linkedin.com/jobs/view/4504994670",
-   "first_seen": "2026-12-25T06:51:59+00:00",
+   "date": "2026-12-25",
+   "url": "https://www.linkedin.com/jobs/view/4506338817",
+   "first_seen": "2026-12-28T08:51:51+00:00",
    "searches": [
-    "GTM transformation@Spain",
-    "GTM@Madrid, Community of Madrid, Spain"
-   ],
-   "description": "At Board, we help organizations turn planning into the trusted foundation for decisions in the era of agentic AI. As planning, data, and AI converge, enterprises need a governed way to connect business context, agents, workflows, and action. By combining business context, Continuous Planning, and efficient enterprise AI in one governed platform, Board’s trusted Agentic Planning Platform helps teams make that shift with confidence, so decisions are not disconnected from plans, operations, or financial outcomes. What’s been key to our success? Our people—we value everyone’s unique perspective and energy they bring to the organization. We collaborate openly across teams and borders. We embrace a growth mindset to get results. And we celebrate shared success as goals and milestones are achieved. Ready to join a team where innovation meets collaboration? If you're driven by bold ideas and a customer-centric mentality, your next adventure starts here! In this role, which reports directly to the VP of Product Marketing, you will partner with Demand Generation, Field Marketing, Product Management, Solutions, and Sales to deliver compelling, differentiated messaging that translates into marketing campaigns, ABM and Sales plays that drive brand awareness, pipeline development, and sales success for new logos and existing customers. The Role Board is looking for an experienced and commercially minded Senior Product Marketer to help shape how we position, differentiate, and take Board to market. We are looking for a resourceful and experienced Product Marketer to grow the business and ensure that a cohesive marketing strategy helps us meet or exceed revenue objectives. Reporting to the VP of Product Marketing, you will play a key role in connecting our product innovation with the needs of our customers and the market. You’ll turn complex capabilities into clear, compelling stories, develop differentiated positioning and messaging, and partner across Product, Sales, Marketing, Solutions, Customer Success, and Partners to bring our value proposition to life. This is a highly cross-functional and visible role for a product marketer who combines market and customer insight with strong storytelling and GTM execution—and who is equally comfortable developing strategy, creating content, enabling Sales, and engaging with customers and executives. Key Responsibilities Market Intelligence & Positioning Develop a deep understanding of Board’s buyers, market dynamics, competitive landscape, and enterprise buying journey to identify opportunities for differentiation and growth. Develop and evolve differentiated positioning, messaging, and value propositions that clearly articulate Board’s value and business outcomes. Translate product innovation, including AI capabilities, into relevant and compelling narratives for business and executive audiences. Go-to-Market Strategy & Execution Develop and execute GTM strategies for key Board innovations, launches, and strategic initiatives, from market insight and positioning through activation and measurement. Partner with Product, Demand Generation, Field Marketing, Sales, Solutions, and Enablement to deliver integrated campaigns, ABM programs, and sales plays. Drive consistent messaging and storytelling across the customer journey and global go-to-market organization. Content & Thought Leadership Create high-impact content and narratives for campaigns, launches, executive presentations, events, digital channels, and sales engagements. Act as a Board evangelist, helping communicate our point of view on the market, customer challenges, planning, and enterprise AI. Use AI effectively to accelerate research, content development, analysis, and workflows while continually improving the quality and impact of product marketing. Sales & Partner Enablement Equip Sales and Partners with compelling messaging, presentations, competitive insights, value frameworks, and other tools that help them engage buyers and win. Part",
-   "criteria": {}
-  },
-  {
-   "id": "4506303053",
-   "title": "Flights Sales Manager",
-   "company": "Nuitée",
-   "location": "Spain",
-   "date": "2026-12-24",
-   "url": "https://www.linkedin.com/jobs/view/4506303053",
-   "first_seen": "2026-12-25T06:51:59+00:00",
-   "searches": [
-    "GTM transformation@Spain",
-    "GTM@Madrid, Community of Madrid, Spain",
-    "commercial excellence@Spain",
-    "sales enablement@Spain"
-   ],
-   "description": "About The Role Remote — Europe Nuitée's flight product is already built — broad airline coverage across GDS, low-cost carriers and NDC content, with a growing roster of live customers. What it needs now is someone to take it to market. As Market Manager for B2B Flights, you'll be the resident expert on our flight offering: building the go-to-market strategy, positioning us against the competition, and getting in the room for the deals that matter. You'll work hand in hand with the sales team as a strategic co-seller — running pitches and demos, building the collateral that wins deals, and translating market and pricing data into a commercial strategy that protects margin while winning enterprise logos. What makes it interesting for you: You're scaling something real, not building from zero — the product, integrations and customer base already exist; your job is go-to-market and growth You sit close enough to the roadmap to influence what gets built next, and short planning cycles mean you see your input turn into shipped features fast You work directly with customers as a strategic co-seller, not from behind a deck; pitches, demos and negotiations are part of the job You're joining a small, close-knit flight team at a company that's grown 10x since 2022, stayed profitable throughout, and raised a $48M Series A led by Accel The kind of problems you'll work on: How do we take a new flight capability (like NDC content) to market, and who needs to hear about it first? What's the value proposition that actually lands with a specific B2B buyer persona? Where are the gaps in the competitive landscape, and how do we position against them? What commercial model attracts enterprise clients without giving away our margin? Where in the sales cycle are deals stalling, and what fixes it? This role fits someone who: Has at least 5+ years in product marketing, market management, technical sales or commercial strategy within travel tech, aviation or B2B travel Understands the travel distribution ecosystem and has a track record taking new products to market and winning new logos Has worked directly alongside enterprise sales teams, co-selling complex technical solutions Can turn market data, pricing structures and technical specs into a simple, actionable sales narrative Commands a room of executive buyers and translates technical detail into business value, in both writing and in person Is comfortable with ambiguity — this role spans commercial, product and technical, and doesn't fit a standard box Bonus if you've worked on launching API-based products to B2B audiences, or have hands-on experience with CRM and sales enablement platforms. You will do well here if you're proactive, equally credible in a technical conversation and a commercial pitch, and energized by owning a go-to-market motion end to end. This is less suited to someone who wants a narrowly scoped, single-discipline role, or needs a fully defined playbook before they can move. If that sounds like your kind of problem to solve, we'd love to hear from you. You can apply with your LinkedIn profile or CV.",
-   "criteria": {}
-  },
-  {
-   "id": "4506178978",
-   "title": "Store Manager - M/H",
-   "company": "COURIR",
-   "location": "Bilbao, Basque Country, Spain",
-   "date": "2026-12-24",
-   "url": "https://www.linkedin.com/jobs/view/4506178978",
-   "first_seen": "2026-12-25T06:51:59+00:00",
-   "searches": [
-    "general manager@Spain"
+    "pricing@Madrid, Community of Madrid, Spain"
    ]
-  },
-  {
-   "id": "4506199068",
-   "title": "Store Manager - M/H",
-   "company": "COURIR",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-24",
-   "url": "https://www.linkedin.com/jobs/view/4506199068",
-   "first_seen": "2026-12-25T06:51:59+00:00",
-   "searches": [
-    "general manager@Spain",
-    "general manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4506157282",
-   "title": "Chief Executive Officer",
-   "company": "Plug:Chain Energy Technology",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-24",
-   "url": "https://www.linkedin.com/jobs/view/4506157282",
-   "first_seen": "2026-12-25T06:51:59+00:00",
-   "searches": [
-    "country manager@Spain",
-    "founding team@Spain [remote]",
-    "chief operating officer@Spain [remote]",
-    "general manager@Barcelona, Catalonia, Spain",
-    "founder associate@Spain"
-   ],
-   "description": "About Plug:Chain Plug:Chain Energy Technology is a Barcelona-based company that turns curtailed solar energy into bitcoin. When the grid cannot absorb what a solar plant produces, that energy is switched off or sold at zero or negative prices. We put that energy to work mining bitcoin at the plant, so plant owners earn on output they were losing. Turnkey for plant owners . We design, deploy and operate the mining infrastructure. The owner needs no crypto or mining expertise. Bitcoin only . We mine bitcoin and nothing else. We keep what we mine . Every bitcoin we mine stays on our balance sheet. We do not sell. Proven . The model has been proven through two pilot projects at two operating solar plants. Backed by its founders . The founders have invested close to $2M in the company to date. Why now Solar is growing faster than grids and demand can absorb it. Spain recorded the highest number of negative-price hours in Europe in the first half of 2026: 596 hours. When a plant is curtailed, it usually earns nothing for the energy it could have produced. The same pressure is building in other markets. Bitcoin mining is a flexible load that can be placed at the plant and switched on and off as needed, which makes it one of the few ways to monetize that energy today. The founders Plug:Chain was founded by four bitcoiners whose profiles are complementary for what we are building, covering the whole value chain: from the solar plant to the engineering that puts mining on site, to the software and experience needed to scale a company. Founder profiles and what they bring to Plug:Chain Solar plant development and operation : Develops and operates solar plants; first-hand knowledge of curtailment and negative-price economics; a direct network among plant owners and developers. Civil engineering with a renewables division : An engineering firm with a dedicated renewables division: site design, construction and deployment, permitting and on-site execution. Software : Two founders with more than 20 years each in the software industry, from systems architecture to founding, scaling and selling a global B2B SaaS company: technology, scaling teams, raising capital and governance. The founders stay on the Board and back the company with capital, relationships and their time. They run other businesses, so day-to-day leadership belongs to the CEO. Our ambition Scale to hundreds of megawatts across several countries and build a significant bitcoin treasury along the way. We will go wherever the regulation is favorable and solar plants are struggling with curtailment and negative prices, starting with Spain. The role As CEO you will lead the company, with full P&L ownership. You will sit on the Board alongside the four founders and run the company with full executive autonomy within a Board-approved business plan and budget. The Board meets monthly and concentrates on capital, the bitcoin treasury policy, new markets and major commitments. You will also have a say in shaping the commercial model and the strategy. Your first 12 months Business Plan . Build the Business Plan and growth scenarios with the Board and get them approved. Capital . Design the financing and investment plan and hold the first meetings with target investors. Commercial . Define the commercial plan and sign the first two or three deals with solar plant owners. Team . Hire the first team: operations, sales, finance and software engineering. After that: more megawatts, more countries, more bitcoin. Who you are Must-haves You know energy . You understand the energy sector: its players, its economics, how power is produced, bought and sold. Developer, IPP, utility, trading and PPAs, asset management or grid flexibility — what matters is how well you know the sector, not where you learned it. You hold bitcoin and can explain why . You understand currency debasement and you have personal conviction in Bitcoin as an asset class. You have agency . Nobody will tell you what to do next. ",
-   "criteria": {},
-   "remote": true
-  },
-  {
-   "id": "4461916778",
-   "title": "CEO & Co-Founder AI Maintenance",
-   "company": "Antai Ventures",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-24",
-   "url": "https://www.linkedin.com/jobs/view/4461916778",
-   "first_seen": "2026-12-25T06:51:59+00:00",
-   "searches": [
-    "country manager@Spain",
-    "chief operating officer@Spain [remote]",
-    "chief product officer@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4489005618",
-   "title": "Senior Product Manager - Data Products",
-   "company": "Preply",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-24",
-   "url": "https://www.linkedin.com/jobs/view/4489005618",
-   "first_seen": "2026-12-25T06:51:59+00:00",
-   "searches": [
-    "senior product manager@Spain [remote]",
-    "product manager@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain"
-   ],
-   "remote": true,
-   "description": "We power people’s progress. At Preply, we create life-changing learning experiences. We help people discover the magic of the perfect tutor, build a personalized learning journey, and stay motivated to keep growing. We’ve reached unicorn status with a $150M Series D, accelerating our vision to transform education. Today 150,000+ tutors teach 90+ languages to learners in 180 countries - and we’re only getting started. Our philosophy internally mirrors how we think about our product: human-led and AI-enabled. Our people bring the creativity and judgement to decide which challenges to tackle and what to build, while our AI-native practices help us move faster. Joining Preply means building a platform that connects millions of learners and tutors around the world, so more people can turn learning into progress. Meet the team! Every great learning experience at Preply starts with great data. Our data product team builds foundational data products from governed, reusable data models and semantic layers. They power analytics, AI (classic ML and LLMs) and the necessary context for agentic products, helping Preply drive growth, innovate faster and become a truly AI-native company. We’re a new function with a greenfield mandate, working alongside a high-calibre product and engineering organisation, and you’ll be the first product manager dedicated to shaping what we build and in what order. What You’ll Be Doing Ownership: Shape and build the foundational data products for a fast-growing learning platform and marketplace, and modernise our data foundations and data platforms so every team can build on data that is trusted, governed and AI-ready. Strategy and roadmap: Decide which data products to build and in what order. Spot opportunities with business and product teams, especially those that build our data moat, and make sure the data we build gets adopted and used. Partners: Work hand in hand with analytics engineering, data science, engineering, product, finance and business teams. Success: Prove the return on our data products by showing how they drive company and product outcomes and business performance. What You Need To Succeed Experience in a senior product role, with proven experience building data products. Demonstrated business impact from data products, backed by tangible examples. Strong product craft: you plan and run an agile product process, build roadmaps, define metrics, coordinate stakeholders and make complex trade-offs with sound judgement. Experience working with data engineers or analytics engineers. A track record of driving adoption through compelling, high-quality data products that people choose to use, and of demoing new ways to use data that unlock new products and business experiences. Working knowledge of SQL, data governance tools and modern data platforms. Nice to have Experience leading data modernisation transformations. Experience building company-wide agentic analytics Why you'll enjoy working at Preply: An open, collaborative, dynamic, and diverse culture A generous monthly allowance for lessons on Preply.com Learning & Development budget and time off for your self-development A competitive financial package with equity, leave allowance, and health insurance Attractive relocation package for those not in Barcelona to join us in our Preply Barcelona Hub Access to free mental health support platforms Access to Gympass-partnered wellness and gym centers throughout Spain to promote and support well-being and physical health The opportunity to unlock the potential of learners and tutors through language learning and teaching in 175 countries (and counting!) Our Principles Care to change the world - We are passionate about our work and care deeply about its impact to be life changing. We do it for learners - For both Preply and tutors, learners are why we do what we do. Every day we focus on empowering tutors to deliver an exceptional learning experience. Keep perfecting - To create an outstanding custome",
-   "criteria": {}
-  },
-  {
-   "id": "4480023006",
-   "title": "Senior Product Manager - Integrations",
-   "company": "Fever",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-24",
-   "url": "https://www.linkedin.com/jobs/view/4480023006",
-   "first_seen": "2026-12-25T06:51:59+00:00",
-   "searches": [
-    "senior product manager@Spain [remote]",
-    "product manager@Madrid, Community of Madrid, Spain"
-   ],
-   "remote": true,
-   "description": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. Every month, our platform inspires over 300 million people in +55 countries (and counting) to discover unforgettable experiences while also empowering event creators with our data and technology, helping them scale, innovate, and enhance their events to reach new audiences. Our results? We’ve teamed up with major industry leaders like Netflix, F.C. Barcelona, and Primavera Sound, presented international award-winning experiences, and are backed by several leading global investors! Impressive, right? To achieve our mission, we are looking for bar-raisers with a hands-on mindset who are eager to help shape the future of entertainment! Ready to be part of the experience? Now, let’s discuss this role and what you will do to help achieve Fever’s mission. Behind the user-friendly iOS and Android apps and webpage that work across the world is the engineering team. We are in charge of creating, developing, improving, and maintaining all Fever services so that more people can have an amazing experience. The opportunity Location: Madrid - we will only consider candidates already based in Madrid or open to relocation. Fever is growing through acquisition as well as organically - we expect to bring more companies into the Fever family over the next few years. Each one arrives with its own product, its own codebase, and its own way of doing things. This role exists to make sure that growth actually compounds instead of creating fragmentation: someone who can walk into an acquired company's stack, understand what's genuinely differentiated versus redundant, and drive the decisions that turn \"two products\" into \"one better product.\" Fever already operates at global scale, and acquisitions are how we grow even faster. Every company that joins makes the whole group stronger: together, we’re far more than the sum of our parts. Every company that joins brings talented teams, strong products and deep expertise in its market. The opportunity is to connect them on one Fever platform, so that what one company builds can power all the others, and every new company gets the scale of Fever from its first day with us. That’s what this role is about. You’ll shape how the Fever group scales as a platform: the vision and architecture for the capabilities our companies share, the playbook that helps every new company get up and running with Fever, and the hands-on work of making each integration a success. You’ll work across products, markets and teams spanning the whole group, close to the leadership decisions that shape where Fever goes next. It’s a senior individual contributor role. About The Role Define the product vision and strategy for the Fever group platform: decide which capabilities (payments, invoicing, seating maps, access control, box office, point of sale and more) should become shared group services, and work with engineering to productize them so any group company can integrate. Own the integration playbook: the standard, prioritized path every acquired company follows to run on Fever’s shared services. Assess each acquisition feature by feature, produce a keep / kill / merge plan, and shape integration decisions with engineering leads on APIs, data models and migration. Run partner and customer migrations end to end, coordinating BD, account management, operations and support. Be the bridge between acquired teams and Fever’s product and engineering org in the first 6–12 months, and report integration progress to leadership. About You Basic skills and qualifications Degree in Engineering, Computer Science or similar, 5+ years in product management (ideally platform or technical products), and professional English. Deep technical fluency: comforta",
-   "criteria": {}
-  },
-  {
-   "id": "4504214181",
-   "title": "Analista de Pricing y Rentabilidad",
-   "company": "Sabadell Consumer Finance",
-   "location": "Sant Cugat del Vallès, Catalonia, Spain",
-   "date": "2026-12-24",
-   "url": "https://www.linkedin.com/jobs/view/4504214181",
-   "first_seen": "2026-12-25T06:51:59+00:00",
-   "searches": [
-    "pricing@Spain [remote]",
-    "pricing@Barcelona, Catalonia, Spain",
-    "monetization@Barcelona, Catalonia, Spain",
-    "pricing@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "¿Qué estamos buscando? En Sabadell Consumer Finance buscamos un/a Analista de Pricing y Rentabilidad con una marcada orientación cuantitativa y analítica, cuya misión será transformar datos en decisiones de precios que permitan maximizar el crecimiento rentable de los negocios de Auto y Consumo. Buscamos una persona a la que le guste trabajar con datos, construir modelos, simular escenarios, identificar patrones y entender qué variables explican la rentabilidad de una operación, una tarifa o un acuerdo comercial. Hablemos del proyecto... ¿Qué valoramos de tu candidatura? La posición combina analítica, modelización financiera y visión de negocio. Buscamos especialmente perfiles con capacidad matemática y analítica, curiosidad por entender el negocio y capacidad para convertir el análisis cuantitativo en decisiones concretas. La posición tendrá un papel relevante dentro del equipo de Pricing de Sabadell Consumer Finance, trabajando con grandes volúmenes de información y colaborando de forma transversal con Negocio, Riesgos, Finanzas, Operaciones y Tecnología. Tus principales responsabilidades serán: Desarrollar y evolucionar modelos de pricing y rentabilidad, analizando las variables económicas que impactan en el margen y la rentabilidad de las operaciones de financiación. Realizar simulaciones y análisis de sensibilidad, evaluando el impacto de diferentes escenarios y decisiones comerciales sobre la rentabilidad, el volumen y el riesgo. Analizar y optimizar las estrategias de precios de Auto y Consumo, incluyendo tarifas, campañas comerciales, grandes cuentas y acuerdos específicos, considerando también el posicionamiento frente a la competencia. Analizar grandes volúmenes de datos e indicadores de rentabilidad, identificando patrones, desviaciones y oportunidades de mejora para facilitar la toma de decisiones. Realizar el seguimiento de tarifas, campañas y acuerdos comerciales, evaluando sus resultados, detectando desviaciones y proponiendo acciones de optimización. Desarrollar y automatizar herramientas de análisis, simulación y seguimiento, utilizando tecnologías como SAS, SQL, Python o Power BI, y mejorando la calidad y trazabilidad de los datos. Participar en la gestión integral de tarifas, desde su análisis y aprobación hasta su implantación y control, colaborando con las áreas de Negocio, Riesgos, Finanzas, Operaciones y Tecnología. ¿Qué valoramos de tu candidatura? Titulación universitaria en Matemáticas, Estadística, Física, Ingeniería, Ciencia de Datos, Economía, Finanzas, ADE o disciplinas con una fuerte componente cuantitativa. Especial interés por perfiles con una sólida capacidad matemática, estadística y analítica, aunque no procedan directamente del sector financiero. Experiencia o conocimientos en análisis de datos, modelización, pricing, optimización, análisis financiero, riesgos, rentabilidad o business analytics. Capacidad para trabajar con grandes volúmenes de información, identificar relaciones entre variables y convertirlas en conclusiones útiles para la toma de decisiones. Dominio avanzado de Excel y capacidad para construir modelos y simulaciones. Se valorará especialmente el conocimiento de SAS, SQL o Python para explotación, tratamiento y análisis de datos. Se valorará experiencia con herramientas de visualización como Power BI.",
-   "criteria": {}
-  },
-  {
-   "id": "4504212594",
-   "title": "Global Pricing & Market Access Manager",
-   "company": "ESTEVE",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-24",
-   "url": "https://www.linkedin.com/jobs/view/4504212594",
-   "first_seen": "2026-12-25T06:51:59+00:00",
-   "searches": [
-    "pricing@Spain [remote]",
-    "pricing@Barcelona, Catalonia, Spain"
-   ],
-   "remote": true,
-   "description": "Job description: Mission Contribute to the definition and implementation of ESTEVE’s global Market Access strategy to secure timely, equitable, and sustainable access for key products in priority markets. This role supports value strategy development, global pricing governance, and provides expert guidance to local affiliates for reimbursement and access optimization. Role 1. Value Strategy & Evidence Coordination Support the development of Global Value Dossiers (GVDs), payer value messages and health economic tools for strategic products. Collaborate with Medical Affairs and Clinical teams to align evidence generation plans with access needs. Contribute to the development of economic models and budget impact analyses to support HTA submissions. 2. Global Pricing & Governance Assist in the definition and tracking of global pricing corridors in coordination with Finance and local teams. Maintain and update pricing databases and monitor reference pricing dynamics. Support internal pricing governance processes, including preparation of materials for Pricing Committee. 3. Affiliate Engagement & Operational Support Act as a global point of contact for local Market Access teams, ensuring alignment on access strategy and tools. Provide guidance and support to affiliates during HTA submissions, payer negotiations and pricing applications. Contribute to launch readiness from an access perspective (e.g. stakeholder mapping, value training materials). 4. Monitoring & Insights Track global access trends and regulatory/payer developments to anticipate risks and opportunities. Conduct competitor benchmarking and identify best practices in access and reimbursement strategy. Contribute to internal communication and knowledge sharing on Market Access across the organization. Qualifications and professional experience: University degree in Life Sciences, Pharmacy, Health Economics or related field; postgraduate studies (MSc, MBA, MPH) are a plus. Minimum 4-5 years of experience in Market Access, Pricing, HEOR or related areas in the pharmaceutical industry. Experience in supporting product launches or HTA processes at country or global level. Other specialized knowledge Strong analytical and communication skills, with ability to translate complex evidence into payer-relevant messages. Solid understanding of international healthcare systems, HTA processes and pricing dynamics. Team-oriented, proactive, and able to work in a fast-paced, matrix environment. Fluent in English; knowledge of other languages is an asset. Languages Candidate should demonstrate to have very high level of English to work daily in an International environment.",
-   "criteria": {}
   },
   {
    "id": "4506198309",
@@ -9871,75 +10052,6 @@
    ]
   },
   {
-   "id": "4505940603",
-   "title": "Club Mnagaer",
-   "company": "Anytime Fitness Iberia",
-   "location": "Sabadell, Catalonia, Spain",
-   "date": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4505940603",
-   "first_seen": "2026-12-25T06:51:59+00:00",
-   "searches": [
-    "general manager@Spain",
-    "head of operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4503801883",
-   "title": "Store Manager Lego Bilbao",
-   "company": "PERCASSI",
-   "location": "Bilbao, Basque Country, Spain",
-   "date": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4503801883",
-   "first_seen": "2026-12-25T06:51:59+00:00",
-   "searches": [
-    "general manager@Spain"
-   ]
-  },
-  {
-   "id": "4502482279",
-   "title": "Product Manager, Safety",
-   "company": "Pillar",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4502482279",
-   "first_seen": "2026-12-25T06:51:59+00:00",
-   "searches": [
-    "product lead@Spain [remote]",
-    "product manager@Barcelona, Catalonia, Spain",
-    "head of product@Barcelona, Catalonia, Spain",
-    "head of product@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4482939909",
-   "title": "Pricing Capabilities Manager - (Hybrid)",
-   "company": "eDreams ODIGEO",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4482939909",
-   "first_seen": "2026-12-25T06:51:59+00:00",
-   "searches": [
-    "pricing@Spain [remote]",
-    "pricing@Barcelona, Catalonia, Spain",
-    "head of product@Barcelona, Catalonia, Spain"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4503828125",
-   "title": "Pricing Specialist",
-   "company": "Wallapop",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4503828125",
-   "first_seen": "2026-12-25T06:51:59+00:00",
-   "searches": [
-    "pricing@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
    "id": "4505907965",
    "title": "Product Lead – Strategy & Growth",
    "company": "Remolonas",
@@ -10667,7 +10779,9 @@
    "url": "https://www.linkedin.com/jobs/view/4486433288",
    "first_seen": "2026-12-26T10:40:17+00:00",
    "searches": [
-    "head of sales@European Union [remote]"
+    "head of sales@European Union [remote]",
+    "VP sales@Worldwide [remote]",
+    "head of GTM@European Union [remote]"
    ],
    "remote": true
   },
