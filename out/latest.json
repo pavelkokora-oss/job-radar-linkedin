@@ -1,18 +1,9 @@
 {
- "generated_utc": "2026-12-31T10:42:13+00:00",
+ "generated_utc": "2026-12-31T11:15:59+00:00",
  "jobage_days": 3,
  "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=revenue+operations&location=European+Union&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
- "searches_this_run": {
-  "general manager@Spain": 10,
-  "head of revenue operations@Spain": 10,
-  "country manager@Spain": 10,
-  "senior product manager@Spain [remote]": 20,
-  "head of product@Spain [remote]": 10,
-  "product lead@Spain [remote]": 10,
-  "pricing@Spain [remote]": 10,
-  "revenue operations@Spain": 10
- },
- "next_search": 15,
+ "searches_this_run": {},
+ "next_search": 16,
  "jobs": [
   {
    "id": "4507559518",
