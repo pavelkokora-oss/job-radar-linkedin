@@ -1,13 +1,9 @@
 {
- "generated_utc": "2026-12-31T06:40:16+00:00",
+ "generated_utc": "2026-12-31T08:42:52+00:00",
  "jobage_days": 3,
  "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=GTM+transformation&location=Spain&f_TPR=r259200&start=0; saved what was collected",
- "searches_this_run": {
-  "growth lead@Spain": 10,
-  "fintech product manager@Spain": 10,
-  "commercial excellence@Spain": 10
- },
- "next_search": 6,
+ "searches_this_run": {},
+ "next_search": 7,
  "jobs": [
   {
    "id": "4507559518",
