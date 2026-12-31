@@ -1,10 +1,26 @@
 {
- "generated_utc": "2026-12-31T00:30:58+00:00",
+ "generated_utc": "2026-12-31T06:40:16+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=business+unit+director&location=Spain&f_TPR=r259200&start=0; saved what was collected",
- "searches_this_run": {},
- "next_search": 3,
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=GTM+transformation&location=Spain&f_TPR=r259200&start=0; saved what was collected",
+ "searches_this_run": {
+  "growth lead@Spain": 10,
+  "fintech product manager@Spain": 10,
+  "commercial excellence@Spain": 10
+ },
+ "next_search": 6,
  "jobs": [
+  {
+   "id": "4507559518",
+   "title": "Customer Trade Analyst Regional Accounts",
+   "company": "Reckitt",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507559518",
+   "first_seen": "2026-12-31T06:40:16+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
   {
    "id": "4505352597",
    "title": "Director/a Comercial FMCG",
@@ -143,7 +159,8 @@
    "url": "https://www.linkedin.com/jobs/view/4487905741",
    "first_seen": "2026-12-30T10:40:18+00:00",
    "searches": [
-    "head of growth@Madrid, Community of Madrid, Spain"
+    "head of growth@Madrid, Community of Madrid, Spain",
+    "growth lead@Spain"
    ],
    "description": "About The Company At Smartness , we are building the future of hospitality tech. Our SaaS helps lodging providers boost revenues by 30%+ and get more direct bookings. We are the fastest-growing B2B SaaS in the industry, trusted by 4,000+ clients across 40+ countries , with billions of euros in bookings processed. Backed by top international investors and named one of Italy's Top 10 LinkedIn Startups, we are on a mission to scale globally. Want to grow with us? Let's go! About The Role We're looking for a Growth Marketing Manager to take ownership of our paid acquisition strategy, drive measurable business growth, and help Smartness scale across international markets. You'll join a lean, high-performing Marketing team of five people , where everyone takes ownership, moves fast, and contributes beyond their specific area of expertise. This isn't a role for someone who simply manages advertising campaigns. We're looking for someone who combines deep performance marketing expertise with a hands-on, entrepreneurial mindset, strong analytical skills, and a genuine passion for AI and experimentation. You'll manage a significant advertising budget of approximately €250,000 per month , with the goal of generating at least €400,000 in monthly ARR through paid acquisition . Your Main Responsibilities Will Include Performance marketing strategy: define and execute paid acquisition strategies aligned with Smartness' business objectives, focusing on lead generation, customer acquisition, and revenue growth across multiple markets. Paid campaign management & optimization: take full ownership of campaigns across Google Ads, Meta Ads, and other relevant platforms, continuously optimizing performance, conversion rates, and acquisition costs. Budget ownership & ROI optimization: manage significant monthly advertising investments, making data-driven decisions to maximize efficiency, profitability, and return on investment. Creative strategy & production: own the entire creative production process, from identifying and coordinating external creators and partners in Italy and the DACH region to collaborating with internal stakeholders and ensuring high-quality, on-time delivery. Continuous creative testing: drive a fast-paced creative experimentation process, ensuring weekly content refreshes to prevent audience fatigue, test new approaches, and continuously improve campaign performance. Analytics, tracking & reporting: monitor key performance indicators, analyze campaign data, and turn insights into concrete actions. You'll use tools such as Google Analytics, Google Tag Manager, and HubSpot to evaluate performance and identify opportunities for improvement. New acquisition channels & experimentation: proactively identify, propose, and test new acquisition strategies, channels, and approaches to accelerate growth. AI-powered initiatives & special projects: leverage AI tools, automation, and vibe coding to build solutions, improve processes, and take ownership of projects beyond traditional performance marketing, from identifying opportunities to execution and measurement. Cross-functional collaboration: work closely with Marketing, Sales, Customer Experience, and other teams to improve lead quality, conversion rates, customer acquisition, and overall business performance. What are we looking for? Strong performance marketing experience: you have at least 7 years of relevant experience in performance marketing, with a proven track record of managing and scaling paid acquisition campaigns. Experience managing significant budgets: you've already managed advertising budgets of approximately €250,000 per month for a single client or business, and you know how to allocate resources effectively to maximize results. Deep expertise in paid advertising: you have advanced, hands-on knowledge of Google Ads, Meta Ads, and other relevant acquisition platforms, and you know how to continuously improve campaign performance. Data-driven thinking: you're highly anal",
    "criteria": {}
@@ -745,7 +762,8 @@
    "url": "https://www.linkedin.com/jobs/view/4507355829",
    "first_seen": "2026-12-30T12:40:21+00:00",
    "searches": [
-    "head of growth@European Union [remote]"
+    "head of growth@European Union [remote]",
+    "growth lead@Spain"
    ],
    "remote": true
   },
@@ -1089,7 +1107,8 @@
    "url": "https://www.linkedin.com/jobs/view/4507397729",
    "first_seen": "2026-12-30T23:25:18+00:00",
    "searches": [
-    "commercial director@Spain"
+    "commercial director@Spain",
+    "commercial excellence@Spain"
    ]
   },
   {
@@ -1114,6 +1133,114 @@
    "first_seen": "2026-12-30T23:25:18+00:00",
    "searches": [
     "business unit director@Spain"
+   ]
+  },
+  {
+   "id": "4506534694",
+   "title": "Responsable Socis i Donants a Equitat.org 🎓",
+   "company": "Candee",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4506534694",
+   "first_seen": "2026-12-31T06:40:16+00:00",
+   "searches": [
+    "growth lead@Spain"
+   ]
+  },
+  {
+   "id": "4507387069",
+   "title": "Responsable Socis i Donants a Equitat.org 🎓",
+   "company": "Candee",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4507387069",
+   "first_seen": "2026-12-31T06:40:16+00:00",
+   "searches": [
+    "growth lead@Spain"
+   ]
+  },
+  {
+   "id": "4506583088",
+   "title": "Paid Lead Atlas",
+   "company": "Ucademy",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4506583088",
+   "first_seen": "2026-12-31T06:40:16+00:00",
+   "searches": [
+    "growth lead@Spain"
+   ]
+  },
+  {
+   "id": "4502927988",
+   "title": "Regional Marketing Manager",
+   "company": "Serrala",
+   "location": "Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4502927988",
+   "first_seen": "2026-12-31T06:40:16+00:00",
+   "searches": [
+    "growth lead@Spain"
+   ]
+  },
+  {
+   "id": "4507503429",
+   "title": "Product Manager - Application Ledger",
+   "company": "Ebury",
+   "location": "Málaga, Andalusia, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4507503429",
+   "first_seen": "2026-12-31T06:40:16+00:00",
+   "searches": [
+    "fintech product manager@Spain"
+   ]
+  },
+  {
+   "id": "4418841245",
+   "title": "Graduate Programme 2027: Product Owner (Technical)",
+   "company": "Revolut",
+   "location": "Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4418841245",
+   "first_seen": "2026-12-31T06:40:16+00:00",
+   "searches": [
+    "fintech product manager@Spain"
+   ]
+  },
+  {
+   "id": "4490148660",
+   "title": "EMEA Sales Force Effectiveness (SFE) Senior Business Partner (m/f/d)",
+   "company": "Thermo Fisher Scientific",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4490148660",
+   "first_seen": "2026-12-31T06:40:16+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4486949278",
+   "title": "Senior Commercial Insights & Analytics Manager",
+   "company": "Confidential Jobs",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4486949278",
+   "first_seen": "2026-12-31T06:40:16+00:00",
+   "searches": [
+    "commercial excellence@Spain"
+   ]
+  },
+  {
+   "id": "4507356859",
+   "title": "Product & Pricing Specialist Junior para Multinacional Automoción",
+   "company": "Crearte Consulting",
+   "location": "Community of Madrid, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4507356859",
+   "first_seen": "2026-12-31T06:40:16+00:00",
+   "searches": [
+    "commercial excellence@Spain"
    ]
   },
   {
@@ -2554,7 +2681,8 @@
     "senior product manager@Spain [remote]",
     "product manager@Barcelona, Catalonia, Spain",
     "pricing@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain"
+    "growth product manager@Barcelona, Catalonia, Spain",
+    "fintech product manager@Spain"
    ],
    "remote": true,
    "description": "Remote in EU, or hybrid in Barcelona, Palma, London, or Dublin. This is a product role where a good idea in the morning can be in the product by the evening. You’ll own Payments & Finance: the systems behind how we manage credit lines, financial exposure, risk, and complex payment requirements across our Stays business. You’ll run it as a full business and product domain . You’re accountable for the outcomes, economics, priorities, and product decisions. You’ll help define what success looks like, then decide with your team what to prioritise, what to test, what to build, and where to make trade-offs. The problem underneath is complex. We extend credit to clients, manage financial risk across growing transaction volumes, and handle different payment rules for different partners. How do you make all of that scalable, reliable, and commercially sustainable as the business grows? What Makes It Interesting For You You can move extremely fast. There’s very little red tape, teams make their own product decisions, and the culture is much closer to ask for forgiveness than wait for permission. If something makes sense, you can test it quickly instead of spending weeks getting alignment. You own the path to the outcome. You’ll agree what success looks like, then decide with your team how to get there. You get hard financial infrastructure problems. Credit exposure, risk, ledgers, and complex payment flows all need to work together as transaction volumes grow. You’ll help build Nuitee’s product organisation. We got to roughly €1B in booking value without a proper product org. Now we’re building one, and you’ll help shape it as we push toward €10B. Nuitée has grown 10x since 2022, was profitable before raising a $48M Series A led by Accel, and works with companies such as Revolut, Grab, Hopper, Priceline, and Sabre. The kind of problems you’ll work on How do we manage credit lines and financial exposure as transaction volumes grow, reducing risk without limiting business growth? How do we support complex client-specific payment requirements, including virtual cards, charging rules, and payment timing, without creating operational complexity? How do we make ledgers, financial workflows, and payment operations more scalable, reliable, and automated as the business grows? This role fits if you Have owned a product or business area end to end for several years and can show the outcomes you drove. Understand financial systems and payment flows, especially credit, ledgers, risk management, or financial exposure. Can work closely with Finance and Risk teams, understand complex financial processes, and turn them into product decisions. Are comfortable working closely with engineering on technically complex products. Have worked in a high-pressure environment where you were expected to drive the outcome yourself. Can balance commercial opportunities, customer requirements, and financial risk, and are willing to go deep into the underlying business mechanics. Fintech, payments, or credit experience matters more to us than travel experience. Nuitée moves quickly, has little process, and gives people a lot of room to make decisions. You’ll do well here if ambiguity does not slow you down, you like going deep into difficult problems, and you want to be accountable for what your product actually delivers. If this sounds like your kind of product role, we’d love to hear from you. You can apply with your LinkedIn profile or CV. The process is straightforward and typically takes 2–3 weeks. About Nuitée Nuitée is the API infrastructure powering travel, inside banks, AI assistants, airlines, loyalty programs and hotel brands. Nuitée Connect gives businesses one API for 2.9M properties, 600+ airlines and 200K+ experiences, built for apps and AI agents alike. Nuitée Cloud lets hotels reach new demand and control pricing, payments and operations in one platform. Founded in 2017, Nuitée has 300 colleagues across 25 countries and a mission to make travel distri",
@@ -3073,7 +3201,8 @@
    "searches": [
     "head of monetization@Spain [remote]",
     "head of growth@Spain [remote]",
-    "head of growth@Madrid, Community of Madrid, Spain"
+    "head of growth@Madrid, Community of Madrid, Spain",
+    "growth lead@Spain"
    ],
    "remote": true,
    "description": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500+ builder-approved integrations, we’re changing the way people bring systems together and scale ideas for impact. Since Our Founding In 2019, We’ve Grown Into a Diverse Team Of Over 450 - Working Across Europe And The US, Connected By a Shared Builder Spirit And With Our Centre Of Gravity In Berlin. Along The Way, We’ve Cultivated a community of more than 650,000 active developers and builders Earned 210K+ GitHub stars, making us one of the world’s Top 40 most popular projects Backed by top investors, from Sequoia’s first German seed to our SAP's recent strategic investment - bringing us to a $5.2bn valuation Built an awesome culture (check out our latest offsite) That’s the company we’ve built. Now we’d love to see what you can build. If you’re applying, try n8n out - whether you’re technical or not - and share a screenshot of your first workflow with us. The easiest place to start is here: app.n8n.cloud/register. We’re in a defining moment of an incredible journey. Come and build with us. 🌟 Your main goal will be to own and scale the end-to-end demand engine that turns our builder community and PLG motion into a high-performance pipeline engine for Mid-Market & Enterprise. To do so, you’ll design and lead acquisition, activation, and expansion programs across all channels, backed by strong analytics, experimentation, and cross-functional collaboration. PIPELINE CREATION & OWNERSHIP Drive pipeline creation targets across paid media, SEO, content, events, ABM, and partner/community co-marketing Define and manage full-funnel experiences from website/CRO to trial activation and enterprise nurture Build and run ABM programs for top accounts with AEs, SDRs, and SEs EXPERIMENTATION & FUNNEL OPTIMIZATION Run a high-cadence experimentation program on messaging, pricing, conversion flows, and more Improve PQL to MQA to SAL conversion through clear stage definitions and sales alignment Instrument lifecycle journeys with onboarding, trial nurturing, and PQL warming TEAM LEADERSHIP & OPERATING RHYTHM Act as a player-coach for a growing team of 2–4 FTEs and agencies, scaling to 6–8 in 12–18 months Set the operating cadence: weekly channel reviews, monthly pipeline councils, quarterly GTM planning Define hiring bar, regional coverage strategy, and role charters across demand functions TECH STACK & PERFORMANCE MANAGEMENT Own the demand tech stack (HubSpot/Marketo, Segment, Clearbit/6sense, enrichment/routing) in collaboration with RevOps Establish guardrails for CAC payback, shutoff rules, and ROI discipline Forecast and report on performance across ROI, velocity, coverage, and funnel health Requirements Must-haves 📊 B2B Demand Gen leadership: You’ve owned pipeline targets in high-growth B2B SaaS, ideally for 8–12+ years 🧹 Data and attribution fluency: You’re confident navigating multi-touch attribution, forecasting, and CAC payback optimization 📊 Natural Collaborator: You're the best friend of Sales, and see GTM as \"one team\" 🌍 ABM + funnel strategy: You’ve built and scaled ABM programs and CRO experiments targeting Enterprise 👥 Player-coach leadership: You’ve hired, developed, and led high-performing demand teams and agencies ⚖️ Technical audience empathy: You know how to speak credibly to DevOps, IT, and SecOps buyers Nice-to-haves 🤝 Community-led or open-source GTM: You’ve worked in fair-code, freemium, or open-source environments 📈 Partner co-marketing: You’ve run successful campaigns with marketplaces or tech ecosystems ⚙️ Modern martech experience: You’ve worked hands-on with HubSpot/Marketo, 6sense, product usage signals, and warehouse-native reporting 🏛️ Field & event GTM: You’ve built and executed events strategies that convert in E",
@@ -5462,49 +5591,52 @@
    ]
   },
   {
-   "id": "4504781168",
-   "title": "Director/a Ventas (telemarketing)",
-   "company": "HomeServe Iberia",
-   "location": "Pozuelo de Alarcón, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4504781168",
-   "first_seen": "2026-12-28T06:40:14+00:00",
+   "id": "4506237430",
+   "title": "Growth Marketing Manager",
+   "company": "Tech",
+   "location": "Málaga, Andalusia, Spain",
+   "date": "2026-12-29",
+   "url": "https://www.linkedin.com/jobs/view/4506237430",
+   "first_seen": "2026-12-31T06:40:16+00:00",
    "searches": [
-    "head of sales@Spain",
-    "sales director@Spain",
-    "head of sales@Madrid, Community of Madrid, Spain",
-    "head of growth@Madrid, Community of Madrid, Spain",
-    "commercial director@Spain",
-    "head of revenue operations@Spain"
-   ],
-   "description": "En HomeServe buscamos un/a Director/a de Ventas para dirigir nuestras plataformas de venta a distancia, internas y externas. Queremos a una persona con sólida trayectoria en telemarketing, que domine la gestión económica del canal y sepa llevarlo al siguiente nivel con IA, VoiceBots, analítica avanzada y nuevos canales de comercialización. ¿Cuáles serán tus funciones? Estrategia y operativa de ventas: Diseñar y optimizar la estrategia comercial combinando inbound, outbound, telemarketing y atención al cliente. Analizar el rendimiento de cada canal y redistribuir cargas y recursos según su eficacia. Coordinar los contact centers internos y externos, con protocolos y flujos por canal, campaña y objetivo. Impulsar la mejora continua de la eficiencia y la productividad comercial. Plataformas internas y externas: Dirigir las plataformas propias: dimensionamiento, organización, mandos intermedios y desarrollo de equipos. Seleccionar, contratar y gestionar call centers externos: licitaciones, contratos, modelos de retribución, SLAs y penalizaciones. Establecer el gobierno de proveedores: comités, auditorías de calidad, benchmarking y planes de mejora. Optimizar el mix interno/externo según coste, calidad y capacidad. Gestión económica y control: Elaborar el budget anual: ventas, ingresos, volumen de agentes y costes directos e indirectos. Construir el forecast mensual y semanal, con análisis de desviaciones y planes de acción. Controlar los costes directos (coste por hora, por venta y por contacto), la productividad y la ocupación. Definir y seguir los KPIs: conversión, ventas por hora, contactabilidad, calidad, churn y valor de vida del cliente. Diseñar los incentivos y variables de equipos internos y proveedores. Transformación e innovación: Incorporar IA al proceso de venta: VoiceBots y agentes conversacionales, IA generativa, agent assist, speech analytics y scoring predictivo de leads. Liderar pilotos de automatización, medir su impacto en conversión, coste y calidad, y escalar los que funcionen. Evolucionar la plataforma de contact center con IT, Data y proveedores: CCaaS, marcadores predictivos, CRM y omnicanalidad. Nuevos canales: Lanzar y desarrollar venta digital asistida, WhatsApp y mensajería, chat, venta híbrida, partners y alianzas (B2B2C), afiliación y marketplaces. Construir modelos omnicanal que conecten teléfono y digital en todo el ciclo de venta. ¿Qué necesitas? Titulación universitaria en ADE, Económicas, Ingeniería o similar. Al menos 8–10 años de experiencia en venta a distancia o telemarketing, 5 o más en dirección o gerencia comercial. Experiencia gestionando a la vez plataformas internas y call centers externos, con equipos de más de 100 agentes. Dominio de budget, forecast, costes directos y cuenta de resultados del canal. Experiencia negociando contratos con proveedores de contact center y diseñando modelos de retribución variable. Participación en proyectos de IA o automatización aplicados a la venta, con resultados medibles. Manejo avanzado de Excel y herramientas de BI (Power BI, Tableau o similares). Conocimiento de la normativa de venta a distancia y protección de datos. Se valorará: Experiencia en seguros, servicios para el hogar, utilities, telecomunicaciones o servicios financieros. Haber lanzado un canal de venta desde cero. Conocimiento de plataformas CCaaS (Genesys, Five9, NICE, Talkdesk) y CRM (Salesforce, Dynamics). Conocimiento de IA conversacional y generativa para contact center, y capacidad para evaluar proveedores. Formación en análisis de datos, tests A/B o metodologías ágiles. MBA, máster o programa de dirección general. Inglés avanzado. Buscamos una persona con orientación a resultados, liderazgo de equipos grandes, visión estratégica y de transformación, pensamiento analítico, capacidad de negociación e influencia, y agilidad para probar, medir y escalar. Qué ofrecemos: Un puesto clave en el comité de Operaciones y Ventas, con capacidad real de decisión y presupuesto para innovar. Con",
-   "criteria": {}
-  },
-  {
-   "id": "4506674562",
-   "title": "Market Development Manager - Data Centers for Europe, Motion Services division (location: Europe)",
-   "company": "ABB",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506674562",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "GTM@Madrid, Community of Madrid, Spain"
+    "growth lead@Spain"
    ]
   },
   {
-   "id": "4505545292",
-   "title": "Business Development Manager - Portable Power Systems",
-   "company": "EcoFlow",
+   "id": "4507085282",
+   "title": "Lifecycle Marketing Manager",
+   "company": "Pleo",
    "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505545292",
-   "first_seen": "2026-12-28T06:40:14+00:00",
+   "date": "2026-12-29",
+   "url": "https://www.linkedin.com/jobs/view/4507085282",
+   "first_seen": "2026-12-31T06:40:16+00:00",
    "searches": [
-    "GTM@Madrid, Community of Madrid, Spain"
-   ],
-   "description": "About our company Power a New World OUR VISION The world is at the intersection of major paradigm shifts toward renewable energy, electrification, and new energy. ‘Power a New World’ is a call to the future amid these changes. EcoFlow believes in an aspirational, eco-friendly, and technologically driven future that every individual can own. EcoFlow’s meaningfully innovative power solutions are designed to bring a positive impact on individuals, families and society at large. OUR MISSION To lead as a reliable and trusted energy companion for families and individuals around the world. We aim to empower our users with meaningful innovation, helping people across the world to live, dream, and explore without limits. How It All Started In 2017, a multidisciplinary team of engineers, with vast experience and expertise in the battery industry, formed EcoFlow. United in the belief that access to power is a fundamental human right, the group began developing solutions to relieve global populations from power insecurity. Today, as an eco-friendly energy solutions company, EcoFlow leads the way with industry- defining portable power stations, solar technology, the world’s first portable home battery with an expandable ecosystem and various smart devices. Who are we? We are a young, aspirational and diversified team with a global vision. We aim to empower EFers at the outset, to empower our users through our innovative products and services, and to eventually empower the whole ecosystem and the world. Embracing these ideals, we believe the possibilities of the future are endless as we move, promote, and evolve. We will work with a devoted, open, passionate, and brave mindset to create innovative and reliable products and services driven by clean energy. We do this in an effort to transcend limitations and explore the infinite possibilities in life for millions of families across the world, which will ultimately facilitate the fulfillment of our ecological responsibilities and commitment to the world’s sustainability. Each and every EFer's skills can be honed to perfection in the ocean of diversified opportunities and challenges in this process. We welcome and appreciate all EFers who are ambitious, pragmatic, and bold to deliver our goals as a team. Together, Let's Power a New World！ Your Challenges: Identify new business opportunities for sales of products and implement business development initiatives to expand sales channel, by analyzing industrial development, identifying prospects, and evaluating their position in the industry to define sales options for EcoFlow; Responsible for the organization and conduction of offline sales events , attending exhibitions, business forum, events at our customers' brick-and mortar in the states; Build and maintain solid and long-lasting client relationships by maintaining existing sales channels and developing new sales channels in local markets; Plan and deliver sales and marketing activities in order to capture business opportunities; Develop and implement strategies to increase the scale of EcoFlow's market share and complete the sales target; Proactively follow up with clients to learn their thoughts and provide feedback to the internal team to make sales strategy. Your profile includes: Bachelor's Degree holder or above; With 5 years' or above relevant experience in sales and business development, new energy(solar/battery/wind), power equipment tools, RV field experience a plus; Proven experience in dealing with customers in retail sales,distribution channels preferred; Self-motivated, team player with excellent communication, interpersonal and presentation skills; Business travel is required. Why EcoFlow: \"EcoFlow is among a number of tech startups that have a particular strength that can make them competitive on the global stage.\" ---- Bloomberg \"The EcoFlow BLADE represents a new generation of mowers that dispense with the need for an electronic fence.\" ---- The Wall Street Journal \"The prod",
-   "criteria": {}
+    "growth lead@Spain"
+   ]
+  },
+  {
+   "id": "4507069687",
+   "title": "Product Manager - Money Flows",
+   "company": "Ebury",
+   "location": "Valencia, Valencian Community, Spain",
+   "date": "2026-12-29",
+   "url": "https://www.linkedin.com/jobs/view/4507069687",
+   "first_seen": "2026-12-31T06:40:16+00:00",
+   "searches": [
+    "fintech product manager@Spain"
+   ]
+  },
+  {
+   "id": "4496397926",
+   "title": "Product Manager – LATAM PSP",
+   "company": "LaFinteca",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-29",
+   "url": "https://www.linkedin.com/jobs/view/4496397926",
+   "first_seen": "2026-12-31T06:40:16+00:00",
+   "searches": [
+    "fintech product manager@Spain"
+   ]
   },
   {
    "id": "4505559437",
@@ -10237,107 +10369,6 @@
    "remote": true
   },
   {
-   "id": "4480612161",
-   "title": "Director / Senior Director, Business Development - Enterprise, Europe (French Speaking)",
-   "company": "Biorce",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4480612161",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "sales director@Barcelona, Catalonia, Spain"
-   ],
-   "description": "About the company Biorce is a pioneering Healthtech company dedicated to revolutionizing drug development through the power of AI. We are passionate about accelerating medical advancements and improving patient outcomes. Our team comprises seasoned clinical research professionals, data scientists, and AI experts, working collaboratively to bridge the gap between cutting-edge technology and real-world clinical needs. With an unwavering commitment to revolutionize healthcare, we envision a world where all patients benefit from accelerated and cost-effective access to treatments. Biorce is poised to redefine the landscape of healthcare, shaping a future where innovation and accessibility converge for the betterment of humanity. About the role We are seeking a Senior Director of Business Development to join our Enterprise Sales team, with a focus on developing strategic relationships and driving revenue growth across major pharmaceutical, biotechnology, and CRO organizations. This is a senior individual contributor position responsible for managing complex enterprise sales cycles, securing high-value commercial agreements, and expanding Biorce's presence across European markets. The successful candidate will be fluent in French and English, have an established network within the life sciences industry, and demonstrate a strong track record of closing complex enterprise deals. The position is fully remote within Europe, with international travel as required. KEY RESPONSIBILITIES Own the full enterprise sales cycle, from prospecting and strategic account development through negotiation and contract execution. Identify, develop, and close high-value commercial opportunities with large pharmaceutical companies, biotechnology organizations, and CROs. Drive commercial expansion across French-speaking markets and broader European enterprise accounts. Build relationships with C-suite executives, clinical development leaders, R&D executives, and other senior stakeholders. Develop strategic account plans and manage complex, multi-stakeholder sales processes. Lead consultative discovery conversations and position Aika's AI capabilities against customer challenges and business objectives. Build and maintain a strong enterprise pipeline while consistently delivering against revenue targets. Negotiate complex commercial agreements and develop long-term strategic partnerships. Collaborate with product, scientific, marketing, and commercial teams to support enterprise opportunities. Represent Biorce at industry conferences, customer meetings, and executive engagements. Provide market intelligence, customer feedback, and competitive insights to support commercial strategy. REQUIREMENTS Extensive experience in enterprise business development, strategic sales, or commercial roles within the pharmaceutical, biotechnology, CRO, or life sciences technology industries. Proven track record of closing complex, high-value enterprise agreements. Existing relationships with senior decision-makers across major pharmaceutical, biotechnology, or CRO organizations. Strong understanding of clinical development, clinical operations, and the broader life sciences ecosystem. Experience navigating lengthy enterprise sales cycles involving multiple stakeholders and executive-level decision-makers. Demonstrated ability to independently generate pipeline, develop strategic accounts, and achieve revenue targets. Excellent commercial negotiation, presentation, and relationship management skills. Fluent French and English are mandatory. Must be based in Europe and comfortable working remotely. Willingness to travel internationally for customer meetings, conferences, and internal engagements. PREFERRED QUALIFICATIONS Experience selling eClinical technology, clinical trial software, AI-powered platforms, clinical data solutions, or enterprise SaaS. Established network within French pharmaceutical and biotechnology organizations. Experience selling innovative or emerging tech",
-   "criteria": {}
-  },
-  {
-   "id": "4506643480",
-   "title": "Responsable comercial",
-   "company": "IFC TEAM, S.L.",
-   "location": "Rubí, Catalonia, Spain",
-   "date": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4506643480",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "GTM@Barcelona, Catalonia, Spain"
-   ],
-   "description": "IFC TEAM es una ingeniería especializada en el desarrollo de soluciones avanzadas de automatización, robótica industrial e intralogística , diseñando y fabricando proyectos llave en mano para clientes nacionales e internacionales de sectores como automoción, farmacéutico, cosmética, alimentación y otros entornos industriales. Como parte de nuestro proceso de crecimiento y para reforzar nuestra estructura comercial, buscamos incorporar: 1 RESPONSABLE COMERCIAL – Automatización y Robótica Industrial Con dependencia directa de Gerencia, será responsable del desarrollo comercial de la compañía , la captación de nuevos clientes y oportunidades de negocio, la apertura de nuevos mercados y sectores, así como del desarrollo y consolidación de la cartera actual. Buscamos un perfil técnico-comercial , con experiencia en venta B2B de proyectos y soluciones de automatización industrial, capaz de comprender los procesos productivos del cliente, detectar oportunidades de mejora y trabajar conjuntamente con nuestro equipo técnico en la definición de soluciones. Funciones principales: · Prospección activa, captación de nuevos clientes y apertura de nuevos mercados/sectores . · Identificación y desarrollo de nuevas oportunidades de negocio. · Participación en la definición y ejecución del plan comercial de la compañía. · Visitas a clientes para, identificar necesidades y detectar oportunidades de automatización. · Coordinación con el Departamento Técnico para la definición de soluciones y elaboración de propuestas técnico-económicas. · Presentación, negociación y seguimiento de ofertas hasta su cierre. · Desarrollo y mantenimiento de relaciones comerciales a largo plazo con los clientes. · Seguimiento de los objetivos comerciales y del pipeline de oportunidades. · Velar por la satisfacción del cliente Se Requiere: · Formación técnica, preferentemente Ingeniería Industrial, Automatización, Mecatrónica, Electrónica o similar. · Experiencia mínima de 5 años en venta técnica B2B con conocimientos y experiencia en tecnología de soluciones de automatización, robótica, intralogística, bienes de equipo o proyectos industriales. · Capacidad para comprender procesos industriales e identificar necesidades y oportunidades de automatización. · Experiencia en elaboración, presentación y negociación de ofertas técnico-económicas, en colaboración con equipos de ingeniería. · Clara orientación a resultados, capacidad de negociación y vocación por el desarrollo de negocio. · Actitud proactiva, iniciativa y autonomía. · Alto nivel de inglés que permita una comunicación fluida, tanto oral como escrita. · Disponibilidad para viajar y visitar clientes. Se Valorará especialmente: · Conocimiento del tejido industrial y de los principales sectores objetivo de la compañía. · Red de contactos consolidada en el mercado industrial. · Experiencia previa en empresas de automatización, robótica, integración de sistemas, intralogística o fabricantes de tecnología industrial. · Se valorarán perfiles con otra formación que acrediten una sólida trayectoria comercial en automatización y tecnología industrial. Se Ofrece: · Incorporación a una ingeniería tecnológica en crecimiento , especializada en el desarrollo de proyectos de automatización y robótica de alto valor añadido. · Integración en un equipo técnico multidisciplinar con amplia experiencia en el desarrollo de soluciones llaves en mano. · Participación directa en el desarrollo comercial y en la estrategia de crecimiento de la compañía. · Formación continua en nuevas tecnologías y soluciones. · Proyecto profesional estable y con vocación de continuidad. · Retribución competitiva acorde con la experiencia y valía aportada, con componente variable vinculado a objetivos comerciales .",
-   "criteria": {}
-  },
-  {
-   "id": "4463877588",
-   "title": "Sales & Product Manager Food ES",
-   "company": "IMPAG Group",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4463877588",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "GTM@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Job Description IMPAG is a well-established international trading and service company headquartered in Zurich, with subsidiaries in Germany, France, Austria, Spain, and Poland. We combine market knowledge, technical expertise, and strong customer relationships to deliver high-quality solutions to the food, pharmaceutical, and personal care industries. To strengthen our Food Business Unit, we are looking for a Sales & Product Manager with a strong commercial mindset, a results-driven and business-development-oriented approach, the ability to identify market opportunities, and the skills to build long-lasting relationships with customers and suppliers. Work at IMPAG Use your market and industry knowledge to further develop our Food Business Unit and actively drive new business acquisition. Develop new customer relationships and establish new products to the Spanish food market (hunting activities) Independently manage our existing customer portfolio, leveraging your technical consulting expertise while strengthening long-term business relationships. Take commercial responsibility by calculating prices, preparing commercial offers, lead professional negotiations with customers and suppliers, and manage the entire project process. Develop and expand our Food portfolio by contributing strategic product management initiatives. Analyze markets, identify trends at an early stage, and translate insights into growth and positioning opportunities. Collaborate on international projects across different countries and actively contribute to the company’s global development. Take responsibility for the annual sales budget and actively contribute to revenue growth. Visit customers and suppliers at their facilities, demonstrating willingness to travel. Prepare reports on key customers and suppliers, ensuring transparency and continuous improvement of commercial activities. Benefits At IMPAG We offer a diverse and challenging position within a motivated and dynamic team. You will work in an international environment connected to all IMPAG Group companies. You will be part of an open corporate culture with room to make your own personal impact. You will benefit from a modern work environment, flexible working hours, and the possibility to work remotely. You will have access to professional and personal development opportunities, as well as attractive additional benefits. Excellent opportunities for career and personal growth, together with a competitive benefits package. Job Requirements University degree in a scientific or technical discipline. Strong negotiation skills and a minimum of 5 years of sales experience within the ingredients distribution industry. Previous experience in the savoury segment, particularly in meat, fish, ready meals and sauces, will be highly valued. Entrepreneurial mindset and strong business development orientation, with the ability to identify, generate and convert new commercial opportunities into sustainable growth. Proven experience in managing and developing strategic accounts, building long-term value for customers and suppliers. Willingness to travel on a regular basis. Excellent communication and influencing skills, with a confident professional presence and the ability to build trust and credibility. Ability to work effectively across functions and manage complex business opportunities in an international environment. Professional proficiency in both Spanish and English, written and spoken. Experience working with ERP systems and Microsoft Office applications.",
-   "criteria": {}
-  },
-  {
-   "id": "4504737358",
-   "title": "Senior Business Development Manager",
-   "company": "CETRA BASE",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4504737358",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "GTM@Madrid, Community of Madrid, Spain",
-    "sales strategy@Spain"
-   ],
-   "description": "Cetra Base is an engineering company specialised in Aerospace and Cybersecurity, providing professional Ground Segment Services and Robust & Secure GNSS Solutions to major European space organisations and industry players. This is an exciting opportunity for an experienced Business Development professional to join a growing engineering company with a strong track record in the European space sector, supporting its expansion and developing new business opportunities across the aerospace, space and defence markets. Working closely with the Managing Director, the successful candidate will play a key role in defining and implementing CETRA BASE's business development strategy, building strategic relationships and identifying new opportunities to support the company's continued growth. The position is based in Madrid, Spain. Tasks and Responsibilities Define and implement the company's Business Development strategy in the European aerospace, space and defence markets. Identify, develop and secure new business opportunities, with a particular focus on the European space sector. Build and maintain strong relationships with key stakeholders, including major aerospace companies, system integrators, space agencies and institutional customers. Develop and manage strategic accounts, identifying opportunities for collaboration, partnerships and subcontracting. Identify relevant programmes, tenders and procurement opportunities, particularly within the European institutional space ecosystem (EUSPA, ESA, European Commission, etc.). Lead commercial activities, from initial customer engagement and opportunity qualification to proposal development, negotiation and contract award. Represent Cetra Base at industry events, conferences and business meetings. Monitor market developments, competitors and emerging business opportunities, providing recommendations to the company's management. Work closely with technical teams to translate Cetra Base's engineering capabilities into competitive commercial proposals. Establish and maintain a structured sales pipeline, monitoring business development activities and commercial performance. Contribute to the company's long-term growth strategy and market positioning. Essential qualifications and experience University degree in Engineering, Business Administration, Economics or a related field. At least 10 years of professional experience in Business Development, Sales or Key Account Management within the aerospace, space or defence sectors. Strong knowledge of the European space industry and its main stakeholders, including major system integrators, satellite operators, space agencies and institutional organisations. Established professional network and proven ability to develop business relationships with key players in the European space ecosystem. Experience identifying and developing business opportunities within European institutional programmes and procurement frameworks (EUSPA, ESA, European Commission, etc.). Proven track record in developing new business, managing strategic accounts and securing commercial agreements. Good understanding of the aerospace and space value chain, particularly Ground Segment systems and services, GNSS and/or cybersecurity. Experience working with large industrial companies, prime contractors and subcontractors. Strong negotiation, communication and interpersonal skills. Strategic mindset combined with a hands-on and results-oriented approach. Ability to work autonomously and take ownership of business development activities. Excellent command of English. Benefits The successful candidate will be offered a permanent contract and a very competitive salary package, according to his/her skills and experience. Competitive fixed salary plus performance-based variable compensation. Flexible working arrangements. Health insurance. Opportunity to play a key role in the growth and strategic development of a specialised engineering company. Direct involvement in strategic decisions",
-   "criteria": {}
-  },
-  {
-   "id": "4504737459",
-   "title": "Solutions Engineer",
-   "company": "Zynap",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4504737459",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4505527569",
-   "title": "Sr. Deal Desk Lead",
-   "company": "Biorce",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4505527569",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "sales operations@Spain",
-    "pricing@Madrid, Community of Madrid, Spain",
-    "revenue operations@Madrid, Community of Madrid, Spain",
-    "pricing@Spain [remote]",
-    "revenue operations@Spain",
-    "commercial operations@Spain"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4490766395",
-   "title": "Regional Sales Manager - EMEA",
-   "company": "Lighthouse",
-   "location": "Greater Valencia Metropolitan Area",
-   "date": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4490766395",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "sales strategy@Spain"
-   ],
-   "description": "Our Mission: Why Lighthouse? At Lighthouse, we’re on a mission to revolutionize commercial strategy as hospitality’s most powerful AI platform. We take the world's largest hotel data network and transform it into real-time intelligence that drives action. We don't just deliver insights; we empower businesses to make decisions that move revenue. With $370M in Series C funding and over $100M in ARR, we are scaling at lightspeed. Our 850+ teammates across 35 countries aren't just building software—they are leveraging cutting-edge AI to help hoteliers be the first to act. Tens of thousands of hotels across 185 countries trust Lighthouse to execute their commercial strategy, including every one of the top 15 global chains and thousands of independent hotels that consistently outperform their markets. With Lighthouse AI, the intelligence gets deeper. Decisions get smarter. Actions get faster. We help hoteliers be first to act. Lighthouse Values: Our guiding light We are Lumineers . Our shared values keep us on a collaborative path fostering a cultural and customer centric environment Pursuit of greatness: We’re innovators who care deeply about our customers’ success. Our team brings their best work, stays curious, and delivers excellence through attention to detail Meaningful work matters: We make every moment count by knowing what to deliver, why it matters, and how it drives Lighthouse forward Elevate each other: We don’t just work together - we grow together. What unites us is understanding each other as people and working toward shared goals We’re more than just a workplace – we’re a community. Collaborative, fun, and deeply committed, we work hard together to revolutionize the hospitality sector. Are you ready to join us and shine brighter in the industry’s most exciting rocket-ship? 🚀 Job Details 💼 Revenue Team 📍 Barcelona, Spain 🕜 Full-Time/Hybrid or Remote 📑 Applicable collective agreement: Convenio colectivo de empresas de consultoría y estudios de mercado y de la opinión pública (agreement code 99001355011983) 💰 Base Salary: €69.724–€83.669 + uncapped commission (65/35 split) What You Will Do You'll lead our sales teams across most important hospitality markets and you'll be accountable for one thing above all: a team that hits its ARR quota, quarter after quarter. This is a hands-on leadership role with a big regional remit. You'll set the strategy, build the plans, inspect the pipeline, step into the deals that matter, and coach your reps until quota is the floor, not the ceiling. What makes this different: you won't run it on gut feel. Lighthouse is deploying an agent AI infrastructure (Enablement, Pre-Sales, and Coaching agents) alongside a modern revenue stack. AI handles the prep, the inspection, and the pattern recognition, so you can spend your time where it counts: coaching, deal strategy, and building teams that win. Where you will have impact Own the team’s number. Set targets, build short- and long-term growth plans with every rep, and make sure each one knows exactly what success looks like and where they stand against it. Run a forecast people can trust. Lead weekly forecast calls that deliver accurate monthly and quarterly numbers. Call it straight, flag risk early, and keep surprises off the table. Show up in the deals that matter. Work side by side with your reps on deal execution and coach them to run MEDDPICC with discipline: qualify hard, and move deals forward on proof, not hope. Bring your market knowledge and product expertise to demos and calls with partners and prospects, and help get key opportunities over the line. Make pipeline a habit. Make sure every rep understands how much funnel it takes to sustain success, and drive demand creation activities with them. Partner with field and corporate marketing to get the most out of the lead funnel. Enable your team with AI. We build the AI tooling; you make it count. Our Enablement, Pre-Sales, and Coaching agents are ready to use, and you'll drive adopt",
-   "criteria": {}
-  },
-  {
    "id": "4475430285",
    "title": "Head of Sales - Bauzulieferindustrie",
    "company": "look4U Consulenza Risorse Umane",
@@ -11213,58 +11244,6 @@
    "remote": true
   },
   {
-   "id": "4503370388",
-   "title": "Director, Business Development – IQVIA Safety & Regulatory Clinical Services",
-   "company": "IQVIA",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-26",
-   "url": "https://www.linkedin.com/jobs/view/4503370388",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "sales director@Spain",
-    "commercial director@Spain"
-   ],
-   "description": "Join us on our exciting journey! IQVIA™ is The Human Data Science Company™, focused on using data and science to help healthcare clients find better solutions for their patients. Formed through the merger of IMS Health and Quintiles, IQVIA offers a broad range of solutions that harness advances in healthcare information, technology, analytics, and human ingenuity to drive healthcare forward. Director, Business Development – IQVIA Safety & Regulatory Clinical Services At IQVIA, our Safety & Regulatory Clinical Services team supports pharmaceutical, biotechnology, and medical technology companies in navigating increasingly complex regulatory requirements and ensuring patient safety throughout the product lifecycle. Combining deep scientific expertise, global capabilities, and innovative technology solutions, we help our clients optimize their Regulatory Affairs and Pharmacovigilance operations, improve efficiency, and maintain compliance in an evolving regulatory environment. As Director, Business Development, you will play a pivotal role in expanding our market presence, developing strategic client relationships, and identifying new business opportunities across our Regulatory Affairs, Pharmacovigilance, and Safety Services portfolio. This is a highly strategic, client-facing role requiring a strong commercial mindset, industry expertise, and the ability to navigate complex sales cycles. Responsibilities Drive Business Growth & Sales Strategy Develop and execute a comprehensive business development strategy to achieve revenue targets across assigned accounts and territories. Proactively identify, qualify, and pursue new business opportunities within pharmaceutical, biotechnology, and life sciences organizations. Lead complex, high-value sales opportunities, from initial engagement and solution positioning through negotiation and contract signature. Build and maintain a strong pipeline of opportunities, ensuring accurate forecasting and effective territory planning. Identify opportunities to expand existing client relationships and introduce additional IQVIA capabilities. Build Strategic Client Relationships Establish and strengthen relationships with senior decisionmakers across Regulatory Affairs, Pharmacovigilance, Drug Safety, Procurement, and related functions. Develop a deep understanding of clients' business challenges, strategic priorities, and evolving regulatory requirements. Position IQVIA as a trusted strategic partner by delivering consultative, value-driven solutions. Manage key account relationships independently and in collaboration with global and regional sales teams. Collaborate & Deliver Client Solutions Work closely with internal subject matter experts, operational teams, and solution specialists to develop tailored client proposals. Partner with RFP, Pricing, Contracts, and Legal teams throughout the sales process. Leverage IQVIA's global expertise, technology, and service capabilities to differentiate our offering in a competitive marketplace. Stay informed about market developments, emerging technologies, regulatory trends, and competitive dynamics to identify new growth opportunities. Requirements Experience & Industry Knowledge 10+ years of experience in Business Development, Sales, or a related commercial role within the pharmaceutical, biotechnology, CRO, or broader life sciences industry. Proven experience selling Regulatory Affairs, Pharmacovigilance, Drug Safety services, or related consulting solutions. Strong understanding of Regulatory Affairs and Pharmacovigilance processes across both pre-marketing and post-marketing stages of the product lifecycle. Familiarity with regulatory and safety technologies, industry requirements, and evolving market trends. Demonstrated success in developing new business, managing complex sales cycles, and achieving revenue targets. Established relationships with decisionmakers across pharmaceutical and biotechnology organizations would be a strong advantage. Commer",
-   "criteria": {}
-  },
-  {
-   "id": "4498577442",
-   "title": "Regional On Trade Manager, Area 4 & AMM know",
-   "company": "Diageo",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-26",
-   "url": "https://www.linkedin.com/jobs/view/4498577442",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "head of sales@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4481664399",
-   "title": "Marketing & Trade Marketing Trainee - Mass Market",
-   "company": "Revlon",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-26",
-   "url": "https://www.linkedin.com/jobs/view/4481664399",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "GTM@Barcelona, Catalonia, Spain",
-    "sales enablement@Spain"
-   ]
-  },
-  {
-   "id": "4480493576",
-   "title": "Associate Director, Strategic Business Development – IQVIA Language Solutions",
-   "company": "IQVIA",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-26",
-   "url": "https://www.linkedin.com/jobs/view/4480493576",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "GTM@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
    "id": "4497541274",
    "title": "VP, Judi Care Sales",
    "company": "Judi Health",
@@ -11485,90 +11464,6 @@
     "GTM operations@European Union [remote]"
    ],
    "remote": true
-  },
-  {
-   "id": "4497092654",
-   "title": "Sales Director - Spain",
-   "company": "Solace",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-25",
-   "url": "https://www.linkedin.com/jobs/view/4497092654",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "sales director@Spain"
-   ]
-  },
-  {
-   "id": "4488518006",
-   "title": "Client Director, Sponsorship Sales (English Speaker)",
-   "company": "Fever",
-   "location": "Spain",
-   "date": "2026-12-25",
-   "url": "https://www.linkedin.com/jobs/view/4488518006",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "sales director@Spain"
-   ]
-  },
-  {
-   "id": "4504216506",
-   "title": "Sales & Business Development Manager (Remote)",
-   "company": "StartupBlink",
-   "location": "Spain",
-   "date": "2026-12-25",
-   "url": "https://www.linkedin.com/jobs/view/4504216506",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "head of sales@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4469690338",
-   "title": "Field Sales Account Executive - South Europe, Fusion Overlay",
-   "company": "Autodesk",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-25",
-   "url": "https://www.linkedin.com/jobs/view/4469690338",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "GTM@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4497380714",
-   "title": "Automation Sales Specialist",
-   "company": "Red Hat",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-25",
-   "url": "https://www.linkedin.com/jobs/view/4497380714",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "GTM@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4479443121",
-   "title": "Training and Education Manager Southern European Hub",
-   "company": "ClearCorrect",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-25",
-   "url": "https://www.linkedin.com/jobs/view/4479443121",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "sales enablement@Spain"
-   ]
-  },
-  {
-   "id": "4498215126",
-   "title": "Business Operations Support",
-   "company": "Arrow Electronics",
-   "location": "Córdoba, Andalusia, Spain",
-   "date": "2026-12-25",
-   "url": "https://www.linkedin.com/jobs/view/4498215126",
-   "first_seen": "2026-12-28T06:40:14+00:00",
-   "searches": [
-    "sales operations@Spain"
-   ]
   },
   {
    "id": "4474324993",
