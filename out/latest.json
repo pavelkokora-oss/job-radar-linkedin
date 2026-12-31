@@ -1,12 +1,9 @@
 {
- "generated_utc": "2026-12-31T14:46:29+00:00",
+ "generated_utc": "2026-12-31T16:15:10+00:00",
  "jobage_days": 3,
  "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=GTM+operations&location=Spain&f_TPR=r259200&start=0; saved what was collected",
- "searches_this_run": {
-  "sales operations@Worldwide [remote]": 10,
-  "sales enablement@European Union [remote]": 10
- },
- "next_search": 19,
+ "searches_this_run": {},
+ "next_search": 20,
  "jobs": [
   {
    "id": "4507559518",
