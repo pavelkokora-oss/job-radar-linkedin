@@ -1,13 +1,11 @@
 {
- "generated_utc": "2027-01-01T12:49:41+00:00",
+ "generated_utc": "2027-01-01T14:45:49+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=head+of+growth&location=Barcelona%2C+Catalonia%2C+Spain&f_TPR=r259200&start=0; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=general+manager&location=Barcelona%2C+Catalonia%2C+Spain&f_TPR=r259200&start=0; saved what was collected",
  "searches_this_run": {
-  "head of operations@Barcelona, Catalonia, Spain": 10,
-  "head of product@Barcelona, Catalonia, Spain": 10,
-  "head of sales@Barcelona, Catalonia, Spain": 10
+  "head of growth@Barcelona, Catalonia, Spain": 10
  },
- "next_search": 35,
+ "next_search": 36,
  "jobs": [
   {
    "id": "4505778958",
@@ -57,6 +55,42 @@
    "first_seen": "2027-01-01T11:26:47+00:00",
    "searches": [
     "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4500120667",
+   "title": "President of B2B – EMEA & APAC",
+   "company": "VTEX",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4500120667",
+   "first_seen": "2027-01-01T14:45:49+00:00",
+   "searches": [
+    "head of growth@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4505776976",
+   "title": "Director/Head of Global SEO",
+   "company": "Factorial",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4505776976",
+   "first_seen": "2027-01-01T14:45:49+00:00",
+   "searches": [
+    "head of growth@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4505798139",
+   "title": "Performance Marketing Manager French Market",
+   "company": "Factorial",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4505798139",
+   "first_seen": "2027-01-01T14:45:49+00:00",
+   "searches": [
+    "head of growth@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -139,7 +173,8 @@
     "head of monetization@Spain [remote]",
     "head of growth@Spain [remote]",
     "strategy and operations@Barcelona, Catalonia, Spain",
-    "head of product@Barcelona, Catalonia, Spain"
+    "head of product@Barcelona, Catalonia, Spain",
+    "head of growth@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -716,6 +751,30 @@
    "first_seen": "2027-01-01T12:49:41+00:00",
    "searches": [
     "head of sales@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4391149594",
+   "title": "Demand Generation Manager",
+   "company": "Payhawk",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4391149594",
+   "first_seen": "2027-01-01T14:45:49+00:00",
+   "searches": [
+    "head of growth@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4500453975",
+   "title": "Residential Marketing Manager",
+   "company": "Savills España",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4500453975",
+   "first_seen": "2027-01-01T14:45:49+00:00",
+   "searches": [
+    "head of growth@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -1473,7 +1532,8 @@
     "head of growth@European Union [remote]",
     "growth lead@Spain",
     "head of growth@Spain [remote]",
-    "founding team@Spain [remote]"
+    "founding team@Spain [remote]",
+    "head of growth@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -1874,7 +1934,8 @@
    "url": "https://www.linkedin.com/jobs/view/4506534694",
    "first_seen": "2026-12-31T06:40:16+00:00",
    "searches": [
-    "growth lead@Spain"
+    "growth lead@Spain",
+    "head of growth@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -2697,435 +2758,16 @@
    ]
   },
   {
-   "id": "4497401802",
-   "title": "Product Activation Manager",
-   "company": "VOIS",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4497401802",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "GTM transformation@Spain",
-    "GTM operations@Spain",
-    "GTM operations@European Union [remote]",
-    "launch manager@Spain [remote]",
-    "GTM@Madrid, Community of Madrid, Spain"
-   ],
-   "description": "Who We Are VOIS (Vodafone Intelligent Solutions) is a strategic arm of Vodafone Group Plc, creating value for customers by delivering intelligent solutions through Talent, Technology & Transformation. As the largest shared services organisation in the global telco industry with 30,000 FTE, our portfolio of next-generation solutions and services are designed in partnership with customers across Vodafone Group, local markets, and partner markets to simplify and drive growth. With our strategic partner Accenture, we work alongside our Vodafone customers, other Telco and tech companies to drive transformation, meet the challenges of our industry and ensure we stay relevant and resilient. This partnership is a unique, industry-first model which brings together the best of in-house and 3rd party capability. We work with customers across 28 countries from 10 VOIS locations: Albania, Egypt, Hungary, India, Romania, Spain, Turkey, UK, Germany, Ireland, and with a network of teams in Czech Republic, Italy, Greece, and Portugal. #VOIS #BeUnrivalled #CreateTheFuture About This Role We are seeking a proactive and structured Product Activation professional to support cross-portfolio activation programmes aligned with Vodafone Business priorities. Working within Product Enablement, you will help translate strategic objectives into practical deliverables by coordinating workstreams, maintaining delivery plans, producing activation materials and supporting market readiness. You will collaborate with Group teams, operating companies, Sales, Marketing, Commercial, Finance, Product and Partnership teams. This role is suited to someone with strong organisational skills, attention to detail and an interest in go-to-market execution, digital transformation and cross-functional programme delivery. What You’ll Do Support the delivery of cross-portfolio activation programmes aligned with Vodafone Business priorities Coordinate defined workstreams, ensuring that activities, owners, deadlines and dependencies are clearly documented and tracked Maintain programme documentation, including delivery plans, status reports, stakeholder trackers and action logs Prepare and consolidate activation playbooks, market-readiness packs, sales-enablement materials and programme communications Gather feedback from operating companies, monitor readiness and help resolve or escalate delivery issues Coordinate meetings and governance forums, documenting decisions, actions, owners and next steps Monitor progress against agreed milestones and highlight risks, delays, gaps and dependencies Produce dashboards, concise summaries and data-informed updates for programme governance and leadership reporting Track market adoption, feedback and delivery progress Capture lessons learned and recommend practical improvements to tools, templates, activation assets and ways of working Who You Are You have experience in product activation, go-to-market execution, project coordination, programme support, sales enablement or commercial operations in a business-to-business environment You understand commercial, sales, marketing or product-delivery processes You can organise plans, actions, deadlines and multiple concurrent workstreams You work effectively across functions, markets and stakeholder groups within a matrix organisation You communicate clearly and can turn complex information into structured, accessible updates You demonstrate attention to detail and confidence when working with data, trackers, dashboards and reporting materials You take ownership of actions, anticipate potential issues and escalate appropriately You have an interest in telecommunications, ICT, digital transformation, managed services, cloud, security or partner-led go-to-market models You hold a degree, or have equivalent experience, in business, marketing, technology, commercial management or a related discipline Not a perfect fit? Concerned you may not meet every requirement? Vodafone is committed to creating a",
-   "criteria": {},
-   "remote": true
-  },
-  {
-   "id": "4498635944",
-   "title": "Product Marketing Manager (Retail)",
-   "company": "Revolut",
-   "location": "Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4498635944",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "GTM transformation@Spain",
-    "launch manager@Spain [remote]",
-    "GTM@Madrid, Community of Madrid, Spain"
-   ],
-   "description": "About Revolut People deserve more from their money. More visibility, more control, and more freedom. Since 2015, Revolut has been on a mission to deliver just that. Our powerhouse of products — including spending, saving, investing, exchanging, travelling, and more — help our 85+ million customers get more from their money every day. As we continue our lightning-fast growth,‌ 2 things are essential to our success: our people and our culture. In recognition of our outstanding employee experience, we've been certified as a Great Place to Work™. So far, we have 15,000+ people working around the world, from our offices and remotely, to help us achieve our mission. And we're looking for more brilliant people. People who love building great products, redefining success, and turning the complexity of a chaotic world into the simplicity of a beautiful solution. About The Role Marketing at Revolut is all about clarity, creativity, and commercial impact. Our Growth team turns bold ideas into campaigns that connect with millions. We work across channels and teams to build a brand that earns attention and drives results, shaping how people see, understand, and engage with our products. We’re looking for a motivated Senior Product Marketing Manager to elevate our core financial features, establish Revolut as the main account for millions globally, and communicate our value while building customer trust and value. Up to shape what's next in finance? Let's get in touch. What You'll Be Doing Understanding customer needs and how our core financial features function globally Leveraging feedback loops and trends to extract data-driven, actionable insights that inform product marketing strategy Creating and owning the product marketing strategy across channels Designing impactful, data-driven quarterly roadmaps to forecast, prioritise, and deliver creative projects that increase usage of Revolut as a main account Leading the development and execution of effective launch strategies Crafting value propositions, formulating clear messaging, briefing creatives, and orchestrating launches across marketing channels and geographies Developing solid cross-functional relationships in a fast-paced environment to effectively bring new products and campaigns to market What You'll Need 7+ years experience in B2C product, brand, or consumer marketing in a fast-paced environment (preferably in a hyper-growth tech company) A passion for Revolut’s features Knowledge of markets and the competitive landscape in fintech or the payments industry Experience setting strategic direction and project managing complex, go-to-market campaigns that require input from cross-functional teams To have been recognised for generating highly original ideas The ability to set the standard for creative excellence while maintaining brand integrity A solid track record in consumer marketing and understanding of channels, including in-product, digital, PR, and offline activations Excellent communication and interpersonal skills with the ability to talk to anyone and work in a high-performing environment An exceptional eye for detail and quality Building a global financial super app isn’t enough. Our Revoluters are a priority, and that’s why in 2021 we launched our inaugural D&I Framework, designed to help us thrive and grow everyday. We're not just doing this because it's the right thing to do. We’re doing it because we know that seeking out diverse talent and creating an inclusive workplace is the way to create exceptional, innovative products and services for our customers. That’s why we encourage applications from people with diverse backgrounds and experiences to join this multicultural, hard-working team. Important notice for candidates: Job scams are on the rise. Please keep these guidelines in mind when applying for any open roles. Only apply through official Revolut channels. We don’t use any third-party services or platforms for our recruitment. Always double-check the emails y",
-   "criteria": {},
-   "remote": true
-  },
-  {
-   "id": "4507043594",
-   "title": "Senior Product Manager, Payments & Finance",
-   "company": "Nuitée",
+   "id": "4505367428",
+   "title": "HEAD OF MARKETING (B2B)",
+   "company": "Michael Page",
    "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507043594",
-   "first_seen": "2026-12-29T14:40:27+00:00",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4505367428",
+   "first_seen": "2027-01-01T14:45:49+00:00",
    "searches": [
-    "senior product manager@Spain [remote]",
-    "product manager@Barcelona, Catalonia, Spain",
-    "pricing@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain",
-    "fintech product manager@Spain"
-   ],
-   "remote": true,
-   "description": "Remote in EU, or hybrid in Barcelona, Palma, London, or Dublin. This is a product role where a good idea in the morning can be in the product by the evening. You’ll own Payments & Finance: the systems behind how we manage credit lines, financial exposure, risk, and complex payment requirements across our Stays business. You’ll run it as a full business and product domain . You’re accountable for the outcomes, economics, priorities, and product decisions. You’ll help define what success looks like, then decide with your team what to prioritise, what to test, what to build, and where to make trade-offs. The problem underneath is complex. We extend credit to clients, manage financial risk across growing transaction volumes, and handle different payment rules for different partners. How do you make all of that scalable, reliable, and commercially sustainable as the business grows? What Makes It Interesting For You You can move extremely fast. There’s very little red tape, teams make their own product decisions, and the culture is much closer to ask for forgiveness than wait for permission. If something makes sense, you can test it quickly instead of spending weeks getting alignment. You own the path to the outcome. You’ll agree what success looks like, then decide with your team how to get there. You get hard financial infrastructure problems. Credit exposure, risk, ledgers, and complex payment flows all need to work together as transaction volumes grow. You’ll help build Nuitee’s product organisation. We got to roughly €1B in booking value without a proper product org. Now we’re building one, and you’ll help shape it as we push toward €10B. Nuitée has grown 10x since 2022, was profitable before raising a $48M Series A led by Accel, and works with companies such as Revolut, Grab, Hopper, Priceline, and Sabre. The kind of problems you’ll work on How do we manage credit lines and financial exposure as transaction volumes grow, reducing risk without limiting business growth? How do we support complex client-specific payment requirements, including virtual cards, charging rules, and payment timing, without creating operational complexity? How do we make ledgers, financial workflows, and payment operations more scalable, reliable, and automated as the business grows? This role fits if you Have owned a product or business area end to end for several years and can show the outcomes you drove. Understand financial systems and payment flows, especially credit, ledgers, risk management, or financial exposure. Can work closely with Finance and Risk teams, understand complex financial processes, and turn them into product decisions. Are comfortable working closely with engineering on technically complex products. Have worked in a high-pressure environment where you were expected to drive the outcome yourself. Can balance commercial opportunities, customer requirements, and financial risk, and are willing to go deep into the underlying business mechanics. Fintech, payments, or credit experience matters more to us than travel experience. Nuitée moves quickly, has little process, and gives people a lot of room to make decisions. You’ll do well here if ambiguity does not slow you down, you like going deep into difficult problems, and you want to be accountable for what your product actually delivers. If this sounds like your kind of product role, we’d love to hear from you. You can apply with your LinkedIn profile or CV. The process is straightforward and typically takes 2–3 weeks. About Nuitée Nuitée is the API infrastructure powering travel, inside banks, AI assistants, airlines, loyalty programs and hotel brands. Nuitée Connect gives businesses one API for 2.9M properties, 600+ airlines and 200K+ experiences, built for apps and AI agents alike. Nuitée Cloud lets hotels reach new demand and control pricing, payments and operations in one platform. Founded in 2017, Nuitée has 300 colleagues across 25 countries and a mission to make travel distri",
-   "criteria": {}
-  },
-  {
-   "id": "4507059010",
-   "title": "Senior Product Manager, Payments & Finance",
-   "company": "Nuitée",
-   "location": "Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507059010",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "senior product manager@Spain [remote]",
-    "product manager@Madrid, Community of Madrid, Spain"
-   ],
-   "remote": true,
-   "description": "Remote in EU, or hybrid in Barcelona, Palma, London, or Dublin. This is a product role where a good idea in the morning can be in the product by the evening. You’ll own Payments & Finance: the systems behind how we manage credit lines, financial exposure, risk, and complex payment requirements across our Stays business. You’ll run it as a full business and product domain . You’re accountable for the outcomes, economics, priorities, and product decisions. You’ll help define what success looks like, then decide with your team what to prioritise, what to test, what to build, and where to make trade-offs. The problem underneath is complex. We extend credit to clients, manage financial risk across growing transaction volumes, and handle different payment rules for different partners. How do you make all of that scalable, reliable, and commercially sustainable as the business grows? What Makes It Interesting For You You can move extremely fast. There’s very little red tape, teams make their own product decisions, and the culture is much closer to ask for forgiveness than wait for permission. If something makes sense, you can test it quickly instead of spending weeks getting alignment. You own the path to the outcome. You’ll agree what success looks like, then decide with your team how to get there. You get hard financial infrastructure problems. Credit exposure, risk, ledgers, and complex payment flows all need to work together as transaction volumes grow. You’ll help build Nuitee’s product organisation. We got to roughly €1B in booking value without a proper product org. Now we’re building one, and you’ll help shape it as we push toward €10B. Nuitée has grown 10x since 2022, was profitable before raising a $48M Series A led by Accel, and works with companies such as Revolut, Grab, Hopper, Priceline, and Sabre. The kind of problems you’ll work on How do we manage credit lines and financial exposure as transaction volumes grow, reducing risk without limiting business growth? How do we support complex client-specific payment requirements, including virtual cards, charging rules, and payment timing, without creating operational complexity? How do we make ledgers, financial workflows, and payment operations more scalable, reliable, and automated as the business grows? This role fits if you Have owned a product or business area end to end for several years and can show the outcomes you drove. Understand financial systems and payment flows, especially credit, ledgers, risk management, or financial exposure. Can work closely with Finance and Risk teams, understand complex financial processes, and turn them into product decisions. Are comfortable working closely with engineering on technically complex products. Have worked in a high-pressure environment where you were expected to drive the outcome yourself. Can balance commercial opportunities, customer requirements, and financial risk, and are willing to go deep into the underlying business mechanics. Fintech, payments, or credit experience matters more to us than travel experience. Nuitée moves quickly, has little process, and gives people a lot of room to make decisions. You’ll do well here if ambiguity does not slow you down, you like going deep into difficult problems, and you want to be accountable for what your product actually delivers. If this sounds like your kind of product role, we’d love to hear from you. You can apply with your LinkedIn profile or CV. The process is straightforward and typically takes 2–3 weeks. About Nuitée Nuitée is the API infrastructure powering travel, inside banks, AI assistants, airlines, loyalty programs and hotel brands. Nuitée Connect gives businesses one API for 2.9M properties, 600+ airlines and 200K+ experiences, built for apps and AI agents alike. Nuitée Cloud lets hotels reach new demand and control pricing, payments and operations in one platform. Founded in 2017, Nuitée has 300 colleagues across 25 countries and a mission to make travel distri",
-   "criteria": {}
-  },
-  {
-   "id": "4491559213",
-   "title": "Senior Product Manager (VPN)",
-   "company": "Proton",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4491559213",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "senior product manager@Spain [remote]",
-    "product manager@Barcelona, Catalonia, Spain",
-    "head of product@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain",
-    "product lead@Spain [remote]"
-   ],
-   "remote": true,
-   "description": "Join Proton and build a better internet where privacy is the default Founded in 2014 by scientists who met at CERN, Proton was built on the belief that privacy is a fundamental human right . What started as an encrypted email service has grown into an ecosystem of privacy-first products, including Proton Mail, VPN, Drive, Pass, and Calendar, used by millions of people worldwide. We're profitable, independent, and building for the long term. Free from venture capital control and advertising-driven business models, we focus on what matters most: our users. Our work helps protect digital freedom, from everyday privacy to supporting journalists and activists in challenging environments. Today, we're an international team of 700+ people, with offices across 9 countries. We have high standards for the people we hire and the work we do. You'll work alongside talented, driven colleagues who challenge each other, take ownership, and care about getting things right. Explore our open-source projects. The Role: We’re looking for a Senior Product Manager to lead the consumer side of Proton VPN. Product at Proton sits at the intersection of Engineering, Growth, Data and Design. Your job is to grow engagement, conversion and retention by building a product people trust and enjoy using. You know product-led growth and how to make a freemium model work. You’ll own features end to end, from discovery to launch and iteration, working with R&D, Security, Back-End, Growth, Marketing, Design and Customer Support. What you will do: Work with the senior leadership team to define the vision and roadmap for the consumer VPN. Ensure that we are building, shipping and supporting the right features that deliver impactful value creation over time. Drive product innovation: develop novel, game-changing product features that expand our value proposition to new user segments and increase our defensibility. Define and own what success looks like in terms of adoption, activation and retention. Facilitate hand-in-hand collaboration between product, engineering, growth and marketing to align on the vision and the execution. Lead the teams through execution. See through the fog of war and know where to go and what needs to be done quickly and decisively. Troubleshoot and solve problems involving multiple teams inside and outside of product. Conduct market research, competitive analysis, and gather customer feedback to inform product decisions. Anticipate growth ceilings and define scaling strategies to prevent them, that include managing projects beyond pure-product work, and include foundational technology, tools, and processes, such as a customer engagement platform. Set a fast pace for the team, help them to overcome blockers and execute faster. What we are looking for We need you to have: 7-10 years of product management experience in B2C SaaS, preferably in security and/or productivity contexts. Proven track record in successful product and major feature launches in fast-paced environments. Strategic leader with an analytical and data-driven mindset, with a track record of delivering products and features on time and with commercial success. Strong empathy for the customer, user-centric mindset, and an unwillingness to lower standards. A strong innate sense for good UX, with a love for design. Experience building and managing high-performing teams. A work ethic of going above and beyond to make things happen. Ability to be hands-on and thrive in a fast-paced environment. Deep technical acumen and a technical background (ideally a Computer Science degree), able to contribute to technical decisions. What we offer: Work that Matters: Millions of people trust Proton with their privacy. We answer only to our users — not advertisers, not investors with conflicting agendas, not governments. A Great Team: Diverse, collaborative, and tight-knit, with people from MIT, Harvard, Stanford, Caltech, Cambridge, ETH, and more. Technology: The right hardware and software to d",
-   "criteria": {}
-  },
-  {
-   "id": "4497411399",
-   "title": "Senior AI Cybersecurity Product Manager",
-   "company": "VOIS",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4497411399",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "senior product manager@Spain [remote]",
-    "product lead@Spain [remote]",
-    "head of product@Madrid, Community of Madrid, Spain"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4430799882",
-   "title": "Product Lead - Portfolio Midcore Games",
-   "company": "Voodoo",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4430799882",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "senior product manager@Spain [remote]",
-    "head of product@Spain [remote]",
-    "product lead@Spain [remote]",
-    "growth product manager@Spain [remote]",
-    "founding team@Spain [remote]",
-    "head of product@Madrid, Community of Madrid, Spain",
-    "product manager@Madrid, Community of Madrid, Spain"
-   ],
-   "remote": true,
-   "description": "About Voodoo Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. This position is fully remote as long as you can work within CET ±5h CET. Team Our Gaming team is made up of hybrid-casual, casual, and mid-core experts. Our 'Core' games team supports internal and external studios worldwide in creating, developing, and launching new hit games, whilst our 'Live' games team focuses on delivering higher engagement on our existing and successful games. Joining our Live games team means collaborating with gaming industry experts on globally renowned, enduring games while embracing exciting new entrepreneurial ventures. With over seven billion downloads worldwide and a portfolio of more than 10 resilient hybrid games generating more than $20m per year, we are the world's largest and most successful hybrid publisher. You will be joining the Midcore team from Live Studios. Our main mission is converting hypercasual titles into deep midcore games. The studio is also working on Ball Blast , Sniper Siege , Epic Plane , Gear Fight , Archery Clash , Path of Kings & Monster Survivors . Role As Product Lead, you will be one of the key product leaders of the studio, working closely with the Studio Director, Creative Director and the Production team to shape and execute the product vision for the game. You Will Define and refine the product strategy and roadmap in collaboration with the studio team. Own prioritization and planning across key product areas (core gameplay improvements, meta progression, monetization, LiveOps). Create clear product specifications for new features, improvements, systems and experiments. Build and manage the A/B testing roadmap and ensure data-driven decision making. Work closely with Game Design on progression, economy, balancing, competitive systems, player goals and long-term motivation. Collaborate with the Creative Director to ensure that product direction supports both the gameplay vision and business objectives. Partner with Analytics to monitor performance, understand player segments, diagnose problems and identify growth opportunities. Act as a decisive product leader with a General Manager mindset, taking ownership of product, business and team-level decisions. Balance strategic vision with hands-on execution. Profile 5+ years of experience in product management or lead game design roles within the mobile gaming industry. Proven experience scaling mobile games, launching major features or improving key KPIs is a strong plus. Experience with action, PvP, competitive or skill-based games is highly valued. Hands-on game design experience (especially around progression, economy, balancing, or player motivation), would be a significant advantage. Strong experience working on live mobile games, ideally with midcore or hybrid-casual-to-midcore products. Deep understanding of F2P game loops. Proven track record of owning product strategy, roadmap, prioritization and feature delivery for successful mobile games. Strong hands-on approach with the ability to balance strategic thinking and day-to-day execution. Excellent analytical skills and strong experience making data-driven decisions. Experience defining and running A/B tests, interpreting results and translating insights into product decisions. AI-first mindset: Comfortable using AI daily and building custom agents or reusable automations to speed up your work. Excellent communication skills with the ability to influence, align and convince stakeholders. Strong ownership, high energy, collaborative mindset and ability to handle broad responsibilities beyond a narrow product scope. Fluent in English. ",
-   "criteria": {}
-  },
-  {
-   "id": "4505066858",
-   "title": "Product Owner Senior",
-   "company": "ALTEN",
-   "location": "Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505066858",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "senior product manager@Spain [remote]"
-   ],
-   "remote": true,
-   "description": "En ALTEN sabemos que el éxito de nuestros proyectos depende del talento y la pasión de las personas que forman nuestro equipo. Si eres un/a Product Owner Senior con experiencia en gestión de productos digitales, metodologías ágiles, y te apasiona impulsar la evolución tecnológica en el área de Marketing & Sales, ¡queremos conocerte! Se trata de una modalidad 100% remota. ¿Qué buscamos?🔎 Un/a Product Owner Senior especializado/a en la gestión y evolución de productos digitales en el ámbito de Marketing & Sales , para integrarte en un equipo dinámico y colaborativo. Tus principales funciones serán: Gestionar y priorizar el backlog del producto, alineando las necesidades de negocio con las capacidades técnicas. Definir y evolucionar el roadmap de producto, considerando las prioridades de distintos mercados internacionales. Identificar y analizar necesidades de negocio para transformarlas en soluciones tecnológicas. Participar en la planificación de entregas y releases , asegurando la calidad y trazabilidad del producto. Promover buenas prácticas de Product Management y mejora continua en un entorno ágil. Incorporar inteligencia artificial y automatización en el ciclo de desarrollo ( SDLC ), identificando casos de uso para IA generativa, agentes de IA y herramientas de asistencia. Coordinar con equipos Scrum, stakeholders internacionales y proveedores tecnológicos externos. Requisitos imprescindibles: Titulación : Ingeniería Informática, Empresariales, Product Management o campos relacionados. Experiencia : 4 + años en IT, productos digitales, Business Analysis o Product Ownership . Conocimientos clave : Metodologías ágiles (Scrum) y gestión de product backlogs . Definición de roadmaps , épicas e historias de usuario. Análisis de procesos de Marketing & Sales y plataformas CRM. Comprensión de arquitecturas de software, APIs, integraciones y flujos de datos. Aplicación de IA generativa y automatización en el desarrollo de software. Idiomas : Inglés B2 mínimo (nivel avanzado valorado). Se valorará: Experiencia en plataformas de Marketing & Sales , order intake o sistemas de soporte al negocio. Conocimientos prácticos en herramientas de IA (GitHub Copilot, automatización de documentación, pruebas, etc.). Capacidad para trabajar en entornos multinacionales y multiculturales . Habilidades de liderazgo, comunicación y gestión de stakeholders con prioridades diversas. ¿Qué ofrecemos? Modalidad : 100% remota, con flexibilidad y autonomía. Proyecto : Participación en la evolución de un producto clave en el ámbito de Marketing & Sales . Entorno : Colaboración con equipos internacionales y uso de tecnologías innovadoras, incluyendo IA. Desarrollo profesional : Oportunidad de impactar directamente en la transformación digital de un líder en el sector. Formación continua : Acceso a recursos para mantenerte al día en metodologías ágiles, IA y mejores prácticas. ¿Quiénes somos? 🌍 Somos un equipo. Formamos parte de ALTEN , multinacional europea especializada en consultoría, tecnología e ingeniería para las principales compañías del mercado. En ALTEN nos enorgullecemos de ofrecer igualdad de oportunidades , con independencia de género, edad o origen. Nuestro compromiso es con el talento y las personas que lo tienen. Si crees que eres el/la candidato/a ideal, ¡apúntate!",
-   "criteria": {}
-  },
-  {
-   "id": "4497415221",
-   "title": "Global Product Manager - Sovereign AI Platform",
-   "company": "VOIS",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4497415221",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "senior product manager@Spain [remote]",
-    "product manager@Madrid, Community of Madrid, Spain"
-   ],
-   "remote": true,
-   "description": "Who We Are VOIS (Vodafone Intelligent Solutions) is a strategic arm of Vodafone Group Plc, creating value for customers by delivering intelligent solutions through Talent, Technology & Transformation. As the largest shared services organisation in the global telco industry with 30,000 FTE, our portfolio of next-generation solutions and services are designed in partnership with customers across Vodafone Group, local markets, and partner markets to simplify and drive growth. With our strategic partner Accenture, we work alongside our Vodafone customers, other Telco and tech companies to drive transformation, meet the challenges of our industry and ensure we stay relevant and resilient. This partnership is a unique, industry-first model which brings together the best of in-house and 3rd party capability. We work with customers across 28 countries from 10 VOIS locations: Albania, Egypt, Hungary, India, Romania, Spain, Turkey, UK, Germany, Ireland, and with a network of teams in Czech Republic, Italy, Greece, and Portugal. #VOIS #BeUnrivalled #CreateTheFuture About This Role We are seeking an experienced product professional to help define, build and scale Vodafone's Sovereign AI proposition within the Sovereign Cloud and AI portfolio. Based in Madrid, the role owns the underlying AI platform and infrastructure across its lifecycle, including sovereign GPU capacity and the platform services supporting customers' AI workloads. You will translate customer needs into product requirements and coordinate delivery across technical, operational, commercial, legal, compliance and go-to-market teams. You will own the AI platform delivery roadmap, balancing customer value, technical feasibility and commercial return while supporting adoption and growth across markets. What You’ll Do Define a differentiated, customer-focused Sovereign AI platform proposition and evolve the portfolio strategy in response to customer and market needs Own the end-to-end AI infrastructure roadmap, covering sovereign GPU capacity through to higher-value AI platform services. Prioritise capabilities based on customer value, technical feasibility and commercial return, coordinating their delivery across the wider portfolio Develop operating models, capacity packaging, consumption options and pricing approaches in partnership with relevant teams. Coordinate go-to-market activity, reference architectures, customer proof points and case studies to support AI adoption and revenue growth Build relationships with GPU and silicon vendors, sovereign platform partners and independent software vendors, securing the technology, capacity and commercial terms required for the proposition. Provide thought leadership on sovereign AI platform infrastructure and communicate effectively with internal and external stakeholders Who You Are You bring: Product management experience within telecommunications, cloud or IT infrastructure, including defining and launching products that deliver business objectives. Understanding and experience of AI and machine learning infrastructure, including GPU computing, training and inference workloads, model hosting and MLOps. Understanding of cloud consumption models, sovereign cloud principles and EU digital sovereignty requirements, including data residency, operational sovereignty and jurisdictional control Knowledge of the factors influencing customer adoption of AI. Commercial capability, including developing business cases and consumption-based pricing models for infrastructure services Experience managing stakeholders and coordinating teams across engineering, commercial and market functions in multiple geographies The ability to communicate complex AI platform, GPU computing and digital sovereignty concepts clearly to technical and non-technical audiences Effective presentation and stakeholder engagement skills across senior executives, sales teams, industry analysts and technical audiences. Strong reporting, analytical and organisational ski",
-   "criteria": {}
-  },
-  {
-   "id": "4507058059",
-   "title": "Head of Product, Connect",
-   "company": "Nuitée",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507058059",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "head of product@Spain [remote]",
-    "head of monetization@Spain [remote]",
-    "chief product officer@Spain [remote]",
-    "product manager@Barcelona, Catalonia, Spain",
-    "head of product@Barcelona, Catalonia, Spain",
     "head of growth@Barcelona, Catalonia, Spain"
-   ],
-   "remote": true,
-   "description": "Remote in Europe, or hybrid from Barcelona, Palma, Dublin, or London. You’ll inherit a product group with major customers, real scale, and some of its highest-value product decisions still open and yours to make. You’ll step into a broad portfolio spanning APIs, enterprise products, booking experiences, mapping, data, and supplier technology, with live products already serving major global partners. Your opportunity is to turn that breadth into a more coherent and commercially focused product group. You’ll decide which products can become major growth drivers, how they should fit together, and where sharper pricing, packaging, and product direction can unlock more adoption and revenue. You’ll have the mandate to act on those decisions. You’ll report directly to our CEO, work closely with a highly technical engineering organisation, and stay close to the customers, products, and detailed decisions that shape the outcome. As the group grows, you’ll build the product function around the direction you establish. What Makes It Interesting For You You’ll work with a customer and partner base that includes Revolut, Grab, Hopper, Priceline, and Sabre, on products that sit directly in how they build and sell travel. Your scope goes beyond the roadmap: you’ll own the commercial performance and P&L behind Connect, including decisions around pricing, packaging, adoption, and where to place the biggest bets. You’ll work across very different product and customer models, from APIs and enterprise platforms to booking experiences, mapping, data, and supplier technology. You’ll get meaningful equity in a profitable company that has grown 10x since 2022. The kind of problems you’ll work on Which parts of Connect have the potential to become major growth drivers, and where should we stop investing? How should products across APIs, booking, mapping, data, and supplier technology fit together for different customer segments? Where can better pricing, packaging, and positioning turn existing technology into significantly more adoption and revenue? Where should we make common platform bets, and where do enterprise customers need more tailored solutions? You’ll start close to the product, likely taking direct ownership of the core product, LiteAPI, while you build a deeper understanding of the wider Connect portfolio and its customers. From there, you’ll set direction across the group, working with Engineering on what gets built, Sales and customers on commercial opportunities, and Product GTM on adoption. As Connect grows, you’ll also build the PM team and define ownership across the portfolio. This role fits if you have personally owned a technically complex platform, API product, or connected portfolio, making decisions about where to invest, scale, reposition, or stop have owned pricing, packaging, segmentation, adoption, and commercial performance, ideally for enterprise products have enough technical depth to understand architecture, steer product decisions with Engineering, and challenge strong technical teams still enjoy detailed product work and want to stay close to customers, engineers, data, and execution have operated with broad ownership and limited structure, whether as a founder, early product leader, or in a similarly autonomous environment have led PMs before, or have the experience to build and lead a small product function as Connect grows Experience with fintech infrastructure, marketplaces, developer platforms, data products, or similarly complex B2B platforms would be especially relevant. Nuitee moves fast, with limited process and a high expectation of ownership. You’ll probably struggle here if you need clear structures before acting, prefer decisions to move through several layers, or lean towards a hands-off Head role that takes you away from the detail. If this resonates, we'd love to hear from you. You can apply with your LinkedIn profile or CV. About Nuitée Nuitée is the API infrastructure powering travel, inside banks, ",
-   "criteria": {}
-  },
-  {
-   "id": "4507039817",
-   "title": "Head of Product, Connect",
-   "company": "Nuitée",
-   "location": "Palma, Balearic Islands, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507039817",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "head of product@Spain [remote]",
-    "chief product officer@Spain [remote]"
-   ],
-   "remote": true,
-   "description": "Remote in Europe, or hybrid from Barcelona, Palma, Dublin, or London. You’ll inherit a product group with major customers, real scale, and some of its highest-value product decisions still open and yours to make. You’ll step into a broad portfolio spanning APIs, enterprise products, booking experiences, mapping, data, and supplier technology, with live products already serving major global partners. Your opportunity is to turn that breadth into a more coherent and commercially focused product group. You’ll decide which products can become major growth drivers, how they should fit together, and where sharper pricing, packaging, and product direction can unlock more adoption and revenue. You’ll have the mandate to act on those decisions. You’ll report directly to our CEO, work closely with a highly technical engineering organisation, and stay close to the customers, products, and detailed decisions that shape the outcome. As the group grows, you’ll build the product function around the direction you establish. What Makes It Interesting For You You’ll work with a customer and partner base that includes Revolut, Grab, Hopper, Priceline, and Sabre, on products that sit directly in how they build and sell travel. Your scope goes beyond the roadmap: you’ll own the commercial performance and P&L behind Connect, including decisions around pricing, packaging, adoption, and where to place the biggest bets. You’ll work across very different product and customer models, from APIs and enterprise platforms to booking experiences, mapping, data, and supplier technology. You’ll get meaningful equity in a profitable company that has grown 10x since 2022. The kind of problems you’ll work on Which parts of Connect have the potential to become major growth drivers, and where should we stop investing? How should products across APIs, booking, mapping, data, and supplier technology fit together for different customer segments? Where can better pricing, packaging, and positioning turn existing technology into significantly more adoption and revenue? Where should we make common platform bets, and where do enterprise customers need more tailored solutions? You’ll start close to the product, likely taking direct ownership of the core product, LiteAPI, while you build a deeper understanding of the wider Connect portfolio and its customers. From there, you’ll set direction across the group, working with Engineering on what gets built, Sales and customers on commercial opportunities, and Product GTM on adoption. As Connect grows, you’ll also build the PM team and define ownership across the portfolio. This role fits if you have personally owned a technically complex platform, API product, or connected portfolio, making decisions about where to invest, scale, reposition, or stop have owned pricing, packaging, segmentation, adoption, and commercial performance, ideally for enterprise products have enough technical depth to understand architecture, steer product decisions with Engineering, and challenge strong technical teams still enjoy detailed product work and want to stay close to customers, engineers, data, and execution have operated with broad ownership and limited structure, whether as a founder, early product leader, or in a similarly autonomous environment have led PMs before, or have the experience to build and lead a small product function as Connect grows Experience with fintech infrastructure, marketplaces, developer platforms, data products, or similarly complex B2B platforms would be especially relevant. Nuitee moves fast, with limited process and a high expectation of ownership. You’ll probably struggle here if you need clear structures before acting, prefer decisions to move through several layers, or lean towards a hands-off Head role that takes you away from the detail. If this resonates, we'd love to hear from you. You can apply with your LinkedIn profile or CV. About Nuitée Nuitée is the API infrastructure powering travel, inside banks, ",
-   "criteria": {}
-  },
-  {
-   "id": "4497403851",
-   "title": "Principal AI Product Manager",
-   "company": "VOIS",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4497403851",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "head of product@Spain [remote]",
-    "product lead@Spain [remote]",
-    "chief product officer@Spain [remote]",
-    "head of product@Madrid, Community of Madrid, Spain"
-   ],
-   "remote": true,
-   "description": "Who We Are VOIS (Vodafone Intelligent Solutions) is a strategic arm of Vodafone Group Plc, creating value for customers by delivering intelligent solutions through Talent, Technology & Transformation. As the largest shared services organisation in the global telco industry with 30,000 FTE, our portfolio of next-generation solutions and services are designed in partnership with customers across Vodafone Group, local markets, and partner markets to simplify and drive growth. With our strategic partner Accenture, we work alongside our Vodafone customers, other Telco and tech companies to drive transformation, meet the challenges of our industry and ensure we stay relevant and resilient. This partnership is a unique, industry-first model which brings together the best of in-house and 3rd party capability. We work with customers across 28 countries from 10 VOIS locations: Albania, Egypt, Hungary, India, Romania, Spain, Turkey, UK, Germany, Ireland, and with a network of teams in Czech Republic, Italy, Greece, and Portugal. #VOIS #BeUnrivalled #CreateTheFuture About This Role Lead the Innovation & AI Agents unit within Vodafone Business, shaping and executing the portfolio strategy for the next generation of AI-powered propositions for SMEs. The role owns the path from strategic thesis and customer discovery through experimentation, productisation, market launch and scale. It combines portfolio leadership, deep AI product judgement, commercial ownership and people leadership to create new revenue streams and measurable customer value. The Unit Lead will define where Vodafone should build, co-build, orchestrate or resell; establish a coherent roadmap across voice AI, digital workers, agent marketplaces and adjacent SaaS innovation; and lead a high-performing team that can operate effectively in ambiguity while meeting Vodafone standards for security, privacy, responsible AI and operational readiness. What You’ll Do Define and continuously evolve the Innovation & AI Agents portfolio strategy, translating Vodafone Business priorities into a coherent set of customer propositions, capabilities and strategic bets Own portfolio segmentation, opportunity sizing, competitive and ecosystem scanning, investment prioritisation and lifecycle decisions across incubate, launch, scale, partner, pivot and stop Create a joined-up roadmap across voice AI, AI agents, digital workers, marketplaces and adjacent SaaS categories, ensuring alignment with core products, managed services and channel capabilities Set the product strategy for agentic AI, including use-case prioritisation, human-in-the-loop design, multi-agent orchestration, interoperability, memory, permissions, grounding, observability and lifecycle governance Ensure technical decisions support secure APIs, identity and access management, enterprise integration, portability and operational supportability without requiring the role holder to be the solution architect Establish a test-and-learn operating model using prototypes, design partners, controlled betas and paid pilots, with explicit hypotheses, success thresholds and evidence-based investment gates Define product KPIs covering activation, task completion, containment, quality, adoption, retention, customer value, NPS, unit economics and operational risk Build investment cases and own the commercial logic for new propositions, including market sizing, revenue, gross margin, cost-to-serve, partner commitments, sensitivity analysis and path to profitability Develop repeatable partner assessment and marketplace curation standards covering product quality, security, compliance, integration readiness, commercial viability and concentration risk Lead, coach and develop product managers, setting clear outcomes, decision rights, development plans and high standards for product craft and commercial accountability Who You Are Significant product management experience, including leadership of a portfolio, product line or innovation unit with accoun",
-   "criteria": {}
-  },
-  {
-   "id": "4490684783",
-   "title": "Pricing & Data Analyst",
-   "company": "Zurich Insurance",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4490684783",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "pricing@Spain [remote]",
-    "pricing@Madrid, Community of Madrid, Spain"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4490697319",
-   "title": "Pricing & Data Analyst",
-   "company": "Zurich Insurance",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4490697319",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "pricing@Spain [remote]",
-    "pricing@Barcelona, Catalonia, Spain"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4507039352",
-   "title": "Revenue Manager",
-   "company": "The Central House",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507039352",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "pricing@Spain [remote]",
-    "pricing@Madrid, Community of Madrid, Spain"
-   ],
-   "remote": true,
-   "description": "En The Central House buscamos una persona para el equipo de Revenue en nuestras Oficinas Centrales. Si te apasiona el mundo del hospitality y quieres tener impacto directo en la estrategia de ingresos de una marca en expansión, esta posición es para ti. Buscamos un/a/x Revenue Manager, serás responsable de desarrollar, implementar y supervisar las estrategias de Revenue Management de los establecimientos asignados, con el objetivo de maximizar los ingresos, mejorar la rentabilidad y contribuir al cumplimiento de los objetivos comerciales de TCH. RESPONSABILIDADES Estrategia de Revenue Management: desarrollar e implementar estrategias de precios, disponibilidad, inventario y distribución, adaptadas a las características de cada establecimiento y a la evolución de la demanda. Optimización de ingresos y rentabilidad: contribuir al cumplimiento de los objetivos de facturación y rentabilidad del portfolio asignado, identificando desviaciones y aplicando medidas correctivas de forma autónoma. Análisis y previsión de demanda: analizar datos históricos, tendencias de mercado, evolución de reservas, eventos, estacionalidad y comportamiento de la competencia para anticipar la demanda y optimizar las decisiones comerciales. Pricing y gestión tarifaria: definir, actualizar y supervisar las tarifas, restricciones, promociones y condiciones comerciales en los distintos sistemas y canales de distribución. Gestión de canales de distribución: supervisar y optimizar la estrategia de distribución en los diferentes canales de venta (web directa, OTAs, GDS, TTOO, bancos de camas y otros intermediarios), buscando el equilibrio entre volumen, rentabilidad y contribución de cada canal. Análisis competitivo: realizar estudios de mercado y seguimiento del posicionamiento competitivo de los establecimientos para identificar oportunidades y mantener una estrategia de precios adecuada. Reporting y análisis de resultados: elaborar informes periódicos para Dirección, identificando tendencias, oportunidades de negocio, riesgos y propuestas de mejora. Colaboración interdepartamental: trabajar estrechamente con los equipos de Comercial, Marketing, Ventas, Operaciones y Finanzas para alinear las estrategias y maximizar los resultados económicos del negocio. PERFIL Formación universitaria en ADE, Economía, Turismo, Marketing o disciplinas relacionadas. Imprescindible formación de posgrado o especialización en Revenue Management. Experiencia mínima de 3 años en posiciones de Revenue Management, preferiblemente en cadenas hoteleras, hostels o empresas con portfolios de varios establecimientos. Experiencia en gestión de estrategias de pricing, distribución, análisis de demanda y optimización de ingresos. Experiencia en sistemas PMS, Channel Manager y RMS. Se valorará especialmente el conocimiento de Mews, SiteMinder y Pricepoint. Inglés avanzado (C1). Se valorará el conocimiento de otros idiomas. Autonomía y criterio para tomar decisiones y proponer soluciones. Capacidad de planificación, organización y priorización. Orientación a la mejora continua y capacidad para trabajar por objetivos. OFRECEMOS Puesto fijo en una compañía en plena expansión. Impacto directo en la estrategia de ingresos. 1 día de teletrabajo/semana tras 6 meses de incorporación. Jornada intensiva en julio y agosto. Equipo joven, colaborativo y multicultural. Descuentos especiales en alojamientos del grupo. Flexibilidad horaria de entrada de 08:00 -10:00. Rango salarial competitivo acorde a experiencia + retribución flexible. En The Central House, celebramos la diversidad y estamos comprometidos a cultivar un ambiente inclusivo para todos los miembros del equipo.",
-   "criteria": {}
-  },
-  {
-   "id": "4504685796",
-   "title": "Revenue Analyst",
-   "company": "TRAVELODGE HOTELES ESPAÑA",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4504685796",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "pricing@Spain [remote]",
-    "pricing@Madrid, Community of Madrid, Spain"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4483104694",
-   "title": "Deal Strategy Manager",
-   "company": "Sprinklr",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4483104694",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "pricing@Spain [remote]",
-    "commercial operations@Spain"
-   ],
-   "remote": true,
-   "description": "Sprinklr is the definitive, AI-native platform for Unified Customer Experience Management (Unified-CXM), empowering brands to deliver extraordinary experiences at scale — across every customer touchpoint. By combining human instinct with the speed and efficiency of AI, Sprinklr helps brands earn trust and loyalty through personalized, seamless, and efficient customer interactions. Sprinklr’s unified platform provides powerful solutions for every customer-facing team — spanning social media management, marketing, advertising, customer feedback, and omnichannel contact center management — enabling enterprises to unify data, break down silos, and act on real-time insights. Today, 1,900+ enterprises and 60% of the Fortune 100 rely on Sprinklr to help them deliver consistent, trusted customer experiences worldwide. Job Description The Deal Strategy Manager is a trusted commercial partner to Sales and the broader quote-to-cash organization. This role helps structure complex and non-standard transactions that balance customer needs, growth objectives, profitability, accounting requirements, contractual obligations, and operational scalability. This position goes beyond administering individual deals. The successful candidate will apply sound commercial judgment, identify material risks and tradeoffs, develop executable alternatives, and help improve the policies, systems, and processes through which Sprinklr brings products to market and contracts with customers. This is an individual contributor role that will also serve as a regional point of leadership, helping drive alignment, consistency, and effective decision-making across the team without formal people-management responsibility Responsibilities Partner with the EMEA Sales team on complex new business, renewal, expansion, and strategic transactions, helping develop commercially sound and executable deal structures Analyze transactions at both the overall deal and line-item levels, considering pricing, discounting, margin, cost-to-serve, quantities, contract term, ramp structure, and renewal or expansion implications Provide clear recommendations on non-standard commercial constructs Identify potential booking, Annual Recurring Revenue (ARR), revenue-recognition, billing, credit, tax, or contractual implications and coordinate review with Revenue, Accounting, Legal, Tax, Order Management, and other subject-matter experts as appropriate Partner with Deal Operations, Revenue Operations, GTM Systems, and other teams to ensure approved commercial decisions can be executed accurately in Salesforce CPQ and downstream systems Ensure customer-facing quotes, order forms, and commercial terms are accurate, internally aligned, and consistent with approved product offerings, purchased entitlements, and documented deal approvals. Develop concise decision materials and recommendations for senior leaders when a transaction requires executive review or presents a significant commercial tradeoff Identify recurring seller friction, manual workarounds, approval noise, and legacy blockers, and lead or support improvements to policy, approval routing, CPQ behavior, documentation, training, and cross-functional workflows Document important decisions, exceptions, and approval rationale in the appropriate system of record, creating clear precedent and an auditable decision trail Create and maintain practical playbooks, training materials, pricing guidance, and decision frameworks that help Sales and internal partners navigate complex transactions more effectively Participate in relevant deal reviews, forecast discussions, QBRs, and strategic initiatives where Deal Strategy insight can improve deal quality, execution speed, or organizational decision-making Experience & Skills Required Experience in Deal Strategy, Deal Desk, Commercial Finance, Revenue Operations, Sales Operations, FP&A, or a comparable SaaS commercial role Ability to independently analyze a complex transaction and distinguish true eco",
-   "criteria": {}
-  },
-  {
-   "id": "4419631375",
-   "title": "Sales Analyst",
-   "company": "Strada",
-   "location": "Granada, Andalusia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4419631375",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "revenue operations@Spain",
-    "sales operations@Spain"
    ]
-  },
-  {
-   "id": "4499444416",
-   "title": "Deal Desk Analyst",
-   "company": "Elastic",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4499444416",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "revenue operations@Spain",
-    "commercial operations@Spain",
-    "pricing@Barcelona, Catalonia, Spain",
-    "revenue operations@Barcelona, Catalonia, Spain",
-    "sales operations@Spain"
-   ]
-  },
-  {
-   "id": "4507044499",
-   "title": "Data Analytics and Automation Analyst",
-   "company": "Emburse Chrome River",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507044499",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "revenue operations@Spain",
-    "revenue operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4188540610",
-   "title": "Operations Manager (Revenue)",
-   "company": "Revolut",
-   "location": "Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4188540610",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "revenue operations@Spain",
-    "chief of staff@Spain",
-    "strategy and operations@Madrid, Community of Madrid, Spain",
-    "revenue operations@Madrid, Community of Madrid, Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain",
-    "business operations@Spain"
-   ],
-   "description": "About Revolut People deserve more from their money. More visibility, more control, and more freedom. Since 2015, Revolut has been on a mission to deliver just that. Our powerhouse of products — including spending, saving, investing, exchanging, travelling, and more — help our 85+ million customers get more from their money every day. As we continue our lightning-fast growth,‌ 2 things are essential to our success: our people and our culture. In recognition of our outstanding employee experience, we've been certified as a Great Place to Work™. So far, we have 15,000+ people working around the world, from our offices and remotely, to help us achieve our mission. And we're looking for more brilliant people. People who love building great products, redefining success, and turning the complexity of a chaotic world into the simplicity of a beautiful solution. About The Role At Revolut, Operations means problem-solving at scale. Our team tackles the company’s toughest challenges with speed, precision, and creativity. They design systems that unlock efficiency and power global growth. We're looking for a Revenue Operations Manager to take ownership over high-impact initiatives throughout the business, using insight to solve challenges, scale processes, and deliver better outcomes for our customers. This global, impactful role combines product expertise, strategy, and hands-on execution. Watch this video from our team members about what goes into being a Strategy & Operations Manager at Revolut. Up to shape what's next in finance? Let’s get in touch. What You’ll Be Doing Building and optimising scalable processes to continue Revolut's hyper-growth Leading and executing core strategic and operational projects end to end Exploring and defining which projects the team should prioritise, and setting a timeline to reach goals quickly Searching for new features to provide a seamless customer experience Managing critical vendor relationships and building performance tracking systems Developing strategic supply chain partnerships and negotiating commercial terms What You'll Need At least a 2:1 degree from a top university Experience in a fast-paced environment (junior to lead levels welcome to apply) A solid track record of taking ownership and leading complex projects The ability to break complex problems into smaller ones To enjoy working with data Natural curiosity and a will to make an impact An interest in the financial industry Nice to have Experience coding with SQL, Python, AI and/or R MBB experience Founder experience Building a global financial super app isn’t enough. Our Revoluters are a priority, and that’s why in 2021 we launched our inaugural D&I Framework, designed to help us thrive and grow everyday. We're not just doing this because it's the right thing to do. We’re doing it because we know that seeking out diverse talent and creating an inclusive workplace is the way to create exceptional, innovative products and services for our customers. That’s why we encourage applications from people with diverse backgrounds and experiences to join this multicultural, hard-working team. Important notice for candidates: Job scams are on the rise. Please keep these guidelines in mind when applying for any open roles. Only apply through official Revolut channels. We don’t use any third-party services or platforms for our recruitment. Always double-check the emails you receive. Make sure all communications are being done through official Revolut emails, with an @revolut.com domain. We won't ask for payment or personal financial information during the hiring process. If anyone does ask you for this, it’s a scam. Report it immediately. By submitting this application, I confirm that all the information given by me in this application for employment and any additional documents attached hereto are true to the best of my knowledge and that I have not wilfully suppressed any material fact. I confirm I have disclosed if applicable any previous empl",
-   "criteria": {}
-  },
-  {
-   "id": "4505070737",
-   "title": "Commercial Excellence & Sales Operations Lead",
-   "company": "Adecco Permanent Recruitment",
-   "location": "Lisbon, Portugal",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505070737",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "sales operations@European Union [remote]"
-   ],
-   "remote": true,
-   "description": "O nosso cliente é uma empresa multinacional de referência no setor farmacêutico, com uma presença internacional consolidada e uma forte especialização no desenvolvimento e comercialização de soluções de saúde e bem-estar. Principais Responsabilidades Desenvolver e implementar iniciativas de Commercial Excellence, promovendo a eficiência e a eficácia da atividade comercial; Definir, monitorizar e analisar indicadores de desempenho (KPIs), identificando oportunidades de melhoria e crescimento; Assegurar a elaboração de relatórios comerciais, dashboards e análises de negócio que suportem a tomada de decisão estratégica; Otimizar processos, ferramentas e metodologias comerciais, garantindo o alinhamento com os objetivos da organização; Coordenar a utilização e melhoria contínua das ferramentas de CRM, assegurando a qualidade e fiabilidade da informação; Apoiar a definição de objetivos comerciais, planeamento de vendas e acompanhamento de resultados; Colaborar com as equipas de Vendas, Marketing e Direção, garantindo uma abordagem integrada e orientada para resultados; Liderar projetos de melhoria contínua e transformação comercial, promovendo a adoção de boas práticas. Perfil Pretendido Formação superior em Gestão, Economia, Marketing ou áreas similares; Experiência profissional consolidada em funções de Commercial Excellence, Sales Operations, Business Intelligence ou áreas relacionadas; Experiência no setor farmacêutico, Consumer Health ou FMCG, preferencialmente; Elevada capacidade analítica e experiência na definição e acompanhamento de indicadores de desempenho comercial; Domínio avançado de Excel e experiência com ferramentas de CRM e Business Intelligence, nomeadamente Power BI; Bons conhecimentos de inglês, falado e escrito; Forte orientação para resultados, capacidade de organização e pensamento estratégico; Excelentes competências de comunicação, relacionamento interpessoal e gestão de stakeholders; Perfil autónomo, proativo e com capacidade para impulsionar projetos de melhoria contínua.",
-   "criteria": {}
-  },
-  {
-   "id": "4507041933",
-   "title": "Sales Support Specialist / Administrativo Comercial",
-   "company": "Amara NZero",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507041933",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "sales operations@European Union [remote]",
-    "sales operations@Spain"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4491124874",
-   "title": "Analyst - Sales Operation",
-   "company": "Nium",
-   "location": "Mumbai, Maharashtra, India",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4491124874",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "sales operations@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505062784",
-   "title": "Sales Operations Manager",
-   "company": "Threatcop",
-   "location": "Noida, Uttar Pradesh, India",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505062784",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "sales operations@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Responsibilities: Lead, mentor, and develop the Sales Operations team by setting clear goals, providing regular feedback, fostering collaboration, and driving high performance. Own end-to-end Sales Operations, including data quality, CRM hygiene, and tool management (Zoho CRM, Bigin, Zoho Desk, Zoho Connect). Ensure accurate and timely CRM updates (deal stages), mandatory fields compliance, source tagging, deal transfers, and shared ownership tracking. Monitor and eliminate duplicate accounts/deals; enforce data governance standards and weekly audits. Drive weekly pipeline reviews and forecasting cadence with sales leadership. Prepare and circulate WSR (Weekly Sales Report), Weekly Review Deck, and support QBR (Quarterly Business Review) and ABR (Annual Business Review) reporting with accurate data freeze timelines. Manage incentive planning, target projections, and quarterly payout data validation in coordination with Finance and Sales Managers. Oversee sales tech stack access, implementation, and optimization (Sales Navigator, Walaxy, Lusha, Contabo, Fireflies, etc.) Build dashboards and analytical reports using Zoho Reports and Google Sheets to identify trends, pipeline health, and revenue opportunities. Collaborate cross-functionally with Sales, Marketing, Partnerships, TLs, and Finance to ensure process alignment and automation workflows. Support CRM and tools onboarding training for new hires and ensure continuous process improvement. Maintain audit logs, enforce role-based access controls, and ensure compliance with data retention and documentation standards. Skills Required: 5+ years of experience in Sales Operations or Revenue Operations. Strong hands-on experience with Zoho CRM is a must, and proficiency in Google Sheets / Excel. Good communication skills with the ability to collaborate effectively across cross-functional teams. Why You'll Enjoy Working at Threatcop: Get the fast learning and exciting environment of a startup, combined with the stable work and strong performance of a bigger company. There's lots of room to learn, grow, and share your ideas. We also provide good benefits like health insurance, a gratuity payment, and Employees' Provident Fund (a savings plan for your future). We are an equal opportunity employer, where everyone has a fair chance. About Us: Threatcop Inc. is a leading People Security Management(PSM) company and a sister concern of Kratikal. Threatcop helps organizations reduce the impacts of cyber threats by strengthening the cybersecurity posture of employees. With a focus on reducing social engineering and email-based attacks, we transform employees from the weakest link to the strongest line of defense. Serving over 250+ large enterprises and 600+ SMEs across 30+ countries , Threatcop assists clients in sectors such as E-commerce, Finance, BFSI, Healthcare, Manufacturing, and Telecom with clients like Axis Bank, Gail India, ONGC, MaxLife Insurance, Daman Insurance, UNICOIL, NPCI, Tata Consumer Products and many others. We are a USA-based company, headquartered in Noida with offices in Mumbai, Pune, Bangalore, Chennai, Dubai, and Riyadh. We use the A-A-P-E (Assess, Aware, Protect, Empower) framework to deliver effective products such as TSAT, TLMS, TDMARC and TPIR to tackle evolving cyberthreats. By focusing on preventing human error, our People Security Management (PSM) approach empowers organizations to foster a culture of cybersecurity awareness to tackle modern cyber threats. For more details, visit us at: www.threatcop.com",
-   "criteria": {}
-  },
-  {
-   "id": "4504741439",
-   "title": "Analista de Operaciones Comerciales",
-   "company": "SGS",
-   "location": "Callao, Constitutional Province of Callao, Peru",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4504741439",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "sales operations@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "SGS es una compañía multinacional de origen suizo, líder mundial en servicios de inspección, verificación, análisis y certificación de productos y servicios, con más de 2600 oficinas y laboratorios a nivel mundial. En el Perú, operamos en la mayoría de los sectores económicos como minería, agricultura y pesca formando parte de la cadena de valor de sus productos y servicios. Descripción del empleo Nos encontramos en búsqueda de un(a) Analista de Operaciones Comerciales para sumarse al equipo comercial. La persona será responsable de dar soporte a la gestión comercial, asegurando el seguimiento de los planes de acción del equipo, la calidad de la información comercial y la coordinación con las distintas áreas de la organización. Principales responsabilidades: Dar seguimiento a los planes de acción y acuerdos del equipo comercial. Gestionar el calendario comercial de la cartera de clientes en coordinación con los ejecutivos. Acompañar el flujo comercial desde la cotización hasta la facturación, en coordinación con las áreas involucradas. Velar por la calidad y actualización de la información en el CRM. Revisar propuestas y documentos comerciales antes de su envío. Proponer mejoras a los procesos comerciales. Trabajar con el área de Business Intelligence en el uso de indicadores y tableros para la gestión. Preparar información y reportes para la jefatura comercial. Coordinar con áreas internas de operaciones, administración y finanzas. Requisitos Egresado(a) y/o bachiller en Ingeniería Industrial, Administración o carreras afines. Experiencia mínima de 3 años en operaciones comerciales, sales operations, control de gestión o roles similares, de preferencia en empresas de servicios B2B. Excel avanzado (tablas dinámicas, fórmulas de búsqueda, consolidación y análisis de información). Manejo de CRM, de preferencia Salesforce. Conocimientos de Power BI. Deseable: conocimiento de normas ISO o servicios de certificación y auditoría. Buscamos un perfil con: Pensamiento crítico para cuestionar la información, identificar inconsistencias y proponer soluciones. Curiosidad genuina por entender el negocio, los procesos y el porqué de los resultados. Agilidad para adaptarse a prioridades cambiantes y responder con rapidez. Organización y disciplina en el seguimiento hasta lograr el cierre. Atención al detalle y rigor en el manejo de la información. Comunicación efectiva y capacidad para trabajar con distintas áreas. Orientación a la mejora continua y a resultados. Información adicional Ingreso a planilla desde el primer día. Seguro de Vida Ley. Convenios Corporativos. Beneficios aplicables de SGS.",
-   "criteria": {}
-  },
-  {
-   "id": "4496273468",
-   "title": "(HQ) Sales Operations & Analytics Analyst",
-   "company": "Morrison Express",
-   "location": "Taipei, Taipei City, Taiwan",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4496273468",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "sales operations@Worldwide [remote]"
-   ],
-   "remote": true
   },
   {
    "id": "4498488526",
@@ -5762,154 +5404,6 @@
    "remote": true
   },
   {
-   "id": "4505818488",
-   "title": "Sales Strategy & Operations Analyst",
-   "company": "Ashby",
-   "location": "Ireland",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505818488",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "revenue operations@European Union [remote]",
-    "sales operations@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505007824",
-   "title": "Senior Revenue Operations Manager",
-   "company": "AlfaDocs.com",
-   "location": "Munich, Bavaria, Germany",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505007824",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "revenue operations@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505009403",
-   "title": "GTM Strategy & Operations Manager, EMEA",
-   "company": "n8n",
-   "location": "Slovenia",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505009403",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "revenue operations@European Union [remote]",
-    "GTM operations@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505004633",
-   "title": "GTM Strategy & Operations Manager, EMEA",
-   "company": "n8n",
-   "location": "Estonia",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505004633",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "revenue operations@European Union [remote]",
-    "GTM operations@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4497199788",
-   "title": "CRM and Sales Operations",
-   "company": "Cartrack Portugal",
-   "location": "Estoril, Lisbon, Portugal",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4497199788",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "sales operations@European Union [remote]",
-    "sales operations@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499176232",
-   "title": "Sales Operations Associate, Energy Storage, Europe (m/f/d)",
-   "company": "Canadian Solar Inc.",
-   "location": "Milan, Lombardy, Italy",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4499176232",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "sales operations@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506830454",
-   "title": "Senior Revenue Ops",
-   "company": "Alan",
-   "location": "Paris, Île-de-France, France",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506830454",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "sales operations@European Union [remote]",
-    "GTM operations@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506851134",
-   "title": "ADMINISTRATEUR(TRICE) DES VENTES ET PERFORMANCE COMMERCIALE - H/F",
-   "company": "POMONA",
-   "location": "Aix-les-Bains, Auvergne-Rhône-Alpes, France",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506851134",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "sales operations@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4492129296",
-   "title": "Director of Sales Operations",
-   "company": "Marco Technologies",
-   "location": "Minnesota, United States",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4492129296",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "sales operations@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506843252",
-   "title": "Sales Operations Manager",
-   "company": "LOOM SOLAR PVT. LTD.",
-   "location": "Faridabad, Haryana, India",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506843252",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "sales operations@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499224359",
-   "title": "Sales Operations Manager",
-   "company": "Avantor",
-   "location": "Suwon, Gyeonggi, South Korea",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4499224359",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "sales operations@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
    "id": "4497337074",
    "title": "Vertriebstrainer / Sales Enablement Manager (w/m/d)",
    "company": "HARTMANN GROUP",
@@ -6126,60 +5620,6 @@
    "first_seen": "2026-12-30T10:59:49+00:00",
    "searches": [
     "general manager@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4429507977",
-   "title": "Revenue Operations Analyst",
-   "company": "Enpal",
-   "location": "Milan, Lombardy, Italy",
-   "date": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4429507977",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "revenue operations@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4490751515",
-   "title": "Sales Strategy and Operations Manager, EMEA",
-   "company": "Notion",
-   "location": "Dublin, County Dublin, Ireland",
-   "date": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4490751515",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "revenue operations@European Union [remote]",
-    "sales operations@European Union [remote]",
-    "GTM operations@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4490740823",
-   "title": "Sales Operations Project Manager",
-   "company": "Arrow Electronics",
-   "location": "Porto, Porto, Portugal",
-   "date": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4490740823",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "sales operations@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4490741333",
-   "title": "Specialist Sales Operations",
-   "company": "PUMA Group",
-   "location": "Greater Buenos Aires",
-   "date": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4490741333",
-   "first_seen": "2026-12-29T14:40:27+00:00",
-   "searches": [
-    "sales operations@Worldwide [remote]"
    ],
    "remote": true
   },
