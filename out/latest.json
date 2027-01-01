@@ -1,9 +1,11 @@
 {
- "generated_utc": "2027-01-01T10:52:18+00:00",
+ "generated_utc": "2027-01-01T11:26:47+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=product+manager&location=Barcelona%2C+Catalonia%2C+Spain&f_TPR=r259200&start=10; saved what was collected",
- "searches_this_run": {},
- "next_search": 31,
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=head+of+operations&location=Barcelona%2C+Catalonia%2C+Spain&f_TPR=r259200&start=0; saved what was collected",
+ "searches_this_run": {
+  "strategy and operations@Barcelona, Catalonia, Spain": 20
+ },
+ "next_search": 32,
  "jobs": [
   {
    "id": "4505778958",
@@ -17,6 +19,42 @@
     "VP sales@Spain [remote]"
    ],
    "remote": true
+  },
+  {
+   "id": "4498753976",
+   "title": "AI Transformation Lead",
+   "company": "Capitole",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4498753976",
+   "first_seen": "2027-01-01T11:26:47+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4481697971",
+   "title": "Project Leader / Principal, Health Care, Spain",
+   "company": "Boston Consulting Group (BCG)",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4481697971",
+   "first_seen": "2027-01-01T11:26:47+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4507879528",
+   "title": "ERP Business Program Manager",
+   "company": "ABB",
+   "location": "Sant Quirze del Vallès, Catalonia, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4507879528",
+   "first_seen": "2027-01-01T11:26:47+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
   },
   {
    "id": "4507559518",
@@ -96,7 +134,8 @@
    "searches": [
     "head of product@Spain [remote]",
     "head of monetization@Spain [remote]",
-    "head of growth@Spain [remote]"
+    "head of growth@Spain [remote]",
+    "strategy and operations@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -384,7 +423,8 @@
    "url": "https://www.linkedin.com/jobs/view/4505735972",
    "first_seen": "2027-01-01T08:50:31+00:00",
    "searches": [
-    "chief operating officer@Spain [remote]"
+    "chief operating officer@Spain [remote]",
+    "strategy and operations@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -463,6 +503,114 @@
    "first_seen": "2027-01-01T10:52:18+00:00",
    "searches": [
     "product manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4483174308",
+   "title": "Senior Program Manager - Business Strategy, Amazon Maintenance Operation Center (AMOC)",
+   "company": "Amazon",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4483174308",
+   "first_seen": "2027-01-01T11:26:47+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4434626285",
+   "title": "Consultoría | Senior Associate o Manager Consultoría de Sector Público",
+   "company": "PwC España",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4434626285",
+   "first_seen": "2027-01-01T11:26:47+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4504025209",
+   "title": "Consultor Jr/Channel Business Analyst",
+   "company": "Ricoh España",
+   "location": "Sant Cugat del Vallès, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4504025209",
+   "first_seen": "2027-01-01T11:26:47+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4490439120",
+   "title": "Service Enablement Program manager EMEA",
+   "company": "Eaton",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4490439120",
+   "first_seen": "2027-01-01T11:26:47+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4507568834",
+   "title": "Responsable de Procesos, CRM y Transformación Digital",
+   "company": "Paul Marlex",
+   "location": "Vilafranca del Penedès, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507568834",
+   "first_seen": "2027-01-01T11:26:47+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4483624561",
+   "title": "Director/a de terminal",
+   "company": "Boluda Corporación Marítima",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4483624561",
+   "first_seen": "2027-01-01T11:26:47+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4498547372",
+   "title": "Sr. Supply Chain Program Manager, Global Procurement Launch and Expansion",
+   "company": "Amazon",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4498547372",
+   "first_seen": "2027-01-01T11:26:47+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4465546729",
+   "title": "¡Únete a nuestro Equipo de Technology Strategy en Barcelona!",
+   "company": "Deloitte",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4465546729",
+   "first_seen": "2027-01-01T11:26:47+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4506755301",
+   "title": "Business Area Manager Sales international - Process Analytics",
+   "company": "Mettler-Toledo International, Inc",
+   "location": "Cornellà de Llobregat, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4506755301",
+   "first_seen": "2027-01-01T11:26:47+00:00",
+   "searches": [
+    "strategy and operations@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -1508,7 +1656,8 @@
    "url": "https://www.linkedin.com/jobs/view/4507359343",
    "first_seen": "2026-12-30T23:25:18+00:00",
    "searches": [
-    "business operations@Spain"
+    "business operations@Spain",
+    "strategy and operations@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -2321,280 +2470,40 @@
    ]
   },
   {
-   "id": "4477669750",
-   "title": "Chief Revenue Officer, Crypto - Dubai",
-   "company": "AP Executive - Global Executive Search Agency",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4477669750",
-   "first_seen": "2026-12-29T11:20:14+00:00",
+   "id": "4491174024",
+   "title": "Europe Operational Excellence Lead",
+   "company": "Smith+Nephew",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4491174024",
+   "first_seen": "2027-01-01T11:26:47+00:00",
    "searches": [
-    "chief revenue officer@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "AP Executive are working with a fast-growing, FCA-regulated crypto custody platform on a mission to become a global retail crypto brand. The promise to customers is simple: your crypto is safe, it stays yours, and you can always see it. The next stage in their growth is they are looking for a commercially sharp, deeply experienced crypto executive to turn that promise into a full ecosystem - and sit on our Board while they do it. The Opportunity - Join as Chief Revenue Officer, Executive Director and Board member, reporting directly to the CEO. - Own the strategy and roadmap for our custody ecosystem - from core custody through lending, staking, cards, BNPL, trading and private client services. - Take full ownership of revenue and pricing across every vertical we launch. - Build out our partnerships, our platform, and our international expansion from the ground up. - Lead marketing and our commercial, partnerships and product-revenue teams. - Be the person who shapes this brand globally - because the role you're stepping into doesn't really exist anywhere else yet. What We Need From You - 10+ years in senior commercial leadership, with at least 5 years in crypto. - A verifiable track record building a multi-product regulated crypto platform - custody, exchange, wallet or lending - at an established brand. - Deep fluency across custody and MPC, segregated vs. omnibus structures, exchanges, lenders, staking and yield, OTC, stablecoins and the Travel Rule - and the hard lessons the industry learned in 2022. - Strong UK, Middle East, and international regulatory know-how, a clean record, and genuine Board-level credibility. Nice to Have - Experience launching staking, yield, card, BNPL or exchange products with risk properly managed. - High-net-worth, private-client or institutional custody experience. - Multi-jurisdiction licensing or international expansion experience. - A strong network across crypto, fintech and media. What's on Offer - Base salary circa AED75,000 per month - Bonus of up to 40%, tied to a balanced scorecard with conduct and customer-outcome safeguards. - Pension, medical, life and director cover. - A genuine seat at the table - Board membership from day one. If you want to build something that doesn't exist yet in the market, and put your name on a brand from the ground up- we want to hear from you. How to Apply This search is being handled confidentially by AP Executive. To apply or find out more, please contact: Don Fletcher, Manager - Fintech & Digital Assets, AP Executive Don.fletcher@ap-executive.comn AP Group is acting as an introductory service in relation to this vacancy. By submitting your CV for consideration, you are consenting to its retention for the purpose of securing you work. Any information you provide to AP Group and its subsidiaries will be subject to the protection of Data Protection Laws, our policy for which can be found at https://www.apgroupglobal.com/privacy-notice/",
-   "criteria": {}
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
   },
   {
-   "id": "4507008973",
-   "title": "Chief Commercial Officer (CCO)",
-   "company": "RIFT",
-   "location": "Amsterdam, North Holland, Netherlands",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507008973",
-   "first_seen": "2026-12-29T11:20:14+00:00",
+   "id": "4488951404",
+   "title": "Senior Business Operations Analyst",
+   "company": "TheFork",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4488951404",
+   "first_seen": "2027-01-01T11:26:47+00:00",
    "searches": [
-    "chief revenue officer@Worldwide [remote]",
-    "head of GTM@European Union [remote]"
-   ],
-   "remote": true,
-   "description": "Bouw mee aan een toekomst die het verschil maakt. Wij zijn RIFT Bij RIFT geloven we dat industriële warmte anders kan. Schoner, duurzamer en zonder afhankelijkheid van fossiele brandstoffen. Daarom ontwikkelen we Iron Fuel Technology: een innovatieve technologie die de manier waarop industrieën warmte opwekken fundamenteel verandert. Van innovatie naar echte impact Na jaren van technologische ontwikkeling en succesvolle pilotprojecten staan we aan de vooravond van een nieuwe fase. Met Alpha One, ons eerste grootschalige project, zetten we de stap richting commerciële toepassing van onze technologie. Met succesvolle pilots achter de rug staan we nu voor een volgende stap: onze technologie op grote schaal toepassen in de industrie. Maar een nieuwe technologie naar de markt brengen vraagt om meer dan innovatie alleen. Het vraagt om mensen die kansen zien waar anderen obstakels zien. Die de bestaande manier van denken durven uit te dagen, verschillende partijen bij elkaar brengen en de drive hebben om van ambitieuze plannen werkelijkheid te maken. Een nieuwe technologie naar de markt brengen is één ding. Een markt creëren waarin die technologie kan groeien, is waar jij het verschil maakt. Bij RIFT krijg je de ruimte om daarin het voortouw te nemen. Je brengt complexe belangen samen, maakt keuzes en zorgt dat plannen niet op papier blijven staan. Daarbij houd je het doel voor ogen en weet je anderen mee te krijgen in wat we samen willen bereiken. Je werkt nauw samen met onze founders en het directieteam en hebt directe invloed op de koers van RIFT. Commercieel succes is daarbij belangrijk omdat het ons helpt onze technologie verder te brengen en de industrie minder afhankelijk te maken van fossiele brandstoffen. Jouw verantwoordelijkheid! Bouwen aan onze commerciële toekomst Je ontwikkelt en realiseert een commerciële strategie die aansluit bij onze ambities voor vandaag én onze internationale groei op lange termijn. Je denkt in mogelijkheden, ziet kansen waar anderen uitdagingen zien en weet complexe vraagstukken te vertalen naar concrete, haalbare oplossingen. Je ontwikkelt samen met onze founders en CEO nieuwe businesskansen en commerciële verdienmodellen. Je bepaalt en realiseert de salesstrategie voor onze huidige oplossingen en toekomstige toepassingen, met oog voor commerciële haalbaarheid en financieel rendement. Je bouwt (internationale) relaties op met industriële klanten en ontwikkelt strategische distributiepartnerschappen om onze technologie sneller naar de markt te brengen. Je verkent nieuwe markten, toepassingen en kansen om de internationale positie van RIFT te versterken. Partnerships ontwikkelen die het verschil maken Een nieuwe energieketen bouw je niet alleen. Jij brengt de juiste mensen en organisaties bij elkaar om onze technologie commercieel schaalbaar te maken. Je stuurt het team aan bij het ontwikkelen en versterken van langdurige strategische samenwerkingen met klanten, leveranciers en andere belangrijke stakeholders, zoals een supervisory board en investeerders. Je bent eindverantwoordelijk voor het realiseren van strategische partnerships op het gebied van essentiële grondstoffen en energievoorzieningen. Je geeft richting aan het team en bewaakt de voortgang en resultaten. Je identificeert en realiseert commerciële kansen voor ijzeroxidestromen buiten de Iron Fuel-cyclus en vertaalt deze naar rendabele businesscases. Je ontwikkelt onze toekomstige aftersalesstrategie voor zowel klanten die zelf investeren (CAPEX) als klanten die warmte afnemen via Heat-as-a-Service (HaaS). Daarbij bepaal je welke servicepartners we nodig hebben en zorg je voor de juiste samenwerking. Je leidt complexe commerciële onderhandelingen en vertaalt gezamenlijke ambities naar duurzame afspraken. Onze positie in de markt en maatschappij versterken Je helpt de juiste omstandigheden te creëren waarin RIFT en onze technologie kunnen groeien, zowel commercieel als binnen de bredere energietransitie. Je stuurt het team aan dat verant",
-   "criteria": {}
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
   },
   {
-   "id": "4507011895",
-   "title": "Chief Commercial Officer (CCO)",
-   "company": "RIFT",
-   "location": "Eindhoven, North Brabant, Netherlands",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507011895",
-   "first_seen": "2026-12-29T11:20:14+00:00",
+   "id": "4505363511",
+   "title": "Consultor/consultora de Negocio y Productos Financieros",
+   "company": "Banco Sabadell",
+   "location": "Sant Cugat del Vallès, Catalonia, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4505363511",
+   "first_seen": "2027-01-01T11:26:47+00:00",
    "searches": [
-    "chief revenue officer@Worldwide [remote]",
-    "head of GTM@European Union [remote]"
-   ],
-   "remote": true,
-   "description": "Bouw mee aan een toekomst die het verschil maakt. Wij zijn RIFT Bij RIFT geloven we dat industriële warmte anders kan. Schoner, duurzamer en zonder afhankelijkheid van fossiele brandstoffen. Daarom ontwikkelen we Iron Fuel Technology: een innovatieve technologie die de manier waarop industrieën warmte opwekken fundamenteel verandert. Van innovatie naar echte impact Na jaren van technologische ontwikkeling en succesvolle pilotprojecten staan we aan de vooravond van een nieuwe fase. Met Alpha One, ons eerste grootschalige project, zetten we de stap richting commerciële toepassing van onze technologie. Met succesvolle pilots achter de rug staan we nu voor een volgende stap: onze technologie op grote schaal toepassen in de industrie. Maar een nieuwe technologie naar de markt brengen vraagt om meer dan innovatie alleen. Het vraagt om mensen die kansen zien waar anderen obstakels zien. Die de bestaande manier van denken durven uit te dagen, verschillende partijen bij elkaar brengen en de drive hebben om van ambitieuze plannen werkelijkheid te maken. Een nieuwe technologie naar de markt brengen is één ding. Een markt creëren waarin die technologie kan groeien, is waar jij het verschil maakt. Bij RIFT krijg je de ruimte om daarin het voortouw te nemen. Je brengt complexe belangen samen, maakt keuzes en zorgt dat plannen niet op papier blijven staan. Daarbij houd je het doel voor ogen en weet je anderen mee te krijgen in wat we samen willen bereiken. Je werkt nauw samen met onze founders en het directieteam en hebt directe invloed op de koers van RIFT. Commercieel succes is daarbij belangrijk omdat het ons helpt onze technologie verder te brengen en de industrie minder afhankelijk te maken van fossiele brandstoffen. Jouw verantwoordelijkheid! Bouwen aan onze commerciële toekomst Je ontwikkelt en realiseert een commerciële strategie die aansluit bij onze ambities voor vandaag én onze internationale groei op lange termijn. Je denkt in mogelijkheden, ziet kansen waar anderen uitdagingen zien en weet complexe vraagstukken te vertalen naar concrete, haalbare oplossingen. Je ontwikkelt samen met onze founders en CEO nieuwe businesskansen en commerciële verdienmodellen. Je bepaalt en realiseert de salesstrategie voor onze huidige oplossingen en toekomstige toepassingen, met oog voor commerciële haalbaarheid en financieel rendement. Je bouwt (internationale) relaties op met industriële klanten en ontwikkelt strategische distributiepartnerschappen om onze technologie sneller naar de markt te brengen. Je verkent nieuwe markten, toepassingen en kansen om de internationale positie van RIFT te versterken. Partnerships ontwikkelen die het verschil maken Een nieuwe energieketen bouw je niet alleen. Jij brengt de juiste mensen en organisaties bij elkaar om onze technologie commercieel schaalbaar te maken. Je stuurt het team aan bij het ontwikkelen en versterken van langdurige strategische samenwerkingen met klanten, leveranciers en andere belangrijke stakeholders, zoals een supervisory board en investeerders. Je bent eindverantwoordelijk voor het realiseren van strategische partnerships op het gebied van essentiële grondstoffen en energievoorzieningen. Je geeft richting aan het team en bewaakt de voortgang en resultaten. Je identificeert en realiseert commerciële kansen voor ijzeroxidestromen buiten de Iron Fuel-cyclus en vertaalt deze naar rendabele businesscases. Je ontwikkelt onze toekomstige aftersalesstrategie voor zowel klanten die zelf investeren (CAPEX) als klanten die warmte afnemen via Heat-as-a-Service (HaaS). Daarbij bepaal je welke servicepartners we nodig hebben en zorg je voor de juiste samenwerking. Je leidt complexe commerciële onderhandelingen en vertaalt gezamenlijke ambities naar duurzame afspraken. Onze positie in de markt en maatschappij versterken Je helpt de juiste omstandigheden te creëren waarin RIFT en onze technologie kunnen groeien, zowel commercieel als binnen de bredere energietransitie. Je stuurt het team aan dat verant",
-   "criteria": {}
-  },
-  {
-   "id": "4505072353",
-   "title": "Chief Commercial Officer",
-   "company": "Arcora",
-   "location": "Tel Aviv District, Israel",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505072353",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "chief revenue officer@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "About us Arcora is building the next generation of AI infrastructure with a vision to make AI capacity abundant, affordable, and accessible worldwide. By reimagining how AI infrastructure is deployed, powered, and operated, we are creating a fundamentally more scalable and efficient AI cloud. Backed by $42 million in seed funding and a founding team with deep expertise in AI, distributed systems, and energy, we are building the infrastructure for a world where access to intelligence is no longer constrained by access to compute. The Role We are looking for an exceptional Chief Commercial Officer (CCO) to define and lead Arcora’s global commercial strategy and bring our next-generation distributed AI cloud to market. Arcora’s mission is to make AI capacity abundant, affordable, and accessible. Our platform is designed to deliver superior economics, scalability, deployment flexibility, and reliable AI services by optimizing the entire stack — from energy and computing infrastructure to inference and model execution. You will be responsible for identifying market opportunities, developing commercial offerings and business models, establishing strategic partnerships, and driving revenue growth across multiple customer segments, including: · AI inference platforms and model-serving providers. · AI GPU, CPU and Cooling system providers & Integrators. · Token aggregators, distributors, and AI marketplaces. · AI model developers and AI-native companies. · Hyperscalers, neoclouds, and regional cloud providers. · Enterprise customers and developers of AI-powered applications and agents. · Government, sovereign AI, and private AI customers. You will shape and execute Arcora’s commercial strategy across multiple business models, including dedicated and on-demand AI capacity, managed inference services, wholesale and direct token sales, private AI deployments, and strategic capacity partnerships. This is a highly entrepreneurial and hands-on leadership role. You will own the commercial process from market segmentation, customer acquisition, pricing, and business model development to strategic negotiations and deal execution. Working closely with Arcora’s technology and infrastructure teams, you will translate our technological advantages into compelling customer value, competitive commercial offerings, and sustainable revenue growth. As Arcora scales globally, you will build and lead a world-class commercial organization encompassing sales, business development, strategic partnerships, and customer success. To apply, send your CV and a cover letter to jobs@arcora.co",
-   "criteria": {}
-  },
-  {
-   "id": "4507020102",
-   "title": "Chief of Staff (Remote)",
-   "company": "Crewlia",
-   "location": "United Kingdom",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507020102",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "chief of staff@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Role: Chief of Staff Location: Remote Type: Full-time Overview Work across strategy, operations, and execution to help the CRO focus on priorities and turn ambitious goals into measurable outcomes. You will lead cross-functional work and bring structure to complex challenges. Role Responsibilities Manage executive priorities, preparation, follow-ups, and briefing materials. Drive cross-functional initiatives and track critical deliverables. Improve processes and build scalable operating systems. Develop reporting, monitor KPIs, and surface actionable insights. Prepare presentations, communications, research, and recommendations. Use AI tools and automation to improve workflows. Requirements Have professional experience in strategy, business operations, management consulting, revenue operations, or a similar role. Turn ambiguous problems into actionable plans and manage complex initiatives with minimal oversight. Communicate effectively with stakeholders and senior leaders. Have hands-on experience using AI tools and automation to improve workflows. Bring strong business acumen and analytical skill to complex decisions. Take a proactive, resourceful, ownership-driven approach with sound judgment and close attention to detail. Thrive in a fast-moving environment with competing priorities. Submit a resume as part of your application. Pay & Benefits Base salary range: $80,000 $120,000. Eligible for equity and performance-based bonuses, subject to company policies. Benefits include health-insurance premium reimbursement, paid time off, and a 401(k) plan with company match. Application Process (Takes 15 Min) Easy Apply on LinkedIn Check email for next steps Apply Now!",
-   "criteria": {}
-  },
-  {
-   "id": "4417276193",
-   "title": "Chief of Staff, Sales & Client Management",
-   "company": "Zelis",
-   "location": "Boston, MA",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4417276193",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "chief of staff@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "At Zelis, we Get Stuff Done. So, let’s get to it! A Little About Us Zelis is modernizing the healthcare financial experience across payers, providers, and healthcare consumers. We serve more than 750 payers, including the top five national health plans, regional health plans, TPAs and millions of healthcare providers and consumers across our platform of solutions. Zelis sees across the system to identify, optimize, and solve problems holistically with technology built by healthcare experts – driving real, measurable results for clients. At Zelis, AI is woven into the fabric of how we work. Every associate is expected - and empowered - to partner with AI to challenge the status quo, accelerate innovation, and amplify their impact. This is a place for builders with a growth mindset who act with agility, embrace change, and use modern technology to shape smarter solutions, exceptional experiences, and the future of our industry for our clients, customers, and our culture. A Little About You You bring a unique blend of personality and professional expertise to your work, inspiring others with your passion and dedication. Your career is a testament to your diverse experiences, community involvement, and the valuable lessons you've learned along the way. You are more than just your resume; you are a reflection of your achievements, the knowledge you've gained, and the personal interests that shape who you are. Position Overview Zelis is seeking a dynamic and strategic Chief of Staff to support the CRO of Sales & Client Management (S&CM) and the broader leadership team. The ideal candidate will demonstrate exceptional strategic acumen, executive communication capabilities, operational excellence, and a proven ability to drive cross-functional and enterprise-wide initiatives. This role serves as a trusted advisor and operational partner to executive leadership, responsible for driving organizational effectiveness, managing business rhythms, and ensuring alignment across enterprise priorities. The position requires a highly proactive individual who can manage multiple high-priority initiatives, synthesize complex information into actionable insights, and influence stakeholders across all levels of the organization. What You'll Do Serve as a strategic advisor to the CRO and Sales & Client Management leadership team, helping align priorities, evaluate growth opportunities, and advance key business initiatives across the enterprise. Establish and manage leadership operating rhythms, governance structures, and executive cadences that support organizational effectiveness and execution excellence. Partner cross-functionally with leaders across Finance, Marketing, Legal, Operations, HR, Client Success, and Executive Administration to drive strategic priorities and enterprise initiatives. Lead and coordinate high-impact initiatives by managing timelines, dependencies, stakeholder alignment, and execution plans. Conduct strategic and financial analyses, including business cases, market assessments, investment evaluations, and scenario modeling to support executive decision-making. Translate complex business, operational, and financial information into concise, executive-ready insights and recommendations. Develop and oversee executive materials and communications, including Board presentations, Operating Committee updates, leadership meeting content, business reviews, and enterprise presentations. Ensure consistency, accuracy, and executive readiness across presentations, communications, and leadership deliverables. Plan and execute leadership meetings, offsites, and town halls, including agenda development, pre-read coordination, presentation creation, action tracking, and follow-up. Maintain the S&CM Navigator as the central source of truth for organizational priorities, capabilities, initiatives, and operating models. Manage client allocation and gifting budgets in partnership with Executive Administration and Executive Assistants. Support c",
-   "criteria": {}
-  },
-  {
-   "id": "4505841921",
-   "title": "Chief of Staff",
-   "company": "Unacademy",
-   "location": "Bengaluru, Karnataka, India",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505841921",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "chief of staff@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "🚨 We're Hiring | Chief of Staff | Unacademy | Bengaluru We're hiring for one of the most strategic and business-critical roles at Unacademy . This role will work directly with the Chief Business Officer (CBO) , driving high-impact strategic initiatives, business reviews, cross-functional execution, and organizational priorities. It offers exceptional exposure to leadership and the opportunity to influence key business decisions. We're looking for someone who has: 4-8 years of experience in Strategy, Consulting, Founder's Office, Business Operations, Program Management, or Chief of Staff roles. An MBA from a Tier-1 B-school (Mandatory). Currently based in Bengaluru (Mandatory). Prior experience working directly with Founders, CXOs, or senior leadership teams. Exceptional analytical, problem-solving, stakeholder management, and execution skills. Experience in high-growth startups, consulting firms, or fast-paced consumer internet companies. In this role, you will: Partner directly with the Chief Business Officer on strategic business priorities. Drive cross-functional initiatives from strategy through execution. Lead executive business reviews, governance frameworks, and performance reporting. Work closely with Product, Business, Marketing, Finance, Operations, and HR leadership. Identify execution gaps, drive alignment, and ensure timely delivery of key initiatives. 📍 Location: Bengaluru (On-site) Please note: This is a highly critical leadership role , and the MBA from a Tier-1 B-school and current Bengaluru location requirements are non-negotiable . If you meet the above criteria-or know someone who does-I’d love to connect.",
-   "criteria": {}
-  },
-  {
-   "id": "4505083139",
-   "title": "Chief of Staff",
-   "company": "ZappHire",
-   "location": "San Francisco Bay Area",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505083139",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "chief of staff@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "We are hiring for a Chief of Staff @ Seed AI startup based in San Francisco, You’ll work directly with the founders across engineering, sales, hiring and customer deployments. You’ll make the case for what we should do, bring the right people together and stay responsible for the result. What you’ll do Drive cross-functional initiatives across hiring, customer delivery, go-to-market, and internal operations. Surface risks early, resolve dependencies, and keep important work moving. Own strategic projects end to end, from framing the problem and evaluating options to driving execution and measuring results. Build the company’s operating cadence: clear priorities, accountable owners, useful metrics, and consistent follow-through on decisions. Be an extension of the founders, driving high-impact initiatives across the company from idea through execution. Build practical systems and use AI tools to automate repetitive work so the team can focus on product and customer outcomes. Take on emerging problems that do not yet have an owner, build a repeatable approach, and hand it off as the team grows. Who you are Bachelor's degree from a tier 1 US university in a quantitative or business major (STEM, economics, finance or business) 1 - 7 years of experience years in an operating role (strategy & ops, BizOps or chief of staff) at a high- growth tech company, or at an MBB, top investment bank or PE/VC firm Worked in an operating role (strategy and ops, BizOps, CoS, or similar) at a high- growth tech company Experience working at an early- stage startup Can automate repetitive workflows with AI tools Ability to work on- site in San Francisco or the San Francisco Bay Area",
-   "criteria": {}
-  },
-  {
-   "id": "4505840238",
-   "title": "Co-Founder & Chief Business Officer",
-   "company": "Ground Kinetics",
-   "location": "San Francisco, CA",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505840238",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "founding team@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "At Ground Kinetics, we’re building autonomous ground robots for military logistics—moving supplies while reducing soldiers’ exposure to dangerous missions. We’re looking for an entrepreneurial co-founder to build the commercial side of the company alongside the CEO and technical team. You’ll lead U.S. defense business development, help drive fundraising, and turn customer interest into pilots, partnerships, and contracts. Who you are Have military service or relevant experience working with military organizations, ideally in the U.S. defense ecosystem. Have built, launched, sold, or grown something—and can show what you achieved. Communicate clearly and confidently with military customers, investors, and partners. Take initiative, follow through, and work effectively with limited structure. Can move between strategic decisions and hands-on execution. Want the responsibility and commitment of building an early-stage defense company. What you’ll own Develop and execute our U.S. defense business development strategy. Build relationships with military customers, government stakeholders, and industry partners. Move opportunities from initial conversations through evaluations, pilots, and contracts. Work with the CEO on fundraising, including investor outreach, pitches, diligence, and follow-ups. Identify and pursue relevant defense programs, funding opportunities, and procurement pathways. Represent Ground Kinetics in customer meetings and at industry events. Help shape company strategy and build the operating processes needed to execute it. What we offer A co-founder role with meaningful responsibility and influence over company direction. Ownership of the commercial side of a robotics company from an early stage. Close collaboration with the CEO, technical team, and military partners. The opportunity to build technology that helps save soldiers’ lives. Location: San Francisco preferred.",
-   "criteria": {}
-  },
-  {
-   "id": "4505838099",
-   "title": "Giám đốc Vận hành",
-   "company": "Hà Nội",
-   "location": "Hanoi Capital Region",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505838099",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "business unit@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499256248",
-   "title": "Directeur",
-   "company": "Nomilk2day",
-   "location": "Azewijn, Gelderland, Netherlands",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4499256248",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "business unit@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505071471",
-   "title": "Regionchef folkbildning",
-   "company": "Folkuniversitetet",
-   "location": "Uppsala, Uppsala County, Sweden",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505071471",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "business unit@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4504407856",
-   "title": "Senior Product Manager – EMR & API",
-   "company": "Vitrolife Group",
-   "location": "Paterna, Valencian Community, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4504407856",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "senior product manager@European Union [remote]",
-    "senior product manager@Spain [remote]"
-   ],
-   "remote": true,
-   "description": "At the Vitrolife Group, we work every day to unlock the full potential of science and technology to reduce the barriers towards building a family. Together we help our customers and their patients to fulfill the dream of having a baby. We are looking for a Senior Product Manager – EMR & API Integration to join our Customer Success Development team. Help shape how fertility clinics connect their EMR systems with Vitrolife's products and services—and make everyday work simpler for the people supporting patients on their journey to parenthood. Our vision is to create a connected, scalable integration experience that makes clinic onboarding and integration quick and easy, improves workflows in IVF clinics and within Vitrolife, and makes it simpler for clinics to work with Vitrolife products and services, including genetic testing, time-lapse systems, and electronic witnessing solutions. The product is at an early stage, with an initial MVP. This is a hands-on building role in which you will help develop the product into a scalable offering and establish effective ways of working as the domain grows. You will work with the Tech Lead and developers to scale it across clinics, EMR providers, and markets. Main Purpose You own product direction, scope, priorities, and outcomes, aligned with business strategy. You are accountable for value realization, return on investment (ROI), financial risk management, and long-term product health. The Tech Lead owns architecture and technical direction. You will work directly with fertility clinics to understand their workflows and needs. Your other primary external collaborators are EMR providers, with occasional contact with customers' integration partners. Internally, Business Process Owners are your key collaborators for process and data requirements. Location: Valencia, Spain | Full-time | 4+1 office policy Reports to: Head of Customer Care Center of Excellence (CoE). Key Responsibilities Product Direction & Delivery Own and communicate the vision, roadmap, backlog, and release priorities. Prioritize by value, reuse, risk, dependencies, feasibility, and total cost of ownership. Define requirements, user stories, and acceptance criteria; accept delivered functionality and validate outcomes with Business Process Owners and subject matter experts. Customer & Internal Process Requirements Talk directly with clinics to understand and validate what they need to send, receive, and retrieve through their EMRs. With Business Process Owners, define the data, quality, completeness, and timing needed for efficient internal processes. API & EMR Provider Experience Make integrations straightforward to implement and support, covering API documentation, onboarding, testing, production readiness, monitoring, support, versioning, and backward compatibility. Balance provider-specific needs with consistent, scalable API capabilities. Technical & Cross-Domain Collaboration Work with the Tech Lead, developers, and external technical teams to assess how integration choices affect reliability, security, privacy, and the flow of data. Align priorities and resolve dependencies with other product teams, the Enterprise Architect, and enabling teams. Adoption & Continuous Improvement Coordinate rollout and operational readiness with EMR providers, Customer Success, and internal teams. Use feedback and KPIs to improve adoption, data quality, integration reliability, operational efficiency, and realized business value. What You Need To Succeed Predictable EMR onboarding, growing adoption of reusable integrations, and reliable data flows that reduce manual work and improve customer and internal processes. Core Requirements Proven experience personally building and scaling a B2B API or integration product from MVP or first production launch to adoption across multiple customers or systems. 5+ years in product ownership or product management, combining product strategy with hands-on prioritization and delivery in agile or prod",
-   "criteria": {}
-  },
-  {
-   "id": "4386694183",
-   "title": "Senior Product Manager - Identity Security (m/f/n)",
-   "company": "ESET",
-   "location": "Prague, Prague, Czechia",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4386694183",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "senior product manager@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505068640",
-   "title": "Head of Marketing & Growth (w/m/d)",
-   "company": "Lanes & Planes",
-   "location": "Munich, Bavaria, Germany",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505068640",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "head of growth@European Union [remote]"
-   ],
-   "remote": true,
-   "description": "Deine Position Als Head of Marketing übernimmst du die strategische und operative Verantwortung für unsere Marketingfunktion und gestaltest aktiv das weitere Wachstum von Lanes & Planes. Marketing ist bei uns ein zentraler Bestandteil unseres GTM-Setups und trägt messbar zu Pipeline, Wachstum und Positionierung bei. Gemeinsam mit dem CSMO entwickelst du unsere Marketingorganisation weiter, setzt klare Prioritäten und sorgst dafür, dass Marketing nachhaltig auf unsere Unternehmensziele einzahlt. Dabei führst du ein bestehendes Team mit unterschiedlichen Marketingdisziplinen, entwickelst Strukturen weiter und schaffst Orientierung in einem dynamischen Umfeld. Dein Arbeitsalltag Entwicklung und kontinuierliche Weiterentwicklung unserer Marketingstrategie entlang der gesamten Customer Journey – mit dem Ziel, nachhaltiges Wachstum, messbaren Business Impact und einen intelligenten, wirksamen Einsatz von AI im Marketing zu erzeugen. Verantwortung für die Performance unserer Marketingaktivitäten sowie die wirksame, datenbasierte Steuerung von Budget, Prioritäten und Ressourcen – unterstützt durch moderne AI-Tools, Automatisierung und relevante Insights. Führung und Weiterentwicklung unseres Marketing & Growth Teams sowie Förderung von Ownership, Entwicklung, Zusammenarbeit und einer modernen, AI-affinen Arbeitsweise. Aufbau und Skalierung unserer Demand Generation über relevante Kanäle – von Performance und Organic bis hin zu Social und weiteren Wachstumshebeln, inklusive AI-gestützter Kampagnenansätze, Testing-Logiken und Effizienzsteigerungen. Weiterentwicklung unserer Positionierung und Stärkung der Markenbekanntheit von Lanes & Planes bei relevanten B2B-Entscheidungsträger:innen – unterstützt durch datenbasierte Zielgruppen-Insights, moderne Content-Formate und AI-gestützte Personalisierung. Analyse und Optimierung der gesamten Marketingleistung anhand relevanter Business- und Funnel-Kennzahlen – mit dem Anspruch, aus Daten, AI-gestützten Analysen und Experimenten konkrete Wachstumsmaßnahmen abzuleiten. Enge Zusammenarbeit mit dem GTM-Team sowie mit Customer Success und weiteren zentralen Stakeholdern, um Marketing als integrierten Wachstumstreiber weiter auszubauen und AI sinnvoll in relevante Go-to-Market-Prozesse zu integrieren. Identifikation neuer Potenziale, Technologien und Arbeitsweisen – insbesondere mit Blick auf die Weiterentwicklung unseres GTM-Modells und den strategischen, pragmatischen Einsatz von AI im Marketingkontext. Sparring mit dem Leadership Team zu strategischen Initiativen, Wachstumsfeldern und langfristigen Prioritäten – insbesondere dazu, wie Marke, Demand Generation, Funnel Performance, GTM und AI wirksam zusammenspielen. Dein Profil Mehrjährige Verantwortung in einer leitenden Marketingfunktion innerhalb eines B2B SaaS-, Plattform- oder Tech-Umfelds – idealerweise in einem Scale-up Nachweisbare Erfolge darin, Marketing nicht nur operativ zu steuern, sondern als Wachstumssystem weiterzuentwickeln Sicherheit in der Führung und Entwicklung von Teams sowie Freude daran, Orientierung zu schaffen und Menschen wachsen zu lassen Ein tiefes Verständnis dafür, wie Demand Generation, Positionierung, Performance und Brand zusammenspielen Ein gutes Verständnis dafür, wie AI GTM- und Marketingprozesse sinnvoll weiterentwickeln kann, ist klar von Vorteil (Stichwort: GTM-Engineering) Souveräner Umgang mit Budgets sowie ein datenbasierter Blick auf Marketinginvestitionen und deren Wirkung Analytische Stärke und die Fähigkeit, komplexe Zusammenhänge in klare Entscheidungen und Prioritäten zu übersetzen Strategisches Denken gepaart mit Pragmatismus und einer hohen Umsetzungsorientierung Freude an bereichsübergreifender Zusammenarbeit und ein sicherer Umgang mit unterschiedlichen Stakeholdern Verhandlungssichere Deutsch- und Englischkenntnisse (mindestens C2 Niveau) Wohnort in München oder Bereitschaft zum Umzug nach München sowie die Möglichkeit, mindestens 50 % der Arbeitszeit vor Ort in unserem Münchner Office zu arbei",
-   "criteria": {}
-  },
-  {
-   "id": "4507042023",
-   "title": "Head of Digital Marketing & E-Commerce (m/w/d)",
-   "company": "REVIDERM AG • Skincare. Technology. Expertise.",
-   "location": "Sauerlach, Bavaria, Germany",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507042023",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "head of growth@European Union [remote]"
-   ],
-   "remote": true,
-   "description": "Mit Haut & Herz Deine Zukunft gestalten Haut ist unsere Leidenschaft – und unsere Expertise. Seit 40 Jahren steht REVIDERM für innovative Wirkstoffkosmetik und tiefgehendes dermatologisches Know-how. Doch was uns wirklich ausmacht, sind die Menschen dahinter: Über 200 Persönlichkeiten, die mit Begeisterung, Präzision und Anspruch unsere TRUE CARE Philosophie leben und weiterentwickeln. Gestalte mit uns die Zukunft von REVIDERM und finde Deinen Platz in der Welt der Premium Skincare. Wir suchen Dich als Head of Digital Marketing & E-Commerce (m/w/d) in Vollzeit und unbefristet an unserem Standort in Sauerlach bei München. Deine Mission Du möchtest digitales Wachstum nicht nur über einzelne Marketingkanäle steuern, sondern E-Commerce und digitale Vertriebskanäle ganzheitlich weiterentwickeln? Dann gestalte mit uns die digitale Zukunft der REVIDERM-Gruppe. In dieser Rolle entwickelst Du unsere digitale Channel- und E-Commerce-Strategie weiter, führst Dein Team fachlich und disziplinarisch und sorgst dafür, dass aus klaren Prioritäten, einer starken Customer Journey und datenbasierten Entscheidungen nachhaltiges Wachstum entsteht. Deine Rolle Du übersetzt die Marketingstrategie in eine klare digitale Channel- und E-Commerce-Roadmap für die Marken der REVIDERM-Gruppe und definierst, welche digitalen Kanäle und Touchpoints welche Rolle entlang der Customer Journey übernehmen. Du entwickelst unser E-Commerce-Geschäft strategisch weiter , identifizierst Wachstums- und Optimierungspotenziale und treibst den Ausbau unserer digitalen Vertriebs- und Vermarktungskanäle voran. Du bewertest bestehende und neue digitale Kanäle anhand ihrer strategischen und wirtschaftlichen Relevanz , priorisierst Maßnahmen und sorgst für ein wirkungsvolles Zusammenspiel von Website, Webshop, Performance Marketing, CRM und weiteren digitalen Touchpoints. Du übernimmst die fachliche und disziplinarische Führung unseres Digital-Marketing- und E-Commerce-Teams , entwickelst Deine Mitarbeitenden weiter und baust die benötigten Kompetenzen und Verantwortlichkeiten gemeinsam mit der CMO gezielt aus. Du entwickelst unsere digitale Customer Journey und E-Commerce-Experience kontinuierlich weiter – von der Gewinnung neuer Kund:innen über Website und Shop bis hin zu Conversion, Wiederkauf und Kundenbindung. Du verantwortest die Steuerung externer Agenturen und Dienstleister , setzt klare Ziele und Erwartungen und stellst eine fachlich fundierte, effiziente und ergebnisorientierte Zusammenarbeit sicher. Du etablierst geeignete KPI-, Reporting- und Steuerungsmodelle , analysierst die Performance unserer digitalen Kanäle und leitest daraus klare strategische und operative Entscheidungen ab. Du planst und priorisierst Budgets, Projekte und Ressourcen und stellst sicher, dass Investitionen in digitale Kanäle zielgerichtet und wirtschaftlich sinnvoll eingesetzt werden. Du arbeitest eng mit Brand & Communication, Sales, IT, Produktmanagement und weiteren internen Stakeholdern zusammen und sorgst dafür, dass Marketing-, E-Commerce- und Vertriebsaktivitäten wirkungsvoll ineinandergreifen. Deine Expertise Du hast ein Studium im Bereich Marketing, Digital Marketing, E-Commerce, Business Administration oder eine vergleichbare Ausbildung erfolgreich abgeschlossen. Du bringst mehrjährige, fundierte Erfahrung im Digital Marketing, E-Commerce oder Digital Commerce mit und hast bereits strategische Verantwortung für E-Commerce, digitale Vertriebskanäle oder mehrere digitale Marketingdisziplinen übernommen. Du verstehst, wie E-Commerce aufgebaut und weiterentwickelt wird , und kannst digitale Kanäle entlang von Kundenbedürfnissen, Wachstumspotenzial und wirtschaftlichen Kennzahlen strategisch bewerten und priorisieren. Idealerweise bringst Du bereits Erfahrung in der fachlichen oder disziplinarischen Führung von Mitarbeitenden mit. Alternativ hast Du bereits Teams, Projekte oder fachliche Schnittstellen gesteuert und möchtest nun den nächsten Schritt in Richtung Führungsverantwortung ge",
-   "criteria": {}
-  },
-  {
-   "id": "4505836479",
-   "title": "Directeur de magasin H/F",
-   "company": "Orchestra",
-   "location": "Le Kremlin-Bicêtre, Île-de-France, France",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505836479",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "general manager@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506890973",
-   "title": "Butikschef till Willys Norrtälje",
-   "company": "Willys",
-   "location": "Norrtälje, Stockholm County, Sweden",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4506890973",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "general manager@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505077158",
-   "title": "Reporting and Analytics Software Product Manager",
-   "company": "Jobot",
-   "location": "Atlanta, GA",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505077158",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "product manager@Georgia [remote]"
-   ],
-   "remote": true,
-   "description": "Want to learn more about this role and Jobot? Click our Jobot logo and follow our LinkedIn page! Job details: REMOTE - Reporting and Analytics Software Product Manager - Own an Entire Product Line End to End, Define the AI-Native Reporting Roadmap - Up to $130,000 + Bonus!!! This Jobot Job is hosted by: Lisa Maloney Are you a fit? Easy Apply now by clicking the \"Easy Apply\" button and sending us your resume. Salary: $100,000 - $130,000 per year A bit about us: We are an established high growth software organization. Our products help dealerships and the groups that run them, manage customer relationships and make sense of their data with analytics and reporting tools at the core of what we build. Why join us? Competitive base compensation + annual bonus 401(k) with 4% employer match Comprehensive benefits, including health, dental, vision and employer-paid life insurance Paid time off plus nine paid holidays Work side by side with engineering and data platform teams Own a full product line end to end, including a from-scratch build of a new reporting experience Shape the AI-native reporting roadmap and present it directly to the executive team Job Details This role leads the reporting product line for software used by automotive dealerships and dealer groups, from vision and roadmap through the phased launch of a new reporting experience and the move of legacy reports onto it. You will work closely with engineering, data platform and design partners and serve as the product voice of reporting to dealers and internal teams. Key Responsibilities: Set the vision and roadmap for the full reporting product line and present that roadmap to the executive team Run the phased rollout of a new reporting experience from early access to general availability, covering cohort selection, quality gates for each phase, launch sequencing and a reporting roadmap shared with customers Build the migration strategy for roughly ten thousand legacy ad hoc and bespoke reports, including programmatic conversion, self-service migration tooling for dealers and a plan for bespoke enterprise reports Manage the analytics experience dealers use, including dashboards, drill-down, scheduled delivery, date range and attribution controls and a self-serve report builder, and decide what belongs in base versus premium packages Work with data platform and engineering teams on the dimensional model, ETL cadence, freshness SLAs and report permissioning, and set the bar for data that is correct and current Define and sequence an AI-native reporting vision covering natural language exploration, agent-generated insight and anomaly detection Shape the visual language of reporting with design, including a chart library and visualization defaults for mobile density, empty and loading states and exports Represent reporting to dealership GMs, BDC managers, controllers, dealer group executives and internal CSM and support teams, including dealership visits and a customer advisory group Produce specs for engineering, launch notes for product marketing and updates for executives Needed: 3+ years of product management experience, or a comparable path from analytics, data, implementation or dealership operations with shipped outcomes Experience shipping AI-powered product features Daily use of AI tools such as Claude, ChatGPT or Cursor in product management work, such as research synthesis, spec writing and prototyping Product management experience with reporting, dashboards, BI or analytics products Experience with Databricks, Snowflake, or something similar Proven experience moving customers off a legacy product onto a new one Ability to work in SQL and read database schemas Automotive retail experience at a dealership, a dealer group, or a vendor serving dealerships is highly preferred Interested in hearing more? Easy Apply now by clicking the \"Easy Apply\" button. Jobot is an Equal Opportunity Employer. We provide an inclusive work environment that celebrates diversity and all",
-   "criteria": {}
+    "strategy and operations@Barcelona, Catalonia, Spain"
+   ]
   },
   {
    "id": "4507032199",
@@ -6100,280 +6009,6 @@
    "remote": true
   },
   {
-   "id": "4505803344",
-   "title": "Chief Revenue Officer JN -122026-185317",
-   "company": "Goodwin Recruiting",
-   "location": "Philadelphia, PA",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505803344",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "chief revenue officer@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505811759",
-   "title": "Chief Revenue Officer",
-   "company": "Sales Search Partners",
-   "location": "Massachusetts, United States",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505811759",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "chief revenue officer@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505585100",
-   "title": "Chief Sales Officer",
-   "company": "Level Consulting AG",
-   "location": "Aargau, Switzerland",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505585100",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "chief revenue officer@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506828517",
-   "title": "Senior Revenue Ops",
-   "company": "Alan",
-   "location": "Paris, Île-de-France, France",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506828517",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "revenue operations@Worldwide [remote]",
-    "revenue operations@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4498530348",
-   "title": "Revenue Strategy & Operations Manager",
-   "company": "Selfwealth by Syfe",
-   "location": "Melbourne, Victoria, Australia",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4498530348",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "revenue operations@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505028241",
-   "title": "Chief of Staff",
-   "company": "Rastah",
-   "location": "Lahore, Punjab, Pakistan",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505028241",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "chief of staff@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505008814",
-   "title": "Chief of Staff",
-   "company": "InsideOut",
-   "location": "Colombia",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505008814",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "chief of staff@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505021339",
-   "title": "Chief of Staff",
-   "company": "InsideOut",
-   "location": "South Africa",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505021339",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "chief of staff@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506800953",
-   "title": "Founding Product Builder (AI-Native)",
-   "company": "easypeasyfluent",
-   "location": "Greater Buenos Aires",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506800953",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "founding team@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506816457",
-   "title": "Growth & Strategy Leader | AI & Automation",
-   "company": "easypeasyfluent",
-   "location": "Greater Buenos Aires",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506816457",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "founding team@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506817637",
-   "title": "Founding Manufacturing Engineer",
-   "company": "QUORE IT : Talent Sourcing & Recruitment",
-   "location": "San Francisco, CA",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506817637",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "founding team@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505042280",
-   "title": "Regional Vice President, Commercial LInes",
-   "company": "The Hanover Insurance Group",
-   "location": "Greater Houston",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505042280",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "business unit@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4498078381",
-   "title": "VP, Unit Trust Product Manager, PFS",
-   "company": "UOB",
-   "location": "Greater Kuala Lumpur",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4498078381",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "business unit@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4498082753",
-   "title": "Head of Product, €7.000 - €8.750 | Breda of Zoetermeer",
-   "company": "Whitevision",
-   "location": "Breda, North Brabant, Netherlands",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4498082753",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "head of product@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4456253362",
-   "title": "Senior Technical Product Manager",
-   "company": "Murex",
-   "location": "Paris, Île-de-France, France",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4456253362",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "senior product manager@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505024213",
-   "title": "Head of Product Marketing & Digital Growth",
-   "company": "Inbank",
-   "location": "Tallinn, Harjumaa, Estonia",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505024213",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "head of growth@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4502514278",
-   "title": "Chief Marketing Officer",
-   "company": "WORKLODE",
-   "location": "Vilniaus, Lithuania",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4502514278",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "head of growth@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505594338",
-   "title": "Butikschef i Netto - Kongens Lyngby",
-   "company": "Netto, Salling Group",
-   "location": "Kongens Lyngby, Capital Region of Denmark, Denmark",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505594338",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "general manager@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506847006",
-   "title": "Middle Project Manager (Remote, Contract)",
-   "company": "INFUSE",
-   "location": "Astana, Astana, Kazakhstan",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506847006",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "product manager@Kazakhstan [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506862873",
-   "title": "AI Product Manager",
-   "company": "Florence Healthcare",
-   "location": "Atlanta, GA",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506862873",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "product manager@Georgia [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4457386160",
-   "title": "Lead Product Manager",
-   "company": "Cox Automotive Inc.",
-   "location": "Atlanta, GA",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4457386160",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "product manager@Georgia [remote]"
-   ],
-   "remote": true
-  },
-  {
    "id": "4506843225",
    "title": "Middle Project Manager (Remote, Contract)",
    "company": "INFUSE",
@@ -6945,19 +6580,6 @@
    "remote": true
   },
   {
-   "id": "4504738505",
-   "title": "General Manager",
-   "company": "Oscar Mobility",
-   "location": "Minneapolis, MN",
-   "date": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4504738505",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "business unit@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
    "id": "4429507977",
    "title": "Revenue Operations Analyst",
    "company": "Enpal",
@@ -7034,21 +6656,6 @@
    "first_seen": "2026-12-29T16:15:15+00:00",
    "searches": [
     "sales enablement@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4491038971",
-   "title": "Head of RevOps (H/F/X)",
-   "company": "Kolecto",
-   "location": "Paris, Île-de-France, France",
-   "date": "2026-12-26",
-   "url": "https://www.linkedin.com/jobs/view/4491038971",
-   "first_seen": "2026-12-29T11:20:14+00:00",
-   "searches": [
-    "revenue operations@Worldwide [remote]",
-    "revenue operations@European Union [remote]",
-    "GTM operations@European Union [remote]"
    ],
    "remote": true
   },
