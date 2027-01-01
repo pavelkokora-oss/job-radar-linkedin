@@ -1,16 +1,14 @@
 {
- "generated_utc": "2027-01-01T16:18:47+00:00",
+ "generated_utc": "2027-01-01T18:48:00+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=chief+of+staff&location=Spain&f_TPR=r259200&start=0; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=head+of+sales&location=Spain&f_TPR=r259200&start=0; saved what was collected",
  "searches_this_run": {
-  "general manager@Barcelona, Catalonia, Spain": 10,
-  "pricing@Barcelona, Catalonia, Spain": 10,
-  "monetization@Barcelona, Catalonia, Spain": 10,
-  "revenue operations@Barcelona, Catalonia, Spain": 10,
-  "chief of staff@Barcelona, Catalonia, Spain": 10,
-  "growth product manager@Barcelona, Catalonia, Spain": 10
+  "chief of staff@Spain": 10,
+  "chief of staff@European Union [remote]": 10,
+  "founder associate@Spain": 10,
+  "associate general manager@Spain": 10
  },
- "next_search": 42,
+ "next_search": 46,
  "jobs": [
   {
    "id": "4505778958",
@@ -205,8 +203,12 @@
    "url": "https://www.linkedin.com/jobs/view/4483896700",
    "first_seen": "2027-01-01T16:18:47+00:00",
    "searches": [
-    "chief of staff@Barcelona, Catalonia, Spain"
-   ]
+    "chief of staff@Barcelona, Catalonia, Spain",
+    "chief of staff@Spain",
+    "chief of staff@European Union [remote]",
+    "founder associate@Spain"
+   ],
+   "remote": true
   },
   {
    "id": "4498789638",
@@ -266,6 +268,67 @@
    "first_seen": "2027-01-01T16:18:47+00:00",
    "searches": [
     "growth product manager@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4499686326",
+   "title": "Operations & Integration Lead (Director)",
+   "company": "ICF",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4499686326",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "chief of staff@Spain"
+   ]
+  },
+  {
+   "id": "4502511186",
+   "title": "Operational Strategy and Delivery Lead",
+   "company": "TFS HealthScience",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4502511186",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "chief of staff@Spain"
+   ]
+  },
+  {
+   "id": "4505781045",
+   "title": "Chief of Staff to the CEO (m/w/d)",
+   "company": "qbees GmbH",
+   "location": "Ohlstadt, Bavaria, Germany",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4505781045",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "chief of staff@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4506000015",
+   "title": "Founding Sales Account Executive Finance (Full Cycle) Italian Market",
+   "company": "Factorial",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4506000015",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "founder associate@Spain"
+   ]
+  },
+  {
+   "id": "4500874315",
+   "title": "Station Manager Iberia",
+   "company": "A.P. Moller - Maersk",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4500874315",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "associate general manager@Spain"
    ]
   },
   {
@@ -660,7 +723,8 @@
    "url": "https://www.linkedin.com/jobs/view/4491591174",
    "first_seen": "2027-01-01T08:50:31+00:00",
    "searches": [
-    "VP sales@Spain [remote]"
+    "VP sales@Spain [remote]",
+    "associate general manager@Spain"
    ],
    "remote": true
   },
@@ -738,7 +802,8 @@
    "first_seen": "2027-01-01T11:26:47+00:00",
    "searches": [
     "strategy and operations@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain"
+    "chief of staff@Barcelona, Catalonia, Spain",
+    "chief of staff@Spain"
    ]
   },
   {
@@ -775,7 +840,8 @@
    "first_seen": "2027-01-01T11:26:47+00:00",
    "searches": [
     "strategy and operations@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain"
+    "chief of staff@Barcelona, Catalonia, Spain",
+    "chief of staff@Spain"
    ]
   },
   {
@@ -865,7 +931,8 @@
    "first_seen": "2027-01-01T12:49:41+00:00",
    "searches": [
     "head of operations@Barcelona, Catalonia, Spain",
-    "general manager@Barcelona, Catalonia, Spain"
+    "general manager@Barcelona, Catalonia, Spain",
+    "associate general manager@Spain"
    ]
   },
   {
@@ -1133,6 +1200,104 @@
    ]
   },
   {
+   "id": "4506739888",
+   "title": "Transformation & Learning Expert (Madrid)",
+   "company": "Pollen",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4506739888",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "chief of staff@Spain"
+   ]
+  },
+  {
+   "id": "4499630237",
+   "title": "Head of Business Technology Transformation",
+   "company": "Camper",
+   "location": "Inca, Balearic Islands, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4499630237",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "chief of staff@Spain"
+   ]
+  },
+  {
+   "id": "4499607434",
+   "title": "Chief of Staff - Joint Venture (Telenet x Fluvius)",
+   "company": "Wyre",
+   "location": "Mechelen, Flemish Region, Belgium",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4499607434",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "chief of staff@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4505732954",
+   "title": "Chief of Staff (m/w/d)",
+   "company": "ucm",
+   "location": "Berlin, Berlin, Germany",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4505732954",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "chief of staff@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4507831129",
+   "title": "Entrepreneur in Residence (EIR)",
+   "company": "The Flex",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507831129",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "founder associate@Spain"
+   ]
+  },
+  {
+   "id": "4507832063",
+   "title": "Entrepreneur in Residence",
+   "company": "The Flex",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507832063",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "founder associate@Spain"
+   ]
+  },
+  {
+   "id": "4507806351",
+   "title": "License Owner, Barcelona",
+   "company": "Stranger Soccer",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507806351",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "founder associate@Spain"
+   ]
+  },
+  {
+   "id": "4507803631",
+   "title": "License Owner, Madrid",
+   "company": "Stranger Soccer",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507803631",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "founder associate@Spain"
+   ]
+  },
+  {
    "id": "4505352597",
    "title": "Director/a Comercial FMCG",
    "company": "AANPAK PEOPLE SOLUTIONS",
@@ -1330,7 +1495,8 @@
    "url": "https://www.linkedin.com/jobs/view/4505355510",
    "first_seen": "2026-12-30T10:40:18+00:00",
    "searches": [
-    "chief of staff@Madrid, Community of Madrid, Spain"
+    "chief of staff@Madrid, Community of Madrid, Spain",
+    "chief of staff@Spain"
    ]
   },
   {
@@ -1743,7 +1909,8 @@
    "url": "https://www.linkedin.com/jobs/view/4505364329",
    "first_seen": "2026-12-30T10:59:49+00:00",
    "searches": [
-    "chief of staff@Worldwide [remote]"
+    "chief of staff@Worldwide [remote]",
+    "chief of staff@European Union [remote]"
    ],
    "remote": true,
    "description": "Join us in solving one of industrial robotics' toughest challenges R3 Robotics is developing the AI-powered dismantling platform that transforms end-of-life electric vehicle systems into strategic sources of critical materials. As global electrification accelerates, the surge in batteries and e-motors requires automated solutions that manual disassembly cannot provide. We are addressing this industrial bottleneck by enabling the automated dismantling of complex systems at scale through computer vision, artificial intelligence, and specialized robotic tooling. Following a successful €20M Series A funding round led by HG Ventures and Suma Capital, we are expanding across Europe and the United States. We partner with major industrial recyclers and automotive OEMs to deliver measurable impact. If you seek to work on advanced robotics within a well-funded organization scaling internationally, this is your opportunity YOUR ROLE The Chief of Staff will act as a strategic partner to the CEO and leadership team across all aspects of the business. This role requires a senior, highly organized and adaptable leader who can drive multiple priorities at once in a fast-paced environment. The ideal candidate combines strong communication skills, sound business judgment, the ability to anticipate needs and a passion for entrepreneurship. YOUR RESPONSIBILITIES Partner with the R3 Robotics leadership on key strategic projects, from definition to execution. Own the tracking of key initiatives and ensure alignment with overall business objectives. Act as the bridge between leadership and other departments and stakeholders. Lead high-priority cross-functional projects, ensuring timely delivery and alignment with strategic goals. Identify and mitigate risks associated with key initiatives. Lead research and analysis to inform executive decision-making. Provide data-driven insights and recommendations on business challenges and opportunities. Drive improvements in efficiency and effectiveness across the organization. Play an active role in the fundraising process. Prepare presentations, proposals, briefing materials and reports for leadership and external stakeholders. Lead meetings with clear planning, coordination and follow-up. Take ownership of specific projects and initiatives through to completion. YOUR PROFILE Master's degree in Business, Economics, Engineering or a comparable field from a top-tier university. 5+ years of experience in management consulting, strategy, business operations or a Chief of Staff role. Proven experience in fast-paced environments (startups, scale-ups or consulting). Track record of leading cross-functional projects and working directly with C-level executives. Hands-on, proactive, self-starter mentality and entrepreneurial vision. Ability to work in a high-performing, demanding environment handling a broad variety of tasks. Exceptional organizational, analytical and structured problem-solving skills. Confidence and comfort working in a lean organization and agile environment. WHY US? High degree of collaboration and autonomy while working with a group of highly skilled, committed and supportive peers Transparent culture where everyone is highly valued Development of your professional skills and knowledge by taking ownership of challenging tasks and responsibilities, supported by leads and peers “Getting things done” attitude, and access to cutting edge technologies Complementary Health Insurance",
@@ -2401,7 +2568,8 @@
    "url": "https://www.linkedin.com/jobs/view/4507392127",
    "first_seen": "2026-12-31T10:42:13+00:00",
    "searches": [
-    "general manager@Spain"
+    "general manager@Spain",
+    "associate general manager@Spain"
    ]
   },
   {
@@ -2415,7 +2583,9 @@
    "searches": [
     "general manager@Spain",
     "country manager@Spain",
-    "chief operating officer@Spain [remote]"
+    "chief operating officer@Spain [remote]",
+    "founder associate@Spain",
+    "associate general manager@Spain"
    ],
    "remote": true
   },
@@ -2930,7 +3100,8 @@
    "first_seen": "2027-01-01T08:50:31+00:00",
    "searches": [
     "launch manager@Spain [remote]",
-    "chief of staff@Barcelona, Catalonia, Spain"
+    "chief of staff@Barcelona, Catalonia, Spain",
+    "chief of staff@Spain"
    ],
    "remote": true
   },
@@ -3191,408 +3362,164 @@
    ]
   },
   {
-   "id": "4506227586",
-   "title": "Product Manager",
-   "company": "B&B Trends Group",
-   "location": "Barcelonès, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4506227586",
-   "first_seen": "2026-12-29T18:41:45+00:00",
+   "id": "4506548770",
+   "title": "Business associate, Madrid",
+   "company": "Bending Spoons",
+   "location": "Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4506548770",
+   "first_seen": "2027-01-01T18:48:00+00:00",
    "searches": [
-    "product manager@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain"
-   ],
-   "description": "B&B TRENDS quiere contribuir a mejorar la calidad de vida y el bienestar de tu familia con productos prácticos y fáciles de usar. Ya sea con nuestra línea de productos de salud, terapia por calor, belleza, bienestar o nuestros productos para el hogar, te ofrecemos la máxima calidad y las últimas tecnologías para tu día a día. Buscamos un/a Product Manager responsable de la gestión integral del producto a lo largo de todo su ciclo de vida, desde la definición de la estrategia hasta su lanzamiento y seguimiento en el mercado, garantizando su alineación con las necesidades del/a consumidor/a y los objetivos de la empresa. Funciones principales Definir la estrategia de producto y el roadmap en coordinación con los equipos internos. Analizar el mercado, la competencia y las tendencias del sector de electrodomésticos. Coordinar el desarrollo de producto con I+D, calidad, compras, ingeniería y marketing. Apoyar el lanzamiento de nuevos productos (go-to-market). Definir argumentos de venta, fichas técnicas y apoyo comercial. Realizar el seguimiento del rendimiento del producto y proponer mejoras. Recoger feedback de clientes, distribuidores y equipos comerciales. Requisitos Experiencia mínima de 2–5 años como Product Manager, preferiblemente en el sector de electrodomésticos, electrónica de consumo o gran consumo. Conocimiento del ciclo de vida del producto y metodologías de gestión de producto. Capacidad analítica y orientación a resultados. Habilidades de comunicación y coordinación transversal. Nivel alto de inglés (se valorarán otros idiomas). Manejo de herramientas de análisis, Excel y presentaciones. Disponibilidad para viajar. ¿ Qué ofrecemos? Ambiente joven y dinámico. Empresa joven en plena expansión. Posibilidades de crecimiento profesional. Modelo de trabajo: Trabajo presencial en las oficinas centrales ubicadas de Santa Perpetua de Mogoda; Nos trasladamos a Molins de Rei a finales de enero del 2027 inicios de febrero del 2027. Horario de lunes a jueves de 8:30 a 17:30 / 9:00 a 18:00 (alternos); viernes intensivo de 8:00 a 15:00.",
-   "criteria": {}
-  },
-  {
-   "id": "4499804692",
-   "title": "Associate Technical Product Owner",
-   "company": "Product Madness 📱🎮",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4499804692",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "product manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4505864431",
-   "title": "AI Product Engineer · Full Stack (SaaS) | €50K - €60K",
-   "company": "Joppy",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505864431",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "product manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4496484779",
-   "title": "Customer Portal Expert KARS",
-   "company": "Linde Material Handling",
-   "location": "Pallejà, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4496484779",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "product manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4490149410",
-   "title": "Service Operations Analyst",
-   "company": "TheFork",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4490149410",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "business operations@Spain"
-   ]
-  },
-  {
-   "id": "4435903261",
-   "title": "Patient Support & Commercial Operations Lead",
-   "company": "Neuraxpharm",
-   "location": "Sant Joan Despí, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4435903261",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "revenue operations@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain",
-    "business operations@Spain"
-   ]
-  },
-  {
-   "id": "4505098795",
-   "title": "Global Travel Industry Manager",
-   "company": "BizAway",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505098795",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4505081981",
-   "title": "Responsable de operaciones Barcelona",
-   "company": "Michael Page",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505081981",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "head of operations@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Empresa del sector transporte y distribución refrigerada busca incorporar un/a Responsable de Operaciones de Zona para impulsar su crecimiento en Catalunya. La posición tendrá un papel clave en la gestión de equipos de reparto, la relación con clientes y la coordinación de diferentes operativas de distribución. Detalles del cliente Nuestro cliente es una empresa especializada en servicios de transporte y distribución refrigerada, que se encuentra en una etapa de crecimiento y consolidación de su presencia en Catalunya. En este contexto, busca incorporar un/a Responsable de Operaciones de Zona que contribuya al desarrollo y la coordinación de sus operaciones, garantizando un servicio de calidad y una relación cercana tanto con los equipos de reparto como con los clientes. Descripción de la oferta La persona seleccionada asumirá la responsabilidad de coordinar y supervisar diferentes operativas de distribución dentro de su zona geográfica, actuando como principal interlocutor entre los equipos de reparto, los clientes y la organización. Sus principales responsabilidades serán: Gestión y liderazgo de equipos: Liderar, coordinar y motivar a los equipos de repartidores de las diferentes operativas. Mantener una relación cercana y continuada con los conductores, realizando visitas periódicas a los centros de trabajo. Gestionar incidencias relacionadas con los equipos, anticipando y resolviendo posibles conflictos. Contribuir a la reducción del absentismo y la rotación de personal. Identificar necesidades de recursos humanos y participar en los procesos de selección e incorporación de nuevos profesionales. Gestión y relación con clientes: Actuar como principal interlocutor operativo de los clientes asignados. Mantener reuniones periódicas de seguimiento para garantizar su satisfacción. Supervisar el cumplimiento de los niveles de servicio y los compromisos adquiridos. Gestionar incidencias y reclamaciones, aportando soluciones ágiles y eficaces. Identificar oportunidades de mejora que permitan fortalecer y fidelizar las relaciones comerciales. Coordinación y supervisión operativa: Supervisar diferentes operativas de distribución, coordinando equipos, horarios y recursos. Garantizar la correcta planificación y ejecución de los servicios de reparto. Optimizar los recursos humanos y materiales para asegurar la eficiencia operativa. Supervisar el cumplimiento de los protocolos establecidos para el transporte a temperatura controlada. Detectar oportunidades de mejora e implementar acciones orientadas a optimizar la calidad y eficiencia del servicio. Perfil ideal Buscamos un perfil con experiencia en gestión de equipos y coordinación de operaciones de transporte y distribución, que destaque por su capacidad de liderazgo, orientación al cliente y autonomía. Requisitos del perfil: Experiencia demostrable en gestión y coordinación de equipos de trabajo. Experiencia en la relación directa con clientes y gestión de incidencias operativas. Capacidad para supervisar diferentes operativas simultáneamente. Conocimiento de operaciones de distribución capilar y última milla. Se valorará positivamente la experiencia en transporte y distribución alimentaria. Buenas habilidades de comunicación, negociación y resolución de conflictos. Capacidad de organización, planificación y toma de decisiones. Perfil proactivo, resolutivo y orientado a resultados. Competencias personales: Buscamos una persona con un estilo de liderazgo cercano, capaz de generar confianza entre los equipos de reparto y mantener relaciones sólidas con los clientes. Es importante contar con autonomía, capacidad para gestionar situaciones complejas y una clara orientación a la calidad del servicio. Oferta de empleo Incorporación a una empresa del sector transporte y distribución con un proyecto de crecimiento en Catalunya. Posición con responsabilidad directa sobre la gestión de equipos, clientes y operaciones. Oportunidad de participar activamente en la consolidación y desarrollo de las ",
-   "criteria": {}
-  },
-  {
-   "id": "4505055772",
-   "title": "Logistics Manager con inglés",
-   "company": "Michael Page",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505055772",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4499438773",
-   "title": "Strategic Initiatives Officer",
-   "company": "AXA Group Operations",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4499438773",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain",
     "chief of staff@Spain"
    ]
   },
   {
-   "id": "4505065627",
-   "title": "Plant Director",
-   "company": "AANPAK PEOPLE SOLUTIONS",
-   "location": "Martorell, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505065627",
-   "first_seen": "2026-12-29T18:41:45+00:00",
+   "id": "4492022140",
+   "title": "Chief of Staff, Revenue (m/f/d)",
+   "company": "Chaos",
+   "location": "Sofia, Sofia City, Bulgaria",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4492022140",
+   "first_seen": "2027-01-01T18:48:00+00:00",
    "searches": [
-    "head of operations@Barcelona, Catalonia, Spain",
-    "general manager@Barcelona, Catalonia, Spain",
+    "chief of staff@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4491592142",
+   "title": "Chief of Staff",
+   "company": "Skello",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4491592142",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "chief of staff@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4506551280",
+   "title": "Chief of Staff – Revenue & Growth",
+   "company": "Zoī",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4506551280",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "chief of staff@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4492024106",
+   "title": "Chief of Staff, Revenue (m/f/d)",
+   "company": "Chaos",
+   "location": "Karlsruhe, Baden-Württemberg, Germany",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4492024106",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "chief of staff@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499858518",
+   "title": "Chief of Staff",
+   "company": "Flatpay",
+   "location": "Amsterdam-Duivendrecht, North Holland, Netherlands",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4499858518",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "chief of staff@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4506559391",
+   "title": "Business associate, Madrid",
+   "company": "Bending Spoons",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4506559391",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "founder associate@Spain"
+   ]
+  },
+  {
+   "id": "4506566038",
+   "title": "Business associate, Madrid",
+   "company": "Bending Spoons",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4506566038",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
+    "founder associate@Spain"
+   ]
+  },
+  {
+   "id": "4506544923",
+   "title": "Associate general manager, Madrid",
+   "company": "Bending Spoons",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4506544923",
+   "first_seen": "2027-01-01T18:48:00+00:00",
+   "searches": [
     "associate general manager@Spain"
-   ],
-   "description": "El puesto de Dirección de una Planta Industrial ha ido evolucionando en los últimos años por la gran profesionalización de la Industria en general. ¿ Qué tareas debe realizar? Liderar: será responsable de liderar el equipo en su día a día para lograr que se cumplan los objetivos de la compañía en términos de la gestión de una Planta. Alinear los Equipos de Producción, Mantenimiento, Ingeniería, Calidad, PRL hacia los Planes definidos. Definir los recursos mínimos qué va a necesitar (personal, horas de trabajo…) conforme a la planificación o necesidades de la Planta diarias o semanal. Resolver y hacer frente a los problemas diarios, como problemas de calidad, producciones desequilibradas, planificaciones superiores o inferiores a capacidades productivas, averías de la maquinaria. Perseguir la mejora constante de la eficacia, empleando la evaluación permanente para identificar y corregir los puntos débiles. Establecer objetivos generales, presupuestos y su seguimiento. Diseño, planificación de recursos y seguimiento de proyectos. Elaborar el plan de inversiones de su área de influencia. ¿ Qué competencias buscamos en la persona? Alta capacidad de liderazgo para motivar a sus trabajadores hacia su máximo desempeño. Capacidad de comunicación efectiva a diferentes niveles de la organización, logrando exponer ideas, objetivos y proyectos, tanto a la dirección como a los operarios. Visión estratégica para poder visualizar el impacto de cambios, y mejoras en etapas del proceso, sobre el resultado final e incluso sobre los objetivos a mediano y largo plazo del negocio. Elevado grado de Planificación y organización para poder cumplir con los plazos, las etapas y los procesos. Resolutivo en la toma de decisiones y solución de problemas frente a situaciones complejas que requieran de una actuación rápida para asegurar la continuidad de la producción. Habituado a gestionar equipos multidisciplinares con éxito, mostrando flexibilidad y adaptabilidad a diferentes escenarios Con total orientación al cliente (interno y externo) y a la consecución de los objetivos marcados, elevado grado de habilidades de negociación. Capacidad de Análisis: con capacidad para analizar diferentes situaciones e identificar posibles errores o futuros problemas. Y, además, que sea capaz de solucionar de forma rápida y eficaz las adversidades que puedan ocurrir en cualquier momento. ¿ Te ves en el Reto? Dare to Change",
-   "criteria": {}
-  },
-  {
-   "id": "4505309116",
-   "title": "Gestor-a area jurídico inmobiliaria",
-   "company": "Randstad España",
-   "location": "Santa Coloma de Gramenet, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505309116",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "head of operations@Barcelona, Catalonia, Spain",
-    "general manager@Barcelona, Catalonia, Spain"
    ]
   },
   {
-   "id": "4490132482",
-   "title": "Head of Production",
-   "company": "Boehringer Ingelheim",
-   "location": "Sant Cugat del Vallès, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4490132482",
-   "first_seen": "2026-12-29T18:41:45+00:00",
+   "id": "4506566044",
+   "title": "Associate general manager, Madrid",
+   "company": "Bending Spoons",
+   "location": "Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4506566044",
+   "first_seen": "2027-01-01T18:48:00+00:00",
    "searches": [
-    "head of operations@Barcelona, Catalonia, Spain"
-   ],
-   "description": "As Head of Production, you will play a key role in ensuring the successful setup, ramp-up, and routine production of Aseptic & Orals processes. You will lead a high-performing team while fostering a healthy and safe work environment, driving collaboration, knowledge sharing, and seamless project transfers across the organization. In this role, you will be responsible for making timely decisions, setting clear priorities, and steering the team toward the achievement of critical project milestones. You will also ensure reliable supply commitments, promote a culture of continuous improvement, and strengthen connections across OneMP areas and the broader network. Through your leadership, you will help deliver operational excellence while ensuring full compliance with cGxP requirements, safety standards, and regulatory expectations. Tasks and Responsibilities As Head of Production, you will be responsible for creating a safe, high-performing, and collaborative production environment where people, quality, and operational excellence come first. You will lead and develop a multidisciplinary team, ensuring the right resources, capabilities, and processes are in place to support the successful delivery of production and project objectives In this role, you will foster a positive and inclusive workplace culture, championing safety through strong EHS practices and the effective execution of Global Employee Survey action plans. You will ensure the availability and optimal utilization of people, equipment, and materials, while managing budgets, mitigating operational risks, and maintaining efficient and sustainable production processes A key part of your responsibility will be developing talent through coaching, continuous learning, regular performance feedback, and clear goal setting, creating an environment where individuals can grow and contribute to their full potential. You will drive the achievement of critical project milestones through effective decision-making, strategic prioritization, and a strong focus on execution You will also be expected to promote a culture of continuous improvement by regularly assessing operational performance, identifying opportunities for enhancement, and implementing solutions that improve efficiency, quality, and overall business performance As the designated Head of Production under applicable cGMP requirements, you will ensure that products are manufactured and stored in accordance with approved procedures and quality standards. You will oversee production documentation, approve operating instructions, ensure appropriate validation and maintenance activities are performed, and guarantee that training programs are effectively implemented and maintained. In addition, you will be responsible for enforcing internal compliance requirements, maintaining appropriate oversight of employees within your area of responsibility, and operating successfully within a highly regulated GMP environment supporting both FDA and global health authority requirements This position offers the opportunity to play a critical role in delivering challenging project milestones with significant impact across the global network, ensuring reliable market supply while collaborating within an international organization that operates with a Network and Superfactory mindset Requirements Strong knowledge of pharmaceutical operations, preferably within aseptic manufacturing environments, as well as cGMP regulations and quality systems Proven leadership experience within production, operations, or quality organizations, with the ability to lead diverse teams and drive performance in complex environments Strong organizational, communication, and stakeholder management skills More than 6 years of leadership experience within Operations University degree in Health Sciences, Pharmacy, Biopharmaceutical Sciences, Biology, or a related discipline Demonstrated ability to motivate and develop people, communicate with candor and conviction, make ",
-   "criteria": {}
-  },
-  {
-   "id": "4506240204",
-   "title": "Barcelona Engineering Site Leader",
-   "company": "Trane Technologies",
-   "location": "Sant Feliu de Llobregat, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4506240204",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "head of product@Barcelona, Catalonia, Spain"
+    "associate general manager@Spain"
    ]
   },
   {
-   "id": "4505312044",
-   "title": "Product Data Science Lead",
-   "company": "Smadex",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505312044",
-   "first_seen": "2026-12-29T18:41:45+00:00",
+   "id": "4495979565",
+   "title": "Director/a de Delegación – Gipuzkoa",
+   "company": "VYNE HR",
+   "location": "Gipuzkoa, Basque Country, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4495979565",
+   "first_seen": "2027-01-01T18:48:00+00:00",
    "searches": [
-    "head of product@Barcelona, Catalonia, Spain",
-    "pricing@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Smadex is a performance advertising engine for mobile apps, enabling the world's leading marketers to grow across Mobile and Connected TV (CTV). Powered by cutting-edge data architecture and predictive analytics trained on real campaign outcomes, Smadex delivers profitable growth at scale. Headquartered in Barcelona, with teams across the Americas, EMEA, and APAC, Smadex is a business unit of Entravision (NYSE: EVC). About the Role As the Product Data Science Lead, you will head all Data Science for Product, bridging the gap between complex big data, strategic business goals, and product decisions. Reporting directly to the CPO, you will engage closely with the Chief Data Officer as well as Product and ML leads. You will oversee the analysis of massive programmatic advertising datasets and be responsible for delivering high-quality insights to shape product strategy and development. Role's tasks and responsibilities: Lead, mentor, hire and scale the team of 10-15 data scientists, managing 3–5 direct reports. Own the team’s operational workflow, prioritize incoming analytical requests from cross-functional stakeholders, and optimize delivery timelines. Deep-dive into massive, fast-moving RTB datasets to decode auction dynamics, diagnose market fluctuations, and identify revenue opportunities; translate these findings into automated, self-service BI frameworks that democratize data access and eliminate ad-hoc extraction across the business. Define and implement frameworks for peer review, data validation, and documentation. Ensure that all insights, models and custom dashboards delivered by the team meet the highest standards of statistical accuracy. Work directly with Product Management, Data Science, and Engineering as a technical peer to define how performance signals are monitored, and translate complex data trends into actionable product decisions. Empower Self-Service BI: Drive the strategy for automated reporting and data democratization, reducing ad-hoc data extraction requests and enabling other teams to make data-driven decisions independently. Role's skills and requirements: Bachelor’s or Master’s degree in a quantitative field (Statistics, Mathematics, Computer Science, Economics, Engineering, or Data Science). 7+ years of experience in advanced data analytics, product analytics, or applied data science roles dealing with large-scale datasets. 3+ years of experience leading, managing, or mentoring a team of data professionals (as a Team Lead, Tech Lead, or Manager). Fluency with Big Data: Expert-level mastery of SQL and strong capability to work independently in Python or R notebooks for advanced data manipulation. Excellent written and verbal communication. Ability to synthesize complex technical anomalies or analytical conclusions into clear executive summaries for non-technical stakeholders. Experience in AdTech, programmatic advertising (DSP/SSP/RTB), or marketplace dynamics is a strong plus. What We Offer Integrate a highly motivated, young and dynamic team Great compensation package Top location at the heart of Barcelona with a rooftop terrace, Barbecue, and a fully stocked fridge Great work-life balance: work from home (2 days per week), flexible hours Meal vouchers - Ticket Restaurant monthly allowance Monthly gym allowance: Choose between DiR and Wellhub LinkedIn Learning and training opportunities Monthly TGIF events Regular team-building events Fun and friendly work environment with talented marketers and engineers from over 40 countries And more!",
-   "criteria": {}
-  },
-  {
-   "id": "4507068094",
-   "title": "AI Tech Lead",
-   "company": "Titan OS",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507068094",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "head of product@Barcelona, Catalonia, Spain"
+    "associate general manager@Spain"
    ]
   },
   {
-   "id": "4489929160",
-   "title": "Director of New Business and Expansion",
-   "company": "Qida",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4489929160",
-   "first_seen": "2026-12-29T18:41:45+00:00",
+   "id": "4506519579",
+   "title": "Responsable de Delegación",
+   "company": "Noa's Talent Recruitment",
+   "location": "Fuenlabrada, Community of Madrid, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4506519579",
+   "first_seen": "2027-01-01T18:48:00+00:00",
    "searches": [
-    "head of sales@Barcelona, Catalonia, Spain",
-    "head of growth@Barcelona, Catalonia, Spain",
-    "founder associate@Spain",
-    "sales director@Barcelona, Catalonia, Spain",
-    "head of business development@Spain",
-    "commercial director@Spain",
-    "founding team@Spain [remote]"
-   ],
-   "description": "Hi, I’m Oriol Fuertes, Founder and CEO of Qida. Eight years ago, I decided to create Qida after working for 10 years at McKinsey, trying to improve the Health and Social Care Systems across Europe. I realized that making a real change would be easier from a private, social-impact company working alongside the public sector, and that’s how Qida was born. Today, we are already 360 people working at Qida with a clear mission: to make the Social and Health Care Systems of European countries sustainable. We are a Series B startup, and we are in a phase of massive growth. That is why we are looking for an ExCo member to lead the development of New Businesses. What will your role be? 📋 You will lead Qida’s new businesses, from the first idea to maturity. You will launch new ones and find the model that works, and you will take over those already up and running to scale them, owning their results until they become solid businesses. Some of these businesses are B2B, others are B2C. It is a highly commercial role: you will open doors, close deals, scale businesses that work, close others that don’t. You will report to me and be part of Qida’s ExCo, shaping the company’s strategy and priorities.This is a high caliber role and one that is not for everyone. The bar is really high. I am looking for a true A+ individual (one that can autonomously achieve really challenging business and social impact goals). What are we looking for? 🔍 You have already created a business from scratch and made it grow. You love selling, and you are good at it. You are highly driven, you take full ownership of results and you bring intensity to everything you do. You think big and you make it happen yourself. You know how to earn the trust of senior partners and keep it over time. Why join Qida? 💚 Our value proposition is clear. If you like all the points below, please apply: Good people: humble, free from internal politics, who treat others with respect and truly care about them. Talented people: the highest talent density, with high agency (motivation, ownership, intensity) and high intrinsics (fast learning and skills that meet our bar). High growth: we invest in feedback, training and clear, motivating career paths. We look for people who are driven to learn, not to stay where they are. High-intensity, ever-changing environment: a fast pace and higher expectations in corporate teams and leadership roles, with long hours and flexibility. We expect everyone to adapt and drive change. It’s not for everyone. Impact and purpose: we work on something that matters and gives meaning. We improve the health and social care system and the lives of older people, their families and those who care for them. We take care of each other: we are there for one another. We promote healthy habits, connection, transparency and active listening. Competitive compensation: market-aligned pay and incentives that align us with the company’s success. We don’t want to attract people through compensation, nor lose talent because of it. What do we offer? 🙌 Permanent, full-time contract in a growing sector. Hybrid working model:2–3 days in the office, with the rest of the week working remotely. 3 weeks of remote work per year from wherever you want. 23 days of annual leave + your birthday off. Benefits and flexible compensation: Access to perks and discounts on health insurance with Adeslas, as well as access to Payflow. Qida Connect: Office activities that bring us together, including sports classes, activities, breakfasts, Pizza Days and after-work events, as well as QidaDay once a year and QidaParty for Christmas. Interested? Apply to our job posting and help us change the world. At Qida, we champion diversity and building a team that reflects our company’s values. All our hiring decisions are based on people’s skills and competencies. We value their passion for discovering, reinventing, and building. In line with our commitment to diversity and inclusion, we encourage applications from",
-   "criteria": {},
-   "remote": true
-  },
-  {
-   "id": "4490410612",
-   "title": "Jefe de equipo comercial Barcelona 1",
-   "company": "Nationale-Nederlanden",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4490410612",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "head of sales@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Queremos que formes parte de una empresa comercial líder y en constante crecimiento. Nationale-Nederlanden es uno de los grupos financieros más solventes y activos del mercado internacional. Somos una compañía de seguros innovadora, realizamos planificación financiera con productos y servicios de salud, protección, ahorro e inversión y Pensiones. Tus Funciones Como Jefe/a de Equipo Comercial, tendrás la misión de crear, formar y desarrollar tu equipo de agentes comerciales, contando con nuestra ayuda, conseguirás un equipo de alto rendimiento. Si eres, un gran LIDER, cuentas con capacidad de persuasión, eres un comunicador excepcional, te encanta trabajar en equipo y cuentas con experiencia en nuestro sector, ¡inscríbete en nuestra vacante! SE OFRECE Como Jefe/a de equipo comercial contarás con altos incentivos. No tendrás límite en el crecimiento de tu estructura comercial Capacitación y ayuda para la creación de tu equipo Oportunidades de crecimiento profesional personalizado Formación universitaria homologada por la Universidad Politécnica de Valencia (UPV) Certificaciones regladas de prestigio: IDD, UPV, LCI, MIFID Flexibilidad horaria y autonomía Soporte de marketing y herramientas digitales para ayudarte a conseguir tus objetivos Además contamos con partners como: ING, ABANCA, SANITAS,... REQUISITOS Un año de Experiencia en seguros/Banca Experiencia en dirección de equipos comerciales Familiarizado en entornos digitales.",
-   "criteria": {}
-  },
-  {
-   "id": "4507083126",
-   "title": "Senior Marketing Manager - Spain",
-   "company": "Ohme",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507083126",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "head of growth@Barcelona, Catalonia, Spain"
+    "associate general manager@Spain"
    ]
   },
   {
-   "id": "4483227477",
-   "title": "Head of Data (Pricing & Revenue Intelligence)",
-   "company": "Amenitiz",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4483227477",
-   "first_seen": "2026-12-29T18:41:45+00:00",
+   "id": "4506553061",
+   "title": "Responsable de la Unidad de Desmantelamientos",
+   "company": "Equipos Nucleares S.A., S.M.E., (ENSA)",
+   "location": "Maliaño, Cantabria, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4506553061",
+   "first_seen": "2027-01-01T18:48:00+00:00",
    "searches": [
-    "head of growth@Barcelona, Catalonia, Spain",
-    "pricing@Barcelona, Catalonia, Spain",
-    "revenue operations@Barcelona, Catalonia, Spain",
-    "pricing@Spain [remote]",
-    "head of monetization@Spain [remote]",
-    "monetization@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Amenitiz was built by hoteliers, for hoteliers. Today, more than 15,000 independent hotels across Europe trust us to run their business, and our mission hasn’t changed: give them the technology big chains take for granted, so they can grow on their own terms. Now we want data to be the reason they earn more. As Head of Data, you’ll own our pricing and revenue intelligence: the strategy, the platform, the team, and the products you build with our Product Managers and Designers. This isn’t a BI role: no request queue, no dashboard factory. We’re looking for someone who thinks about revenue before dashboards, has shipped data products that measurably moved a business, and still writes the code. If that’s you, we’d love to meet you. Your missions Turn our data into revenue for hotels. Understand what hoteliers do on the platform and what it produces, learn from it across thousands of similar hotels, and turn that into recommendations and actions inside the product. Recommendations a hotelier without a revenue manager will understand, and trust enough to switch on. Start where the value is highest, ship, measure, widen. Show hoteliers what it earns them. Make the impact of what we build measurable and visible to the hotelier in the product, not only in our internal reports. Rigorously, at platform level, so the number holds; and honestly, hotel by hotel, against what a comparable hotel would have earned without us. Measurement rules are set before a feature launches and signed off by the CPO, so results are never graded against a better design found afterwards. Shape the revenue products with Product. Co-own the roadmap for the products where data drives the outcome. Define what data and models they run on, and make sure every revenue feature ships with a measurable hypothesis and a way to learn from the result. Run the data foundation without becoming it. Warehouse, pipelines, instrumentation, company reporting and self-serve analytics keep running, with clear standards and service levels, owned by your team. The foundation serves people and our AI agents alike: one definition per metric, built so an agent can answer a question as reliably as an analyst can. You own the company's metric definitions and are the senior voice on data in the leadership team. You hold clear standards for the quality, access and privacy of guest and hotel data across four countries. Lead and grow the team. A small team of data engineers and data analysts that already stays at the front of AI and ships to customers. Hire, set growth paths, give feedback, build an environment the team thrives in. Lead by building alongside them. Stay hands-on. Write SQL and Python, ship models, debug pipelines, review code. On a team this size, you are one of its strongest builders. What you'll work with. Everything runs on AWS: Redshift modelled with dbt, Airflow, Airbyte and Glue for ingestion, SageMaker for models, Cube as the semantic layer that serves dashboards and AI tools from the same definitions, and our own internal AI assistant and agent service on top. All of it is code, deployed from GitHub. You'll have opinions on what to keep and what to change. How We'll Measure Success Data-driven features in production with measured impact, not models in notebooks. Measured revenue impact, measured with rigour across the platform, visible to each hotelier in the product, and a number the company can stand behind. Proven impact takes months to become significant, and we plan for that. Adoption: the share of hotels that switch our recommendations and automation on, and keep them on. Foundation reliability: reporting and pipelines run without you, with no single point of failure. Team health: a stable, growing team with clear growth paths, shipping to customers every week. About You You've built products around data, not dashboards about it. You've shipped models, recommendations or pricing logic into a product that customers used, and you can show us the business result, ",
-   "criteria": {},
-   "remote": true
-  },
-  {
-   "id": "4505304032",
-   "title": "Store Manager Granollers",
-   "company": "Oberalp Group",
-   "location": "Granollers, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505304032",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "general manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4506889852",
-   "title": "Gerente/Encargado/a de restaurante- Sabadell",
-   "company": "Pizzamarket",
-   "location": "Sabadell, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4506889852",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "general manager@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Pizzamarket es una marca especializada en pizzas artesanas, elaboradas al momento con ingredientes de calidad y un estilo fresco y moderno. Apostamos por un servicio rápido, cercano y profesional, cuidando cada detalle tanto en cocina como en la atención al cliente para ofrecer siempre una experiencia excelente. ¿Qué ofrecemos?** Formar parte de un proyecto en pleno crecimiento Contrato indefinido de 40h semanales desde el primer día Salario fijo + incentivos Oportunidades reales de crecimiento interno Formación 50% de descuento en nuestros productos ¿Qué harás?** Organizar y coordinar horarios y vacaciones del equipo Gestionar stock e inventarios Asegurar un turno agradable y eficiente para clientes y equipo Realizar apertura y cierre de caja Participar en la selección del equipo ¿Qué buscamos?** Persona dinámica, responsable y con ganas de aprender Buen trabajo en equipo, orden y limpieza Catalán y castellano avanzado",
-   "criteria": {}
-  },
-  {
-   "id": "4505088015",
-   "title": "Responsable de Tienda de Muebles – Sección Cocinas (ESTABLE)",
-   "company": "Adecco",
-   "location": "Sant Boi de Llobregat, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505088015",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "general manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4483464733",
-   "title": "Performance Marketing Specialist (CRO)",
-   "company": "adnovation",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4483464733",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "monetization@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4507039297",
-   "title": "Programmatic Campaign Specialist",
-   "company": "Smadex",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507039297",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "monetization@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4482508555",
-   "title": "Performance Media Buyer",
-   "company": "ExoClick",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4482508555",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "monetization@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4506873875",
-   "title": "Growth Data Scientist",
-   "company": "GamblingCareers.com",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4506873875",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "monetization@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4505873169",
-   "title": "Senior Data Analyst (Marketing Analytics) | €65K - €75K",
-   "company": "Joppy",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505873169",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "monetization@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4506234490",
-   "title": "Data Analytics and Automation Analyst",
-   "company": "Emburse",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4506234490",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "revenue operations@Barcelona, Catalonia, Spain",
-    "revenue operations@Spain",
-    "monetization@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4506228772",
-   "title": "ADM Governance Lead",
-   "company": "Zurich Insurance",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4506228772",
-   "first_seen": "2026-12-29T18:41:45+00:00",
-   "searches": [
-    "chief of staff@Barcelona, Catalonia, Spain"
+    "associate general manager@Spain"
    ]
   },
   {
