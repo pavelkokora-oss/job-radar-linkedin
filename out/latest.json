@@ -1,13 +1,27 @@
 {
- "generated_utc": "2027-01-01T06:49:21+00:00",
+ "generated_utc": "2027-01-01T08:50:31+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=chief+operating+officer&location=Spain&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=product+manager&location=Barcelona%2C+Catalonia%2C+Spain&f_TPR=r259200&start=0; saved what was collected",
  "searches_this_run": {
-  "chief product officer@Spain [remote]": 10,
-  "founding team@Spain [remote]": 10
+  "chief operating officer@Spain [remote]": 10,
+  "VP sales@Spain [remote]": 10,
+  "launch manager@Spain [remote]": 10
  },
- "next_search": 27,
+ "next_search": 30,
  "jobs": [
+  {
+   "id": "4505778958",
+   "title": "Head of Sales UK&I",
+   "company": "Factorial",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4505778958",
+   "first_seen": "2027-01-01T08:50:31+00:00",
+   "searches": [
+    "VP sales@Spain [remote]"
+   ],
+   "remote": true
+  },
   {
    "id": "4507559518",
    "title": "Customer Trade Analyst Regional Accounts",
@@ -55,8 +69,10 @@
    "url": "https://www.linkedin.com/jobs/view/4506592835",
    "first_seen": "2026-12-31T10:42:13+00:00",
    "searches": [
-    "country manager@Spain"
-   ]
+    "country manager@Spain",
+    "VP sales@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4507543523",
@@ -332,6 +348,110 @@
    "first_seen": "2027-01-01T06:49:21+00:00",
    "searches": [
     "founding team@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4483880104",
+   "title": "Managing Director Spain",
+   "company": "Exyte",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4483880104",
+   "first_seen": "2027-01-01T08:50:31+00:00",
+   "searches": [
+    "chief operating officer@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4492127813",
+   "title": "Head of Industrial and Logistic Principal Delivery - Madrid",
+   "company": "Turner & Townsend",
+   "location": "Greater Madrid Metropolitan Area",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4492127813",
+   "first_seen": "2027-01-01T08:50:31+00:00",
+   "searches": [
+    "chief operating officer@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4505735972",
+   "title": "Delegado/a hard services cliente público: Barcelona",
+   "company": "Michael Page",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4505735972",
+   "first_seen": "2027-01-01T08:50:31+00:00",
+   "searches": [
+    "chief operating officer@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4491591174",
+   "title": "General Manager Cardiology Pathway Enterprise Solutions International",
+   "company": "GE HealthCare",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4491591174",
+   "first_seen": "2027-01-01T08:50:31+00:00",
+   "searches": [
+    "VP sales@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4507593131",
+   "title": "📍High-Ticket Closer Sales Director | 📍VFX domain | 📍Native Russian Speaker",
+   "company": "Mission AI Hire",
+   "location": "Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507593131",
+   "first_seen": "2027-01-01T08:50:31+00:00",
+   "searches": [
+    "VP sales@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4479226542",
+   "title": "Program Manager, Translation Service Ops - Localization Scalability & Country Launch",
+   "company": "Amazon",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4479226542",
+   "first_seen": "2027-01-01T08:50:31+00:00",
+   "searches": [
+    "launch manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4505744220",
+   "title": "Engineering Product Manager – Automotive | Plastic Components",
+   "company": "K-LAGAN",
+   "location": "Greater Barcelona Metropolitan Area",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4505744220",
+   "first_seen": "2027-01-01T08:50:31+00:00",
+   "searches": [
+    "launch manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4455913134",
+   "title": "First Deployment Technical Program Manager, Robotics Delivery & Packaging Innovation",
+   "company": "Amazon",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4455913134",
+   "first_seen": "2027-01-01T08:50:31+00:00",
+   "searches": [
+    "launch manager@Spain [remote]"
    ],
    "remote": true
   },
@@ -1364,8 +1484,10 @@
    "first_seen": "2026-12-30T23:25:18+00:00",
    "searches": [
     "business operations@Spain",
-    "country manager@Spain"
-   ]
+    "country manager@Spain",
+    "chief operating officer@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4507359343",
@@ -1389,8 +1511,10 @@
    "first_seen": "2026-12-30T23:25:18+00:00",
    "searches": [
     "commercial director@Spain",
-    "head of revenue operations@Spain"
-   ]
+    "head of revenue operations@Spain",
+    "VP sales@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4507344691",
@@ -1459,8 +1583,10 @@
    "first_seen": "2026-12-30T23:25:18+00:00",
    "searches": [
     "business unit director@Spain",
-    "country manager@Spain"
-   ]
+    "country manager@Spain",
+    "chief operating officer@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4507511045",
@@ -1608,8 +1734,10 @@
    "first_seen": "2026-12-31T10:42:13+00:00",
    "searches": [
     "general manager@Spain",
-    "country manager@Spain"
-   ]
+    "country manager@Spain",
+    "chief operating officer@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4507376007",
@@ -2055,112 +2183,95 @@
    "remote": true
   },
   {
-   "id": "4505063623",
-   "title": "Head of Sales – HealthTech & Pharma (w/m/d)",
-   "company": "Medudy",
-   "location": "Berlin, Berlin, Germany",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505063623",
-   "first_seen": "2026-12-29T08:43:32+00:00",
+   "id": "4505375253",
+   "title": "Chief Logistics Officer (CLO)",
+   "company": "Ysabel Mora",
+   "location": "Xátiva, Valencian Community, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4505375253",
+   "first_seen": "2027-01-01T08:50:31+00:00",
    "searches": [
-    "head of sales@European Union [remote]"
+    "chief operating officer@Spain [remote]"
    ],
-   "remote": true,
-   "description": "Berlin · Hybrid · Vollzeit · Unbefristet · Ab sofort 120.000–140.000 € Jahreszielgehalt (OTE) Deine Rolle bei Medudy Wie wird aus einer ersten gemeinsamen Fortbildung eine langfristige Partnerschaft mit einem internationalen Pharmaunternehmen? Als Head of Sales verantwortest du den gesamten Pharmaumsatz bei Medudy. Du führst die wichtigsten Kundengespräche selbst und baust gemeinsam mit den Gründern unser Vertriebsteam aus. Du sorgst dafür, dass Business Development und Account Executives vom ersten Kontakt bis zum Folgeauftrag eng zusammenarbeiten. Medudy ist ein HealthTech-Unternehmen aus Berlin. Gemeinsam mit medizinischen Expert:innen und internationalen Partnern entwickeln wir digitale Fortbildungsreihen, Masterclasses und Podcasts für Ärzt:innen. Mit KI denken wir die digitale Fortbildung für Ärzt:innen neu. Wir vereinfachen damit interne Abläufe und unterstützen unsere Redaktion bei der Konzeption und Erstellung medizinischer Inhalte. Wir prüfen auch, wie KI-Agenten künftig auf individuelle Fragen aus dem ärztlichen Alltag eingehen könnten. Mit unseren Daten wählen wir für jedes Thema die passenden Fachgruppen und Kanäle aus. Über unser Netzwerk erreichen wir bis zu 178.000 Ärzt:innen. Deine Aufgaben Vertriebsstrategie. Mit dem Gründerteam entscheidest du, auf welche Pharmaunternehmen, Indikationen und Länder wir uns konzentrieren. Du übersetzt diese Entscheidungen in Umsatzziele und einen Vertriebsplan für dein Team. Strategische Kunden. Du nutzt dein Netzwerk in Medical Affairs, Marketing und Brand Management, um neue Partner zu gewinnen. Die wichtigsten Angebote verhandelst du selbst bis zum Abschluss. Internationale Partnerschaften. Du erkennst, wo aus einer ersten Masterclass eine Fortbildungsreihe für mehrere Fachgebiete oder Länder werden kann, und verhandelst die passenden Rahmenverträge. Teamaufbau und Coaching. Du wählst mit den Gründern neue Kolleg:innen aus, arbeitest sie ein und führst das Team fachlich. Du begleitest Kundengespräche und gibst konkretes Feedback zu Ansprache, Angeboten und Verhandlungen. Umsatzplanung. Du prüfst mit dem Team regelmäßig die Pipeline, klärst offene Budget- und Freigabefragen und verantwortest die Umsatzprognose gegenüber den Gründern. Produkte und Preise. Mit der medizinischen Redaktion und dem Produktionsteam entwickelst du aus Kundenfeedback neue Angebote. Gemeinsam mit den Gründern legst du die Preise fest. KI im Vertrieb. Du testest mit deinem Team, wie sich KI für die Recherche, die Bewertung von Verkaufschancen und die Angebotserstellung nutzen lässt. Was sich bewährt, integrierst du in die Arbeit mit dem CRM. Das bringst du mit Du hast mindestens fünf Jahre Erfahrung im Vertrieb oder Business Development im Gesundheitswesen und direkten Zugang zu Budgetverantwortlichen in der Pharmaindustrie. Du hast große Verträge selbst verhandelt, Partnerschaften über mehrere Jahre ausgebaut und Umsatzziele erreicht. Du hast ein Vertriebsteam fachlich geführt und weißt, wie du Kolleg:innen vom ersten Kundengespräch bis zur eigenständigen Verhandlung entwickelst. Du kennst die Budgetzyklen und Freigabeprozesse in der Pharmaindustrie und bist mit dem Heilmittelwerbegesetz (HWG) und dem FSA-Kodex vertraut. Du verhandelst sicher auf Deutsch und arbeitest auch auf Englisch mit internationalen Partnern zusammen. Warum Medudy? Bei voller Zielerreichung verdienst du inklusive Fixgehalt und Provision 120.000–140.000 € brutto im Jahr . Deine Provision ist ungedeckelt. Du entscheidest gemeinsam mit dem Gründerteam über den Ausbau des Vertriebs, unsere Preise und die internationale Expansion. Du arbeitest hybrid in unserem Berliner Büro und im Homeoffice. Individuelle Remote-Lösungen innerhalb Deutschlands sind nach Absprache möglich. Du erhältst 28 Urlaubstage, ein Deutschlandticket und eine Fitness-Mitgliedschaft. Wir bieten dir betriebliche Altersvorsorge und eine betriebliche Krankenversicherung. Bei regelmäßigen Team-Events, Offsites und Workations kommen wir persönlich zusammen. Deine Bew",
-   "criteria": {}
-  },
-  {
-   "id": "4505041693",
-   "title": "Sales Director- First Responders, EMEA",
-   "company": "Teledyne Technologies Incorporated",
-   "location": "Sauris, Friuli-Venezia Giulia, Italy",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505041693",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "head of sales@European Union [remote]",
-    "sales director@European Union [remote]"
-   ],
-   "remote": true,
-   "description": "Be visionary Teledyne Technologies Incorporated provides enabling technologies for industrial growth markets that require advanced technology and high reliability. These markets include aerospace and defense, factory automation, air and water quality environmental monitoring, electronics design and development, oceanographic research, deepwater oil and gas exploration and production, medical imaging and pharmaceutical research. We are looking for individuals who thrive on making an impact and want the excitement of being on a team that wins. Job Description Your contribution When firefighters enter a smoke-filled building, visibility can make the difference between danger and rescue. Teledyne FLIR thermal imaging cameras help crews find people, navigate hazardous environments and protect themselves. Our technology is trusted in moments when every second matters. We are a market leader in firefighting thermal imaging, and we are looking for a Sales Director to build on that position while accelerating the growth of our personal vision systems portfolio, including Scout Pro. These solutions serve fire and rescue services, law enforcement, search-and-rescue teams and other professionals who need reliable vision in challenging conditions. You will own the commercial performance of our Fire and Personal Vision Systems business across Europe, the Middle East and Africa. Leading a geographically dispersed sales team, you will shape regional priorities, strengthen our distribution network and work directly with major fire brigades, public-safety organizations and strategic customers. You will collaborate with product management, marketing and business development to turn customer needs into growth. This is a chance to lead a successful business and help more first responders access technology that can save lives. Your job in plain text Own regional sales results, growth plans, forecasting and commercial priorities for Fire and Personal Vision Systems across EMEA. Lead, coach and develop a geographically dispersed sales team, creating clear direction, accountability and a strong winning culture. Strengthen and expand our distributor and specialist partner network, improving market coverage, partner capability and sales performance. Build relationships with major fire and rescue services, law enforcement organizations and other strategic end customers. Lead major customer opportunities and public-sector tenders, bringing together partners and internal teams to win complex business. Accelerate adoption of Scout Pro and identify new applications, customers and routes to market for personal vision systems. Turn market insight and customer feedback into effective regional plans, product launches and commercial initiatives. Work closely with business development, product management, marketing and operations to deliver an excellent customer and partner experience. Represent Teledyne FLIR at important customer meetings, partner events and industry exhibitions across the region. To be ready to take on this role, we would love if you have Strong experience leading and developing sales teams across multiple countries. A track record of growing technical products through both distribution partners and direct engagement with strategic customers. Confidence navigating complex sales cycles, public procurement and major tender opportunities. Commercial discipline in planning, forecasting, negotiation and translating strategy into execution. An engaging leadership style that combines ambition, coaching and hands-on customer involvement. Experience in firefighting, public safety, thermal imaging, law enforcement or related markets is an advantage, not a requirement. Fluent English and the ability to travel regularly across Europe, the Middle East and Africa. Based in Europe What Teledyne FLIR offers you A leadership role with visible impact: helping first responders work more safely and effectively. The opportunity to grow an established market-leading ",
-   "criteria": {}
-  },
-  {
-   "id": "4505041691",
-   "title": "Sales Director- First Responders, EMEA",
-   "company": "Teledyne Technologies Incorporated",
-   "location": "France, Viana do Castelo, Portugal",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505041691",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "head of sales@European Union [remote]"
-   ],
-   "remote": true,
-   "description": "Be visionary Teledyne Technologies Incorporated provides enabling technologies for industrial growth markets that require advanced technology and high reliability. These markets include aerospace and defense, factory automation, air and water quality environmental monitoring, electronics design and development, oceanographic research, deepwater oil and gas exploration and production, medical imaging and pharmaceutical research. We are looking for individuals who thrive on making an impact and want the excitement of being on a team that wins. Job Description Your contribution When firefighters enter a smoke-filled building, visibility can make the difference between danger and rescue. Teledyne FLIR thermal imaging cameras help crews find people, navigate hazardous environments and protect themselves. Our technology is trusted in moments when every second matters. We are a market leader in firefighting thermal imaging, and we are looking for a Sales Director to build on that position while accelerating the growth of our personal vision systems portfolio, including Scout Pro. These solutions serve fire and rescue services, law enforcement, search-and-rescue teams and other professionals who need reliable vision in challenging conditions. You will own the commercial performance of our Fire and Personal Vision Systems business across Europe, the Middle East and Africa. Leading a geographically dispersed sales team, you will shape regional priorities, strengthen our distribution network and work directly with major fire brigades, public-safety organizations and strategic customers. You will collaborate with product management, marketing and business development to turn customer needs into growth. This is a chance to lead a successful business and help more first responders access technology that can save lives. Your job in plain text Own regional sales results, growth plans, forecasting and commercial priorities for Fire and Personal Vision Systems across EMEA. Lead, coach and develop a geographically dispersed sales team, creating clear direction, accountability and a strong winning culture. Strengthen and expand our distributor and specialist partner network, improving market coverage, partner capability and sales performance. Build relationships with major fire and rescue services, law enforcement organizations and other strategic end customers. Lead major customer opportunities and public-sector tenders, bringing together partners and internal teams to win complex business. Accelerate adoption of Scout Pro and identify new applications, customers and routes to market for personal vision systems. Turn market insight and customer feedback into effective regional plans, product launches and commercial initiatives. Work closely with business development, product management, marketing and operations to deliver an excellent customer and partner experience. Represent Teledyne FLIR at important customer meetings, partner events and industry exhibitions across the region. To be ready to take on this role, we would love if you have Strong experience leading and developing sales teams across multiple countries. A track record of growing technical products through both distribution partners and direct engagement with strategic customers. Confidence navigating complex sales cycles, public procurement and major tender opportunities. Commercial discipline in planning, forecasting, negotiation and translating strategy into execution. An engaging leadership style that combines ambition, coaching and hands-on customer involvement. Experience in firefighting, public safety, thermal imaging, law enforcement or related markets is an advantage, not a requirement. Fluent English and the ability to travel regularly across Europe, the Middle East and Africa. Based in Europe What Teledyne FLIR offers you A leadership role with visible impact: helping first responders work more safely and effectively. The opportunity to grow an established market-leading ",
-   "criteria": {}
-  },
-  {
-   "id": "4505074210",
-   "title": "Director/a Comercial FMCG",
-   "company": "AANPAK PEOPLE SOLUTIONS",
-   "location": "Greater Vigo Metropolitan Area",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505074210",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "sales director@European Union [remote]",
-    "commercial director@Spain",
-    "sales director@Spain"
-   ],
-   "remote": true,
-   "description": "El sector del Gran Consumo es uno de los más dinámicos y competitivos, caracterizado por cambios acelerados en los hábitos de consumo, la digitalización, la presión sobre márgenes y la creciente exigencia de sostenibilidad. La capacidad de anticipar tendencias, innovar, adaptarse con agilidad y mantener la coherencia de una marca y un propósito es más crítica que nunca. Uno de los retos más importantes es impulsar una cultura interna orientada al cliente y a los resultados. El Cambio empieza por dentro: personas alineadas, motivadas y conectadas con el propósito, capaces de responder con agilidad y coherencia. Por todo ello, estamos buscando para uno de nuestros clientes un/a Director Comercial que asuma la responsabilidad de ejecutar la estrategia comercial, garantizando el crecimiento sostenible y la consolidación de la posición de la empresa como un referente en el sector. En este contexto, el Director Comercial desempeña un papel clave como líder estratégico, responsable de alinear los objetivos de negocio con las dinámicas del mercado. Este cargo no solo requiere habilidades excepcionales para generar y gestionar oportunidades de crecimiento, sino también la capacidad de construir relaciones sólidas con clientes, anticipar tendencias del sector y adaptarse rápidamente a las fluctuaciones del entorno. El éxito en este rol depende de una visión integral del negocio, una ejecución impecable de estrategias comerciales y un liderazgo inspirador para equipos de alto rendimiento. ¿Qué debe tener la persona? Visión estratégica y orientación a resultados: Capacidad para analizar el mercado, anticipar tendencias y diseñar estrategias comerciales efectivas que impulsen el crecimiento y la rentabilidad. Liderazgo inspirador y gestión de equipos: Habilidad para motivar, desarrollar y dirigir equipos comerciales hacia un alto desempeño, fomentando la colaboración y el compromiso. Excelentes competencias en negociación y comunicación: Dominio en el manejo de relaciones comerciales, con una marcada capacidad para establecer alianzas sólidas con clientes y socios estratégicos. Adaptabilidad y pensamiento innovador: Flexibilidad para responder a los cambios del mercado y proponer soluciones creativas que marquen la diferencia en un entorno competitivo. Fuerte capacidad analítica y toma de decisiones: Aptitud para interpretar datos de mercado, evaluar riesgos y tomar decisiones informadas que optimicen los resultados comerciales. ¿Te ves reflejado/a en el puesto? Dare to Change",
-   "criteria": {}
-  },
-  {
-   "id": "4505877008",
-   "title": "Senior Product Manager",
-   "company": "Jobgether",
-   "location": "Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505877008",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "product manager@Madrid, Community of Madrid, Spain",
-    "senior product manager@Spain [remote]",
-    "growth product manager@Spain [remote]"
-   ],
-   "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Product Manager based in Spain. We are looking for an experienced Senior Product Manager to help shape the strategy and performance of a growing portfolio of mobile games for children and families. In this hands-on individual contributor role, you will use data, experimentation, and product insights to understand what makes games successful and how content drives engagement and long-term subscriptions. You will establish consistent performance metrics, define success targets for new releases, and evaluate their impact across different audiences and game categories. Working closely with creative, production, design, and analytics teams, you will translate complex findings into actionable product recommendations. This role offers the opportunity to tackle challenging questions, influence content strategy, and contribute to meaningful digital entertainment experiences in a fully remote, international environment. Accountabilities Establish standardized frameworks for evaluating game performance by identifying relevant KPIs and defining consistent measurement methodologies across game types, age groups, and release timelines. Define performance benchmarks and success targets for new game launches, establish evaluation timelines, and assess releases against agreed objectives. Investigate the relationship between content performance, user engagement, and subscription retention by developing hypotheses, identifying leading indicators, and designing or analyzing experiments. Evaluate the effectiveness of content initiatives while distinguishing correlation from causation and communicating the level of confidence behind analytical findings. Translate performance insights into actionable roadmap recommendations, identifying opportunities to expand successful content, improve underperforming experiences, or discontinue less effective initiatives. Collaborate with the LiveOps Manager to refine performance targets for licensed intellectual property releases. Work closely with creative, production, game design, and business analytics teams to align performance standards, share insights, and support informed portfolio decisions. Report directly to the VP of Studios, providing evidence-based recommendations to guide content investment and portfolio strategy. Requirements At least 3 years of experience in mobile free-to-play gaming, either as a Product Manager or as a Game Analyst with demonstrated experience influencing product decisions. Strong analytical capabilities and hands-on experience with SQL, Amplitude, Looker, or comparable analytics platforms. Familiarity with AI-powered tools and their practical application in everyday analytical and product workflows. Proven ability to approach ambiguous business questions, structure complex problems, develop hypotheses, and deliver clear, evidence-based recommendations. Solid understanding of retention curves, cohort analysis, engagement metrics, session behavior, and the factors influencing player activity. Experience designing, conducting, or analyzing A/B tests, with the ability to assess results and draw meaningful conclusions when controlled experimentation is not possible. Previous experience defining and monitoring KPI targets for games, features, or product initiatives, including learning from unsuccessful benchmarks. Strong communication and stakeholder management skills, with the ability to explain analytical findings to creative and non-technical teams and confidently defend recommendations. Genuine interest in gaming, with the ability to connect quantitative performance indicators to actual player experiences. Excellent English proficiency, both written and spoken, with the ability to communicate effectively in a multicultural, remote-first environment, particularly through asynchronous and long-form communication. Nice To Have Experience working w",
-   "criteria": {},
    "remote": true
   },
   {
-   "id": "4506893074",
-   "title": "Head of RSA Platform",
-   "company": "Allianz Partners",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4506893074",
-   "first_seen": "2026-12-29T08:43:32+00:00",
+   "id": "4505044486",
+   "title": "Sales Director- First Responders, EMEA",
+   "company": "Teledyne Technologies Incorporated",
+   "location": "Greater Madrid Metropolitan Area",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4505044486",
+   "first_seen": "2027-01-01T08:50:31+00:00",
    "searches": [
-    "head of operations@Madrid, Community of Madrid, Spain"
+    "VP sales@Spain [remote]"
    ],
-   "description": "At Allianz Partners, we are looking for an experienced and results-driven Head of Operations Platform to lead our Roadside Assistance (RSA) operations and drive operational excellence across our international service delivery network. This is an exciting opportunity for a seasoned operational leader who understands the importance of business continuity, strong stakeholder relationships and delivering consistent results in a dynamic, customer-focused environment. The successful candidate will combine strategic thinking with hands-on operational leadership, leveraging a strong understanding of business processes, organisational dynamics and customer expectations to drive performance and continuous improvement. What You Will Do Drive Operational Excellence & Strategic Execution Lead end-to-end Roadside Assistance operations, ensuring alignment with business priorities, budgets and quality standards. Translate business objectives into actionable operational plans, ensuring consistent execution and service delivery. Identify opportunities to optimise existing processes, enhance efficiency and implement new technologies. Leverage operational insights, performance data and established best practices to drive continuous improvement. Collaborate closely with Workforce Management and other business functions to ensure effective resource planning and operational readiness. Lead, Develop & Empower Teams Provide strong leadership to operational teams, fostering accountability, collaboration and customer focus. Empower Team Leaders and develop internal capabilities through coaching, mentoring and structured performance management. Identify and nurture talent, supporting succession planning, knowledge sharing and long-term team development. Promote engagement, operational consistency and a culture of continuous improvement. Ensure effective workforce planning and the retention of critical operational knowledge. Strengthen Stakeholder Relationships & Business Alignment Act as a trusted partner to business leaders, clients and operational teams. Build on existing relationships and foster effective collaboration across departments and geographical locations. Ensure consistent delivery against service level agreements (SLAs) and customer expectations. Support the successful implementation of new services, operational initiatives and business priorities. Anticipate operational challenges and proactively coordinate solutions with relevant stakeholders. What You Bring We are looking for an established operational leader who combines strong people management capabilities with a deep understanding of complex service delivery environments. Essential Qualifications And Experience Bachelor's degree or higher. At least 8 years of experience in contact centre operations management, including senior leadership responsibilities. Proven experience managing large-scale, high-volume contact centre operations. Strong understanding of operational processes, service delivery models, performance indicators and workforce planning. Demonstrated ability to lead multiple teams and coordinate cross-functional initiatives. Experience driving operational improvements while ensuring service continuity and customer satisfaction. Strong stakeholder management skills and the ability to navigate complex organisational environments. Strategic mindset, sound business judgement and a results-oriented approach. Fluency in both English and Spanish is mandatory, with the ability to communicate effectively across teams and stakeholders. Additional assets Previous experience in Roadside Assistance or assistance services. Familiarity with international or multi-site operational structures. Experience working within complex, matrix organisations and collaborating across different business functions. Project Management Professional (PMP) certification. AI readiness: work effectively in an environment shaped by artificial intelligence (AI), machine learning, data analytics and cloud-base",
-   "criteria": {}
+   "remote": true
   },
   {
-   "id": "4507012140",
-   "title": "Global Marketing Operations Lead",
-   "company": "ABB",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507012140",
-   "first_seen": "2026-12-29T08:43:32+00:00",
+   "id": "4491839090",
+   "title": "Sales Director - Quality",
+   "company": "Veeva Systems",
+   "location": "Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4491839090",
+   "first_seen": "2027-01-01T08:50:31+00:00",
    "searches": [
-    "revenue operations@Madrid, Community of Madrid, Spain"
+    "VP sales@Spain [remote]"
    ],
-   "description": "En ABB , ayudamos a las industrias a funcionar de forma más eficiente y limpia, y cada una de las personas que trabajan aquí lo hace posible. Estarás capacitado para liderar, apoyado para crecer y orgulloso del impacto que creamos juntos. Únete a nosotros y ayuda a que funcione lo que hace funcionar el mundo. Este Puesto Reporta a Digital Marketing Manager __ Your Role And Responsibilities Behind every strong pipeline is a connected journey, from the first buying signal to a meaningful customer conversation and a won order. In this role, you will shape that journey for ABB Energy Industries, bringing together marketing data, platforms and processes to help teams focus on the right accounts and turn demand into measurable business results. Working across Salesforce, Marketing Cloud Account Engagement and 6sense, you will combine strategic ownership with practical execution. You will connect marketing and Sales across five regional hubs, establish shared ways of working, and turn performance insights into decisions that improve customer engagement and commercial outcomes. The work model for the role is: Hybrid This role contributes to the Energy Industries Division within the ABB Automation Business Area. Global Opportunity – Open to Candidates Worldwide While this job posting may display only a limited number of locations, we welcome applications from qualified candidates globally. If you believe your skills and experience are matching this role, we encourage you to apply regardless of your current location. You Will Be Mainly Accountable For Owning the marketing operations framework, establishing clear lead management processes, lifecycle stages and service levels with regional Sales, from the first buying signal to a won order. Leading account-based marketing for priority and installed-base accounts, using 6sense intent and engagement insights to prioritize opportunities and coordinate targeted action with Sales. Owning marketing data quality and lead routing across Salesforce, Marketing Cloud Account Engagement and 6sense, ensuring leads reach the right sales owner within agreed timelines. Building trusted pipeline and performance reporting, connecting marketing activity to sourced and influenced pipeline, orders, stage conversion and campaign return through shared measurement standards. Establishing campaign planning and measurement standards across the five regional hubs, business lines and industry marketing teams, enabling consistent execution and continuous improvement. Owning the AI capability of the global Digital Marketing team for Energy Industries: setting the roadmap, building the team's skills, and embedding AI and automation in daily work across lead scoring, routing, account targeting and reporting, within ABB's data privacy and responsible AI guidelines. Partnering with Sales, Commercial Excellence and IS to strengthen processes, tools and data governance in line with Automation Business Area marketing technology standards. Managing agencies and platform partners to deliver demand generation and ABM programs against clear performance targets. Coaching hub and business line marketers on processes, dashboards and tools, building confidence, adoption and accountability across teams. Qualifications For The Role A degree in marketing, business, engineering, data analytics or a related field. Seven or more years of experience in B2B marketing operations, revenue operations, demand generation or account-based marketing, ideally in industrial or technology markets. Hands-on experience with Salesforce and Marketing Cloud Account Engagement/Pardot or comparable marketing automation, together with practical experience using 6sense for account-based marketing. Strong analytical skills in funnel and pipeline modelling, attribution and dashboards, with the ability to connect marketing performance to commercial outcomes. Proven experience establishing marketing and Sales processes and data governance across a global, matrixe",
-   "criteria": {}
+   "remote": true
+  },
+  {
+   "id": "4507366987",
+   "title": "Tech Manager - Channels",
+   "company": "BBVA Technology en Europa",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4507366987",
+   "first_seen": "2027-01-01T08:50:31+00:00",
+   "searches": [
+    "launch manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500267717",
+   "title": "Senior Program Manager (PMO)",
+   "company": "Grifols",
+   "location": "Sant Cugat del Vallès, Catalonia, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4500267717",
+   "first_seen": "2027-01-01T08:50:31+00:00",
+   "searches": [
+    "launch manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4507504425",
+   "title": "Project Manager Delivery",
+   "company": "Capgemini Engineering",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4507504425",
+   "first_seen": "2027-01-01T08:50:31+00:00",
+   "searches": [
+    "launch manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4507357575",
+   "title": "Responsable de Campañas de Marketing (Retail)",
+   "company": "Empresa confidencial",
+   "location": "Greater Madrid Metropolitan Area",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4507357575",
+   "first_seen": "2027-01-01T08:50:31+00:00",
+   "searches": [
+    "launch manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4505039727",
@@ -4491,7 +4602,9 @@
     "business unit director@Spain",
     "general manager@Spain",
     "head of revenue operations@Spain",
-    "country manager@Spain"
+    "country manager@Spain",
+    "chief operating officer@Spain [remote]",
+    "VP sales@Spain [remote]"
    ],
    "remote": true,
    "description": "ABOUT US At Hexagon Multivista, we don't just measure the world – we define its future. As the global leader in measurement tech nologies, we provide the confidence that vital industries rely on to build, navigate, and innovate. From microns to Mars, our solutions drive productivity, quality, safety, and sustainability across aerospa ce, agriculture, automotive, construction, manufacturing, and mining. Yet measurement is only the beginning. We bridge the physical and digital worlds with cutting-edge metrology, reality capture, and positioning solutions – making industries and cities safer, smarter, and more sustainable. Hexagon Multivista's Infrastructure & Geospatial division specifically focuses on combining accurate measurement, positioning, and mapping technologies with industry-tailored workflows to help geodata-dependent industries capture, visualise, and analyse the physical world, turning data into actionable insights for better decision-making and improved efficiency. Looking forward, we are striving to enable our customers to meet sustainability and demographic challenges – ultimately advancing them towards truly autonomous solutions. Measurement is the foundation of progress. When it has to be right, it has to be Hexagon Multivista JOB PURPOSE Are you a commercially driven leader who enjoys building markets and growing teams? Do you thrive in an international, matrixed environment where sales comes first? Join us as our General Manager Europe! As General Manager, you will run the day-to-day business of our European team with a clear business mindset: growing sales and expanding the business come first, ahead of administration. You will lead the team, franchises and channels, ensure they are fully enabled to sell and deliver, and coordinate with our production teams in South America (creation) and North America (analysis), the franchise headquarters in Vancouver and US Marketing, while pushing our local Spanish franchise to meet its goals. MAIN DUTIES Commercial Leadership and Business Growth Own the European sales strategy, business plan and forecast to deliver revenue, margin and growth. Drive new business development: open new markets and customer segments, build the pipeline and lead key negotiations and deal closures. Track European market trends, competitors and customer needs to inform the offering. Franchise and Channel Management Manage and develop European franchise and channel partners, setting objectives and tracking results. Lead the Spanish franchise: agree targets, review performance regularly and drive corrective action plans. Expand the partner network and ensure partners apply group standards for brand and service quality. Team Leadership and Operational Excellence Lead, coach and develop the European team, setting clear objectives and KPIs, hiring when needed and fostering a high-performance culture. Run daily operations, ensuring the team is fully enabled to sell and deliver by resolving constraints in processes, resources and tools. Safeguard delivery quality, timelines and customer satisfaction from sale to delivery. Cross-Regional Coordination and Stakeholder Management Act as the European point of contact for the production teams in South America (creation) and North America (analysis), aligning capacity, priorities, turnaround times and quality of deliverables. Coordinate with the franchise headquarters in Vancouver on strategy, policies, targets and reporting. Partner with US Marketing to adapt campaigns, messaging and lead generation to European markets and convert them into sales opportunities. Governance, Reporting and Administration Prepare budgets, forecasts and performance reports for senior leadership. Oversee essential administration and compliance, keeping it lean so the focus stays on selling. REQUIREMENTS 5 to 10 years of experience in a General Manager, Country/Regional Manager, Head of Sales or comparable leadership role. Background in the same or a similar industry (e.g. constr",
@@ -6340,386 +6453,6 @@
     "sales enablement@European Union [remote]"
    ],
    "remote": true
-  },
-  {
-   "id": "4505017798",
-   "title": "Enterprise GTM Engineer",
-   "company": "Veho",
-   "location": "New York, NY",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505017798",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "GTM engineer@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "About Veho Veho’s mission is to power the future of commerce by making shopping, shipping and returns seamless for everyone. We are building a modern, end-to-end logistics infrastructure designed entirely for the ever-evolving needs of ecommerce brands and everyday consumers. Powered by next-generation technology and a vertically integrated supply chain, Veho gives brands and their customers unprecedented control over their deliveries and removes the pain from the ecommerce post-purchase experience. We make delivery the ‘extension of the brand’ and leverage it to create deeper loyalty and trust between brands and their customers, driving customer retention and lifetime value. Our rapidly growing client list includes leading consumer brands like HelloFresh, Zara, Macy’s, Sephora, and more. To truly build an iconic company, we strongly believe that our people and values must be aligned with our mission. As such, we take pride in our championship team, merit-based culture. We seek team players who want to compete, win, make an impact and build a legacy, and we reward performance and impact players with generous equity and incredible career growth opportunities. Role Purpose We're looking for an Enterprise GTM Engineer to build the systems, automations, and AI-powered workflows that help Veho’s go-to-market teams move faster and generate more pipeline. Sitting at the intersection of Marketing, Sales, and RevOps, you'll report into our Head of Enterprise Sales, and treat go-to-market as an engineering problem: identifying manual or inefficient processes (ie. researching target accounts, drafting outreach emails, etc.), and building scalable systems to solve them. You'll own projects across lead generation, prospecting, enrichment, routing, sequences, AI workflows, integrations, rep tooling and GTM analytics. You'll also have the freedom to experiment with emerging tools and develop new ways for Veho to identify, engage, and convert prospective customers. This is a hands-on builder role. We're looking for someone who doesn't just recommend better processes – you build them, run it, and own the number. What You’ll Do Support the migration onto Clay as the data and enrichment layer, ensuring all target accounts are enriched with necessary data that is fed to reps on a daily basis to inform prospecting and deal progression through the funnel. Automate highly personalized and scalable outbound workflows. Think populating emails in reps’ inboxes to a prospective buyer, tailored to the individual (vs. to the segment). Owns building the tooling and enriching data to support this. Track account penetration: tracking how deeply every target account is covered by contacts, outreach and conversations, and making sure AEs have the data, tooling and talking points to reach all of them. Report out on this to weekly to manager. In-market detection: using RFP-cycle timing (who ran a parcel RFP 2–3 years ago), closed-lost re-engagement and Clay hot-account signals to tell AEs who to call this week, and making sure they do. Create the tooling to support. Pre-qualification of Tier 3 and Tier 4 accounts for product-market fit before an AE is assigned, through 25–50 highly personalized emails a day rather than hundreds of sequenced ones. Inbound management: automating the routing of leads to the right team to be worked and round-robining amongst reps. Success is measured in more qualified pipeline per rep, and AE hours returned to selling, not in activity counts. This is a high-impact individual contributor role: leverage comes from what ships, not from headcount, and the person in it sets the craft bar for outbound automation at Veho, including the quality of every message a system sends on Veho’s behalf. The hard part is holding that bar while building the technical half of the job on the job. What Success Looks Like The Enterprise GTM Engineer’s success is measured by the six metrics below: AE-sourced opportunities per month attributed to Clay data, ",
-   "criteria": {}
-  },
-  {
-   "id": "4504798115",
-   "title": "Sales Director",
-   "company": "Tammerneon Oy",
-   "location": "Tampere, Pirkanmaa, Finland",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4504798115",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "head of sales@European Union [remote]"
-   ],
-   "remote": true,
-   "description": "Tammerneon suunnittelee, valmistaa ja toteuttaa yritysten ja kauppaketjujen visuaalisen ilmeen ja opastamisen kokonaisratkaisuja Pohjois-Euroopassa. Palveluihimme kuuluvat valomainokset, opasteet, liiketilojen visuaaliset ratkaisut sekä asennus- ja ylläpitopalvelut. Tammerneon on tunnettu ja vakiintunut brändi, joka juhlii vuonna 2027 60-vuotista taivaltaan. Oma tuotantomme ja pääkonttorimme sijaitsevat Tampereella, ja Ruotsin toimintaamme johdetaan Tukholman toimistolta. Olemme kansainvälistyvä yritys, jonka strategian keskeisiä tavoitteita ovat kannattava kasvu, vahvat pitkäaikaiset asiakkuudet, aktiivinen asiakaspalvelu ja innovatiiviset ratkaisut. Lue lisää: www.tammerneon.fi Haluatko päästä rakentamaan Suomen myynnin uuteen vaihteeseen tunnetun brändin selkänojalla? Tammerneonilla tarjouspyyntöjä ja isoja asiakkuuksia riittää. Haemme nyt MYYNTIJOHTAJAA varmistamaan, että parhaat diilit päätyvät meille. Myyntijohtajana vastaat Suomen myynnin kokonaisuudesta ja sen kasvusta. Toimit myyntitiimin esihenkilönä, kuulut johtoryhmään ja raportoit toimitusjohtajalle. Tiimissäsi on neljä projektipäällikköä, jotka hoitavat asiakastoimitukset ja nykyiset asiakkuudet. Roolissa yhdistyvät johtaminen ja oma myyntityö. Fokuksessa ovat kauppaketjut ja suuret asiakkaat, joilla on jatkuva tarve, ja tavoitteena pitkäaikaiset vuosisopimukset. Mitä työ on käytännössä Vastaat Suomen myyntistrategian toteutuksesta ja myyntitavoitteista ja raportoit niistä toimitusjohtajalle. Johdat ja kehität myyntitiimiä arjessa: vedät viikkopalaverit, asetat tavoitteet, sparraat ja käyt kehityskeskustelut. Teet myyntiä myös itse. Tartut isoihin tarjouspyyntöihin, vedät vaativat neuvottelut ja solmit vuosisopimuksia. Avaat myös aktiivisesti uusia ketjuasiakkuuksia: kun markkinalla liikahtaa, tartut luuriin ja haet neuvottelupaikan. Kehität myyntiprosesseja, hinnoittelua ja asiakkuudenhallintaa, ja Suomen markkinoinnista vastaat yhdessä toimitusjohtajan kanssa. Teet tiivistä yhteistyötä tuotannon, asennusverkoston, tarjouslaskennan, tuotekehityksen ja taloushallinnon kanssa. Kyse ei ole listojen luukuttamisesta. Brändi tunnetaan ja tarjouspyyntöjä tulee, joten tärkeintä on osata valita parhaat mahdollisuudet ja viedä ne maaliin kannattavasti. Kuka menestyy tehtävässä? Sinulla on useamman vuoden kokemus B2B-myynnistä ja myyntivastuusta, mieluiten ketju- tai suurasiakasmyynnistä. Olet onnistunut uusasiakashankinnassa ja tiedät, miten isoja neuvotteluja viedään läpi. Sinulla on kokemusta esihenkilötyöstä tai tiimin vetämisestä. Ajattelet strategisesti, mutta tartut toimeen käytännönläheisesti ja tuloshakuisesti. Puhut ja kirjoitat sujuvaa suomea. Ruotsin kielen taito on plussaa. Emme etsi besserwisseriä, vaan oma-aloitteista ja ihmisläheistä johtajaa, joka tekee nopeita päätöksiä ja haluaa kasvaa roolinsa mukana. Mitä olet päässyt tekemään, painaa enemmän kuin vuosien määrä. Mitä tarjoamme? Tarjoamme johtoryhmäpaikan ja aidon mahdollisuuden rakentaa Suomen uusmyynti omalla otteellasi. Taustalla on lähes 60-vuotias, tunnettu brändi, selkeä strategia ja toimitusjohtaja, joka myy itsekin ja tekee päätöksiä nopeasti. Kasvun myötä voit laajentaa myyntiorganisaatiota ja kasvaa itse isompiin rooleihin. Työ tehdään Tampereella. Kiinnostuitko? Hae viimeistään 22.1.2027. Käsittelemme hakemuksia jo hakuaikana, joten hae rohkeasti heti. Hakulomakkeella kysymme toivomaasi aloitusajankohtaa ja palkkatoivettasi. Tehtävään kuuluu myös tulokseen sidottu myyntibonus, jonka sisällöstä keskustellaan haastatteluissa. Rekrytoinnin toteuttaa Porkkana ja keppi. Lisätietoja tehtävästä antavat: Emppu, p. 0400 710 141, soittoaika 30.12 klo 13-14. Enni, p. 040 630 8125, soittoaika 12.1. klo 14-15. Odotamme innolla kuulevamme sinusta!",
-   "criteria": {}
-  },
-  {
-   "id": "4409917193",
-   "title": "Sales Director (m/f/d)",
-   "company": "Anton Paar France",
-   "location": "Les Ulis, Île-de-France, France",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4409917193",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "sales director@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506834071",
-   "title": "Head of Technology markets",
-   "company": "Alfa Laval",
-   "location": "Lund, Skåne County, Sweden",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506834071",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "head of GTM@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506839085",
-   "title": "Chief Growth Officer | Life Sciences Tech | Dublin",
-   "company": "Biosimulytics",
-   "location": "Dublin, County Dublin, Ireland",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506839085",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "head of GTM@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506823278",
-   "title": "Directeur Commercial & Marketing Groupe",
-   "company": "Keyman Executive Search",
-   "location": "Paris, Île-de-France, France",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506823278",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "head of GTM@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4503178843",
-   "title": "HEAD OF PRODUCTS IT DIGITAL / CIO - SECTOR RETAIL",
-   "company": "Claire Joster",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4503178843",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "head of product@Madrid, Community of Madrid, Spain",
-    "head of product@European Union [remote]",
-    "head of product@Spain [remote]",
-    "chief product officer@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4491509403",
-   "title": "Technical Product Manager - Developer Experience (DevEx)",
-   "company": "Wave Mobile Money",
-   "location": "Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4491509403",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "head of product@Madrid, Community of Madrid, Spain",
-    "product manager@Madrid, Community of Madrid, Spain",
-    "fintech product manager@Spain",
-    "product lead@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506836013",
-   "title": "PRODUCT MANAGER POSTVENTA",
-   "company": "Grupo Nortempo",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506836013",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "head of product@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4437305112",
-   "title": "Head of Women's Apparel UK/EU",
-   "company": "Quince",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4437305112",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "head of product@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4506818652",
-   "title": "Product Manager de Servicios de Sistemas Operativos, Bases de Datos y Middleware",
-   "company": "hiberus",
-   "location": "Greater Madrid Metropolitan Area",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506818652",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4505833058",
-   "title": "Product Owner",
-   "company": "Orquest - Retail Smart Planning",
-   "location": "Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505833058",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "product manager@Madrid, Community of Madrid, Spain",
-    "senior product manager@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506814743",
-   "title": "Principal Product Owner",
-   "company": "Lucanet",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506814743",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "product manager@Madrid, Community of Madrid, Spain",
-    "fintech product manager@Spain",
-    "senior product manager@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4504796633",
-   "title": "Product Owner Negocio",
-   "company": "ToBeIT",
-   "location": "Pozuelo de Alarcón, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4504796633",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4505019490",
-   "title": "Product Maker",
-   "company": "Mercadona Tech",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505019490",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4504799411",
-   "title": "Technical Product Owner – Apps",
-   "company": "ToBeIT",
-   "location": "Pozuelo de Alarcón, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4504799411",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4506699995",
-   "title": "Product Owner IT | Agile | Java & AWS",
-   "company": "Krell",
-   "location": "Greater Madrid Metropolitan Area",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506699995",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4505808870",
-   "title": "Growth Manager",
-   "company": "Product Hackers",
-   "location": "Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505808870",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "head of growth@Madrid, Community of Madrid, Spain",
-    "growth lead@Spain",
-    "head of growth@Spain [remote]",
-    "growth product manager@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506824415",
-   "title": "Técnico/a de ofertas",
-   "company": "HL Outsourcing",
-   "location": "Greater Madrid Metropolitan Area",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506824415",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "pricing@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4415214726",
-   "title": "TA Access Strategy Head",
-   "company": "Novartis",
-   "location": "Greater Madrid Metropolitan Area",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4415214726",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "pricing@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4506829496",
-   "title": "Senior Revenue Ops",
-   "company": "Alan",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506829496",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "strategy and operations@Madrid, Community of Madrid, Spain",
-    "revenue operations@Madrid, Community of Madrid, Spain",
-    "revenue operations@Spain",
-    "GTM operations@Spain",
-    "sales operations@Spain"
-   ]
-  },
-  {
-   "id": "4505562748",
-   "title": "Service transition & M&A integration manager",
-   "company": "W Executive España",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505562748",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "strategy and operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4501928770",
-   "title": "Logistics Senior Manager ES_880191",
-   "company": "Morgan Philips Group",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4501928770",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "strategy and operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4504218263",
-   "title": "Director Operaciones",
-   "company": "Sampol",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4504218263",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "head of operations@Madrid, Community of Madrid, Spain",
-    "general manager@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4505008025",
-   "title": "Head of Middle and Back Office (Asset Management)",
-   "company": "ALTEN",
-   "location": "Greater Madrid Metropolitan Area",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505008025",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "head of operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4505002791",
-   "title": "Plant Operations Leader Based in Sevilla, Malaga or Madrid",
-   "company": "CHEP",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505002791",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "head of operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4506820973",
-   "title": "Marketing Operations",
-   "company": "Alan",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506820973",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "revenue operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4505814548",
-   "title": "Growth Specialist - CRM & Marketing Automation 👩🏻💻 [España]",
-   "company": "Product Hackers",
-   "location": "Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505814548",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "revenue operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4504798253",
-   "title": "Store Manager ECI Madrid Centro",
-   "company": "UNOde50",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4504798253",
-   "first_seen": "2026-12-29T08:43:32+00:00",
-   "searches": [
-    "general manager@Madrid, Community of Madrid, Spain"
-   ]
   },
   {
    "id": "4505808046",
