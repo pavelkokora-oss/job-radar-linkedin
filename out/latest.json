@@ -1,12 +1,12 @@
 {
- "generated_utc": "2027-01-01T00:48:44+00:00",
+ "generated_utc": "2027-01-01T06:49:21+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=chief+product+officer&location=Spain&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=chief+operating+officer&location=Spain&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
  "searches_this_run": {
-  "head of growth@Spain [remote]": 10,
-  "growth product manager@Spain [remote]": 10
+  "chief product officer@Spain [remote]": 10,
+  "founding team@Spain [remote]": 10
  },
- "next_search": 25,
+ "next_search": 27,
  "jobs": [
   {
    "id": "4507559518",
@@ -239,7 +239,8 @@
    "url": "https://www.linkedin.com/jobs/view/4430901798",
    "first_seen": "2027-01-01T00:48:44+00:00",
    "searches": [
-    "growth product manager@Spain [remote]"
+    "growth product manager@Spain [remote]",
+    "founding team@Spain [remote]"
    ],
    "remote": true
   },
@@ -253,6 +254,84 @@
    "first_seen": "2027-01-01T00:48:44+00:00",
    "searches": [
     "growth product manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499381532",
+   "title": "Head of Customer Engagement Products, Pharma Commercial",
+   "company": "Roche",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4499381532",
+   "first_seen": "2027-01-01T06:49:21+00:00",
+   "searches": [
+    "chief product officer@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499369964",
+   "title": "Head of Insights & Analytics Products, Pharma Commercial",
+   "company": "Roche",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4499369964",
+   "first_seen": "2027-01-01T06:49:21+00:00",
+   "searches": [
+    "chief product officer@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4492047574",
+   "title": "Product Director (Midcore Direction)",
+   "company": "Tripledot Studios",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4492047574",
+   "first_seen": "2027-01-01T06:49:21+00:00",
+   "searches": [
+    "chief product officer@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4507832082",
+   "title": "Entrepreneur in Residence",
+   "company": "The Flex",
+   "location": "Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507832082",
+   "first_seen": "2027-01-01T06:49:21+00:00",
+   "searches": [
+    "founding team@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4507828501",
+   "title": "Entrepreneur in Residence (EIR)",
+   "company": "The Flex",
+   "location": "Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507828501",
+   "first_seen": "2027-01-01T06:49:21+00:00",
+   "searches": [
+    "founding team@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4507595966",
+   "title": "Director técnico CTO",
+   "company": "ChVmpionMind",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507595966",
+   "first_seen": "2027-01-01T06:49:21+00:00",
+   "searches": [
+    "founding team@Spain [remote]"
    ],
    "remote": true
   },
@@ -955,7 +1034,8 @@
    "searches": [
     "head of product@European Union [remote]",
     "head of product@Spain [remote]",
-    "product lead@Spain [remote]"
+    "product lead@Spain [remote]",
+    "chief product officer@Spain [remote]"
    ],
    "remote": true
   },
@@ -1009,7 +1089,8 @@
    "searches": [
     "head of growth@European Union [remote]",
     "growth lead@Spain",
-    "head of growth@Spain [remote]"
+    "head of growth@Spain [remote]",
+    "founding team@Spain [remote]"
    ],
    "remote": true
   },
@@ -1644,7 +1725,8 @@
    "url": "https://www.linkedin.com/jobs/view/4467421708",
    "first_seen": "2026-12-31T10:42:13+00:00",
    "searches": [
-    "head of product@Spain [remote]"
+    "head of product@Spain [remote]",
+    "chief product officer@Spain [remote]"
    ],
    "remote": true
   },
@@ -1657,7 +1739,9 @@
    "url": "https://www.linkedin.com/jobs/view/4507501118",
    "first_seen": "2026-12-31T10:42:13+00:00",
    "searches": [
-    "head of product@Spain [remote]"
+    "head of product@Spain [remote]",
+    "chief product officer@Spain [remote]",
+    "founding team@Spain [remote]"
    ],
    "remote": true
   },
@@ -1945,168 +2029,28 @@
    "remote": true
   },
   {
-   "id": "4506873879",
-   "title": "Product Principal Manager",
-   "company": "GamblingCareers.com",
+   "id": "4506544921",
+   "title": "Associate general manager, Madrid",
+   "company": "Bending Spoons",
    "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4506873879",
-   "first_seen": "2026-12-29T02:31:28+00:00",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4506544921",
+   "first_seen": "2027-01-01T06:49:21+00:00",
    "searches": [
-    "growth product manager@Barcelona, Catalonia, Spain",
-    "senior product manager@Spain [remote]",
-    "head of product@Spain [remote]",
-    "product lead@Spain [remote]",
-    "product manager@Barcelona, Catalonia, Spain",
-    "head of product@Barcelona, Catalonia, Spain"
+    "chief product officer@Spain [remote]"
    ],
-   "description": "El puesto Contribuirás a dar forma al futuro de una experiencia de juego móvil en directo, combinando una visión de producto a largo plazo con un liderazgo práctico. Transformarás ideas en resultados relevantes para los jugadores y para el negocio. Como Responsable principal de producto en Aristocrat, en Barcelona, trabajarás en estrecha colaboración con la Dirección de Operaciones de Juego y la persona responsable del juego. Juntos definiréis el rumbo, reforzaréis las buenas prácticas de producto y ayudaréis a los responsables de producto a dar lo mejor de sí. Valoraremos tu perspectiva sobre qué hace que los juegos sean atractivos, equilibrados y rentables. También valoraremos tu capacidad para reunir a colaboradores de Producto, Diseño, Ingeniería, Ciencia de Datos, Analítica y Operaciones de Juego en torno a objetivos comunes. Esta es una oportunidad para influir tanto en la estrategia de un juego como en la forma en que aprende el conjunto del catálogo. Ayudarás a los equipos a tomar decisiones meditadas, elevar la calidad de las funcionalidades y las economías del juego, y convertir datos complejos en próximos pasos claros. Apoyaremos las ideas ambiciosas que se basen en pruebas, colaboración y un buen conocimiento de los jugadores. Qué harás Marcarás Un Rumbo Claro Y, Al Mismo Tiempo, Ayudarás Al Equipo a Cumplir Sus Objetivos De Forma Fiable y a Aprender Con Cada Lanzamiento. Entre Tus Responsabilidades Estarán Visión y estrategia: Colaborarás con la persona responsable del juego para definir la estrategia de producto para un periodo de hasta seis meses y traducirla en objetivos concretos y resultados medibles. Hoja de ruta y entrega: Asumirás la responsabilidad de la hoja de ruta del equipo y establecerás prioridades a medida que evolucionen las necesidades de los jugadores y los objetivos del negocio. Coordinarás las iniciativas desde la planificación hasta el lanzamiento, gestionarás los riesgos relacionados con la carga de trabajo y tomarás decisiones durante la clasificación de errores y las revisiones previas al lanzamiento para garantizar una publicación impecable. Liderazgo de personas: Acompañarás y orientarás a otros responsables de producto, apoyarás su desarrollo profesional y reforzarás las prácticas de producto. Revisarás requisitos de producto, modelos económicos y enfoques analíticos, y fomentarás la seguridad psicológica y el debate constructivo. Funcionalidades y experiencia de juego: Detectarás pronto las carencias de desarrollo, incluidos los problemas relacionados con el contexto de los jugadores, el acompañamiento y los ciclos de juego principales. Ayudarás a los equipos a perfeccionar las mecánicas y las configuraciones antes del lanzamiento. Economía del juego: Aplicarás tus profundos conocimientos sobre los factores económicos de las compras dentro de la aplicación para evaluar y mejorar los modelos de los equipos, y contribuirás a un progreso equilibrado, a la participación y a la monetización. Análisis y recomendaciones: Liderarás investigaciones complejas y transversales sobre cambios en los indicadores de referencia y el comportamiento de los jugadores. Orientarás los planes de análisis, interpretarás los resultados y presentarás recomendaciones prácticas a la dirección. Conocimiento del mercado y conclusiones para el catálogo: Seguirás la evolución de los mercados de casinos sociales y de otros ámbitos relacionados con los juegos para móviles, evaluarás las mecánicas de la competencia y convertirás las tendencias relevantes en conceptos de producto. Compartirás con el conjunto del catálogo las funcionalidades, campañas y conclusiones que hayan dado buenos resultados. Comunicación y alineación: Explicarás con claridad y de forma convincente las prioridades, las concesiones y los cambios de rumbo, y ayudarás a los colaboradores a compartir los motivos y el impacto previsto. Qué buscamos Buscamos a Una Persona Con Criterio y Capacidad De Liderazgo En Producto, Que Combine Una Sólida Visión Co",
-   "criteria": {},
    "remote": true
   },
   {
-   "id": "4505044486",
-   "title": "Sales Director- First Responders, EMEA",
-   "company": "Teledyne Technologies Incorporated",
-   "location": "Greater Madrid Metropolitan Area",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505044486",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "head of sales@Spain",
-    "sales director@Spain",
-    "head of sales@Madrid, Community of Madrid, Spain",
-    "head of GTM@Spain [remote]",
-    "head of business development@Spain",
-    "sales strategy@Spain",
-    "sales director@European Union [remote]",
-    "commercial director@Spain",
-    "VP sales@Spain [remote]"
-   ],
-   "description": "Be visionary Teledyne Technologies Incorporated provides enabling technologies for industrial growth markets that require advanced technology and high reliability. These markets include aerospace and defense, factory automation, air and water quality environmental monitoring, electronics design and development, oceanographic research, deepwater oil and gas exploration and production, medical imaging and pharmaceutical research. We are looking for individuals who thrive on making an impact and want the excitement of being on a team that wins. Job Description Your contribution When firefighters enter a smoke-filled building, visibility can make the difference between danger and rescue. Teledyne FLIR thermal imaging cameras help crews find people, navigate hazardous environments and protect themselves. Our technology is trusted in moments when every second matters. We are a market leader in firefighting thermal imaging, and we are looking for a Sales Director to build on that position while accelerating the growth of our personal vision systems portfolio, including Scout Pro. These solutions serve fire and rescue services, law enforcement, search-and-rescue teams and other professionals who need reliable vision in challenging conditions. You will own the commercial performance of our Fire and Personal Vision Systems business across Europe, the Middle East and Africa. Leading a geographically dispersed sales team, you will shape regional priorities, strengthen our distribution network and work directly with major fire brigades, public-safety organizations and strategic customers. You will collaborate with product management, marketing and business development to turn customer needs into growth. This is a chance to lead a successful business and help more first responders access technology that can save lives. Your job in plain text Own regional sales results, growth plans, forecasting and commercial priorities for Fire and Personal Vision Systems across EMEA. Lead, coach and develop a geographically dispersed sales team, creating clear direction, accountability and a strong winning culture. Strengthen and expand our distributor and specialist partner network, improving market coverage, partner capability and sales performance. Build relationships with major fire and rescue services, law enforcement organizations and other strategic end customers. Lead major customer opportunities and public-sector tenders, bringing together partners and internal teams to win complex business. Accelerate adoption of Scout Pro and identify new applications, customers and routes to market for personal vision systems. Turn market insight and customer feedback into effective regional plans, product launches and commercial initiatives. Work closely with business development, product management, marketing and operations to deliver an excellent customer and partner experience. Represent Teledyne FLIR at important customer meetings, partner events and industry exhibitions across the region. To be ready to take on this role, we would love if you have Strong experience leading and developing sales teams across multiple countries. A track record of growing technical products through both distribution partners and direct engagement with strategic customers. Confidence navigating complex sales cycles, public procurement and major tender opportunities. Commercial discipline in planning, forecasting, negotiation and translating strategy into execution. An engaging leadership style that combines ambition, coaching and hands-on customer involvement. Experience in firefighting, public safety, thermal imaging, law enforcement or related markets is an advantage, not a requirement. Fluent English and the ability to travel regularly across Europe, the Middle East and Africa. Based in Europe What Teledyne FLIR offers you A leadership role with visible impact: helping first responders work more safely and effectively. The opportunity to grow an established market-leading ",
-   "criteria": {},
-   "remote": true
-  },
-  {
-   "id": "4506892971",
-   "title": "Customer Trade Marketing Analyst",
-   "company": "Reckitt",
+   "id": "4506518998",
+   "title": "Design Engineer",
+   "company": "Didit (YC W26)",
    "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4506892971",
-   "first_seen": "2026-12-29T06:40:20+00:00",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4506518998",
+   "first_seen": "2027-01-01T06:49:21+00:00",
    "searches": [
-    "GTM@Barcelona, Catalonia, Spain",
-    "commercial excellence@Spain"
-   ]
-  },
-  {
-   "id": "4505837327",
-   "title": "Director/a Comercial – Sector Industrial",
-   "company": "People Strategy Lorena Corell",
-   "location": "Murcia, Región de Murcia, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505837327",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "sales strategy@Spain",
-    "sales director@Worldwide [remote]",
-    "sales director@European Union [remote]",
-    "commercial director@Spain",
-    "head of sales@Spain",
-    "sales director@Spain",
-    "head of GTM@Spain [remote]"
-   ],
-   "remote": true,
-   "description": "¿Te apasiona el desarrollo de negocio, la negociación con grandes cuentas y el liderazgo de equipos comerciales? ¿Buscas un proyecto en el que aportar tu visión estratégica e impulsar el crecimiento de una compañía? 🌱 El proyecto Estamos acompañando de forma estrictamente confidencial a una consolidada empresa del sector industrial en la búsqueda de un/a Director/a Comercial en Murcia . Asumirás la dirección del área comercial con visión estratégica y foco en resultados, liderando la evolución y profesionalización del departamento en un proyecto sólido con amplio recorrido de crecimiento. 🎯 Tu misión Liderar la estrategia comercial de la compañía, impulsando el crecimiento rentable del negocio, consolidando las relaciones con clientes estratégicos y potenciando la evolución y profesionalización del equipo comercial. 🧩 ¿Cómo será tu día a día? Definir, desarrollar e implementar la estrategia comercial y el plan de ventas de la compañía en alineación con Dirección General. Liderar, coordinar y desarrollar el equipo comercial, marcando objetivos claros, acompañando en el seguimiento y profesionalizando procesos y métricas. Gestionar y fidelizar grandes cuentas y clientes estratégicos, participando directamente en negociaciones clave. Impulsar la captación de nuevo negocio y la apertura de oportunidades que aseguren un crecimiento sostenible y rentable. Analizar el mercado, la competencia y la evolución de ventas para detectar palancas de mejora y nuevas vías de crecimiento. Reportar a Dirección General sobre resultados, previsiones, rentabilidad y evolución del área comercial. 💛 El perfil que buscamos Experiencia consolidada en Dirección Comercial o puestos de alta responsabilidad comercial en el sector industrial. Trayectoria demostrable liderando, motivando y profesionalizando equipos comerciales. Sólida experiencia en negociación con grandes cuentas y desarrollo de negocio B2B. Visión estratégica, orientación a resultados y rentabilidad, y capacidad de interlocución a nivel directivo. Residencia en Murcia o disponibilidad para trabajar desde la zona. 💼 ¿Qué te ofrecemos? Retribución de en torno a 70.000 € brutos anuales de fijo + hasta un 40% de variable vinculado a objetivos. Posición clave de dirección, con autonomía real y reporte directo a Dirección General. Proyecto consolidado en el sector industrial con un reto real de crecimiento y profesionalización comercial. ✨ ¿Por qué puede interesarte? Porque liderarás el área comercial de una compañía industrial consolidada con capacidad de decisión real, un paquete retributivo muy competitivo y el reto de llevar el equipo y el negocio al siguiente nivel.",
-   "criteria": {}
-  },
-  {
-   "id": "4481782455",
-   "title": "Vice President, Sales",
-   "company": "GlassRatner Canada",
-   "location": "Richmond Hill, Ontario, Canada",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4481782455",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "head of sales@Worldwide [remote]",
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "GlassRatner’s Executive Search and Interim Management practice has partnered with Veradek in their search for a Vice President, Sales to help lead its next phase of growth and innovation. Based at their Richmond Hill headquarters, this senior sales leader will shape and execute the commercial strategy, expand Veradek’s presence across major North American retail channels, and build an organization positioned for sustained growth. Veradek (https://veradek.ca) is a design-led Canadian consumer brand that creates modern, functional products for outdoor living. Its portfolio spans planters, privacy screens, decorative structures, patio and garden accessories, outdoor décor, and functional hardware. Veradek has achieved rapid growth through a successful direct-to-consumer business and strategic partnerships with leading North American retailers. Backed by Private Equity, Veradek is advancing an ambitious expansion strategy and investing in its next generation of products. The new Vice President, Sales will build on this momentum by aligning the sales organization with Veradek’s growth priorities and further strengthening its customer-focused culture. Reporting to the Chief Executive Officer, the Vice President, Sales will own the retail growth agenda and serve as a key member of the leadership team. This sales leader will deepen strategic account relationships, identify and develop new channels, translate customer and market insights into product opportunities, and build the capabilities required to scale. The Vice President, Sales will work cross functionally with the product, finance and operational teams and lead and develop the sales team, providing clear direction, commercial discipline, and strong executive mentorship. The ideal candidate will bring: A bachelor’s degree in business administration, marketing or a related discipline; an MBA is preferred. 7-10 years of progressive sales and business development experience, including leadership at the senior leadership level. A demonstrated record of accelerating growth in home goods, outdoor products, durable consumer goods, or adjacent categories, ideally within a manufacturer or importer. Experience managing and growing relationships with major North American retailers such as Walmart, Home Depot, and Costco. Exposure to specialty retail, distribution, or other underdeveloped channels across North America would be an asset. The ability to translate customer and market insights into product development priorities and new commercial opportunities. Strong design sensibility, commercial judgment, and awareness of evolving consumer and category trends. An entrepreneurial mindset, strong business acumen, and the executive presence to influence across the organization. The ideal candidate will be curious, pragmatic, and collaborative, a clear and persuasive communicator who builds trust, develops talent, and inspires high performance. This is an exceptional opportunity for an accomplished commercial leader to shape strategy, accelerate growth, and build enduring customer partnerships within an innovative Canadian organization. We welcome expressions of interest from qualified candidates.",
-   "criteria": {}
-  },
-  {
-   "id": "4499112721",
-   "title": "Sales Head",
-   "company": "Innomotics",
-   "location": "Wishart, Queensland, Australia",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4499112721",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "head of sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Title: Sales Head Job ID: 7312 Location: WA, AU, 6090 Bayswater, AU, 3153 Brisbane, AU, QLD 4122 The opportunity We are seeking an accomplished sales leader to shape and deliver Innomotics Australia’s sales strategy. You will lead sales leaders, account managers and the technical bid team to grow our high voltage motors, medium voltage drives and associated solutions business. This is a senior national leadership role with direct inﬂuence on market priorities, customer relationships and proﬁtable growth. You will strengthen our position in established markets, win new customers and work with Lifecycle Services to develop opportunities across the installed base. About Innomotics Innomotics provides electric motors, drives, integrated solutions and lifecycle services for industrial customers. Our Australian business supports mining and minerals, oil and gas, water and wastewater, and emerging markets such as data centres and energy infrastructure. We help customers improve reliability, productivity and energy eﬃciency across critical operations. What You Will Lead Lead and develop sales leaders, account managers and bid specialists. Set clear priorities, coach performance and build accountability, collaboration and succession across the team. Own the Australian sales strategy and its execution, including market segmentation, account plans, sales coverage and growth priorities aligned with the local business plan and global portfolio. Grow high voltage motor market share, defend and expand our medium voltage drives position, and develop solutions and lifecycle opportunities across our priority industries. Direct opportunity qualiﬁcation and bid or no bid decisions. Set pursuit strategies, focus resources on opportunities we can win, and lead major proposals and negotiations through to order. Build senior relationships with end customers, original equipment manufacturers (OEMs) and engineering, procurement and construction (EPC) partners. Use customer insight to inﬂuence speciﬁcations, secure early engagement and develop long term account opportunities. Work with engineering, commercial, project delivery, service teams and global factories to develop competitive, deliverable oﬀers and ensure a clear handover from sales to execution. Support the team in complex technical and commercial discussions, including tenders, executive customer presentations and competitive negotiations. Coach teams to demonstrate customer value beyond price. Take accountability for proﬁtable order intake, sales budgets, pricing discipline and forecast quality. Work with the Division Heads and Finance to manage margin, contractual risk, payment terms and cash implications. Lead with integrity and respect, promote safety, and act on customer feedback. Build a team culture that supports constructive challenge, shared ownership and consistent follow through. Develop end customer, OEM and EPC channels, coordinating account coverage, business development and marketing campaigns. Work with Lifecycle Services to connect equipment sales with service, modernisation and digital opportunities. Use market intelligence, competitor analysis and win and loss reviews to improve sales eﬀ ectiveness. Ensure disciplined CRM use, reliable opportunity data and realistic forecasts. What Success Looks Like Success will be measured through proﬁtable order intake and margin, stronger market share, new customer wins, accurate forecasts and a healthier opportunity pipeline. Equally important are team capability, eﬀective collaboration across functions and growth in lifecycle opportunities. What You Will Bring A track record of proﬁtable growth in Australian industrial markets, typically supported by at least 10 years in sales or business development and substantial experience in senior sales leadership. Experience leading leaders and geographically dispersed sales teams, with evidence of coaching, performance management and successful collaboration with bid, commercial and technical ",
-   "criteria": {}
-  },
-  {
-   "id": "4503307900",
-   "title": "Vice President of Sales",
-   "company": "L.V. Enterprises",
-   "location": "Tysons Corner, VA",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4503307900",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "The Opportunity We are partnering with a rapidly growing defense and security technology company seeking an accomplished Vice President of Sales to lead its U.S. sales organization and accelerate growth across federal, defense, homeland security, public safety, and critical infrastructure markets. This is a high-visibility leadership opportunity for an experienced sales executive who thrives in an entrepreneurial environment, understands complex government sales cycles, and has a demonstrated history of building successful sales teams while consistently delivering revenue growth. The ideal candidate combines strategic thinking with hands-on execution. We're looking for someone who can develop a comprehensive sales strategy, coach and mentor experienced sales professionals, build executive-level customer relationships, and actively participate in advancing and closing major opportunities. This role offers significant autonomy and the opportunity to directly influence the company's continued expansion throughout the United States. Key Responsibilities Sales Leadership & Team Development: Lead, manage, and develop a team of sales executives responsible for expanding the company's presence across U.S. defense, federal, and security markets. Provide hands-on coaching, mentoring, and performance management to build a high-performing, accountable sales organization. Establish clear sales objectives, performance expectations, and measurable revenue targets. Work directly with sales executives to develop account strategies, advance opportunities, and successfully close complex deals. Foster a collaborative, results-oriented sales culture focused on professional development, accountability, and sustained growth. Revenue Growth & Sales Strategy: Develop and execute comprehensive sales strategies to expand market share and consistently achieve revenue objectives. Identify opportunities across the Department of Defense (DoD), Department of Homeland Security (DHS), Department of Justice (DOJ), Department of Energy (DOE), and other federal agencies. Drive growth within defense, law enforcement, public safety, transportation, and critical infrastructure markets. Evaluate opportunities by customer segment, geographic region, sales channel, and strategic market potential. Lead initiatives to penetrate new accounts while expanding relationships and revenue opportunities within existing customers. Develop and execute strategies for selling complex technology solutions, advanced equipment, and integrated systems into government markets. Strategic Accounts & Complex Sales: Support sales executives throughout the entire sales cycle, from opportunity identification and qualification through negotiations and contract award. Personally engage with senior government officials, procurement leaders, program managers, and strategic industry partners. Provide executive-level support on high-value opportunities and complex sales pursuits. Develop relationships with federal agencies, prime contractors, systems integrators, and channel partners. Identify opportunities for long-term customer relationships, contract expansion, renewals, and additional product or service offerings. Navigate complex government procurement processes, competitive bidding requirements, and acquisition timelines. Sales Operations & Performance: Maintain accountability for U.S. sales performance, revenue targets, pipeline development, and forecasting accuracy. Oversee CRM utilization, opportunity tracking, sales reporting, and pipeline management. Establish measurable sales performance indicators and ensure consistent execution across the organization. Evaluate market trends, competitive activity, customer requirements, and procurement opportunities to inform sales strategies. Develop accurate revenue forecasts and communicate performance, risks, and opportunities to executive leadership. Executive & Cross-Functional Collaboration: Partner directly with senior executive leadership to d",
-   "criteria": {}
-  },
-  {
-   "id": "4505841615",
-   "title": "Vice President of Advertiser Sales",
-   "company": "adMarketplace",
-   "location": "New York City Metropolitan Area",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505841615",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Who We Are adMarketplace is the largest global marketplace for Native Search advertising. For over 25 years, we’ve connected brands with consumers at the moment they express commercial intent beyond legacy search engines. Today, our Native Search solutions are exclusively integrated across next-generation platforms where discovery happens, including web browsers, Buy Now Pay Later apps, and AI chat surfaces. Powered by vector search technology, our platform delivers relevant text and product ads that match consumers with the brands, products, and offers they’re actively seeking. Our award-winning culture is grounded in the principles of Curiosity, Collaboration, Creative Conflict, Commitment, and Competitiveness – our 5Cs. These values drive us to turn complexity into clarity and create measurable value for consumers, advertisers, and publishers alike. The Role adMarketplace is entering its next phase of growth at the intersection of AI-powered search, commerce media, performance advertising, and privacy-first consumer experiences. As the largest privacy-safe consumer search marketplace, we have built a differentiated platform, exclusive distribution, and strong advertiser relationships. The opportunity ahead is to scale our commercial organization into one of the highest-performing enterprise sales organizations in the advertising industry. The Vice President of Advertiser Sales is not simply responsible for delivering revenue. This executive is responsible for building the operating system that consistently produces revenue growth, develops exceptional sales talent, strengthens executive relationships across Fortune 500 brands, and establishes adMarketplace as a market leader in search and commerce media. This leader will own new business revenue across North America while building a repeatable, scalable sales organization capable of supporting the company's long-term growth objectives. The Executive We Are Looking For The ideal Vice President of Advertiser Sales has successfully built and scaled enterprise sales organizations in high-growth AdTech, digital media, search, commerce media, or performance marketing companies. They are recognized equally for driving revenue, developing leaders, building operating discipline, and creating winning cultures. This individual is far more than an accomplished seller. They are a dealmaker and a builder. Responsible for The Vice President will own the commercial success of the North American advertiser new business sales organization through: Driving new business revenue growth and consistently exceeding aggressive revenue targets. Building, hiring, coaching, and developing a world-class enterprise sales organization. Creating repeatable sales playbooks, operating rhythms, forecasting processes, and performance management systems. Developing future sales leaders through coaching, mentorship, succession planning, and talent development. Closing new global advertisers and expanding executive-level relationships across Fortune 500 advertisers (ie new LOB’s, new decision makers, etc) Helping shape go-to-market strategy, sales messaging, market positioning, and commercial execution. Representing adMarketplace externally as a respected industry leader through conferences, executive forums, customer meetings, and thought leadership. The ideal candidate brings: 15+ years of progressive enterprise sales leadership within AdTech, search, commerce media, retail media, programmatic, or digital performance advertising. A demonstrated history of building and scaling high-performing enterprise sales organizations. Deep relationships with Fortune 500 advertisers, CMOs and other decision makers Significant experience selling complex enterprise advertising solutions through consultative, value-based selling. Strong business acumen with experience managing forecasting, sales productivity, pipeline health, incentive compensation, territory planning, and revenue operations. Executive presence capable of inf",
-   "criteria": {}
-  },
-  {
-   "id": "4507000715",
-   "title": "VP Sales Packa (w/m/d)",
-   "company": "Packmatic",
-   "location": "Berlin, Berlin, Germany",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507000715",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Wir digitalisieren eine der größten und am stärksten regulierten Branchen Europas. Die Verpackungsindustrie hat ein Marktvolumen von mehreren hundert Milliarden Euro und steht aufgrund neuer Vorschriften wie PPWR, EUDR, EPR und CSRD unter enormem Handlungsdruck. Mit Packa haben wir die erste durchgängige SaaS-Plattform für intelligentes Verpackungsmanagement entwickelt – stark nachgefragt, hervorragend finanziert und rasant wachsend. Was dich bei Packa erwartet Vision & Ownership: Gegründet von erfahrenen Seriengründern und finanziert von führenden Investoren, bist Du bei Packa Teil eines erfahrenen, ambitionierten Management Teams und hast von Anfang an ein hohes Maß an Gestaltungsfreiraum und Verantwortung Potential & Impact: mit +1 Mio. ARR rund ein Jahr nach Produktlaunch befindet sich Packa in einer entscheidenden Phase. Wir werden ambitioniert wachsen, das Produkt kontinuierlich weiterentwickeln und das aktuelle Marktumfeld und gesetzliche Anforderungen nutzen, um uns als Vorreiter in der Branche zu etablieren Flexibilität: Du arbeitest in Berlin, kannst teils remote arbeiten und bist 3x die Woche im Office mit Deinem Team und weiteren Kolleg:Innen Leadership: Du entwickelst und erweiterst ein motiviertes, erfahrenes (Enterprise) Sales Team zu Top Performern Deine Aufgaben Aktiver Beitrag zur übergeordneten Unternehmensstrategie und -entwicklung mit dem weiteren Management Weiterentwicklung und Optimierung der Sales Strategie anhand der Unternehmensziele und unter Berücksichtigung aktueller Marktdynamiken, Trends und Innovationen in der SaaS- und Verpackungsindustrie Führung & Weiterentwicklung des gesamten Sales Teams bestehend aus SDRs und AEs durch klar definierte Entwicklungspfade und KPI-basierte Ziele; Sparring und hands-on mentoring Optimierung und Automatisierung des gesamten Sales Zyklus und der Infrastruktur und Tool-Landschaft, insbesondere im Hinblick auf Anwendung und Integration von AI Dein Profil 5+ Jahre im (Enterprise) Sales wachsender SaaS-Produkte, idealerweise vertikale SaaS-Erfahrung 2+ Jahre Führungserfahrung diverser Teams, idealerweise SDRs und AE, gepaart mit Hands-on Mentalität (leading by example) Hoher Anspruch an Leading by Example: Du ownst eigene Accounts und gewinnst Kunden. So bleibst du nah am Markt und generierst wertvolle Learnings, die du ins Sales-Team integrierst und mit andere Teams teilst Unternehmerisches Verständnis und strategischer Weitblick, um Sales innerhalb der übergeordneten Unternehmensstrategie optimal auszugestalten und optimal zur Unternehmensentwicklung beizutragen Nachweisbare Erfahrung im komplexen Stakeholder Management im Produktvertrieb mit mittleren bis langen Saleszyklen Nachweisbare Erfahrung im Mid-Enterprise (Mittelstand) Erfahrung mit Sales-Frameworks (MEDDPICC, SPICED usw) und deren Umsetzung und Anwendung in Sales-Teams Flexibilität und agiles Mindset, um auf sich verändernde Anforderungen im Markt und innerhalb des Unternehmens eingehen zu können Hohes Interesse an und Erfahrung in der Anwendung von AI zur Optimierung interner Abläufe und Effizienzsteigerung Idealerweise erste Erfahrung in Internationalisierung und der Entwicklung von GTM-Strategien in neuen Märkten We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
-   "criteria": {}
-  },
-  {
-   "id": "4505060430",
-   "title": "Marketing Manager - Neuromodulation",
-   "company": "LivaNova",
-   "location": "Greater Istanbul",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505060430",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "GTM lead@Worldwide [remote]"
+    "founding team@Spain [remote]"
    ],
    "remote": true
   },
@@ -4275,10 +4219,12 @@
     "founder associate@Spain",
     "sales director@Barcelona, Catalonia, Spain",
     "head of business development@Spain",
-    "commercial director@Spain"
+    "commercial director@Spain",
+    "founding team@Spain [remote]"
    ],
    "description": "Hi, I’m Oriol Fuertes, Founder and CEO of Qida. Eight years ago, I decided to create Qida after working for 10 years at McKinsey, trying to improve the Health and Social Care Systems across Europe. I realized that making a real change would be easier from a private, social-impact company working alongside the public sector, and that’s how Qida was born. Today, we are already 360 people working at Qida with a clear mission: to make the Social and Health Care Systems of European countries sustainable. We are a Series B startup, and we are in a phase of massive growth. That is why we are looking for an ExCo member to lead the development of New Businesses. What will your role be? 📋 You will lead Qida’s new businesses, from the first idea to maturity. You will launch new ones and find the model that works, and you will take over those already up and running to scale them, owning their results until they become solid businesses. Some of these businesses are B2B, others are B2C. It is a highly commercial role: you will open doors, close deals, scale businesses that work, close others that don’t. You will report to me and be part of Qida’s ExCo, shaping the company’s strategy and priorities.This is a high caliber role and one that is not for everyone. The bar is really high. I am looking for a true A+ individual (one that can autonomously achieve really challenging business and social impact goals). What are we looking for? 🔍 You have already created a business from scratch and made it grow. You love selling, and you are good at it. You are highly driven, you take full ownership of results and you bring intensity to everything you do. You think big and you make it happen yourself. You know how to earn the trust of senior partners and keep it over time. Why join Qida? 💚 Our value proposition is clear. If you like all the points below, please apply: Good people: humble, free from internal politics, who treat others with respect and truly care about them. Talented people: the highest talent density, with high agency (motivation, ownership, intensity) and high intrinsics (fast learning and skills that meet our bar). High growth: we invest in feedback, training and clear, motivating career paths. We look for people who are driven to learn, not to stay where they are. High-intensity, ever-changing environment: a fast pace and higher expectations in corporate teams and leadership roles, with long hours and flexibility. We expect everyone to adapt and drive change. It’s not for everyone. Impact and purpose: we work on something that matters and gives meaning. We improve the health and social care system and the lives of older people, their families and those who care for them. We take care of each other: we are there for one another. We promote healthy habits, connection, transparency and active listening. Competitive compensation: market-aligned pay and incentives that align us with the company’s success. We don’t want to attract people through compensation, nor lose talent because of it. What do we offer? 🙌 Permanent, full-time contract in a growing sector. Hybrid working model:2–3 days in the office, with the rest of the week working remotely. 3 weeks of remote work per year from wherever you want. 23 days of annual leave + your birthday off. Benefits and flexible compensation: Access to perks and discounts on health insurance with Adeslas, as well as access to Payflow. Qida Connect: Office activities that bring us together, including sports classes, activities, breakfasts, Pizza Days and after-work events, as well as QidaDay once a year and QidaParty for Christmas. Interested? Apply to our job posting and help us change the world. At Qida, we champion diversity and building a team that reflects our company’s values. All our hiring decisions are based on people’s skills and competencies. We value their passion for discovering, reinventing, and building. In line with our commitment to diversity and inclusion, we encourage applications from",
-   "criteria": {}
+   "criteria": {},
+   "remote": true
   },
   {
    "id": "4490410612",
@@ -6396,607 +6342,6 @@
    "remote": true
   },
   {
-   "id": "4505032037",
-   "title": "Programmatic Campaign Specialist",
-   "company": "Smadex",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505032037",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "monetization@Barcelona, Catalonia, Spain",
-    "monetization@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506847928",
-   "title": "Publisher / Monetization Manager",
-   "company": "TyrAds",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506847928",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "monetization@Barcelona, Catalonia, Spain"
-   ],
-   "description": "About Us And The Role Location: Barcelona TyrAds is a leading tech-driven loyalty and rewards platform that partners with businesses to create meaningful and rewarding experiences for their customers. With millions of users across our platforms, we specialize in innovative AdTech solutions powered by big data, machine learning, and deep learning technologies. Our systems process over 10,000 events per second, delivering real-time insights at scale. We build seamless user experiences across web, Android, and iOS, while leveraging ML/AI to power personalization and advertising effectiveness. We are a team of 100+ employees worldwide and growing, guided by values of transparency, ownership, learning from mistakes, and respect for diverse cultures. Our product development follows Agile methodologies with weekly releases, using GitHub, Jira, and Slack. We are seeking an experienced and results-driven Publisher / Monetization Manager specializing in incentive-based ad campaigns to support our expansion in Europe. In this role, you will focus on optimizing offerwall campaigns, driving user engagement, and maximizing revenue across your publisher portfolio. With strong analytical skills, clear communication, and active relationships with offerwall clients, you will partner closely with cross-functional teams and key gaming publishers to hit campaign goals, refine monetization strategies, and bring innovation to our processes. What We Are Looking For Education & Core Experience: Bachelor’s degree in marketing, business administration, or a related field, paired with 2–4 years of experience in incentive-based ad monetization and Offerwall / Rewarded Promotion (account management experience in affiliate mobile networks or agencies will also be considered). Account Management: Proven track record managing multiple accounts and clients while maintaining strong partner relationships. Analytical & Communication Skills: Strong analytical and problem-solving abilities alongside excellent communication and interpersonal skills. Self-Driven & Collaborative: Ability to work both independently and cross-functionally in a fast-paced, dynamic environment. MMP Familiarity: Basic working knowledge of attribution platforms such as AppsFlyer, Adjust, and other MMPs. Nice to Have: Basic technical understanding of SDK/API integrations and offerwall setup. What You Will Do Publisher Relationship Management: Develop and maintain strong relationships with gaming publishers, acting as the primary point of contact for all queries. Meet regularly with partners to review performance, deliver actionable insights, and recommend optimizations that maximize revenue and engagement for both parties. Monetization Strategy & Optimization: Own the performance of your publisher portfolio by setting clear partner goals, executing incentive-based ad monetization strategies, and identifying new growth opportunities. Collaborate with internal teams to flag and resolve technical or performance issues early before they impact partner revenue. Data Analysis & Reporting: Monitor key performance metrics, analyze trends, and adjust campaign settings to maximize profitability. Prepare detailed revenue and performance reports for both internal stakeholders and external publisher partners. Market Research & Product Feedback: Stay ahead of industry trends and best practices to continuously improve monetization processes. Gather partner feedback and market signals, translating them into clear, prioritized input for our Product and Tech teams. Why join us High Autonomy & Real Ownership: Own your domain end-to-end with minimal bureaucracy and direct access to senior leadership—no waiting layers deep for approvals. Immediate, Visible Impact: With weekly releases and real-time systems processing 10,000+ events per second, you see the direct impact of your work on revenue, scale, and user metrics within days or weeks. Global, Flexible & Multicultural: Join a diverse, English-first team of 10",
-   "criteria": {}
-  },
-  {
-   "id": "4506837222",
-   "title": "Associate/Mid Growth Manager",
-   "company": "Codeway",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506837222",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "monetization@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4475025770",
-   "title": "Senior Engineer_MONOPOLY GO!",
-   "company": "Scopely",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4475025770",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "monetization@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4505818376",
-   "title": "Commercial Controller",
-   "company": "Etnia Eyewear Culture",
-   "location": "Esplugues de Llobregat, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505818376",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "monetization@Barcelona, Catalonia, Spain",
-    "commercial excellence@Spain",
-    "commercial operations@Spain"
-   ]
-  },
-  {
-   "id": "4499229980",
-   "title": "Controlling Manager",
-   "company": "Kantox",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4499229980",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "revenue operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4505816517",
-   "title": "Junior Commercial Controller",
-   "company": "Etnia Eyewear Culture",
-   "location": "Esplugues de Llobregat, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505816517",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "revenue operations@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4506857771",
-   "title": "Global Product Manager for RTO",
-   "company": "ABB",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506857771",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "growth product manager@Barcelona, Catalonia, Spain"
-   ],
-   "description": "En ABB , ayudamos a las industrias a funcionar de forma más eficiente y limpia, y cada una de las personas que trabajan aquí lo hace posible. Estarás capacitado para liderar, apoyado para crecer y orgulloso del impacto que creamos juntos. Únete a nosotros y ayuda a que funcione lo que hace funcionar el mundo. Este Puesto Reporta a Global Business Line Manager __ As the OPTIMAX Global Product Manager, you will work within a full Product Life Cycle perspective, and you will be responsible for long term profitable growth of your product portfolio given market needs and overall Energy Industries business strategy. In this role you will balance technical and customer-centric requirements as well as integrate efforts with Operations Management, R&D, Sales & Marketing to develop and deliver profitable global product solutions. The job is open globally, not restricted to the mentioned locations The work model for this role is: Hybrid Your Role And Responsibilities Building and executing an overall OPTIMAX product strategy for EN Plant Optimization, also considering Advanced Process Control and special applications within the Energy Industries Sustainability pillar. Define the product roadmap and new features and functions that will help grow the overall business, working closely with R&D to implement these portfolio recommendations and as well as prioritizing the new product developments with responsibility to achieve the targets. Understand and anticipate external market needs and customer requirements and interface with internal functions like product development, operations, financials, marketing, sales, service, business development. Own go-to-market messaging including internal messaging documents, segment-specific offering content, sales/customer-driven demos, and thought leadership articles and presentations. Work with marketing on the external and internal websites keeping them up to date. Identify and drive the development of new market together with the business development colleagues, support in identifying opportunities in the designated market and ensures know-how sharing and cross-collaboration. Support identifying on interesting M&A opportunities. You will be accountable for the yearly business orders, margin and related financials targets of your product portfolio Qualifications For The Role Degree in chemical, control or electrical engineering, or equivalent. 8+ years of experience in product management and in developing energy, process and emissions optimization solutions, with knowledge of software-related business models for energy industry segments. Demonstrated understanding on modern way of developing products and on the last ICT technologies (Cloud, Edge, AI, as examples). Good know-how of processes with relevant experience in Energy Industries (Refineries, Chemicals, Petrochemicals, Power Generation). Ability to translate service concepts and external requirements into clear value propositions and technical requirements. Well-developed communication, indirect stakeholder collaboration, coaching and leadership skills Esta oportunidad está abierta a candidatos en uno o más países cubiertos por la Directiva Europea de Transparencia Salarial. La ubicación final del puesto dependerá del candidato seleccionado. Como la remuneración puede variar según la ubicación, los detalles del paquete de compensación se compartirán con los candidatos que avancen a la primera etapa de entrevistas. Construir un futuro más limpio e inteligente requiere todo tipo de mentes: las curiosas, las valientes y las creativas. Por eso acogemos a personas de todos los orígenes y experiencias. ¿Listo para causar impacto? Presenta tu candidatura hoy mismo o visita https://www.abb.com para saber más sobre el impacto de nuestras soluciones en todo el mundo.",
-   "criteria": {}
-  },
-  {
-   "id": "4464228853",
-   "title": "Corporate Transformation Manager",
-   "company": "Deloitte",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4464228853",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "chief of staff@Spain",
-    "strategy and operations@Madrid, Community of Madrid, Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain",
-    "business operations@Spain"
-   ],
-   "description": "¿Te imaginas participando en la transformación de las principales organizaciones nacionales e internacionales? En Deloitte estamos comprometidos con generar un impacto en la sociedad, en nuestros clientes y en ti. ¿Te gustan los retos y quieres liderar iniciativas con impacto? Buscamos un/a Corporate Transformation Manager para incorporarse al equipo de Transformación Operativa de Deloitte y liderar proyectos de principio a fin, desde su identificación hasta la implantación y seguimiento. ¿Cuál es el reto? Liderar la definición del proyecto, concretando objetivos, alcance, resultados esperados, modelo de trabajo y hoja de ruta. Diseñar la organización y el governance, estableciendo roles, foros de decisión, mecanismos de coordinación e indicadores de seguimiento. Dirigir el seguimiento de la implantación, anticipando riesgos, gestionando dependencias y asegurando la calidad y el cumplimiento de los hitos. Impulsar la gestión del cambio, involucrando a las personas afectadas, facilitando la adopción y coordinando las acciones de comunicación, formación y acompañamiento. Realizar el seguimiento posterior a la implantación, medir resultados e identificar mejoras para consolidar el cambio y maximizar el valor generado. ¿Cómo te imaginamos? Entre 5 y 10 años de experiencia profesional, con trayectoria demostrable en proyectos de transformación, mejora operativa o implantación de nuevos modelos de trabajo. Experiencia liderando proyectos de extremo a extremo: definición de objetivos y alcance, organización, planificación, governance, seguimiento de la implantación y gestión de riesgos y dependencias. Capacidad para liderar y desarrollar equipos, coordinar colaboradores y movilizar a distintos stakeholders, incluso sin dependencia jerárquica directa. Excelentes capacidades de análisis, estructuración de documentos, comunicación ejecutiva y organización. Dominio avanzado de PowerPoint y Excel. Buscamos una persona con visión global, capacidad de liderazgo y orientación a resultados, que destaque por su proactividad, curiosidad e iniciativa para identificar oportunidades y proponer soluciones innovadoras y aplicables. Sólida capacidad relacional para gestionar conversaciones complejas, alinear expectativas y construir consensos entre distintas áreas, así como para estructurar y facilitar debates multidisciplinares. Orientación a la excelencia y la mejora continua, con experiencia en la gestión y desarrollo de personas, fomentando la colaboración, la autonomía y el cumplimiento de objetivos. Nivel avanzado de inglés. ¿Cómo es trabajar en Deloitte? 🤩 Proyectos de alto impacto donde tendrás un largo recorrido y aprendizaje ☯️ Un día a día híbrido-flexible: tendrás horario flexible y un buen equilibrio entre el teletrabajo y el trabajo en equipo en nuestras oficinas o las de nuestros clientes ⚽ Buen ambiente dentro y fuera de la oficina: disfrutarás de varios teambuildings al año, actividades culturales y deportivas… ¡y mucho más! 🧘‍♀️ Bienestar integral: cuídate con nuestro programa de salud física, mental y financiera… ¡y con equipo médico en las oficinas! 🤲 Impacto social: Podrás apuntarte a una gran cantidad de voluntariados de alcance nacional e internacional y a proyectos pro-bono con los que poner tu tiempo y talento al servicio de quienes más lo necesitan 🗣️ Cultura del feedback y aprendizaje continuo: crecerás en un entorno inclusivo donde la igualdad de oportunidades y tu plan personalizado de formación impulsarán tu desarrollo. ¿Ya te visualizas en la Deloitte University de París? 🤝 Beneficios exclusivos por ser parte de Deloitte: podrás disfrutar de un gran catálogo de beneficios y de un completo plan de retribución flexible Si te gusta lo que lees, estos son tus próximos pasos: Aplica a la oferta haciendo clic en ‘Enviar candidatura ahora’ y completa tu perfil Si encajas en el puesto, nuestro equipo de talento te contactará para conocerte mejor ¡Comienza el proceso! Te iremos guiando por las diferentes fases hasta tu incorpora",
-   "criteria": {}
-  },
-  {
-   "id": "4498007188",
-   "title": "Chief of Staff",
-   "company": "Unit8",
-   "location": "Warsaw, Mazowieckie, Poland",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4498007188",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "chief of staff@European Union [remote]"
-   ],
-   "remote": true,
-   "description": "About Unit8 Unit8 is a fast-growing European data and AI services company helping leading organizations turn data, analytics, and AI into business value. We work across industries such as financial services, pharma, manufacturing, chemicals, insurance, energy, and logistics, combining deep technical expertise with pragmatic delivery. The Mission As Unit8 continues to scale, the Leadership Team needs stronger operating leverage, sharper decision-making rhythms, and clearer cross-functional execution. We are hiring a Chief of Staff to the Leadership Team to help make that happen. Your mission is to help the Leadership Team work better together, make decisions faster, communicate more clearly, and execute the company's most important priorities with discipline. This is a newly shaped role at the center of Unit8's next phase of scale. You'll report directly to the GM. What You'll Own: Run and continuously improve the Leadership Team operating cadence: weekly meetings, quarterly business reviews, annual planning, offsites, decision forums, and follow-ups Shape Leadership agendas so time is spent on the most important strategic and operational topics Build and run a disciplined system of record for company priorities, decisions, owners, and risks Drive cross-functional initiatives where ownership is unclear or where multiple teams need alignment Help translate Unit8's strategy into measurable goals, KPIs, operating plans, and communication routines Improve the flow of information between the Leadership Team and the broader organization Prepare sharp, executive-ready materials for leadership discussions, board/investor updates, strategic planning, and company-wide communication Coordinate corporate governance across Unit8 SA and its subsidiaries, organize annual shareholder meetings and prepare board minutes and resolutions Surface organizational bottlenecks, misalignments, and unresolved trade-offs early, then help resolve them constructively Act as a trusted thought partner to the GM and Leadership Team on operating model, priorities, and execution Temporarily step into coordination or oversight gaps when needed, while helping define the right long-term owner What Success Looks Like In the first 6-12 months, success means: The Leadership Team has a clear and reliable operating rhythm Strategic priorities are visible, measurable, and actively managed Leadership meetings become more focused, decision-oriented, and accountable Cross-functional initiatives move faster because owners, dependencies, and next steps are clear Company-level communication becomes more consistent and aligned The GM and Leadership Team spend less time chasing follow-ups and more time on high-leverage decisions Unit8's scaling pains are converted into repeatable systems, not one-off fixes Requirements What We're Looking For 7+ years of professional experience as a strategy consultant, Head of Operations, Chief of Staff, Founder's associate, BizOps, or a comparable high-ambiguity role in a consultancy, start-up, or scaling technology company Strong structured problem-solving skills and the ability to turn messy topics and cross-functional initiatives into clear options, recommendations, and drive their implementation Excellent facilitation skills, especially with senior stakeholders and cross-functional groups High trust, discretion, and maturity when working with sensitive business and people topics Strong written communication: crisp memos, executive-ready slides, clear meeting notes, and concise company updates Strong analytical ability; comfortable with KPIs, business performance, operating metrics, and trade-off analysis Ability to operate independently, create order without waiting for perfect instructions, and close loops reliably. You are used to driving multiple workstreams in parallel without anything slipping through the cracks Strong commercial and organizational judgment, ideally in a consulting, technology, data, AI, or professional services enviro",
-   "criteria": {}
-  },
-  {
-   "id": "4503659883",
-   "title": "Chief of Staff to the CEO (m/w/d) - Post-Merger-Integration",
-   "company": "QualityHosting",
-   "location": "Hesse, Germany",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4503659883",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "chief of staff@European Union [remote]"
-   ],
-   "remote": true,
-   "description": "Über uns Seit unserer Gründung 1998, ist die QualityHosting auf Microsoft-Technologien für geschäftskritische IT-Anwendungen spezialisiert. Wir sind Microsoft Cloud Solution Provider (CSP) und Deutschlands Marktführer für Hosted Exchange. Unser Unternehmen bietet ein erweitertes Cloud-Portfolio inklusive Microsoft 365, Copilot & AI sowie leistungsfähige CloudServer für Unternehmen jeder Größe an. Du willst nicht mehr nur Empfehlungen schreiben, sondern selbst umsetzen? Als Chief of Staff (m/w/d) arbeitest du direkt mit unserem CEO zusammen und gestaltest die Integration unserer neuen Gesellschaften aktiv mit. Wir wachsen mit einer Buy & Build-Strategie in Europa. Eine Rolle mit viel Verantwortung, in der du eng mit Geschäftsführung, Leadership-Team und unseren Teams in Frankreich zusammenarbeitest. Deine Aufgaben Du unterstützt den CEO in strategischen, operativen und organisatorischen Themen und bereitest Entscheidungen klar und strukturiert vor. Du verantwortest bereichsübergreifende Projekte mit Schwerpunkt auf Post-Merger-Integration (PMI): Du koordinierst parallel laufende Integrationen, behältst Fortschritt und Risiken im Blick und bringst alle Bereiche auf eine gemeinsame Linie. Du erstellst Briefings, Analysen, Präsentationen und Entscheidungsvorlagen für interne und externe Stakeholder. Du entwickelst Routinen, Meetingstrukturen und Reportings der Geschäftsführung weiter. Du bist die zentrale Schnittstelle zwischen CEO, Leadership-Team, Gesellschaftern und Partnern. Das bringst du mit Du hast mehrere Jahre Erfahrung in der Unternehmensberatung auf Senior-Consultant- oder Projektleiter-Level, gern auch aus Boutique- oder mittelständischen Beratungen. Du sprichst fließendes Französisch, Deutsch und Englisch: Du arbeitest eng mit unseren Teams in Frankreich zusammen. Du hast fundierte PMI-Erfahrung aus mehreren Integrations- oder Transformationsprojekten, etwa Carve-outs, Systemharmonisierung, organisatorische Integration oder Synergie-Tracking. Du strukturierst komplexe Themen schnell, bereitest sie auf den Punkt auf und packst auch operativ mit an. Du arbeitest pragmatisch, verlässlich und diskret und hast eine hohe Affinität zu Technologie und digitalen Geschäftsmodellen. Darum lohnt es sich Arbeiten, wie es zu dir passt Hybrides Arbeiten ist bei uns keine Ausnahme, sondern Normalität: 2 Tage mobiles Arbeiten, 3 Tage im Office – so bleibst du flexibel und trotzdem nah am Team. Ein Job mit Zukunft Unbefristeter Arbeitsvertrag bei einem etablierten Cloud-Dienstleister mit Standorten in Frankfurt am Main und Gelnhausen. Dein Budget, deine Entwicklung 2.000 € Weiterbildungsbudget pro Jahr – für Zertifizierungen, Konferenzen, Bücher oder Coaching. Plus kostenfreie Sprachkurse on top. Gut abgesichert & fair vergütet Betriebliche Altersvorsorge, bei der wir deinen Beitrag verdoppeln – plus ein faires Bonussystem on top. Extras, die sich summieren Firmenrabatte bei Adidas, Apple, Expedia, home24 und vielen weiteren Partnern – plus 400 € jährliches Budget für unseren QualityHosting-Merch-Shop. Ein Team, das zusammenhält Flache Hierarchien, agile Strukturen und ein herzliches Miteinander – inklusive der Flexibilität, die Familie und Beruf unter einen Hut bringt. Dazu regelmäßige Team-Events und der ein oder andere gemeinsame BBQ-Abend im Sommer. Dein Standort, deine Wahl Ruhige Lage in Gelnhausen mit kostenfreiem Parkplatz oder unser modernes Glasbüro in Frankfurt mit JobTicket-Übernahme – du entscheidest.",
-   "criteria": {}
-  },
-  {
-   "id": "4506814634",
-   "title": "Chief of Staff (m/w/d)",
-   "company": "Medias Group",
-   "location": "Berlin, Berlin, Germany",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506814634",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "chief of staff@European Union [remote]"
-   ],
-   "remote": true,
-   "description": "Über uns Medias ist das unternehmerische Family Office von Ulrich Prediger. Mit JobRad hat er eine Kategorie geschaffen, die es vorher nicht gab, und daraus einen Milliardenkonzern gebaut. Heute baut er die nächste Generation von Unternehmen. Unsere Themen: Die Mobilität der Zukunft: eine neue Fahrzeugkategorie zwischen Fahrrad und Auto, von Beginn an auf autonomes Fahren ausgelegt Physical AI: ein eigener Standort, an dem Teams aus Robotik, Sensorik und KI ihre Prototypen in marktfähige Produkte überführen KI-gestützte Dienstleistungen, die etablierte Industrien neu ordnen Ein Beteiligungsportfolio aus rund zwanzig Unternehmen entlang dieser Themen Politische Arbeit in Berlin und Brüssel, die für genau diese Felder die regulatorischen Rahmenbedingungen schafft Das Family Office hat seinen Sitz in Freiburg und arbeitet national und international. Das Team ist bewusst klein gehalten, entsprechend breit ist der Verantwortungsbereich jeder einzelnen Rolle. Warum es diese Rolle gibt Die Zahl der Themen wächst schneller als die verfügbare Zeit. Wir suchen deshalb eine Person, die Ulrich Prediger im Tagesgeschäft spürbar entlastet und zugleich eigene Themen vollständig verantwortet. Die Rolle ist bewusst breit angelegt und wächst mit dem Aufbau des Family Office. Die Position Du arbeitest unmittelbar mit Ulrich Prediger zusammen und berichtest an den Managing Director des Family Office. Er führt das Team, verantwortet den Aufbau und ist Dein erster Ansprech- und Sparringspartner für Priorisierung und inhaltliche Fragen. Du sorgst dafür, dass Termine, Entscheidungen und Projekte vorbereitet, strukturiert und konsequent nachverfolgt werden, und übernimmst eigenständig Verantwortung für ausgewählte Themen und Projekte. Deine Aufgaben Strategische Analyse und Entscheidungsvorlagen Du analysierst strategische Weichenstellungen und bereitest Entscheidungen so auf, dass sie getroffen werden können: Ausgangslage, Optionen, Empfehlung Du führst Markt-, Technologie- und Wettbewerbsrecherchen durch und verdichtest die Ergebnisse zu belastbaren Unterlagen Du steuerst externe Dienstleister und Berater und hältst Ergebnisse und Fristen nach Strukturen, Prozesse und Reporting Du baust Reporting- und Controlling-Strukturen für das wachsende Family Office mit auf Du etablierst Prozesse dort, wo heute noch keine bestehen, und dokumentierst sie Öffentlichkeit, Politik und Netzwerk Du bereitest Gespräche und Auftritte vor, von politischen Terminen in Berlin und Brüssel bis zu Fireside Chats auf den führenden europäischen Innovations- und Technologiekonferenzen Du arbeitest inhaltlich zu: Positionen, Argumentationslinien und Gesprächsleitfäden Du steuerst die Agenturen, die uns bei Kommunikation und Social Media unterstützen Du pflegst das Netzwerk aus Unternehmern, Investoren und politischen Gesprächspartnern und sorgst dafür, dass Kontakte und Zusagen nachgehalten werden KI und Automatisierung Du nutzt KI, um Prozesse und Arbeitsweisen zu etablieren, mit denen ein kleines Team die Schlagzahl eines deutlich größeren erreicht Du automatisierst wiederkehrende Abläufe in Recherche, Aufbereitung, Korrespondenz und Nachverfolgung Das ist keine Nebenaufgabe, sondern eine Kernanforderung der Rolle Operative Unterstützung Du verantwortest die eingehende Korrespondenz: sichten, priorisieren und eigenständig beantworten Du koordinierst Termine und Reiseplanung Du bereitest Termine inhaltlich vor und sorgst dafür, dass aus Gesprächen nachverfolgte Ergebnisse werden Was Du mitbringst Sicheres Auftreten gegenüber Unternehmern, Investoren, Beratern und politischen Gesprächspartnern Eigenverantwortung: Du kommst mit einem Ergebnis zurück, nicht mit einer Rückfrage Routinierter Umgang mit KI-Werkzeugen als selbstverständlicher Teil Deiner Arbeitsweise Exzellente schriftliche und mündliche Kommunikation 3 bis 5 Jahre Berufserfahrung in Strategieberatung, Venture Capital, einem wachstumsstarken Unternehmen oder im politischen beziehungsweise VerbandsumfeldAbsolute Diskr",
-   "criteria": {}
-  },
-  {
-   "id": "4506842140",
-   "title": "Chief of Staff (m/w/d)",
-   "company": "Goodman Masson Deutschland",
-   "location": "North Rhine-Westphalia, Germany",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506842140",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "chief of staff@European Union [remote]"
-   ],
-   "remote": true,
-   "description": "Chief of Staff (m/w/d) im Ruhrgebiet Unser Kunde ist ein stark wachsendes, seit Jahren profitables Digitalunternehmen im Ruhrgebiet mit gewerblichen Kunden. Kurze Wege, schnelle Entscheidungen und enge Zusammenarbeit prägen den Alltag. Zur Unterstützung der Geschäftsführung suchen wir einen Chief of Staff (m/w/d), der strategisch mitdenkt, wichtige Projekte übernimmt und sie bis zur Umsetzung begleitet. Deine Aufgaben Du arbeitest direkt mit der Geschäftsführung zusammen. Die Rolle ist eher interne Strategieberatung als klassische Assistenz: Strategischer Sparringspartner des Managements Verantwortung für Sonderprojekte und unternehmensweite Initiativen Flexibler Einsatz bei besonders wichtigen Themen Analysen, Entscheidungsvorlagen und klare Handlungsempfehlungen Optimierung und Automatisierung interner Prozesse Dein Profil Fachlich bringst Du mit Sehr gutes Abitur Sehr gute Noten im Bachelor und Master, den Bachelor idealerweise in Regelstudienzeit Etwa ein bis zwei Jahre Erfahrung in einem Top-Umfeld, zum Beispiel in Strategieberatung, Investmentbanking, Private Equity oder Venture Capital Ausgeprägte analytische Fähigkeiten Persönlich überzeugst Du durch Unternehmerisches Denken Eine strukturierte und eigenständige Arbeitsweise Freude daran, strategisch zu denken und operativ anzupacken Einen hohen Leistungsanspruch Das erwartet Dich Verantwortung und Entwicklung Einblick in sämtliche Unternehmensbereiche Viel Gestaltungsspielraum und eine steile Lernkurve Sehr gute Chancen auf eine spätere Führungsposition Arbeitsumfeld Moderne Büroumgebung Fitnessraum und Personal Trainer Eigener Koch im Haus Gearbeitet wird in Vollzeit und vor Ort, Homeoffice gibt es nicht. Warum diese Position? Du lernst ein erfolgreiches Unternehmen aus Sicht der Geschäftsführung kennen und siehst, was aus Deinen Empfehlungen wird. Statt enger Spezialisierung bekommst Du breite Verantwortung und ein starkes Sprungbrett für Deine nächste Führungsrolle. Haben wir Dein Interesse geweckt? Dann bewirb Dich unter Angabe der Referenznummer BBBH166966. Deine Ansprechpartnerin für diese Position ist Rebecca Siebert (Rebecca.Siebert@goodmanmasson.de / 0211 7371 4875). Goodman Masson fördert als Arbeitgeber die Chancengleichheit und verpflichtet sich dazu, einen ganzheitlichen Ansatz von Diversity, Inclusion & Respect zu verfolgen. Diesen Grundsatz leben wir intern mit unseren MitarbeiterInnen, aber auch extern haben wir den Anspruch, der Gleichberechtigung während aller Entscheidungsprozesse gerecht zu werden. Als Personalberatung, die sowohl auf Kunden- als auch KandidatInnenseite agiert, ist es uns wichtig, allen BewerberInnen ohne Bias zu begegnen. Hinweis zur Bewerbungsbearbeitung: Vielen Dank für Dein Interesse an der ausgeschriebenen Position. Falls Du innerhalb von zwei Wochen nach Eingang Deiner Bewerbung keine Rückmeldung von uns erhältst, bedeutet dies leider, dass wir Deine Bewerbung für den aktuellen Auswahlprozess nicht weiterverfolgen konnten. Dies stellt jedoch keine Bewertung Deiner Qualifikationen dar, sondern ist auf das hohe Bewerbungsaufkommen und die spezifischen Anforderungen der Position zurückzuführen. Deine Unterlagen werden in unserem Talentpool gespeichert, und wir melden uns bei Dir, wenn sich geeignete zukünftige Möglichkeiten ergeben. Goodman Masson GmbH - Adlerstraße 72 - 40211 Düsseldorf Desired Skills and Experience #ChiefOfStaff #Strategieberatung #Consulting #Ruhrgebiet",
-   "criteria": {}
-  },
-  {
-   "id": "4496452810",
-   "title": "Chief of Staff & Executive Assistant",
-   "company": "Copeland",
-   "location": "Aachen, North Rhine-Westphalia, Germany",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4496452810",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "chief of staff@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499972791",
-   "title": "CEO Through Acquisition Spain",
-   "company": "Novastone Capital Advisors",
-   "location": "Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4499972791",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "founder associate@Spain"
-   ]
-  },
-  {
-   "id": "4506805812",
-   "title": "Director de tienda de alimentación",
-   "company": "TEMPS",
-   "location": "Melilla, Melilla, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506805812",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "associate general manager@Spain"
-   ],
-   "description": "Importante grupo especializado en cadenas de alimentación, busca GERENTE ADJUNTO para un nuevo centro de MELILLA en formato Cash & Carry, con estimación de alta facturación e importante flujo de preparación de pedidos & actividad comercial. Funciones: . Deberá garantizar el cumplimiento de objetivos de ventas, rentabilidad y operativa, liderando un equipo de aprox. 8 - 12 personas y asegurando un excelente servicio al cliente del canal Horeca. . Tendrá responsabilidad directa sobre: Cuenta de explotación. Ventas y cumplimiento de objetivos. Control de márgenes. Gestión de inventarios y stock. Liderazgo de equipos. Gestión operativa del centro. Se ofrece: - Contrato directamente por empresa - Jornada completa de L a S - Turnos rotativos de mañana y tarde - Salario según valía, desde 25K B/A Requisitos . Ideal Titulación superior. . Perfil Comercial y Operativo. . Experiencia previa como Gerente en Hipermercado y/o superficies de gran tamaño. . Alta capacidad de Liderazgo, Trabajo en Equipo, Negociación y Gestión de incidencias. . Disponer de Vehículo propio. . Carnet de Manipulador de alimentos. . Carnet de Carretillero. . Será un PLUS aportar disponibilidad inmediata.",
-   "criteria": {}
-  },
-  {
-   "id": "4505009570",
-   "title": "Director Corporatiu/Comercial",
-   "company": "MaserGrup",
-   "location": "Reus, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505009570",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "head of sales@Spain",
-    "sales director@Spain",
-    "head of business development@Spain",
-    "sales strategy@Spain",
-    "sales director@European Union [remote]",
-    "commercial director@Spain"
-   ],
-   "description": "Masergrup és un grup empresarial sòlid i en creixement dins del sector alimentari, amb una clara aposta per la innovació, la qualitat i el desenvolupament sostenible. Fruselva Global , empresa del grup, és un referent en el desenvolupament i producció d’aliments infantils i funcionals, col·laborant amb marques líders a nivell internacional. Per continuar avançant en la seva expansió internacional i consolidar el lideratge comercial de la companyia, Fruselva busca incorporar un/a Director Comercial Global , una posició clau amb la missió de definir i liderar l’estratègia comercial global, desenvolupar noves oportunitats de negoci i enfortir les relacions amb clients estratègics a niell internacional. Què oferim? Incorporar-te a una companyia líder i en creixement, amb una sòlida presència internacional i un projecte empresarial ambiciós. Assumir una posició estratègica amb impacte directe en la definició i execució del creixement global de la companyia. Entorn de treball dinàmic, innovador, amb equips multidisciplinaris altament compromesos. Oportunitats reals de desenvolupament professional i de participació activa en projectes clau per al futur de l'organització. Bonificació en l'assegurança mèdica privada per als nostres empleats/des. Quines seran les teves funcions? Definir i executar, conjuntament amb el CEO Global, l’estratègia comercial. Detectar oportunitats i liderar l’obertura de nous mercats a nivell nacional. Impulsar i consolidar les relacions amb comptes estratègics per maximitzar-ne el potencial. Generar noves oportunitats de negoci i ampliar la base de clients. Assegurar el compliment dels objectius de vendes i dels marges establerts. Coordinar i liderar l’equip comercial, promovent-ne el desenvolupament i l’alineació amb els objectius de la companyia. Optimitzar els processos comercials i col·laborar de manera transversal amb altres departaments clau. Quins són els requisits? Formació universitària en Administració i Direcció d’Empreses, Economia, Comerç Internacional, Màrqueting o disciplines afins. Es valorarà positivament formació de postgrau o MBA. Experiència consolidada de més de 10 anys en posicions de responsabilitat comercial, amb almenys 5 anys liderant equips comercials internacionals. Trajectòria demostrable en desenvolupament de negoci, gestió de grans comptes i negociació amb clients estratègics en entorns B2B internacionals. Experiència en sectors afins, preferentment alimentació, nutrició, FMCG o indústria manufacturera. Capacitat demostrada per definir i desplegar estratègies comercials orientades al creixement i la rendibilitat. Experiència en lideratge i desenvolupament d’equips multiculturals i multidisciplinaris. Disponibilitat per viatjar a nivell nacional i internacional. Domini professional del català, castellà i anglès. Es valorarà positivament el coneixement d’altres idiomes. Nivell avançat de Microsoft Office (especialment Excel i PowerPoint) i familiaritat amb eines CRM i de gestió comercial. Alta capacitat d’influència, orientació a resultats, visió estratègica i excel·lents habilitats de comunicació i negociació. Si creus que pots encaixar amb nosaltres, no ho dubtis més i forma part del #TeamMasergrup ! 🚀",
-   "criteria": {},
-   "remote": true
-  },
-  {
-   "id": "4505595144",
-   "title": "Director/a Zona",
-   "company": "Marlex",
-   "location": "A Coruña, Galicia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505595144",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "head of sales@Spain",
-    "sales director@Spain",
-    "head of business development@Spain",
-    "commercial director@Spain",
-    "business unit director@Spain"
-   ],
-   "description": "¿Cuentas con experiencia en ventas B2B dentro de consultoría de RRHH o Trabajo Temporal y tienes ganas de dar un salto vertical dentro del sector? ¿Te gustaría liderar un proyecto de expansión desde su origen? En Marlex no buscamos a alguien que solo gestione, buscamos a un referente que impulse el tejido empresarial de la provincia y lidere con éxito nuestro proyecto de selección y gestión de talento. 📈 Nos avalan los números: +230M€ de facturación. 80 oficinas consolidadas y en pleno crecimiento. ADN Marlex: Más de 30 años conectando personas y empresas. 🚀 🎯 Tu Reto: Dirección, Estrategia y Liderazgo Como Director/a de Oficina , serás la pieza angular para potenciar comercialmente nuestras tres divisiones (Staffing, Paul Marlex y Executive) en la zona: Estrategia Comercial B2B: Liderar la prospección intensa del tejido empresarial captando nuevas cuentas y detectando oportunidades de negocio estratégicas. Dirección de Oficina: Responsabilizarte de la cuenta de resultados (P&L), garantizando el crecimiento, la rentabilidad y el cumplimiento de los objetivos anuales. Liderazgo de Equipos: Mentorizar, motivar y potenciar al equipo de consultores/as de la oficina, fomentando una cultura de excelencia, agilidad y trabajo en equipo. Misión 360º: Asegurar la calidad del servicio y la fidelización de los clientes activos mediante propuestas de valor personalizadas y una relación de confianza a largo plazo. Visión Regional: Trabajar en dependencia directa de la Dirección Comercial Regional para alinear la estrategia local con los objetivos globales de Marlex. ✨ ¿Qué hay para ti? Flexibilidad real: 1 día de teletrabajo + 1 tarde libre a la semana + horario flexible de entrada (8h-9:30h) y salida (17h-18:30h). 🕒 Bienestar: 26 días laborales de vacaciones + el día de tu cumpleaños para disfrutarlo. 🎂 Crecimiento: Un Plan de Carrera real en una empresa líder, con retribución fija competitiva + variable mensual por objetivos. Onboarding: Programa de formación específica para que domines nuestro modelo de negocio desde el primer día. 👤 ¿Eres tú el/la líder que buscamos? Experiencia: Trayectoria sólida en ventas B2B y gestión de equipos, idealmente dentro del sector de la Consultoría de RRHH o el Trabajo Temporal. Perfil de Dirección: Persona resiliente, con visión de negocio, capacidad de liderazgo y ganas de gestionar una unidad de negocio de forma integral. ADN Comercial: Pasión por el cliente, excelentes habilidades de negociación y conocimiento del tejido empresarial local. Movilidad: Imprescindible vehículo propio para realizar visitas a empresas de la zona.",
-   "criteria": {}
-  },
-  {
-   "id": "4505020127",
-   "title": "Jefe de Ventas Nacional",
-   "company": "Farmina",
-   "location": "Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505020127",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "head of sales@Spain",
-    "head of sales@Madrid, Community of Madrid, Spain"
-   ],
-   "description": "Sobre la empresa Farmina Pet Foods es un fabricante líder de alimentación para mascotas, centrado en la nutrición científica, la calidad premium y la fidelización a largo plazo. En España, nuestros delegados comerciales visitan clínicas veterinarias y tiendas especializadas, en estrecha colaboración con nuestros distribuidores. Aportamos beneficios relevantes a los Genius Centers y Key Opinion Leaders (KOL) y un valor atractivo a los Pet Parents, y así reforzamos la fidelidad a nuestra marca y a los puntos de venta de nuestros colaboradores. Iniciamos una etapa ambiciosa de crecimiento y reforzamos nuestro equipo de ventas con una persona que lidere los resultados de la compañía. Misión del puesto El/la Jefe de Ventas Nacional es responsable de los resultados de venta en toda España y de liderar el equipo comercial nacional. Es un puesto que requiere una estrecha colaboración de campo con los delegados, pasando la mayor parte de la semana visitando clientes junto a los delegados comerciales, formándolos y ayudándolos a abrir, desarrollar y fidelizar cuentas. En dependencia directa de la Dirección General, convierte la estrategia comercial en ejecución diaria y disciplinada en clínicas veterinarias, tiendas especializadas y canal profesional. Responsabilidades principales 1. Liderazgo y apoyo al equipo comercial Dedicar al menos el 60% del tiempo de trabajo a la calle (3–4 días por semana), en visitas conjuntas con los delegados de todas las zonas y gestión de la distribución. Acompañar periódicamente a cada delegado, con un calendario de visitas planificado, coaching sobre el terreno y feedback por escrito tras cada jornada. Apoyar directamente a los delegados en negociaciones clave, apertura de nuevos clientes y recuperación de clientes en riesgo. Trasladar a la Dirección General la información de clientes, competencia y mercado, con propuestas de acción concretas. 2. Gestión del equipo y del desempeño Fijar objetivos individuales claros por delegado, canal y zona, y revisarlos al menos una vez al mes. Asegurar el cumplimiento de los planes de visitas: número, frecuencia por segmento de cliente y calidad de ejecución. Detectar pronto las desviaciones de desempeño y acordar planes de acción con plazos claros. Seleccionar, incorporar, desarrollar y motivar al equipo comercial, en coordinación con Recursos Humanos. 3. Ejecución comercial y desarrollo de clientes Alcanzar el objetivo nacional de sell-out por zona y canal. Ampliar la base de clientes y KOL activos, y aumentar el número de nuevos Pet Parents. Desarrollar personalmente la relación con las principales clínicas veterinarias, KOL y tiendas especializadas. Asegurar el surtido, la visibilidad y la recomendación en el punto de venta. Organizar zonas, rutas y segmentación de clientes para maximizar el tiempo efectivo de venta. 4. Coordinación con distribuidores y Marketing Coordinar la actividad diaria en la calle con los equipos comerciales de los distribuidores, dentro de los acuerdos que lidera la Dirección General. Hacer seguimiento del sell-out de los distribuidores, la disponibilidad de stock y las incidencias de servicio que afecten a los clientes. Trabajar con Marketing y el equipo Veterinario en programas KOL, formaciones, pruebas de producto y activaciones en tienda. Asegurar la correcta ejecución de promociones y campañas en la calle. 5. CRM, reporting y previsiones Asegurar que todo el equipo utiliza el CRM con rigor y lo mantiene al día, dando ejemplo. Presentar a la Dirección General un informe semanal breve de actividad en la calle y una revisión mensual de resultados, desviaciones y medidas correctoras. Elaborar previsiones de ventas fiables y gestionar con responsabilidad el presupuesto de actividad del equipo comercial. Perfil y requisitos Formación y experiencia Más de 4 años gestionando equipos comerciales de campo, con experiencia demostrada acompañándolos habitualmente en visitas a clientes. Trayectoria en alimentación para mascotas, salud animal, gra",
-   "criteria": {}
-  },
-  {
-   "id": "4505580881",
-   "title": "Director/a Oficina",
-   "company": "Marlex",
-   "location": "Alcalá de Henares, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505580881",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "head of sales@Madrid, Community of Madrid, Spain",
-    "general manager@Madrid, Community of Madrid, Spain",
-    "commercial director@Spain",
-    "business unit director@Spain"
-   ],
-   "description": "¿Cuentas con experiencia en ventas B2B dentro de Trabajo Temporal y tienes ganas de dar un salto vertical dentro del sector? ¿Te gustaría liderar la cuenta de resultados y el equipo de una oficina? En Marlex no buscamos a alguien que solo gestione, buscamos a un referente que impulse el tejido empresarial de la provincia y lidere con éxito nuestro proyecto de selección y gestión de talento. 📈 Nos avalan los números: +230M€ de facturación. 80 oficinas consolidadas y en pleno crecimiento. ADN Marlex: Más de 30 años conectando personas y empresas. 🚀 🎯 Tu Reto: Dirección, Estrategia y Liderazgo Como Director/a de Oficina , serás la pieza angular para potenciar comercialmente nuestras tres divisiones (Staffing, Paul Marlex y Executive) en la zona: Estrategia Comercial B2B: Liderar la prospección intensa del tejido empresarial captando nuevas cuentas y detectando oportunidades de negocio estratégicas. Dirección de Oficina: Responsabilizarte de la cuenta de resultados (P&L), garantizando el crecimiento, la rentabilidad y el cumplimiento de los objetivos anuales. Liderazgo de Equipos: Mentorizar, motivar y potenciar al equipo de consultores/as de la oficina, fomentando una cultura de excelencia, agilidad y trabajo en equipo. Misión 360º: Asegurar la calidad del servicio y la fidelización de los clientes activos mediante propuestas de valor personalizadas y una relación de confianza a largo plazo. Visión Regional: Trabajar en dependencia directa de la Dirección Comercial Regional para alinear la estrategia local con los objetivos globales de Marlex. ✨ ¿Qué hay para ti? Flexibilidad real: 1 día de teletrabajo + 1 tarde libre a la semana + horario flexible de entrada (8h-9:30h) y salida (17h-18:30h). 🕒 Bienestar: 26 días laborales de vacaciones + el día de tu cumpleaños para disfrutarlo. 🎂 Crecimiento: Un Plan de Carrera real en una empresa líder, con retribución fija competitiva + variable mensual por objetivos. Onboarding: Programa de formación específica para que domines nuestro modelo de negocio desde el primer día. 👤 ¿Eres tú el/la líder que buscamos? Experiencia: Trayectoria sólida en ventas B2B, idealmente dentro del sector de la Consultoría de RRHH o el Trabajo Temporal. Perfil de Dirección: Persona resiliente, con visión de negocio, capacidad de liderazgo y ganas de gestionar una unidad de negocio de forma integral. ADN Comercial: Pasión por el cliente, excelentes habilidades de negociación y conocimiento del tejido empresarial local. Movilidad: Imprescindible vehículo propio para realizar visitas a empresas de la zona.",
-   "criteria": {}
-  },
-  {
-   "id": "4473484906",
-   "title": "Senior Sponsorship Sales Manager",
-   "company": "Fever",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4473484906",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "sales director@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. Every month, our platform inspires over 300 million people in +55 countries (and counting) to discover unforgettable experiences while also empowering event creators with our data and technology, helping them scale, innovate, and enhance their events to reach new audiences. Our results? We’ve teamed up with major industry leaders like Netflix, F.C. Barcelona, and Primavera Sound, presented international award-winning experiences, and are backed by several leading global investors! Impressive, right? To achieve our mission, we are looking for bar-raisers with a hands-on mindset who are eager to help shape the future of entertainment! Ready to be part of the experience? Now, let’s discuss this role and what you will do to help achieve Fever’s mission. Meet the Team We know the impact experiences have on lasting memories. That's why, we help brands connect in a meaningful way with their audience through culturally resonant campaigns. Operating like a creative agency, our team uses their expertise in entertainment and immersive events to help brands and agencies across the globe conceptualize, produce, and manage multi-channel campaigns that give audiences experiences they will remember. We craft bespoke strategies that blend branded content, digital storytelling, ticketed experiences, and premium sponsorships, tailored to each market. Join us if you’re excited to shape global campaigns, craft stories that connect with people everywhere, and bring top brands to life through unforgettable immersive experiences. The Role We are looking for an ambitious and strategic Senior Sponsorship Sales Manager to join our Brand Partnerships team in Spain! Working like a Creative Agency, we ensure that all our knowledge in the entertainment and experiences fields arrives at agencies and brands in each city, helping them conceptualize, produce, and manage multi strand digital and content campaigns. In this role, you will be scaling sponsorship across our fast-growing slate of Fever Originals and Official Partnerships. What You'll Do Own the commercial relationship with prospective and existing sponsors across your territory. Consistently meet and exceed monthly and quarterly sponsorship revenue targets. Take ownership of pipeline creation and end-to-end deal cycle management. Drive new sponsor acquisition and a land-and-expand motion, growing partnerships across markets, audiences and Fever properties. Leverage Fever’s ecosystem, network and market knowledge to identify and engage high-potential sponsors. Identify, map and multi-thread key stakeholders across brand, marketing, media, partnerships, experiential and procurement teams. Build and execute creative outbound strategies to generate qualified sponsorship opportunities and improve pipeline quality. Lead discovery conversations to understand client objectives and translate them into relevant sponsorship solutions. Craft compelling, insight-led sponsorship proposals and packages aligned with brand, audience, media, experiential and business objectives. Lead commercial negotiations through contract signature, ensuring strong value creation for both the sponsor and Fever. Collaborate cross-functionally with Marketing, Partnerships, Creative and Operations to develop differentiated proposals and ensure a smooth handover after closing. Maintain strong CRM hygiene, accurate forecasting and visibility across all opportunities, including pipeline stage, revenue potential, close date and risks. Conduct market and competitor research to identify new categories, prospects and sponsorship trends. Who You Are You bring 5+ years of experience in B2C event sponsorship sales. You hold a strong network of direct c",
-   "criteria": {}
-  },
-  {
-   "id": "4505828402",
-   "title": "Senior Product Marketing Manager",
-   "company": "Amenitiz",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505828402",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "GTM@Barcelona, Catalonia, Spain",
-    "commercial excellence@Spain",
-    "GTM transformation@Spain",
-    "GTM operations@Spain",
-    "launch manager@Spain [remote]",
-    "product manager@Barcelona, Catalonia, Spain",
-    "pricing@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain"
-   ],
-   "description": "About The Role Fifteen thousand hotels across France, Spain, Italy and Portugal run their bookings, pricing, payments, distribution and guest communication on Amenitiz. Our Product team keeps shipping for them; your job is to make sure hotel owners understand why each release matters to them and start using it. You will own how our products are positioned, launched, and adopted: the message, the launch plan, and the material Sales and Customer Success use with hoteliers. You will work directly with our CPO and with Sales leadership, and bring the customer and market insight that shapes what we build and how we sell it. This is a product marketing role. You will not own lead generation targets, paid campaigns or marketing analytics; our Growth and Marketing Operations teams do. Your Mission Position our products for hotel owners. Develop clear positioning and messaging for each product and customer persona, ensuring consistency across our website, marketing campaigns, sales materials and onboarding. Lead go-to-market initiatives. Work closely with Product to plan and coordinate launches for new features and markets, define adoption goals and track performance after release. Support Sales and Customer Success. Create useful sales enablement materials, including battlecards, case studies and demo narratives, helping teams communicate our value proposition consistently across markets. Bring customer and market insights into decision-making. Conduct customer interviews and competitive analysis, keep customer personas and pain points up to date, and share relevant insights with Product and Sales leadership. Drive continuous improvement. Experiment with messaging, website content and campaigns through A/B testing and other initiatives, using results to identify opportunities and improve performance. Contribute to product-led growth. Identify opportunities to improve product adoption, customer engagement and business growth through effective product marketing. About You 5+ years of experience in product marketing or product management, ideally in B2B SaaS. A good understanding of SaaS business models and product-led growth. Ability to make complex products easy to understand and communicate their value to different audiences. Experience contributing to product launches and measuring their impact on adoption, pipeline or revenue. Comfortable collaborating with different teams and building alignment around shared goals. Curiosity about customer needs, market trends and competitor activity, with the ability to turn insights into practical ideas. A proactive and structured approach to work, with the ability to work independently while valuing collaboration and attention to detail. Experience in hospitality or travel technology is a plus. Full professional proficiency in English is required. French, Italian or Spanish would be a strong advantage. How We'll Measure Success Product launches that make an impact: New features reach the right audiences, generate interest, and contribute to stronger product adoption. A clear and compelling value proposition: Hotel owners understand what makes Amenitiz valuable, with consistent messaging and improved engagement across our channels. Empowered Sales and Customer Success teams: Our teams have the right tools, content, and messaging to confidently communicate our products and support customers throughout their journey. Customer insights that drive progress: Your understanding of customer needs and market trends helps shape product, pricing, and go-to-market decisions. Continuous learning and improvement: Marketing initiatives evolve through testing, feedback, and performance insights, helping us find better ways to reach and engage our audience. Our offer Competitive salary + stock options with a back-loaded vesting schedule Comprehensive health insurance On-demand salary access, no need to wait until the end of the month A structured career path with defined criteria at every level Flexible benefits",
-   "criteria": {},
-   "remote": true
-  },
-  {
-   "id": "4505030012",
-   "title": "Programa Talento Joven - SOPORTE COMERCIAL DE ALIANZAS",
-   "company": "Movistar Prosegur Alarmas",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505030012",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "GTM@Madrid, Community of Madrid, Spain",
-    "sales enablement@Spain",
-    "GTM operations@Spain"
-   ],
-   "description": "🚀 ¿Has terminado recientemente tus estudios en Marketing, Publicidad o ADE y quieres dar tus primeros pasos en el mundo comercial y del marketing digital? En Movistar Prosegur Alarmas buscamos talento junior con ganas de aprender y desarrollarse en el ámbito del marketing digital, la gestión de campañas comerciales, el análisis de mercado y la experiencia de cliente. 💻 ¿Quieres comenzar tu carrera profesional en un entorno dinámico, combinando marketing, análisis de datos y estrategia comercial? En Movistar Prosegur Alarmas buscamos incorporar un/a Técnico/a de Soporte Comercial de Alianzas para colaborar en el desarrollo y seguimiento de nuestras alianzas estratégicas. Si has finalizado recientemente tus estudios universitarios, te interesa el marketing digital, disfrutas analizando información y quieres participar en proyectos comerciales, ¡esta oportunidad es para ti! Buscamos una persona con capacidad analítica, orientación comercial, atención al detalle, iniciativa y muchas ganas de aprender y desarrollarse profesionalmente. 🎯 ¿Cuál será tu misión? Darás soporte comercial y de marketing a las alianzas de Movistar Prosegur Alarmas, participando en el seguimiento de campañas digitales, el análisis de la experiencia de cliente y la investigación de mercado. Tu objetivo será transformar la información comercial y digital en análisis, reportes y propuestas de mejora que contribuyan a optimizar la captación de clientes, la conversión y la experiencia de usuario. 🔎 ¿Qué harás en tu día a día? ✅ Soporte comercial: colaborar en el seguimiento de acuerdos y acciones comerciales, preparando información y presentaciones para reuniones internas y con nuestros partners. ✅ Gestión de campañas digitales: participar en la preparación y seguimiento de campañas comerciales, coordinando materiales, mensajes, canales y acciones junto con los equipos de Marketing y los partners. ✅ Análisis de resultados: realizar el seguimiento de indicadores comerciales y digitales como visitas, clics, leads, ventas y tasas de conversión, identificando oportunidades de mejora. ✅ Experiencia de cliente y UX: analizar el recorrido del cliente durante el proceso de contratación digital, detectando posibles dificultades en formularios, páginas web y procesos de conversión. ✅ Investigación de mercado: elaborar estudios comparativos de ofertas, promociones, estrategias comerciales y experiencias digitales de diferentes sectores. ✅ Materiales comerciales: colaborar en la adaptación, revisión y actualización de contenidos y materiales comerciales para los diferentes partners y canales. ✅ Coordinación con equipos: trabajar de forma conjunta con las áreas de Marketing, Estrategia Comercial, Data, Sistemas y Canal Telefónico, facilitando el seguimiento de las diferentes iniciativas. ✅ Mejora continua: identificar oportunidades para optimizar campañas, procesos comerciales y experiencias digitales, aportando propuestas basadas en el análisis de información. 🎓 ¿Qué buscamos? Formación Grado universitario finalizado recientemente en Marketing. Grado en Publicidad y Relaciones Públicas. Grado en Administración y Dirección de Empresas (ADE). Grado en Investigación y Técnicas de Mercado. Otras titulaciones relacionadas con el ámbito comercial, marketing o análisis de mercado. Conocimientos Manejo de Excel y PowerPoint. Fundamentos de marketing digital y campañas comerciales. Conocimiento de métricas digitales y análisis de resultados. Conceptos básicos de embudos de conversión y experiencia de cliente (Customer Journey). Investigación de mercado y búsqueda de información online. Elaboración de informes y presentaciones comerciales. ⭐ Valoraremos positivamente Conocimientos de Google Analytics 4, Looker Studio o Power BI. Familiaridad con herramientas CRM y gestores de contenidos. Conocimientos básicos de experiencia de usuario (UX) y usabilidad web. Nociones de pruebas A/B y optimización de campañas digitales. Interés por el análisis de datos y la interpretación de indicadore",
-   "criteria": {}
-  },
-  {
-   "id": "4506820814",
-   "title": "Ingeniero/a de Preventa Cloud & Infrastructure",
-   "company": "IZERTIS",
-   "location": "Gijón, Principality of Asturias, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506820814",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4506803434",
-   "title": "Cloud Solutions Architect with German",
-   "company": "TP",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506803434",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4498054926",
-   "title": "Forward-Deployed Software Engineer",
-   "company": "Workhelix",
-   "location": "Greater San Sebastian Area",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4498054926",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "GTM engineer@Spain"
-   ]
-  },
-  {
-   "id": "4494119712",
-   "title": "Training Manager Spain",
-   "company": "ZO Skin Health, Inc.",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4494119712",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "sales enablement@Spain"
-   ]
-  },
-  {
-   "id": "4506831267",
-   "title": "Head of Sales - Italy (Instant Cooling Technology)",
-   "company": "Go Ahead HiRe",
-   "location": "Rome, Latium, Italy",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506831267",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "head of sales@Worldwide [remote]",
-    "head of sales@European Union [remote]",
-    "head of GTM@European Union [remote]"
-   ],
-   "remote": true,
-   "description": "Job Title: Head of Sales - Italy Location: Rome, Italy Office set up: Working from home in the beginning Reporting to: CCO Languages: Italian and English, Spanish is a plus Territory: Italy Introduction: Are you based in Rome, driven by an intrapreneurial spirit, and ready to introduce and expand a thriving international business from the ground up across the Italian market? Our client is a pioneering commercial refrigeration technology company. They build rapid beverage coolers that chill warm drinks from room temperature down to an ice-cold -1°C in just 30 to 60 seconds. By eliminating the need for 24/7 continuous cooling, their smart machines reduce energy consumption, save valuable floor space, and eliminate cold stockouts during peak rushes. After nine years of R&D and $29 million in funding, our client is changing the way the world cools beverages. With proprietary technology patented across 123 countries and more than 1,500 machines deployed, they are now accelerating their European expansion. Following a rapid European launch in Spain, which was their first European market, they secured 500 machines under contract in just six months. Italy is their next expansion market. The mission for year one is clear: acquire hundreds of new customers, expand across multiple regions, and build a high-performing commercial engine designed to scale. To spearhead this Italian launch, they are looking for an ambitious, collaborative Head of Sales to establish the Rome office, hire and mentor the team, and lead from the front in closing deals with new customers. In this high-impact leadership role, variety, momentum, and ownership are guaranteed. One day you might be pitching a boutique wine bar on their precision-chilling Wine & Mini Wine units, and the next, negotiating a nationwide rollout of their coolers with a major retail chain or hospitality group. You will build the Italian operation from the ground up establishing the local office in Rome, recruiting and mentoring a high-performing sales team, and leading end-to-end commercial growth. As our client’s flagship brand ambassador in Italy, you will combine hands-on deal-making, a roll up sleeves mentality with team leadership, fostering a tight-knit, \"one-team\" culture alongside regular travel across Italy. As the team grows, you will be joined by a Head of Operations who will focus on designing, launching, and running the nationwide delivery, field service team, installation, logistics, and field service backbone. Your role: Spearhead our client's commercial launch in Italy, establishing the local Rome office and owning the Italian commercial forecast and local revenue plan Drive proactive outbound hunting, leading discovery, trial placements, and commercial follow-through all the way to signed contracts across Italy (while global Growth handles scalable inbound end-to-end) Recruit, onboard, coach, manage performance, and scale the local sales and Customer Success team within approved budget, structuring segment specialization across restaurants, hotels, wine retail, and other high potential verticals while cultivating a tight-knit, collaborative culture Own high-value local groups, strategic accounts, partnerships, and key accounts that sit outside the scalable inbound motion Manage local pricing and discounting within global guardrails, escalating exceptions to the CCO as needed Oversee the full post-sale customer lifecycle in Italy ensuring a standout trial experience, smooth onboarding, strong product adoption, retention, upsells, referrals, account recovery, and high NPS/customer health scores Maintain a close working partnership with the Operations Director so commercial demand, trial deployments, and operational capacity stay tightly aligned Maintain accurate CRM forecasting and pipeline visibility, reporting commercial progress directly to the CCO Keep global headquarters in Mexico regularly updated on Italian market traction, pipeline health, and key wins, maintaining cl",
-   "criteria": {}
-  },
-  {
-   "id": "4506698952",
-   "title": "Head of Sales- Commercial",
-   "company": "Otavo.ai",
-   "location": "Delhi, India",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506698952",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "head of sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Otavo.ai is the hiring agency and is hiring on behalf of their client Title: Sales Head – Commercial (OOH/DOOH) Location: Aerocity, Delhi Compensation: ₹80 LPA – ₹1 Cr CTC (including 60% variable) Experience Required: 6+ years in OOH or DOOH media sales About the Hiring Company – Name will be revealed to shortlisted candidates only after evaluating fit A Delhi-based out-of-home media company with a growing network of physical and digital (DOOH) advertising inventory. It serves media agencies, large national advertisers, local brands, and government and institutional buyers, and is expanding into programmatic DOOH alongside its traditional inventory. The Role We are looking for a Sales Head – Commercial to own the company's revenue across all inventory types and build a pan-India sales team. This is a senior, target-driven leadership role covering agency, direct, government and programmatic sales. Key Responsibilities: Own annual and quarterly revenue targets, pricing and rate cards across all inventory types. Build and lead a pan-India sales team, including hiring, setting targets and designing incentives. Build and keep relationships with media agencies, large advertisers and local brands. Win government and institutional business through tenders and empanelment. Sell programmatic DOOH alongside physical inventory. Run weekly pipeline, forecast and collections reviews, and manage non-standard pricing deals. Work across teams to find cross-sell opportunities. What We're Looking For A media sales leader with deep OOH/DOOH market knowledge and strong agency networks. A record of hitting large revenue targets and building high-performing sales teams. Comfort with structured forecasting, pricing discipline and collections. Curiosity about programmatic advertising, or experience selling it. Must Haves: You have 6+ years of media sales experience at an OOH or DOOH media owner or agency. You've owned an annual revenue target or P&L of ₹50 Cr or more. You've built relationships with both media agencies and direct advertisers. You've led a sales team, ideally 10 or more people, across cities or regions. Good to Have: Experience at a leading OOH media company. Experience with government tenders, empanelment and institutional buyers. Exposure to programmatic advertising or programmatic DOOH. Why This Opportunity? You'll own the full commercial engine of a growing OOH/DOOH media company: pricing, team, agencies, government business and programmatic. You'll earn ₹80 LPA to ₹1 Cr, with strong upside from the 60% variable. About the Hiring Agency Otavo.ai is a global AI-driven platform focused on senior recruitment for roles ranging from 40L to 2 Cr in compensation. Founded by serial entrepreneur Mahak Garg, a Stanford MBA and Forbes Under 30 honoree, the company builds on her prior experience scaling Udayy with leading global investors. Otavo.ai currently partners with 30+ fast-growing companies worldwide to address their senior talent hiring needs. The platform maintains a curated network of 10,000+ high-performing candidates with 5–20 years of experience, including alumni from top global schools and leaders across marketing, product, and strategy in major firms and startups. For each open role, Otavo.ai provides a small set of pre-vetted, well-matched candidates rather than long lists of low-fit profiles, enhancing hiring efficiency and quality.",
-   "criteria": {}
-  },
-  {
-   "id": "4456625637",
-   "title": "Vice President of Sales",
-   "company": "Thomson Reuters",
-   "location": "McLean, VA",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4456625637",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Are you passionate about the chance to bring your sales leadership experience to a world class organization that is leading the way in both content and technology to make a safer and more secure world? Do you have the skills necessary to drive sales strategy? If you have a strong executive level business development background and revenue ownership skills, then Thomson Reuters Special Services (TRSS) is looking for you! About The Role The Vice President of Sales is responsible for leading and executing the sales strategy for TRSS across three core territories: Federal Law Enforcement/Civilian (FLE/Civ), National Security, and Commercial. This executive leader will drive revenue growth, market expansion, sales effectiveness, and customer engagement by building, coaching, and leading a high-performing sales organization. Reporting to the Chief Revenue Officer, the Vice President of Sales is a key member of the CRO organization and will work closely alongside the Partnerships & Alliances, Marketing, and Strategic Solutions teams. The VP of Sales will develop and execute targeted sales campaigns in partnership with these functions to create demand, advance strategic opportunities, strengthen market positioning, and deliver against revenue objectives. The VP of Sales will also serve as a senior growth leader responsible for driving business development initiatives and leading the capture of large, complex opportunities across federal and commercial markets. Role This role requires a strategic and hands-on sales leader who can establish scalable sales processes, improve sales execution, accurately forecast performance, develop talent, and build lasting relationships with customers and partners across complex federal and commercial markets. As the Vice President of Sales , you will also contribute to a variety of areas including: Leading and developing the sales organization to achieve and exceed assigned sales, revenue, pipeline, and growth objectives. Establishing clear territory strategies, account plans, market priorities, and go-to-market approaches that drive new customer acquisition, account expansion, usage, retention, and market share. Lead enterprise-wide business development efforts that identify and shape strategic growth opportunities, including the pursuit and capture of large, complex, and transformational deals that support TRSS's long-term growth objectives. Building and maintaining a high-performing, accountable sales culture through recruiting, coaching, performance management, talent development, retention, and succession planning. Leading the implementation, continuous refinement, and adoption of TRSS's sales methodology, ensuring a consistent approach to opportunity qualification, account planning, pipeline management, deal strategy, forecasting, and sales execution. Driving sales methodology improvements based on market dynamics, customer buying behaviors, and organizational growth priorities. Providing executive leadership for high-value pursuits, partnering with sales teams and cross-functional teams to shape competitive strategies, strengthen customer engagement, and improve win rates on large-scale opportunities. Leading a disciplined sales operating cadence, including pipeline reviews, forecast discussions, opportunity reviews, territory business reviews, executive reporting, and delivery of accurate forecasts with clear visibility into risks and opportunities. Ensuring sales activity, pipeline, opportunity data, and forecasts are accurately and consistently maintained in Salesforce. Supporting high-value and strategic opportunities by coaching sales teams on discovery, value articulation, solution positioning, executive engagement, negotiation, and closing strategy. Partnering closely with Marketing to develop and execute targeted sales campaigns, demand-generation initiatives, market messaging, and account-based programs that support territory and revenue priorities. Collaborating with Partnerships & All",
-   "criteria": {}
-  },
-  {
-   "id": "4496223653",
-   "title": "Vice President of Sales",
-   "company": "Massman Automation",
-   "location": "Alexandria, MN",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4496223653",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Opportunity Overview The Vice President of Sales (VP of Sales) for Massman Automation will develop and execute the commercial strategy that drives profitable bookings growth, market share expansion, and long-term customer relationships for the Massman Automation division. This leader will provide strategic leadership while building a high-performance commercial organization through disciplined sales management, enterprise account collaboration, accurate forecasting, and operational excellence. Founded in 1978 and owned by Granite Partners since 2016, Massman Companies has grown into a leading provider of automated packaging machinery delivering bottle-through-pallet solutions to customers across food, beverage, personal care, pharmaceutical, nutraceutical, and industrial markets. Massman Automation is a core division of Massman Companies, alongside EDL, Ideal Pase, New England Machinery, and ADCO. The business has intentionally simplified its operating model to deliver a seamless, enterprise-level customer experience—one legal entity, one contract, one service model, and one accountable partner. The VP of Sales will be accountable for commercial performance in Massman’s target markets and target customers focused on long-term customer success. This leader will partner closely with Strategic Accounts, Engineering, Applications, Service, and Finance to deliver an exceptional customer experience. The leader will collaborate with peers across Massman Companies businesses to maximize enterprise customer value and identify cross-selling opportunities. This is a compelling opportunity for a seasoned sales leader who thrives in complex, engineered-to-order environments and is motivated by building high-performing teams, disciplined commercial systems, and durable customer partnerships. The role offers the entrepreneurial energy of a private, growing industrial platform combined with the values-driven culture and generational mindset of long-term owner Granite Partners. At Massman Companies, we value delighted customers over short term transactional success. The right candidate will be attracted to Massman’s values, people, and products and the opportunity to rapidly grow revenue at a business that punches above its weight class. Location The VP of Sales’ location is flexible, with a preference for proximity or rapid access to Massman Companies headquarters in the Alexandria Lakes Area. The role requires a meaningful presence, including regular time at Massman Automation. The role will require significant travel (over 50%) to customer sites, Massman locations, and locations related to add-on investment activity. With the high percentage of travel, the VP of Sales could be based in a major U.S. metropolitan area with easy airport access. The Position The Vice President of Sales for Massman Automation is responsible for developing and executing the commercial strategy that drives profitable bookings growth, market share expansion, and long-term customer relationships for the Massman Automation division. The VP of Sales provides strategic leadership while building a high-performance commercial organization through disciplined sales management, enterprise account collaboration, accurate forecasting, and sales operations excellence. The VP of Sales will be accountable for commercial performance in Massman’s target markets and target customers focused on long-term customer success. This leader will partner closely with Strategic Accounts, Engineering, Applications, Service, and Finance to deliver an exceptional customer experience. Major elements of the VP of Sales responsibilities include: Commercial Strategy & Growth Execution Develop and execute the annual sales strategy aligned with divisional and enterprise growth objectives. Increase account penetration and pipeline growth in Massman target markets and customers. Translate enterprise-level commercial objectives into actionable divisional sales plans. Sales Leadership & Team Development",
-   "criteria": {}
-  },
-  {
-   "id": "4506813657",
-   "title": "Vice President of Sales",
-   "company": "Career Placement & Recruiting",
-   "location": "Lakeland, FL",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506813657",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Company Description At Career Placement & Recruiting, we specialize in connecting accomplished professionals with exclusive leadership and business ownership opportunities. Our focus is on aligning candidates with high-impact roles that match their expertise and ambitions. We offer a tailored approach to ensure a perfect fit between professionals and the opportunities that can drive their career growth. The VP of Sales is responsible for managing all brands, distribution channels, and deployment of sales for the organization. They are responsible for developing the strategic sales plans based on company goals that will promote sales growth and customer satisfaction for the organization. Specific responsibilities include business and market development, customer management, management of market research, strategic direction for promotion and advertising, sales growth and customer satisfaction. The VP will also oversee the sales and marketing team members’ daily activity and development. Roles and Responsibilities include: The ideal candidate will be a proven leader with in-depth leadership and sales experience. You must have exceptional project management skills, record of building high-performance teams and outstanding relationships with internal and external customers. A strong work ethic with proactive communication skills that encourages courageous conversations are a must. Requirements and Experience: 10+ years in progressing leadership and sales roles Bachelor's or equivalent experience Extensive Sales experience Marketing experience Customer Service Management Product Deployment Experience Experience with hiring and building a sales team Apply here: https://www.cognitoforms.com/CPR4/IntakeForm",
-   "criteria": {}
-  },
-  {
-   "id": "4506869010",
-   "title": "Vice President of Sales",
-   "company": "Serve Freight",
-   "location": "Charleston, South Carolina Metropolitan Area",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506869010",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "We are hiring one Vice President of Sales. This role is posted in more than one location, so please apply only once. Role details Location: On-site in our Charleston, SC office. Regular travel to customers and industry events. Reports to: Founder and CEO Direct Reports: Account executives and business development reps Type: Full-time Compensation: $200,000–$250,000 base plus performance-based incentives. On-target earnings (OTE) are $250,000–$350,000, uncapped. Benefits: Medical, dental and vision insurance The opportunity We believe the best way to grow a freight company is to serve people well. When we put customers first, keep our promises and own the outcome, the next load follows. Our founder has led sales to this point. As VP of Sales, you’ll own the team’s revenue and gross profit. You’ll work with our CEO, our Director of Business Development and the leaders of each solution to turn our strategy into the way we sell every day: the process, the outbound playbook, the scripts and the coaching that makes it stick. One day you might help a rep turn a spot load into a regular lane. The next you could be scoping a freight program with a manufacturer, or meeting a customer about moving critical equipment for a data center build. Come build a team you’d be proud to sell alongside, and make Serve Freight the first call for a shipper’s toughest move. About Serve Freight Serve Freight’s corporate purpose is to glorify God by faithfully stewarding all that is entrusted to us and serving everyone our work touches. In practice, that means keeping our promises, dealing fairly and putting others first. That is the standard we set for how we work, and people of every background and belief are welcome here. We are a service-led third-party logistics (3PL) provider with offices in Asheville, North Carolina, and Charleston, South Carolina, and we’re looking to expand into new markets and freight hubs. We combine genuine care, specialized expertise and dependable execution to simplify our customers’ most important logistics challenges. In addition to core freight brokerage, our solutions include: Project logistics: complex, multi-move projects with full visibility from origin to final site Managed transportation: we run a shipper’s freight program and give them one view of it Specialized brokerage: critical, high-value and time-critical loads, on carriers held to a higher standard Our mission is to rank among the top 100 logistics companies in North America by 2035. Just as important is how we get there: developing exceptional leaders, creating extraordinary customer experiences and giving back where our people live and work. This role leads that growth on the commercial side. Our core values, and how they show up in sales How we execute is a reflection of how we care for people. Five core values guide how we hire, coach, make decisions and serve: Put others first. We value others above ourselves, leading with humility, serving with genuine care, and seeking the good of everyone our work touches. In this role: you start with what the customer needs, and you make time to develop your reps. Be faithful stewards. We honor what has been entrusted to us by using our time, talents, relationships, and resources wisely and faithfully. In this role: you quote what we can deliver, protect margin, and walk away from freight we can’t serve well. Win together. We put the team’s success above individual recognition, supporting one another, sharing responsibility, and celebrating what we accomplish together. In this role: you bring operations, carrier sales, marketing and finance in early, and share the credit when a deal lands. Pursue excellence. We hold ourselves to high standards, continuously improving our people, processes, and performance to serve others better. In this role: you fix recurring problems and leave our sales process better each quarter. Own the outcome. We take ownership of our responsibilities, follow through on our commitments, and ",
-   "criteria": {}
-  },
-  {
-   "id": "4506822922",
-   "title": "VP, Business Development, Commercial Sales",
-   "company": "HealthVerity",
-   "location": "Philadelphia, PA",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506822922",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "VP sales@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "ROLE OVERVIEW As Vice President, Business Development, you will own HealthVerity’s strategic engagement with the top 50+ pharmaceutical clients. In this role you will be responsible to lead and develop a team of sales professionals. Reporting to our GM, Commercial, you will build and execute the strategic plan for selling HealthVerity’s capabilities to commercial audiences. You will set clear expectations for your team, coach them to win, and find new ways to motivate and equip them to grow revenue. In your own accounts, you will run the full sales process: prospecting, generating qualified opportunities, winning new business and managing relationships with key customers. With your background in healthcare data and analytics, you will bring our most innovative data and technology solutions to the most pressing business and research questions of executive stakeholders. KEY RESPONSIBILITIES Lead, coach and mentor a team of strategic account sales professionals, building their skills in consultative selling, deal strategy and executive engagement Set clear expectations for activity, pipeline and revenue targets, and hold the team accountable through regular one-on-ones, pipeline reviews and deal coaching Manage team performance: recognize strong results, address gaps early, and lead development and performance plans when needed Find new ways to motivate and enable the team, including sales playbooks, training, tools and shared best practices that help them generate and close more business Own the team’s pipeline and forecast, giving leadership accurate visibility into bookings and risks Build a high-performing, collaborative team culture that reflects HealthVerity’s values Assist your team in driving and closing key strategic and large multi-million dollar deals Contribute to overall commercial strategy and new offering development Partner with your sales team to develop a strategy and account plan to position HealthVerity as a preferred technology and data provider to commercial audiences within your assigned accounts Creatively connect each customer’s business needs to HealthVerity’s solutions, and shape new solutions where needed Engage and build relationships with senior stakeholders in the Commercial space Present healthcare data and licensing solutions effectively and credibly through product presentations, demonstrations, technical discussions and due diligence, executive meetings and web seminars Partner cross-functionally with Pre-Sales, Product Development, Marketing, and Strategy & Innovation to build solutions that address client needs QUALIFICATIONS Required 7+ years of experience selling healthcare data research assets (medical claims, prescription claims, EMR, etc.), related analytic applications (e.g., commercial analytics, RWE/HEOR, clinical operations and trials) and SaaS-based technology solutions 5+ years leading sales teams, with a track record of coaching sellers to quota attainment and managing performance A seasoned consultative seller with proven success uncovering and developing opportunities across commercial accounts A consistent record of meeting or exceeding annual sales quota and revenue targets, both individually and as a team leader Experience engaging senior audiences and selling large strategic engagements Strong ability to manage client relationships from lead through implementation Ability to operate effectively in a complex, white-space, concept-oriented environment Passion for solving clients’ most pressing business questions with data and technology A desire to work in an innovative, fast-growing company with an entrepreneurial environment Preferred Familiarity with the R&D, RWE and commercial pharmaceutical SaaS environment, and a working understanding of how and why different types of healthcare data are created to support pharmaceutical clients across the product lifecycle, from clinical trials through commercialization Ability to turn software, technology and data into a value propositi",
-   "criteria": {}
-  },
-  {
-   "id": "4493660325",
-   "title": "Sales Director",
-   "company": "Circle Logistics, Inc",
-   "location": "Nashville Metropolitan Area",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4493660325",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "sales director@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Director of Sales 📍 Nashville, TN (On-Site) 💰 $100,000-$130,000 Base + Uncapped Commission Build a Sales Organization. Drive Growth. Make an Impact. If you've successfully built high-performing sales teams in the freight brokerage or transportation industry and you're ready to help scale something bigger, this is your opportunity. Circle Logistics is looking for a Director of Sales to lead, develop, and grow a world-class sales organization. This isn't a role where you'll inherit a mature machine—you'll help build one. You'll have the autonomy to shape strategy, hire exceptional talent, develop future leaders, and drive meaningful revenue growth while partnering directly with executive leadership. If you're passionate about coaching people, protecting margins, winning enterprise business, and creating repeatable sales success, we want to talk. Why Circle Logistics? Circle Logistics has grown from a small entrepreneurial startup into a Top 35 U.S. freight brokerage generating more than $500 million in annual revenue —and we're just getting started. What We Offer 💰 Competitive Base Salary ($100K-$130K) 💸 Uncapped Commission 📈 Outstanding Career Growth Opportunities 🎓 Ongoing Leadership Development & Training 🏥 Comprehensive Benefits Package Medical Dental Vision Life Insurance Disability Insurance 🏖 Paid Time Off & Paid Holidays Our success is built on three promises: ✅ No Fail Service ✅ Personalized Communication ✅ Innovative Solutions Our culture rewards people who think like owners, embrace accountability, and want to help build something exceptional. What You'll Own As Director of Sales, you'll be responsible for building both revenue and people. Sales Strategy & Growth Develop go-to-market strategies and market segmentation Design territories and establish quota plans Drive enterprise sales and new customer acquisition Lead executive-level negotiations and contract renewals Own pricing strategy while protecting gross margin Leadership & Team Development Recruit, hire, and develop top-performing sales talent Build and mentor a team of Inside Sales Managers Coach managers and individual contributors to consistently exceed goals Create onboarding, ramp-up, and career development plans Build a strong leadership bench for future growth Performance & Execution Maintain healthy pipeline coverage and forecast accuracy Implement disciplined CRM processes and activity standards Utilize data and KPIs to improve sales performance Partner closely with Operations, Carrier Sales, Pricing, and Finance to ensure exceptional customer execution What Success Looks Like Consistent revenue and gross profit growth Highly accurate sales forecasting Faster ramp time for new hires Increased win rates and customer acquisition High-performing, accountable sales organization Strong culture of coaching and continuous improvement What We're Looking For 3-5+ years of sales leadership experience within freight brokerage, 3PL, transportation, or related B2B logistics Proven success leading and scaling high-performing sales teams Strong enterprise sales and executive relationship management experience Deep understanding of pricing strategy and gross profit management Experience developing repeatable sales processes and coaching frameworks Data-driven leadership style with strong CRM discipline Outstanding communication and executive presence Ready to Build Something Bigger? If you're looking for a leadership role where you'll have the freedom to build teams, influence strategy, and help shape the future of one of the fastest-growing logistics companies in the country, we'd love to hear from you. Apply today and help lead the next chapter of growth at Circle Logistics.",
-   "criteria": {}
-  },
-  {
-   "id": "4483730889",
-   "title": "Sales Director",
-   "company": "Circle Logistics, Inc",
-   "location": "Greater Fort Wayne",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4483730889",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "sales director@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Director of Sales 📍 Fort Wayne, IN, Indianapolis, IN or Naperville, IL (On-Site) 💰 $100,000-$130,000 Base + Uncapped Commission Build a Sales Organization. Drive Growth. Make an Impact. If you've successfully built high-performing sales teams in the freight brokerage or transportation industry and you're ready to help scale something bigger, this is your opportunity. Circle Logistics is looking for a Director of Sales to lead, develop, and grow a world-class sales organization. This isn't a role where you'll inherit a mature machine—you'll help build one. You'll have the autonomy to shape strategy, hire exceptional talent, develop future leaders, and drive meaningful revenue growth while partnering directly with executive leadership. If you're passionate about coaching people, protecting margins, winning enterprise business, and creating repeatable sales success, we want to talk. Why Circle Logistics? Circle Logistics has grown from a small entrepreneurial startup into a Top 35 U.S. freight brokerage generating more than $500 million in annual revenue —and we're just getting started. What We Offer 💰 Competitive Base Salary ($100K-$130K) 💸 Uncapped Commission 📈 Outstanding Career Growth Opportunities 🎓 Ongoing Leadership Development & Training 🏥 Comprehensive Benefits Package Medical Dental Vision Life Insurance Disability Insurance 🏖 Paid Time Off & Paid Holidays Our success is built on three promises: ✅ No Fail Service ✅ Personalized Communication ✅ Innovative Solutions Our culture rewards people who think like owners, embrace accountability, and want to help build something exceptional. What You'll Own As Director of Sales, you'll be responsible for building both revenue and people. Sales Strategy & Growth Develop go-to-market strategies and market segmentation Design territories and establish quota plans Drive enterprise sales and new customer acquisition Lead executive-level negotiations and contract renewals Own pricing strategy while protecting gross margin Leadership & Team Development Recruit, hire, and develop top-performing sales talent Build and mentor a team of Inside Sales Managers Coach managers and individual contributors to consistently exceed goals Create onboarding, ramp-up, and career development plans Build a strong leadership bench for future growth Performance & Execution Maintain healthy pipeline coverage and forecast accuracy Implement disciplined CRM processes and activity standards Utilize data and KPIs to improve sales performance Partner closely with Operations, Carrier Sales, Pricing, and Finance to ensure exceptional customer execution What Success Looks Like Consistent revenue and gross profit growth Highly accurate sales forecasting Faster ramp time for new hires Increased win rates and customer acquisition High-performing, accountable sales organization Strong culture of coaching and continuous improvement What We're Looking For 3-5+ years of sales leadership experience within freight brokerage, 3PL, transportation, or related B2B logistics Proven success leading and scaling high-performing sales teams Strong enterprise sales and executive relationship management experience Deep understanding of pricing strategy and gross profit management Experience developing repeatable sales processes and coaching frameworks Data-driven leadership style with strong CRM discipline Outstanding communication and executive presence Ready to Build Something Bigger? If you're looking for a leadership role where you'll have the freedom to build teams, influence strategy, and help shape the future of one of the fastest-growing logistics companies in the country, we'd love to hear from you. Apply today and help lead the next chapter of growth at Circle Logistics.",
-   "criteria": {}
-  },
-  {
-   "id": "4506819528",
-   "title": "Director of Sales セールスディレクター | Hotel Sales Leadership ホテル営業リーダーシップ",
-   "company": "Specialized Group",
-   "location": "Tokyo, Tokyo, Japan",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506819528",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "sales director@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Director of Sales セールスディレクター | Hotel Sales Leadership ホテル営業リーダーシップ Our client is seeking a Sales Director to lead the sales strategy and team for an expanding international hotel group operating select-service city hotels across Japan. This role offers the unique opportunity to oversee sales for multiple hotels nationwide, build and coach a growing sales team, and manage key accounts and major negotiations. Benefits include a year-end performance bonus, commuting allowance, and direct collaboration with senior leadership in a bilingual Japanese-English environment. 主な責任 : 日本全国のすべてのホテルにおける販売戦略を主導する 主要アカウントおよび大規模契約交渉を管理・拡大する 営業チームを構築し、指導し、目標を設定する クロスファンクショナルチームと協力して販売計画と予算を策定・擁護する 市場動向を監視し、販売および価格戦略を調整する 正確な顧客記録、契約書、販売パイプラインを維持する 国内外の展示会や顧客イベントでグループを代表する 新規ホテル開業を支援して販売ポートフォリオを拡大する 販売実績を予測し、上級経営陣に報告する 収益管理部門と連携して客室料金と稼働率を最適化する 要件 : ホテルでの7年以上の営業および顧客関係経験（必須） 日本語と英語のバイリンガル能力（必須） 営業チームのリーダーシップおよびコーチング経験（必須） 営業目標および予算の設定と達成の実績（必須） ホテルのプロパティマネジメントシステム（PMS）の知識（望ましいが必須ではない） マーケティングまたは関連分野の学位（望ましいが必須ではない） 主要顧客管理および契約交渉の経験 市場動向および競合他社の活動分析能力 収益管理の原則およびツールに関する知識 展示会や顧客イベントでの会社代表経験 CRMおよび営業パイプライン管理ソフトウェアの習熟度 複数拠点にわたる営業戦略の立案および実施能力 福利厚生 : 業績に基づく年末賞与 通勤手当支給",
-   "criteria": {}
-  },
-  {
-   "id": "4454664385",
-   "title": "Senior / Lead Product Marketing Manager",
-   "company": "Carta",
-   "location": "New York City Metropolitan Area",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4454664385",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "GTM lead@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "The Company You’ll Join Carta is the connected platform and AI-native ecosystem for private capital. Built to replace fragmented tools with a single system of record, Carta brings together the software, services, and legal infrastructure that founders use to manage equity, fund managers use to run administration and reporting, and legal teams use to close transactions. Trusted by 55,000 companies and 1.8M+ equity holders in 160+ countries, and 10,000 funds and SPVs representing $250B+ in assets under management, Carta is transforming how private capital operates. Recognized by Fortune, Forbes, Fast Company, Inc. and Great Places to Work. For more information about our offices and culture, check out our Carta careers page. The Problems You'll Solve At Carta, Our Employees Set Out On a Mission To Unlock The Power Of Equity Ownership For More People In More Places. We Believe That The Problems We Solve Today Unlock The Opportunities Of Tomorrow. As a Product Marketing Manager Focused On GTM Enablement, You'll Work To Bring deep knowledge of private markets finance personas and buying groups (venture capital, private equity, private credit) to how we position, launch, and sustain products — with a specific lens on what resonates in a sales conversation Develop and maintain high-impact assets including sales decks, battlecards, objection-handling guides, one-pagers, demo narratives, and channel-specific materials that equip AEs and partners to win Build and execute outbound PMM strategy in close partnership with Sales, translating product capabilities into pipeline-driving narratives and segment-specific messaging Deploy PMM planning and prioritization in conjunction with the wider marketing team, evaluating what investments — in deliverables and resourcing — are needed to move revenue Partner with Demand Generation and Integrated Marketing to ensure outbound campaigns reflect product positioning and are built with sales workflow in mind Enable strong creative execution through high-quality briefs in partnership with Creative and Program Management, with a bias toward assets that perform in the field Operate cross-functionally across PMM, Creative/Brand, Enablement, Ops, and Sales to align GTM motions from awareness through close Develop segment and persona-level messaging informed by customer research, competitive intelligence, and direct feedback from the field Act as a key analytics owner for launch and enablement performance — tracking what's being used, what's converting, and what needs to evolve Collaborate with Customer Marketing on upsell and cross-sell plays that expand revenue within existing accounts Influence product development by surfacing structured customer and seller feedback into the product roadmap Be present in market through owned and external events; represent Carta's product narrative at customer events, internal kickoffs, and industry conferences The Team You'll Work With You’ll be joining our Marketing team, as part of our Product and Customer Marketing team. Marketing is the engine for growth at Carta. We bring our values to life through our brand, and drive demand for products and services across a complex market landscape. We infuse the customer in everything we design, define and deliver and reflect the inspiration and ambition of our customers in the work we do. About You A successful Product Marketing Manager for this role would likely have: 6+ years of hands-on product marketing/GTM experience Preferably, SaaS fintech experience and/or product marketing experience at companies that serve VC or similar investor types Motivation to work collaboratively in a fast-paced, ever-changing environment Creative problem solving skills Ability to diagnose problems, isolate them into their component parts, and drive towards creative solutions Excellent communication skills, with the ability to distill complex thoughts and strategies into actionable value propositions for prospects and customers Salary Benefits Ca",
-   "criteria": {}
-  },
-  {
-   "id": "4454661466",
-   "title": "Senior / Lead Product Marketing Manager",
-   "company": "Carta",
-   "location": "San Francisco, CA",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4454661466",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "GTM lead@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "The Company You’ll Join Carta is the connected platform and AI-native ecosystem for private capital. Built to replace fragmented tools with a single system of record, Carta brings together the software, services, and legal infrastructure that founders use to manage equity, fund managers use to run administration and reporting, and legal teams use to close transactions. Trusted by 55,000 companies and 1.8M+ equity holders in 160+ countries, and 10,000 funds and SPVs representing $250B+ in assets under management, Carta is transforming how private capital operates. Recognized by Fortune, Forbes, Fast Company, Inc. and Great Places to Work. For more information about our offices and culture, check out our Carta careers page. The Problems You'll Solve At Carta, Our Employees Set Out On a Mission To Unlock The Power Of Equity Ownership For More People In More Places. We Believe That The Problems We Solve Today Unlock The Opportunities Of Tomorrow. As a Product Marketing Manager Focused On GTM Enablement, You'll Work To Bring deep knowledge of private markets finance personas and buying groups (venture capital, private equity, private credit) to how we position, launch, and sustain products — with a specific lens on what resonates in a sales conversation Develop and maintain high-impact assets including sales decks, battlecards, objection-handling guides, one-pagers, demo narratives, and channel-specific materials that equip AEs and partners to win Build and execute outbound PMM strategy in close partnership with Sales, translating product capabilities into pipeline-driving narratives and segment-specific messaging Deploy PMM planning and prioritization in conjunction with the wider marketing team, evaluating what investments — in deliverables and resourcing — are needed to move revenue Partner with Demand Generation and Integrated Marketing to ensure outbound campaigns reflect product positioning and are built with sales workflow in mind Enable strong creative execution through high-quality briefs in partnership with Creative and Program Management, with a bias toward assets that perform in the field Operate cross-functionally across PMM, Creative/Brand, Enablement, Ops, and Sales to align GTM motions from awareness through close Develop segment and persona-level messaging informed by customer research, competitive intelligence, and direct feedback from the field Act as a key analytics owner for launch and enablement performance — tracking what's being used, what's converting, and what needs to evolve Collaborate with Customer Marketing on upsell and cross-sell plays that expand revenue within existing accounts Influence product development by surfacing structured customer and seller feedback into the product roadmap Be present in market through owned and external events; represent Carta's product narrative at customer events, internal kickoffs, and industry conferences The Team You'll Work With You’ll be joining our Marketing team, as part of our Product and Customer Marketing team. Marketing is the engine for growth at Carta. We bring our values to life through our brand, and drive demand for products and services across a complex market landscape. We infuse the customer in everything we design, define and deliver and reflect the inspiration and ambition of our customers in the work we do. About You A successful Product Marketing Manager for this role would likely have: 6+ years of hands-on product marketing/GTM experience Preferably, SaaS fintech experience and/or product marketing experience at companies that serve VC or similar investor types Motivation to work collaboratively in a fast-paced, ever-changing environment Creative problem solving skills Ability to diagnose problems, isolate them into their component parts, and drive towards creative solutions Excellent communication skills, with the ability to distill complex thoughts and strategies into actionable value propositions for prospects and customers Salary Benefits Ca",
-   "criteria": {}
-  },
-  {
-   "id": "4490747253",
-   "title": "Senior Go-to-Market Manager:in (d/m/w)",
-   "company": "Haufe",
-   "location": "Freiburg, Baden-Württemberg, Germany",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4490747253",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "GTM lead@Worldwide [remote]",
-    "GTM operations@European Union [remote]"
-   ],
-   "remote": true,
-   "description": "Im Bereich Content & Solutions verantwortet Haufe sämtliche Produkte der Marke – digitale Recherchesysteme und Softwarelösungen, die fachliche Problemstellungen lösen, etwa durch KI-gestützte Chatbots oder Tools zur Erzeugung rechtssicherer Dokumente. Mit neuen Software- und AI-Produkten erschließen wir neue Märkte und neue Vertriebswege. Damit neue und strategisch wichtige Produkte nicht nur gebaut, sondern erfolgreich im Markt etabliert werden, bauen wir eine eigene Go-to-Market-Funktion auf. Als Senior GTM Manager:in (d/m/w) bringst Du unsere neuen Software- und AI-Produkte vom Konzept bis zur Skalierung in den Markt – als verbindende Funktion zwischen Produktmanagement, Marketing, Vertrieb und Analytics, die gemeinsame Ziele, klare Verantwortlichkeiten und Entscheidungen sicherstellt. Wir arbeiten hybrid: mindestens 2 Tage im Büro in Freiburg, 3 Tage remote. Das Erwartet Dich Du entwickelst für neue und strategisch relevante Produkte die Go-to-Market-Strategie: Zielsegmente, Personas (User und Buyer), Value Proposition, Positionierung, Pricing und Channel-Mix Du begleitest Produktideen ab der Discovery-Phase als Partner:in der Produktverantwortlichen für die Marktseite: Du erarbeitest gemeinsam den Business Case, validierst die Zahlungsbereitschaft und gewinnst mit dem Vertrieb erste Pilotkunden Du planst und orchestrierst den Go-to-Market bei Produkt-Launches: Du sorgst für Launch-Readiness in Produkt, Marketing, Vertrieb und Support und steuerst den Markteintritt Du verantwortest die Phase nach dem Launch mit: Du treibst Skalierung und Adoption, analysierst gemeinsam mit Produkt und Analytics Aktivierung, Nutzung und Retention und optimierst den Go-to-Market laufend Du sorgst zwischen Produkt, Marketing, Vertrieb und Analytics für gemeinsame Ziele, klare Verantwortlichkeiten und nachvollziehbare Entscheidungen, z. B. über regelmäßige gemeinsame GTM-Reviews Du übersetzt die Strategie in klare Briefings für Marketing und Vertrieb und entwickelst Messaging, Customer Journeys und Sales-Enablement-Material – die operative Umsetzung bleibt in den jeweiligen Funktionen Du definierst Ziele und KPIs entlang des gesamten Funnels bis zu Adoption und Retention, verfolgst sie gemeinsam mit Marketing Analytics und leitest Maßnahmen ab, wenn Ergebnisse vom Business Case abweichen Du analysierst bestehende Produkte, deren Wachstum sich verzögert, und entwickelst Empfehlungen zu Zielgruppe, Positionierung, Pricing und Vertriebskanal Du nutzt AI konsequent für Marktanalysen, Business Cases, Messaging-Varianten und Enablement Das Bringst Du Mit Mehrjährige Berufserfahrung im Product Marketing, Go-to-Market oder Produktmanagement digitaler B2B-SaaS-Lösungen, idealerweise im HR-, Legal-, Tax- oder Software-Umfeld Nachweisliche Erfahrung mit erfolgreichen Produkt-Launches – von der Positionierung über Pricing bis zum Channel-Mix und zur Skalierung nach dem Launch Sicherer Umgang mit Business Cases, Pricing-Methoden und Funnel-KPIs Erfahrung in der Zusammenarbeit mit Produkt, Marketing, Vertrieb und Analytics ohne disziplinarische Verantwortung: Du überzeugst mit Argumenten und Daten Strukturierte, analytische Arbeitsweise und Freude an Kundengesprächen und Marktvalidierung Eine ausgeprägte Affinität zu AI und der Wille, sie in deiner täglichen Arbeit konsequent einzusetzen, sind ein Plus Abgeschlossenes Studium (z. B. Betriebswirtschaftslehre, Wirtschaftsinformatik oder Marketing) oder vergleichbare Qualifikation Ausgeprägte Kommunikationsstärke und die Fähigkeit, komplexe Produkte einfach und überzeugend zu erklären Sehr gute Deutsch- und gute Englischkenntnisse JobID: REF551C",
-   "criteria": {}
-  },
-  {
-   "id": "4417256070",
-   "title": "Sr. Product Marketing Manager, GTM Solutions",
-   "company": "Legora",
-   "location": "New York, NY",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4417256070",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "GTM lead@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
    "id": "4505017798",
    "title": "Enterprise GTM Engineer",
    "company": "Veho",
@@ -8759,57 +8104,6 @@
    "first_seen": "2026-12-30T10:59:49+00:00",
    "searches": [
     "general manager@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4487396385",
-   "title": "Data Scientist",
-   "company": "Product Madness 📱🎮",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4487396385",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "monetization@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4504675105",
-   "title": "Referent des CEO (m/w/d) – Strategie & Projekte",
-   "company": "Toyota Automated Logistics",
-   "location": "Stuttgart, Baden-Württemberg, Germany",
-   "date": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4504675105",
-   "first_seen": "2026-12-29T02:31:28+00:00",
-   "searches": [
-    "chief of staff@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4504724284",
-   "title": "销售总监-上海",
-   "company": "华美浩联医疗科技(北京)有限公司",
-   "location": "Shanghai, Shanghai, China",
-   "date": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4504724284",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "sales director@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4447222168",
-   "title": "Product Marketing Lead",
-   "company": "Serval",
-   "location": "San Francisco, CA",
-   "date": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4447222168",
-   "first_seen": "2026-12-29T06:40:20+00:00",
-   "searches": [
-    "GTM lead@Worldwide [remote]"
    ],
    "remote": true
   },
