@@ -1,13 +1,12 @@
 {
- "generated_utc": "2026-12-31T18:43:22+00:00",
+ "generated_utc": "2027-01-01T00:48:44+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=head+of+growth&location=Spain&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=chief+product+officer&location=Spain&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
  "searches_this_run": {
-  "GTM operations@European Union [remote]": 10,
-  "commercial operations@Spain": 10,
-  "head of monetization@Spain [remote]": 10
+  "head of growth@Spain [remote]": 10,
+  "growth product manager@Spain [remote]": 10
  },
- "next_search": 23,
+ "next_search": 25,
  "jobs": [
   {
    "id": "4507559518",
@@ -68,7 +67,8 @@
    "url": "https://www.linkedin.com/jobs/view/4507543523",
    "first_seen": "2026-12-31T10:42:13+00:00",
    "searches": [
-    "senior product manager@Spain [remote]"
+    "senior product manager@Spain [remote]",
+    "growth product manager@Spain [remote]"
    ],
    "remote": true
   },
@@ -82,7 +82,8 @@
    "first_seen": "2026-12-31T10:42:13+00:00",
    "searches": [
     "head of product@Spain [remote]",
-    "head of monetization@Spain [remote]"
+    "head of monetization@Spain [remote]",
+    "head of growth@Spain [remote]"
    ],
    "remote": true
   },
@@ -159,7 +160,99 @@
    "url": "https://www.linkedin.com/jobs/view/4505718598",
    "first_seen": "2026-12-31T18:43:22+00:00",
    "searches": [
-    "head of monetization@Spain [remote]"
+    "head of monetization@Spain [remote]",
+    "head of growth@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4507833121",
+   "title": "Head of Growth",
+   "company": "The Flex",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507833121",
+   "first_seen": "2027-01-01T00:48:44+00:00",
+   "searches": [
+    "head of growth@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4507592808",
+   "title": "Director of Demand Generation",
+   "company": "Cast AI",
+   "location": "Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507592808",
+   "first_seen": "2027-01-01T00:48:44+00:00",
+   "searches": [
+    "head of growth@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4506764060",
+   "title": "VP Marketplaces & E-commerce",
+   "company": "Singularu",
+   "location": "Valencia, Valencian Community, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4506764060",
+   "first_seen": "2027-01-01T00:48:44+00:00",
+   "searches": [
+    "head of growth@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4506745320",
+   "title": "Growth Marketing Manager",
+   "company": "Tech",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4506745320",
+   "first_seen": "2027-01-01T00:48:44+00:00",
+   "searches": [
+    "head of growth@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4491864177",
+   "title": "Product Manager II - B2C",
+   "company": "Civitatis",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4491864177",
+   "first_seen": "2027-01-01T00:48:44+00:00",
+   "searches": [
+    "growth product manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4430901798",
+   "title": "Product Lead - Portfolio Midcore Games",
+   "company": "Voodoo",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4430901798",
+   "first_seen": "2027-01-01T00:48:44+00:00",
+   "searches": [
+    "growth product manager@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4491184375",
+   "title": "Product Manager II - Marketplace",
+   "company": "Civitatis",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4491184375",
+   "first_seen": "2027-01-01T00:48:44+00:00",
+   "searches": [
+    "growth product manager@Spain [remote]"
    ],
    "remote": true
   },
@@ -915,7 +1008,8 @@
    "first_seen": "2026-12-30T12:40:21+00:00",
    "searches": [
     "head of growth@European Union [remote]",
-    "growth lead@Spain"
+    "growth lead@Spain",
+    "head of growth@Spain [remote]"
    ],
    "remote": true
   },
@@ -1536,7 +1630,8 @@
    "url": "https://www.linkedin.com/jobs/view/4488545171",
    "first_seen": "2026-12-31T10:42:13+00:00",
    "searches": [
-    "senior product manager@Spain [remote]"
+    "senior product manager@Spain [remote]",
+    "growth product manager@Spain [remote]"
    ],
    "remote": true
   },
@@ -1835,6 +1930,19 @@
    "searches": [
     "commercial operations@Spain"
    ]
+  },
+  {
+   "id": "4507333210",
+   "title": "Product Manager",
+   "company": "GamblingCareers.com",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4507333210",
+   "first_seen": "2027-01-01T00:48:44+00:00",
+   "searches": [
+    "growth product manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4506873879",
@@ -4633,7 +4741,8 @@
    "searches": [
     "head of GTM@Spain [remote]",
     "head of revenue operations@Spain",
-    "head of monetization@Spain [remote]"
+    "head of monetization@Spain [remote]",
+    "head of growth@Spain [remote]"
    ],
    "remote": true
   },
@@ -5086,8 +5195,10 @@
    "url": "https://www.linkedin.com/jobs/view/4506254258",
    "first_seen": "2026-12-30T10:40:18+00:00",
    "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
+    "product manager@Madrid, Community of Madrid, Spain",
+    "growth product manager@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4507058921",
@@ -6204,8 +6315,10 @@
    "url": "https://www.linkedin.com/jobs/view/4506237430",
    "first_seen": "2026-12-31T06:40:16+00:00",
    "searches": [
-    "growth lead@Spain"
-   ]
+    "growth lead@Spain",
+    "head of growth@Spain [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4507085282",
@@ -6281,366 +6394,6 @@
     "sales enablement@European Union [remote]"
    ],
    "remote": true
-  },
-  {
-   "id": "4506816855",
-   "title": "CTO",
-   "company": "Performanze",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506816855",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "founding team@Spain [remote]",
-    "chief product officer@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4506843180",
-   "title": "Product Owner",
-   "company": "Orquest - Retail Smart Planning",
-   "location": "Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506843180",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "founding team@Spain [remote]"
-   ],
-   "remote": true,
-   "description": "Orquest nació de una convicción: en el retail, cada interacción cuenta. Una parte fundamental de la experiencia en tienda son las personas, tanto clientes como empleados, y nuestro software está creado precisamente para sincronizar a ambos. Ponemos la IA y el machine learning al servicio de las tiendas para que siempre tengan al empleado adecuado, en el lugar adecuado y en el momento adecuado. Seguimos creciendo y estamos buscando dentro del departamento de Product & Tech un(a) Product Owner, un rol que aporta criterio para decidir qué se construye y en qué orden, para que ayude a grandes cadenas de retail y restauración a dimensionar, contratar y formar a sus plantillas con meses de antelación. Entres tus responsabilidades tendrás: Estrategia del ámbito. Que el equipo de Strategic Staffing y Training tenga un rumbo claro y compartido: qué problemas resolvemos, para quién, por qué Roadmap. Definir el roadmap trimestral de tu ámbito, alineado con la estrategia de producto, hacer su seguimiento y rendir cuentas de su cumplimiento Prioridades. Que el equipo trabaje siempre en lo que más valor aporta, equilibrando las peticiones del día a día, la estrategia de clientes y la estrategia de producto Valor de lo que se construye. Junto a Diseño y Desarrollo, que lo que se construye resuelva el problema de negocio, desde la definición hasta la entrega Conocimiento del cliente. Ser la referencia de producto sobre los problemas y oportunidades de los clientes en tu ámbito, gracias al contacto frecuente con clientes Criterio de decisión. Decidir con autonomía en tu ámbito y escalar al Head of Product solo lo que de verdad lo requiere Requirements 5 o más años como Product Owner o Product Manager en SaaS B2B, responsable de un ámbito completo: estrategia y backlog Experiencia en entornos startup o scale-up Criterio para decidir y priorizar, incluido saber decir que no y explicar por qué Experiencia construyendo módulos nuevos desde cero, con clientes reales Soltura con lógica de negocio compleja y con productos basados en algoritmos y optimización, sin necesidad de ser ingeniero Experiencia colaborando de cerca con equipos de diseño y desarrollo Uso habitual de herramientas de IA en el trabajo de producto: prototipado, análisis y especificación Español e inglés profesional Valoramos Experiencia en workforce management, planificación de plantillas, HR tech, gestión de la formación, o retail y restauración Experiencia con clientes enterprise multinacionales Que prototipes tú mismo con herramientas de IA Benefits 🌱 Qué ofrecemos ✨ Un rol clave en una compañía SaaS internacional en fuerte crecimiento. 🌍 Un equipo global y diverso con una cultura colaborativa. 💡 Autonomía e impacto real para liderar y generar cambios. 💎 Más allá del salario: Seguro médico completo Plataforma OpenUp para tu bienestar emocional Cobee para retribución flexible (comida, transporte, etc.) Clases de idiomas para que sigas creciendo Modelo de trabajo flexible. Horario de verano julio-agosto",
-   "criteria": {}
-  },
-  {
-   "id": "4506811956",
-   "title": "Director/a General",
-   "company": "Campo & Ochandiano",
-   "location": "Vitoria-Gasteiz, Basque Country, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506811956",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "chief operating officer@Spain [remote]",
-    "business unit director@Spain"
-   ],
-   "remote": true,
-   "description": "Cooperativa educativa de reconocida trayectoria y comprometida con un proyecto educativo propio, con los valores cooperativos y el desarrollo integral de su comunidad educativa, precisa incorporar en Vitoria-Gasteiz: DIRECTOR/A GENERAL En dependencia del Consejo Rector, asumirá la gestión general del centro, impulsando y ejecutando la estrategia de la organización en coherencia con su proyecto educativo y modelo cooperativo. Coordinará las áreas de administración, finanzas, personas, compras, mantenimiento y servicios generales, así como el ámbito pedagógico. Asimismo, impulsará la colaboración y la participación interna, y asumirá la representación institucional y las relaciones con los agentes del entorno educativo. Se requiere titulación universitaria superior, dominio de euskera y experiencia acreditada en puestos de dirección de organizaciones de dimensión relevante, preferentemente en el ámbito socioeducativo. Se valorará especialmente el conocimiento de las entidades cooperativas y de economía social, así como la experiencia en gestión de subvenciones y financiación pública. La persona seleccionada deberá identificarse con los valores de la entidad, orientación al servicio de la comunidad educativa, capacidad de traccionar proyectos y elevadas habilidades de comunicación. El puesto ofrece la oportunidad de liderar el desarrollo de un proyecto educativo de referencia y una retribución competitiva acorde con la responsabilidad y las características de la posición.",
-   "criteria": {}
-  },
-  {
-   "id": "4483535969",
-   "title": "Release Train Engineer",
-   "company": "SEGULA Technologies",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4483535969",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "launch manager@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505016730",
-   "title": "Senior Product Owner Digital - Empresas",
-   "company": "Banco Sabadell",
-   "location": "Sant Cugat del Vallès, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505016730",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "product manager@Barcelona, Catalonia, Spain",
-    "growth product manager@Barcelona, Catalonia, Spain",
-    "fintech product manager@Spain",
-    "senior product manager@Spain [remote]",
-    "growth product manager@Spain [remote]"
-   ],
-   "description": "Somos Banco Sabadell Somos el cuarto grupo bancario español. Pero, sobre todo, somos un equipo genuino de personas colaborando para ofrecer las mejores soluciones a nuestros clientes. En Banco Sabadell, #QueremosQueSeasTú, porque sabemos que el talento único de cada persona es lo que nos hace #SerSabadell. ¿Qué estamos buscando? En Banco Sabadell buscamos un/a Senior Product Owner Digital para liderar la visión, estrategia y evolución de los productos y servicios digitales para clientes Empresas, asegurando una experiencia coherente con sus necesidades, una priorización orientada a valor y la mejora continua basada en indicadores de rendimiento. Qué harás... Definir y liderar la visión y estrategia de evolución del producto digital para clientes Empresas. Comprender las necesidades de los clientes Empresa y las particularidades funcionales y operativas de sus productos y servicios. Identificar oportunidades de mejora a partir del análisis del rendimiento, las necesidades del cliente y los objetivos del producto. Definir los objetivos e indicadores clave (KPI), realizar su seguimiento y orientar las decisiones a resultados. Decidir el alcance funcional y priorizar el backlog, incluyendo qué iniciativas desarrollar y cuáles descartar. Definir el producto mínimo viable (MVP) y las funcionalidades necesarias para su puesta en marcha. Asegurar la calidad de la definición funcional y la coherencia de la experiencia digital, en colaboración con Diseño y otras áreas. Coordinar la evolución del producto con Datos y Analítica, Operaciones, Jurídica y Normativa, Business Partner y Banca Comercial. Impulsar la comunicación, adopción y mejora continua del producto digital. Impulsar la comunicación y conocimiento de las mejoras continuas del producto en la organización. ¿Qué valoramos de tu candidatura? Al menos 5 años como Product Owner o Product Manager digital en el sector bancario. Se valora el conocimiento de productos y servicios digitales para Empresas y de sus particularidades operativas. En concreto de productos de circulante, internacional/comex y en cobros y pagos de empresas. Experiencia gestionando producto digital tanto en web como en app . Criterio para priorizar, capacidad para llevar iniciativas a producción y experiencia influyendo en equipos de distintas áreas. Formación superior en ADE, Ingeniería, Diseño o similar. Valoraremos especialmente que hayas trabajado con empresas o pymes y que conozcas productos como pólizas de crédito, confirming, factoring, leasing o renting, o servicios de comercio exterior. Contarás con especialistas de producto y Operaciones para profundizar en el negocio. También valoramos la experiencia con Jira, Confluence y Figma y el conocimiento de aplicaciones de IA en la gestión de producto. Ser Sabadell, también es sumarte a... Un proyecto de crecimiento, sostenible y con propósito. Desarrollo profesional en una cultura que promueve el crecimiento interno. Un entorno inclusivo y diverso, donde apreciamos el valor único de cada persona. Condiciones de primer nivel: modelo híbrido de teletrabajo, medidas de conciliación, flexibilidad y desconexión, 31 días de vacaciones al año, acceso a productos financieros con condiciones exclusivas, entre muchas otras ventajas. Acceso a nuestro programa de bienestar: revisiones médicas, deporte, nutrición, voluntariado, eventos, descuentos, etc. En nuestras oficinas centrales en Sant Cugat del Vallès, tendrás acceso a gimnasio, servicio médico, fisioterapia, cafetería, restaurante , food market , parafarmacia, servicios estéticos, agencia de viajes, fuentes de agua, etc. ¿Compartes estos valores? Únete a Banco Sabadell y haz que tu talento marque la diferencia. #QueremosQueSeasTú Banco Sabadell está comprometido en promover ambientes de trabajo en los que se trate con respeto y dignidad a las personas, procurando el desarrollo profesional de la plantilla y garantizando la igualdad de oportunidades en su selección, formación y promoción ofreciendo un entorno de t",
-   "criteria": {},
-   "remote": true
-  },
-  {
-   "id": "4506831598",
-   "title": "New Business Developer & Product Manager",
-   "company": "Wecolors",
-   "location": "Vilassar de Dalt, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506831598",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "product manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4506842211",
-   "title": "Sales Planning & Strategy",
-   "company": "Alan",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506842211",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "revenue operations@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain",
-    "chief of staff@Spain",
-    "GTM@Barcelona, Catalonia, Spain",
-    "sales operations@Spain",
-    "commercial excellence@Spain"
-   ],
-   "description": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way. So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience. We are on an incredible journey to build a global leading company, with a unique culture . We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR. Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond. 🧩 Context of the role You will be part of the Business Strategy & Operations (BSO) team, whose goal is to Define an ambitious strategy to achieve our business objectives and translate this into an actionable plan Monitor and explain our performance towards our business objectives Enable our Sales and Account Management teams to achieve these business objectives and become the most effective commercial teams in the tech industry (i.e., Sales and AM effectiveness, tools, analytics and training) Across all these areas we work very closely with the Senior Leadership, the Sales, Account Management and Go-to-Market teams. The scope is Global (France, Belgium, Spain and Canada for the time being). 🎯 Your mission You will be owning medium to large scale/complexity projects (depending on your skills and experience) on the Business Planning and Strategy area. These would include: Business Strategy Work closely with senior business leaders (Business leads, Insurance Lead, Marketing lead, CFO, CEO, etc.) to define Alan’s business plan Frame business and resource allocation decisions (e.g. where to accelerate/slow down in terms of segments or products, where to deploy sales and marketing resources, how to optimize for short vs. long term, what are is the impact on metrics such as payback, LTV, CAC) Propose adjustments to the plan on a quarterly basis and support Board preparation Sales & Account Manager Planning Translate the plan into actionable sales & Account Management objectives , ensuring their quality, scalability and accuracy Build & improve the infrastructure to track these targets (dashboard, models) hand in hand with the data team Performance monitoring & Steering Lead or support strategic explorations (e.g. new segment, new distribution models) to frame strategic decisions Monitor closely results and execution to gather learnings and adjust where necessary, sharing key learnings with the community and the company on a monthly basis Work on transversal topics that allow us to gain insights & better steer the team performance (competition analysis, implementation & monitoring of pricing strategies, ...) 🧐 Skills we are looking for We look above all for exceptional people motivated and committed in building one of the most effective Strategy and Planning team. At least 4 years of experience within either: Business strategy, sales strategy & operations, revenue operations or business finance/ strategic finance departments in a B2B company (preferably) Management consulting, investment banking or private equity Critical thinking and problem solving skills: Ability to deal effectively with ambiguity, bringing structure to ambiguous areas of opportunity Deep analytical rigour, bringing clarity on complex topics through deep insights Great Excel skills and moderate SQL knowledge. Experience with AI tools and building moderate to ",
-   "criteria": {}
-  },
-  {
-   "id": "4506824712",
-   "title": "Senior Revenue Ops",
-   "company": "Alan",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506824712",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "revenue operations@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain",
-    "GTM@Barcelona, Catalonia, Spain",
-    "sales enablement@Spain",
-    "sales operations@Spain",
-    "revenue operations@Worldwide [remote]",
-    "GTM transformation@Spain",
-    "revenue operations@Spain",
-    "revenue operations@European Union [remote]",
-    "sales operations@European Union [remote]",
-    "GTM operations@Spain",
-    "GTM operations@European Union [remote]",
-    "commercial operations@Spain"
-   ],
-   "description": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way. So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience. We are on an incredible journey to build a global leading company, with a unique culture . We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR. Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond. ⭐️ The Senior Revenue Operations job Our Business Strategy & Operations team runs the most critical, strategic, and data-driven projects at Alan. It sits at the intersection of Sales, Product, and Finance, and covers four core areas: sales strategy and planning, sales effectiveness, sales enablement, and business segment leadership. You'll be joining the Sales Effectiveness team , whose mission is to make our sales organization run at its best across France, Belgium, Spain, and Canada. This team is a key lever on one of the company's most watched metrics: our customer acquisition cost. Why is this role interesting? High-impact scope : You'll work across the full sales organization, from Account Executives to BDRs, Account Management, and Customer Success Managers. Real ownership : You'll own initiatives end to end, from strategy and design to execution and adoption, not just delivery. Builder's playground : You'll have access to a modern stack, combining low-code tools, AI (Dust, Claude), Salesforce, and SQL, to ship things fast and at scale. Tangible results : Recent examples from our roadmap include fully automating slide deck generation for Sales (saving 1,000+ hours per year) and building an AI-powered outbound machine reaching a 15% discovery rate. What will you do with us? You'll own effectiveness initiatives end to end, setting the roadmap, designing the solution, building it, driving execution, and managing change across the organization. You'll spend meaningful time in the field to spot gaps in our sales process, then design smarter workflows by eliminating steps and increasing automation. You'll evaluate new tools and technologies, run tests, and roll out what works. You'll mostly work with low-code tools (like Zapier or n8n), AI, Salesforce, SQL via Metabase, and whatever else the job calls for. Enablement is a key part of the role: you'll shadow, train, measure adoption, and iterate until change sticks. Learn more about the exciting challenges tackled by the team by reading this article about Carlos Targhetta's role at Alan 👀 ⭐ Is it you we're looking for? You'll be a great fit for the Revenue Operations team at Alan if you: Have at least 5 years of experience in RevOps / Sales Ops / Sales Effectiveness , several of them spent hands-on building the sales machine. You own initiatives end-to-end (scope, design, build, measure); Demonstrate strong ownership and project management skills, and are comfortable running initiatives; Have a builder mindset and love being hands-on; Are confident with change management , including shadowing, training, measuring adoption, and iterating; Can write and own SQL queries yourself (joins, basic data modeling), not just read them. Have proven experience with low-code tools and integrations (e.g. Clay, Make, Zapier, or equivalent) to build scalable workflows Have configured Sale",
-   "criteria": {},
-   "remote": true
-  },
-  {
-   "id": "4437569741",
-   "title": "Project Leader / Principal, Insurance, Spain",
-   "company": "Boston Consulting Group (BCG)",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4437569741",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4506829360",
-   "title": "Clinical Operations Manager",
-   "company": "ICON Strategic Solutions",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506829360",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "strategy and operations@Barcelona, Catalonia, Spain",
-    "head of operations@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Clinical Operations Manager Home based Spain At ICON Strategic Solutions, you will work in a sponsor-dedicated model, supported by ICON’s global expertise. As the world’s largest FSP organisation, with over 90 sponsor partnerships, we offer stability, career development and a collaborative environment where your work contributes to the development of treatments that benefit patients worldwide. As a Manager, Clinical Operations at ICON, you will oversee the execution of clinical trials, ensuring that they are conducted efficiently, on time, and in compliance with regulatory requirements. What You Will Do Your focus will be on coordinating clinical operations delivery, resolving issues, and developing team capability. Key Responsibilities Include Lead clinical operations delivery across assigned teams, studies or portfolios. Set priorities and allocate resources based on demand, risk and capability. Monitor quality, productivity, milestones and inspection readiness. Develop team capability and address performance or delivery risks. Partner with clients and cross functional leaders on operational decisions. Set clear priorities and performance expectations for assigned staff or workstreams and develop capability through coaching and feedback. Monitor delivery, quality, capacity and risks across the assigned scope and ensure timely escalation and corrective action. Required Qualifications And Experience Bachelor's degree in a relevant scientific discipline or healthcare-related field. Extensive experience in managing clinical operations, with a solid understanding of regulatory requirements and industry standards. Experience leading clinical operations, study management, monitoring or related clinical delivery. Knowledge of ICH Good Clinical Practice (GCP) and inspection ready clinical operations. Experience leading clinical operations delivery across assigned teams, studies or portfolios. Experience setting priorities and allocating resources based on demand, risk and capability. Experience monitoring quality, productivity, milestones and inspection readiness. Experience allocating team workloads, setting performance objectives and providing technical guidance on clinical operations leadership. Preferred Qualifications And Experience Global or multiregional clinical operations leadership. Experience with sponsor dedicated or FSP delivery models. Working conditions Willingness to travel as required (approximately 30%). What ICON Can Offer You Our success depends on the quality of our people. That’s why we’ve made it a priority to build a diverse culture that rewards high performance and nurtures talent. In addition to your competitive salary, ICON offers a range of additional benefits. Our benefits are designed to be competitive within each country and are focused on well-being and work life balance opportunities for you and your family. Our Benefits Examples Include Various annual leave entitlements A range of health insurance offerings to suit you and your family’s needs. Competitive retirement planning offerings to maximize savings and plan with confidence for the years ahead. Global Employee Assistance Programme, LifeWorks, offering 24-hour access to a global network of over 80,000 independent specialized professionals who are there to support you and your family’s well-being. Life assurance Flexible country-specific optional benefits, including childcare vouchers, bike purchase schemes, discounted gym memberships, subsidized travel passes, health assessments, among others. Visit our careers site to read more about the benefits ICON offers. At ICON, inclusion & belonging are fundamental to our culture and values. We’re dedicated to providing an inclusive and accessible environment for all candidates. ICON is committed to providing a workplace free of discrimination and harassment. All qualified applicants will receive equal consideration for employment without regard to race, color, religion, sex, sexual orientation, gender id",
-   "criteria": {}
-  },
-  {
-   "id": "4490286711",
-   "title": "Global Nutra Technology Manager",
-   "company": "The Lubrizol Corporation",
-   "location": "Gavà, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4490286711",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "head of product@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4505005917",
-   "title": "Director/a Comercial - SaaS B2B",
-   "company": "Michael Page",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505005917",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "head of sales@Barcelona, Catalonia, Spain",
-    "head of growth@Barcelona, Catalonia, Spain",
-    "sales director@Spain",
-    "sales director@Barcelona, Catalonia, Spain",
-    "sales strategy@Spain",
-    "commercial director@Spain",
-    "head of revenue operations@Spain"
-   ],
-   "description": "Importante grupo empresarial de referencia en el sector tecnológico, con una sólida trayectoria y presencia en el mercado nacional, busca incorporar un/a Director/a Comercial para liderar una nueva etapa de crecimiento y transformación comercial. Detalles del cliente Importante grupo empresarial de referencia en el sector tecnológico, con una sólida trayectoria y presencia en el mercado nacional, busca incorporar un/a Director/a Comercial para liderar una nueva etapa de crecimiento y transformación comercial. La posición tendrá un papel estratégico en la coordinación y desarrollo de la actividad comercial de dos compañías del grupo, que conjuntamente representan una facturación aproximada de entre 15 y 20 millones de euros. Buscamos un perfil con una orientación comercial, experiencia en la gestión y captación de grandes cuentas y capacidad para evolucionar hacia una posición de liderazgo transversal. Se trata de una excelente oportunidad para profesionales con una trayectoria consolidada en ventas B2B que quieran asumir un reto de mayor responsabilidad, combinando visión estratégica, desarrollo de negocio y liderazgo de equipos. Descripción de la oferta Dirección y estrategia comercial Definir e implementar una estrategia comercial conjunta para las dos compañías del grupo. Coordinar la actividad de los diferentes responsables comerciales, alineando objetivos, prioridades y estrategias. Identificar oportunidades de crecimiento y desarrollar planes comerciales orientados a incrementar la facturación. Impulsar una cultura comercial basada en la colaboración, la orientación al cliente y la consecución de resultados. Establecer mecanismos de coordinación que permitan optimizar la gestión y distribución de oportunidades comerciales. Desarrollo de negocio y grandes cuentas Liderar la estrategia de captación de nuevos clientes, especialmente grandes cuentas y organizaciones de elevada complejidad. Identificar oportunidades comerciales estratégicas y desarrollar relaciones con interlocutores de alto nivel. Participar activamente en negociaciones y operaciones comerciales de especial relevancia. Potenciar el desarrollo de nuevo negocio y la penetración en grandes organizaciones. Impulsar oportunidades de cross-selling entre las diferentes soluciones y compañías del grupo. Liderazgo y coordinación de equipos Coordinar una estructura comercial de aproximadamente 15 profesionales, con tres responsables comerciales. Alinear equipos con diferentes niveles de experiencia, metodologías y culturas organizativas. Acompañar a los responsables comerciales en el desarrollo de sus equipos y la consecución de objetivos. Actuar como elemento integrador entre las diferentes organizaciones, fomentando la colaboración y el trabajo conjunto. Liderar procesos de transformación comercial, gestionando el cambio con empatía, influencia y capacidad de negociación. Transformación y excelencia comercial Evolucionar los modelos comerciales existentes hacia una mayor orientación a la captación de nuevo negocio. Identificar oportunidades de mejora en los procesos de venta y en la coordinación entre equipos. Impulsar una visión transversal del negocio, priorizando los intereses globales del grupo. Promover una cultura comercial proactiva, orientada a la generación de oportunidades y al desarrollo de relaciones estratégicas con clientes. Desarrollar una red de distribuidores y de prescriptores que permitan potenciar el negocio de ambas empresas. Perfil ideal Experiencia consolidada en posiciones comerciales B2B, especialmente en la captación y gestión de grandes cuentas. Trayectoria en empresas tecnológicas que comercialicen soluciones dirigidas a departamentos de Recursos Humanos y/u Operaciones. Experiencia en la interlocución con grandes organizaciones y en la gestión de procesos de venta complejos. Capacidad demostrada para generar nuevo negocio y desarrollar relaciones comerciales estratégicas. Experiencia liderando equipos comerciales o potencial demostrado p",
-   "criteria": {}
-  },
-  {
-   "id": "4505024457",
-   "title": "Jefe de ventas",
-   "company": "Grandiora Real Estate",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505024457",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "head of sales@Barcelona, Catalonia, Spain",
-    "head of growth@Barcelona, Catalonia, Spain",
-    "sales director@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Sobre Grandiora Grandiora Real Estate es una inmobiliaria boutique orientada al sector del lujo, especializada en propiedades residenciales exclusivas en Barcelona y Maresme. Ofrecemos un servicio personalizado a clientes nacionales e internacionales, con una cuidada selección de propiedades y oportunidades exclusivas. El reto Somos un equipo joven y ambicioso, y trabajamos únicamente con herramientas avanzadas. No nos gusta la burocracia: nos gusta decidir rápido, medir y ejecutar. Buscamos un/a Gerente de Ventas para liderar el Departamento de Ventas, reportando directamente al CEO. El equipo actual está formado por 3–5 comerciales y el plan de crecimiento prevé incorporar entre 10 y 12 personas al año. Buscamos a alguien que profesionalice la actividad comercial, desarrolle al equipo y construya una metodología medible. El puesto tiene una evolución prevista hacia Head of Sales a medida que crezca el departamento, con revisión abierta a objetivos. Responsabilidades * Dirección y desarrollo del equipo: organizar, motivar y acompañar a los comerciales, fijar objetivos individuales y departamentales, hacer seguimiento del rendimiento e impulsar su desarrollo profesional. Participación en la selección y el onboarding de nuevos comerciales. * Estrategia y metodología comercial: definir e implantar procesos para la gestión de compradores, seguimiento de oportunidades, visitas, ofertas, negociación y cierre de operaciones. * Control y optimización de resultados: supervisar la actividad del departamento mediante KPI, CRM e informes de rendimiento, analizar conversiones y productividad e implantar medidas de mejora. * Supervisión de operaciones: acompañar al equipo en negociaciones relevantes y operaciones de especial importancia, velando por la calidad del servicio y la experiencia del cliente. * Coordinación y posicionamiento comercial: trabajar con Captación, Marketing y Coordinación para optimizar el ciclo comercial, y colaborar con Marketing en la estrategia de visibilidad de los agentes y la promoción de propiedades en los canales digitales de Grandiora. * Innovación y eficiencia: identificar e implantar herramientas, tecnología y automatizaciones que mejoren la productividad y la organización del departamento. Perfil buscado Buscamos a un/a profesional con experiencia demostrable dirigiendo equipos comerciales en agencias inmobiliarias residenciales, preferiblemente en el segmento premium o de lujo, con trayectoria como Gerente de Ventas, Sales Manager, Responsable Comercial o posición equivalente y responsabilidad directa sobre un equipo y sus resultados. Se valorará especialmente la experiencia desarrollando equipos desde una fase de crecimiento y la capacidad para acreditar resultados obtenidos a través del equipo liderado: facturación, operaciones cerradas, productividad y evolución comercial. Las referencias se solicitan en la fase final del proceso. Valoramos experiencia diseñando e implantando procesos comerciales, metodologías de trabajo y sistemas de seguimiento, así como dominio de CRM y gestión comercial, con experiencia en indicadores de rendimiento y análisis de resultados. Se valorará especialmente el conocimiento de GoHighLevel y de CRMs inmobiliarios (Inmovilla, Witei u otros). Se requiere conocimiento del mercado residencial de Barcelona y Maresme y del proceso de compraventa de propiedades de alto valor, especialmente con compradores nacionales e internacionales. Se valorará la experiencia en captación y en los distintos canales de generación de oportunidades. Idiomas: español fluido e inglés avanzado, imprescindible y demostrable en conversación. Se valorarán otros idiomas (alemán, francés, ruso y ucraniano). Buscamos liderazgo, criterio comercial y habilidades de negociación: un perfil organizado, resolutivo y orientado a la toma de decisiones, que combine exigencia y capacidad de acompañamiento, sepa generar confianza y tenga facilidad para desarrollar el potencial de otras personas. La transparencia, la ",
-   "criteria": {}
-  },
-  {
-   "id": "4506806127",
-   "title": "Comercial Hunter B2B - Estands/ Arquitectura Efímera",
-   "company": "etalentum Selección",
-   "location": "Gavà, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506806127",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "head of sales@Barcelona, Catalonia, Spain",
-    "sales director@Barcelona, Catalonia, Spain"
-   ],
-   "description": "Empresa consolidada y especializada en el diseño, fabricación y montaje de stands para ferias y eventos a escala nacional e internacional, con una sólida experiencia en proyectos de alto valor añadido y una elevada capacidad de fidelización de sus clientes, busca incorporar un/a Comercial Hunter B2B. Esta posición es clave para liderar y consolidar el departamento comercial en un momento de crecimiento y desarrollo de la empresa. La misión del puesto es impulsar el rendimiento del equipo comercial, estructurar y evolucionar el área de ventas y liderar una actividad comercial orientada a la captación y cierre de proyectos de valor, con interlocución directa con directores comerciales y de marketing, CEOs y propietarios de empresas. Si cuentas con una sólida experiencia comercial, capacidad para liderar equipos y estás acostumbrado/a a gestionar operaciones de valor con interlocutores de alto nivel, esta puede ser una excelente oportunidad para incorporarte a un proyecto con una clara vocación de crecimiento y proyección internacional. ✅Funciones principales del puesto: - Liderar, coordinar e impulsar el equipo comercial. - Analizar el rendimiento y potencial del equipo actual y tomar, junto con dirección, las decisiones necesarias para consolidar y hacer crecer el departamento. - Participar activamente en la prospección comercial identificando empresas expositoras en ferias nacionales e internacionales. - Supervisar el proceso comercial completo, desde el primer contacto y la detección de necesidades hasta la recepción del briefing, el desarrollo de la propuesta, la elaboración del presupuesto y el cierre de la operación. - Acompañar y desarrollar al equipo comercial en las diferentes fases del proceso de venta, aportando metodología, seguimiento y capacidad de cierre. - Gestionar una interlocución con directores comerciales y de marketing, CEOs y propietarios de empresas. - Participar en visitas comerciales a clientes, potenciales clientes y ferias. - Coordinarse con los equipos de diseño y otras áreas internas para garantizar la correcta evolución de las propuestas comerciales. - Contribuir, junto con dirección, a la definición y evolución de la estrategia comercial de la empresa. 🔎Requisitos imprescindibles: - Experiencia comercial demostrable en la captación, negociación y cierre de operaciones. - Experiencia en liderazgo, coordinación o desarrollo de equipos comerciales. - Capacidad para gestionar procesos de venta complejos y ciclos comerciales exigentes. - Carnet de conducir con antigüedad mínima de dos años. - Disponibilidad para viajar a nivel nacional e internacional de manera puntual. - Carácter abierto, empuje, iniciativa y capacidad para formar parte del equipo directivo. ➡️Se ofrece: - Incorporación a una empresa consolidada y especializada en proyectos técnicos. - Participación en proyectos nacionales e internacionales. - Contrato estable. - Salario: 30-35k fijos + variable. - Modalidad presencial en horario de L a V de 09h a 14h y de 15h a 18 h. 📈Experiencia requerida: -Experiencia mínima de 3 años en una posición similar, como comercial realizando tareas de captación, negociación y cierre de operaciones, así como gestión de equipos. 🎓Formación requerida: - Formación superior en el ámbito comercial, marketing, ADE o similar. 🗣️Idiomas requeridos: - Español C2. - Catalán B1. - Inglés B2. Requisitos valorables: - Experiencia en el sector de los stands, arquitectura efímera, eventos, ferias o sectores afines. - Experiencia en venta consultiva y gestión de procesos comerciales de ciclo corto o medio. La presente oferta de empleo está dirigida a personas candidatas sin distinción de género, edad, orientación sexual, religión o cualquier otra condición personal, en cumplimiento de la Ley 15/2022, integral para la igualdad de trato y la no discriminación, y el Real Decreto Legislativo 5/2015. De acuerdo con la Directiva (UE) 2023/970 sobre transparencia salarial, la retribución prevista para esta posición se detalla de",
-   "criteria": {}
-  },
-  {
-   "id": "4420707470",
-   "title": "Product Manager",
-   "company": "CELSA GROUP",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4420707470",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "head of sales@Barcelona, Catalonia, Spain",
-    "head of growth@Barcelona, Catalonia, Spain",
-    "sales director@Barcelona, Catalonia, Spain"
-   ],
-   "description": "CELSA es el primer productor europeo de acero circular de bajas emisiones y constituye la cadena de suministro circular más grande de Europa. Recicla chatarra férrica para producir acero en hornos de arco eléctrico, usando la tecnología más sostenible y la más eficiente energéticamente. Estamos buscando a un/a Product Manager para incorporase en nuestro Departamento Corporativo de Ventas ubicado en nuestras instalaciones centrales ubicadas en Castellbisbal (Barcelona). Tu misión será: Liderar y coordinar la actividad de ventas de su ámbito de responsabilidad, asegurando el cumplimiento de los objetivos de volumen, rentabilidad y desarrollo de negocio y maximizar el EBITDA de sus productos mediante la ejecución de la estrategia comercial, el desarrollo del equipo y la alineación con las prioridades del Grupo. ¿Qué funciones desempeñaras? Desplegar y realizar el seguimiento de la estrategia de ventas en su ámbito de responsabilidad, asegurando el cumplimiento de los objetivos de volumen, margen y posicionamiento definidos por la Dirección Comercial. Liderar, coordinar y desarrollar al equipo de Sales Area Managers, impulsando el desempeño comercial, la orientación al cliente y la aplicación homogénea de las políticas y criterios comerciales del Grupo. Analizar la evolución del mercado, clientes y competencia, identificando oportunidades de crecimiento, optimización de cartera y desarrollo de nuevas oportunidades de negocio. Supervisar la gestión comercial de su ámbito, incluyendo pricing, rentabilidad, riesgos, condiciones comerciales y principales negociaciones estratégicas, asegurando una gestión eficiente y alineada con los objetivos del negocio. Promover la coordinación transversal con las áreas de Product Management, Supply Chain, Operations y Finance, garantizando una ejecución comercial alineada con las capacidades operativas y los objetivos Perfil que requerimos: Titulación universitaria en Administración y Dirección de Empresas (ADE), Economía o disciplinas afines. Se valorará especialmente formación en Ingeniería. Experiencia profesional consolidada de entre 15-20 años desarrollada principalmente en entornos comerciales, con al menos 5 años de experiencia reciente liderando y gestionando equipos. Conocimiento y experiencia en el sector industrial. Nivel de inglés muy alto, tanto oral como escrito. Disponibilidad para viajar aproximadamente el 50% del tiempo. Carnet de conducir ¿Qué ofrecemos? Queremos que la persona que se incorpore haga carrera con nosotros, por ello, ofrecemos un contrato indefinido. Formación continua subvencionada por la empresa. Clases de idiomas gratuitas. Acceso a la plataforma LinkedIn Learning. Trabajar en una importante multinacional del sector industria. Comedor de empresa con el 50% del coste subvencionado. Teletrabajo 6 días/mes. Parking en las instalaciones. Otros beneficios sociales con ahorros fiscales: cheques gourmet, seguro de salud, formaciones... Salario a determinar en función del perfil y experiencia de lxs candidatxs. ¿A qué esperas? ¡Estamos deseando conocerte!",
-   "criteria": {}
-  },
-  {
-   "id": "4505950709",
-   "title": "Business Development Manager – Hotel CRM & CDP",
-   "company": "eRoom Suite",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505950709",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "head of sales@Barcelona, Catalonia, Spain",
-    "head of growth@Barcelona, Catalonia, Spain",
-    "sales director@Barcelona, Catalonia, Spain"
-   ],
-   "description": "En eRoom Suite desarrollamos soluciones tecnológicas para hoteles y cadenas hoteleras, especializadas en digitalización, experiencia del huésped y optimización de resultados comerciales. Buscamos incorporar un/a Business Development Manager especializado/a en CRM/CDP hotelero, que lidere el desarrollo de negocio en España y tenga la oportunidad de construir y dirigir su propio equipo comercial. ¿Cuáles serán tus responsabilidades? Captar nuevos hoteles y cadenas hoteleras. Desarrollar comercialmente nuestras soluciones CRM/CDP. Gestionar todo el ciclo de venta: prospección, presentación, negociación y cierre de contratos. Identificar oportunidades estratégicas y abrir nuevos mercados. Establecer relaciones comerciales con responsables de marketing, CRM y dirección de grupos hoteleros. Gestionar el pipeline comercial y alcanzar los objetivos establecidos. Diseñar y ejecutar estrategias de crecimiento comercial. Participar progresivamente en la selección, formación y coordinación de nuevos comerciales. Crear y desarrollar un equipo comercial propio, asumiendo progresivamente su liderazgo. Colaborar estrechamente con dirección y los diferentes departamentos de la compañía. ¿Qué buscamos? Experiencia mínima de 3 años en ventas B2B de soluciones CRM/CDP o SaaS para el sector hotelero. Experiencia demostrable en captación y cierre de clientes hoteleros. Conocimiento del mercado hotelero español y de sus principales actores. Capacidad de negociación, liderazgo e iniciativa. Visión estratégica y orientación a resultados. Perfil autónomo, proactivo y con ambición de crecimiento profesional. Carné de conducir Disponibilidad para viajar por España. Se valorará especialmente: Disponer de una red de contactos en grupos y cadenas hoteleras. Experiencia en el desarrollo o dirección de equipos comerciales. Nivel profesional de inglés. ¿Qué ofrecemos? Contrato indefinido. Incorporación a un proyecto tecnológico en expansión. Retribución fija más variable por resultados, con comisiones sin límite máximo. Autonomía y responsabilidad en el desarrollo del negocio. Apoyo técnico, comercial y operativo. Ámbito de actuación nacional. Posibilidad real de construir y liderar un equipo comercial propio. Desarrollo profesional y crecimiento dentro de eRoom Suite. Tu proyección profesional Esta posición representa una oportunidad para participar desde el inicio en la creación de una nueva estructura comercial especializada en CRM/CDP dentro de eRoom Suite. La persona seleccionada tendrá la oportunidad de: Liderar el desarrollo comercial de esta división. Participar en la definición de la estrategia y los procedimientos comerciales. Incorporar progresivamente nuevos profesionales al equipo. Coordinar, supervisar y desarrollar su propia estructura comercial. Evolucionar hacia la posición de Head of Sales – CRM/CDP, en función del crecimiento del negocio y de los resultados obtenidos. Ubicación y modalidad de trabajo Residencia en España. Ámbito de actuación nacional. Modalidad de trabajo a concretar. Únete a eRoom Suite Si tienes experiencia comercial en tecnología hotelera, conoces el mercado CRM/CDP y buscas un proyecto en el que no solo puedas vender, sino también construir, desarrollar y liderar un equipo comercial, queremos conocerte. En eRoom Suite buscamos profesionales con visión de negocio, iniciativa y ambición para crecer junto a nosotros.",
-   "criteria": {}
-  },
-  {
-   "id": "4506696712",
-   "title": "MARKETING MANAGER B2B - Industria",
-   "company": "Agrupa Global Talent",
-   "location": "Cornellà de Llobregat, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506696712",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "head of growth@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4506199068",
-   "title": "Store Manager - M/H",
-   "company": "COURIR",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4506199068",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "general manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4505589679",
-   "title": "Store Manager KIABI Vilanova y la Geltru (Sant Pere de Ribes)",
-   "company": "KIABI",
-   "location": "Sant Pere de Ribes, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505589679",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "general manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4505596312",
-   "title": "¡Abre tu propia óptica con una marca multinacional que te apoya!",
-   "company": "ConfiARTE",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505596312",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "general manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4499238625",
-   "title": "Workplace Experience Manager",
-   "company": "Elastic",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4499238625",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "general manager@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4443270798",
-   "title": "Senior Pricing Specialist",
-   "company": "Smith+Nephew",
-   "location": "Esplugues de Llobregat, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4443270798",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "pricing@Barcelona, Catalonia, Spain",
-    "pricing@Spain [remote]",
-    "revenue operations@Barcelona, Catalonia, Spain"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505014192",
-   "title": "BUSINESS CONSULTANT INSURANCE INDUSTRY BARCELONA",
-   "company": "Management Solutions",
-   "location": "Barcelona, Catalonia, Spain",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505014192",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "pricing@Barcelona, Catalonia, Spain"
-   ]
-  },
-  {
-   "id": "4505573021",
-   "title": "Senior Data Analyst (Marketing Analytics) | €65K - €75K",
-   "company": "Joppy",
-   "location": "Greater Barcelona Metropolitan Area",
-   "date": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505573021",
-   "first_seen": "2026-12-28T18:54:52+00:00",
-   "searches": [
-    "pricing@Barcelona, Catalonia, Spain",
-    "monetization@Barcelona, Catalonia, Spain"
-   ]
   },
   {
    "id": "4505032037",
