@@ -1,10 +1,27 @@
 {
- "generated_utc": "2027-01-02T06:41:28+00:00",
+ "generated_utc": "2027-01-02T08:42:29+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=head+of+sales&location=Worldwide&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
- "searches_this_run": {},
- "next_search": 59,
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=GTM+engineer&location=Worldwide&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
+ "searches_this_run": {
+  "VP sales@Worldwide [remote]": 10,
+  "sales director@Worldwide [remote]": 10,
+  "GTM lead@Worldwide [remote]": 10
+ },
+ "next_search": 62,
  "jobs": [
+  {
+   "id": "4506032004",
+   "title": "销售总监--北京",
+   "company": "华美浩联医疗科技(北京)有限公司",
+   "location": "Beijing, Beijing, China",
+   "date": "2027-01-02",
+   "url": "https://www.linkedin.com/jobs/view/4506032004",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
   {
    "id": "4505778958",
    "title": "Head of Sales UK&I",
@@ -475,6 +492,110 @@
    "searches": [
     "sales enablement@Spain"
    ]
+  },
+  {
+   "id": "4506008510",
+   "title": "VP of Sales",
+   "company": "LHH",
+   "location": "Gallatin, TN",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4506008510",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4437233611",
+   "title": "Vice President of Sales",
+   "company": "TERREPOWER (formerly BBB Industries)",
+   "location": "Orlando, FL",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4437233611",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4491360123",
+   "title": "VP Sales -SID",
+   "company": "Justrite Safety Group",
+   "location": "Deerfield, IL",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4491360123",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4504052713",
+   "title": "Sales Director Europe till Kemtrak",
+   "company": "Bravura Sverige",
+   "location": "Stockholm, Stockholm County, Sweden",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4504052713",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4491433881",
+   "title": "Director of Sales | Destin FL Hampton Inn & Suites",
+   "company": "Shaner Hotels",
+   "location": "Destin, FL",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4491433881",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499730542",
+   "title": "Financial Services Industry Manager",
+   "company": "Lenovo",
+   "location": "Farnborough, England, United Kingdom",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4499730542",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4429936966",
+   "title": "Senior Manager Application Marketing – SMPS Business Development",
+   "company": "Infineon Technologies",
+   "location": "Taipei, Taipei City, Taiwan",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4429936966",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4398527428",
+   "title": "Senior Manager Marketing",
+   "company": "Infineon Technologies",
+   "location": "Bengaluru East, Karnataka, India",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4398527428",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4507559518",
@@ -1733,6 +1854,123 @@
    "searches": [
     "sales strategy@Spain"
    ]
+  },
+  {
+   "id": "4506591604",
+   "title": "Vice President of Sales",
+   "company": "LuminX",
+   "location": "San Francisco Bay Area",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4506591604",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4483884176",
+   "title": "Vice President, Sales",
+   "company": "Octave",
+   "location": "Seoul, Seoul, South Korea",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4483884176",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4490462668",
+   "title": "VP of Sales - Distribution",
+   "company": "Woodgrain",
+   "location": "Lawrenceville, GA",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4490462668",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4483885142",
+   "title": "Vice President, Sales",
+   "company": "Octave",
+   "location": "Yokohama, Kanagawa, Japan",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4483885142",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4505729456",
+   "title": "Area Director of Sales- Home2 Suites Owasso/Hilton Garden Inn Tulsa",
+   "company": "Midas Hospitality",
+   "location": "Broken Arrow, OK",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4505729456",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4491402019",
+   "title": "Sales Director - East China",
+   "company": "HARTING Technology Group",
+   "location": "Shanghai, Shanghai, China",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4491402019",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4505718370",
+   "title": "销售总监",
+   "company": "均胜集团有限公司",
+   "location": "Dongguan, Guangdong, China",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4505718370",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4490847505",
+   "title": "Director, Sales",
+   "company": "Saputo Inc.",
+   "location": "Milwaukee, WI",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4490847505",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4500804417",
+   "title": "Market Manager",
+   "company": "Hitachi Energy",
+   "location": "Metro Manila",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4500804417",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4505352597",
@@ -4093,6 +4331,149 @@
    "searches": [
     "sales strategy@Spain"
    ]
+  },
+  {
+   "id": "4491594006",
+   "title": "Vice President Sales, France",
+   "company": "PTC",
+   "location": "Paris, Île-de-France, France",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4491594006",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4506534571",
+   "title": "Vice President of Commercial Sales",
+   "company": "Harvey Hohauser & Associates - Retained Executive Search",
+   "location": "Detroit Metropolitan Area",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4506534571",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "VP sales@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4507010858",
+   "title": "Sales Director",
+   "company": "BitFuFu",
+   "location": "Singapore, Singapore",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4507010858",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4507364276",
+   "title": "Director of Sales",
+   "company": "HVMG - Hospitality Ventures Management Group",
+   "location": "Augusta, GA",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4507364276",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4473669323",
+   "title": "Director of Sales Tunisia",
+   "company": "Iberostar Hotels & Resorts",
+   "location": "Hammamet, Nabeul, Tunisia",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4473669323",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "sales director@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4462105947",
+   "title": "Manager – Regional Product Marketing, EPMA",
+   "company": "Renesas Electronics",
+   "location": "Noida, Uttar Pradesh, India",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4462105947",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4488121670",
+   "title": "Sr Mgr. Product Marketing",
+   "company": "Renesas Electronics",
+   "location": "Taipei, Taipei City, Taiwan",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4488121670",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4490964787",
+   "title": "Technology Industry Manager",
+   "company": "Lenovo",
+   "location": "Morrisville, NC",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4490964787",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4499085382",
+   "title": "Product Marketing Manager Europe",
+   "company": "NXP Semiconductors",
+   "location": "Toulouse, Occitanie, France",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4499085382",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4497963072",
+   "title": "Manager, Enterprise Strategy & GTM, CN",
+   "company": "Airwallex",
+   "location": "Singapore, Singapore",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4497963072",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4490747253",
+   "title": "Senior Go-to-Market Manager:in (d/m/w)",
+   "company": "Haufe",
+   "location": "Freiburg, Baden-Württemberg, Germany",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4490747253",
+   "first_seen": "2027-01-02T08:42:29+00:00",
+   "searches": [
+    "GTM lead@Worldwide [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4489747234",
