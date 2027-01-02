@@ -1,12 +1,11 @@
 {
- "generated_utc": "2027-01-02T10:36:43+00:00",
+ "generated_utc": "2027-01-02T10:45:25+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=sales+director&location=European+Union&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=head+of+GTM&location=European+Union&f_TPR=r259200&start=0&f_WT=2; saved what was collected",
  "searches_this_run": {
-  "GTM engineer@Worldwide [remote]": 10,
-  "head of sales@European Union [remote]": 10
+  "sales director@European Union [remote]": 10
  },
- "next_search": 64,
+ "next_search": 65,
  "jobs": [
   {
    "id": "4506032004",
@@ -553,7 +552,8 @@
    "url": "https://www.linkedin.com/jobs/view/4504052713",
    "first_seen": "2027-01-02T08:42:29+00:00",
    "searches": [
-    "sales director@Worldwide [remote]"
+    "sales director@Worldwide [remote]",
+    "sales director@European Union [remote]"
    ],
    "remote": true
   },
@@ -657,7 +657,8 @@
    "url": "https://www.linkedin.com/jobs/view/4500845489",
    "first_seen": "2027-01-02T10:36:43+00:00",
    "searches": [
-    "head of sales@European Union [remote]"
+    "head of sales@European Union [remote]",
+    "sales director@European Union [remote]"
    ],
    "remote": true
   },
@@ -671,6 +672,32 @@
    "first_seen": "2027-01-02T10:36:43+00:00",
    "searches": [
     "head of sales@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4434990065",
+   "title": "Director of Sales",
+   "company": "Mandarin Oriental",
+   "location": "Rome, Latium, Italy",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4434990065",
+   "first_seen": "2027-01-02T10:45:25+00:00",
+   "searches": [
+    "sales director@European Union [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501500215",
+   "title": "Sales Director Electrical Retail Channel Italy",
+   "company": "Electrolux Group",
+   "location": "Assago, Lombardy, Italy",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4501500215",
+   "first_seen": "2027-01-02T10:45:25+00:00",
+   "searches": [
+    "sales director@European Union [remote]"
    ],
    "remote": true
   },
@@ -1672,8 +1699,10 @@
    "searches": [
     "head of sales@Spain",
     "sales director@Spain",
-    "sales strategy@Spain"
-   ]
+    "sales strategy@Spain",
+    "sales director@European Union [remote]"
+   ],
+   "remote": true
   },
   {
    "id": "4507805050",
@@ -2102,279 +2131,56 @@
    "remote": true
   },
   {
-   "id": "4506294732",
-   "title": "Product Owner",
-   "company": "Jobgether",
-   "location": "Spain",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4506294732",
-   "first_seen": "2026-12-30T10:40:18+00:00",
+   "id": "4466326700",
+   "title": "Sales Director",
+   "company": "Nomilk2day",
+   "location": "Nijmegen, Gelderland, Netherlands",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4466326700",
+   "first_seen": "2027-01-02T10:45:25+00:00",
    "searches": [
-    "product manager@Madrid, Community of Madrid, Spain",
-    "senior product manager@Spain [remote]"
+    "sales director@European Union [remote]"
    ],
-   "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Product Owner based in Spain. We are looking for an experienced Product Owner to drive product strategy and execution within a dynamic B2B SaaS environment. In this role, you will lead the development of solutions that help major retail and restaurant businesses optimize workforce planning, staffing, and employee training. You will translate complex customer needs into clear product priorities and actionable roadmaps. Working closely with Design and Engineering teams, you will ensure that every feature delivers measurable business value. You will also leverage AI and machine learning technologies to support smarter, more efficient workforce management. This is an opportunity to take ownership of a strategic product area, influence key decisions, and make a meaningful impact in an international, fast-growing organization. Accountabilities Product Strategy: Define and communicate a clear product direction for the Strategic Staffing and Training area, identifying the problems to solve, target users, and expected business outcomes. Roadmap Ownership: Build and manage quarterly product roadmaps aligned with the broader product strategy, tracking progress and ensuring delivery against agreed objectives. Prioritization: Maintain a value-driven backlog, balancing immediate customer requests, long-term business needs, and strategic product priorities. Product Development: Collaborate closely with Design and Engineering teams to define, develop, and deliver solutions that address real business challenges. Customer Understanding: Maintain regular contact with customers to identify their needs, understand operational challenges, and uncover new product opportunities. Decision-Making: Exercise autonomy over product decisions within your area of responsibility, escalating only complex or strategically significant matters when necessary. Product Value: Ensure that solutions deliver tangible value throughout the entire product lifecycle, from initial discovery and definition to final delivery. Requirements At least 5 years of experience as a Product Owner or Product Manager in a B2B SaaS environment, with ownership of a complete product area, including strategy and backlog management. Previous experience working in a startup or scale-up environment. Strong decision-making and prioritization skills, with the ability to make difficult trade-offs and communicate decisions effectively. Proven experience building new product modules or features from scratch and validating them with real customers. Ability to understand complex business logic and products involving algorithms and optimization, without necessarily having an engineering background. Experience working closely with Design and Engineering teams throughout the product development lifecycle. Regular use of AI-powered tools in product management activities, including prototyping, analysis, and product specification. Professional proficiency in both Spanish and English. Strong communication, collaboration, and stakeholder management skills. Nice To Have Experience in workforce management, workforce planning, HR technology, employee training management, retail, or restaurant industries. Previous experience working with multinational enterprise customers. Hands-on experience creating prototypes independently using AI-powered tools. Benefits Opportunity to play a key role in an international SaaS company experiencing significant growth. Work with a diverse, global, and collaborative team. High level of autonomy and the opportunity to influence product strategy and drive meaningful change. Comprehensive health insurance coverage. Access to OpenUp, a platform supporting emotional well-being. Cobee flexible compensation benefits, including meal and transportation allowances. Language classes to support professional and personal development. Flexible working arrangement",
-   "criteria": {},
    "remote": true
   },
   {
-   "id": "4506519148",
-   "title": "Product Owner especializado/a en IA de Google Cloud",
-   "company": "Devoteam",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4506519148",
-   "first_seen": "2026-12-30T10:40:18+00:00",
+   "id": "4507580719",
+   "title": "Direttore commerciale",
+   "company": "Fixup",
+   "location": "Greater Brescia Metropolitan Area",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507580719",
+   "first_seen": "2027-01-02T10:45:25+00:00",
    "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
+    "sales director@European Union [remote]"
    ],
-   "description": "Devoteam es una consultora europea líder especializada en estrategia digital, plataformas tecnológicas, ciberseguridad y transformación empresarial a través de la tecnología. La tecnología forma parte de nuestro ADN, y creemos que actúa como catalizador de un cambio positivo, al tiempo que mantenemos un equilibrio que nos permite ofrecer a nuestra cartera de clientes herramientas tecnológicas de primer nivel, pero siempre con el trato personalizado y la profesionalidad de un equipo que les acompaña en cada paso del camino. Desde hace más de 30 años, Devoteam se ha comprometido a poner la tecnología al servicio de las personas. Contamos con más de 11 000 empleados en todo el grupo, repartidos por 25 países de Europa, Oriente Medio y África. Descripción del empleo Buscamos un/a Product Owner especializado/a en Inteligencia Artificial de Google Cloud Platform (GCP) para liderar la definición, estrategia y evolución de nuestras soluciones para clientes. Serás el puente entre las necesidades de negocio, nuestro equipo técnico y el área de Google Serv General. Responsable de maximizar el valor del producto entregado por el equipo de desarrollo. Actúa como el puente entre los clientes, las partes interesadas (stakeholders) y el equipo técnico. 🎯 Funciones: Posición transversal en multiproyecto. Visión y Roadmap de Producto: Definir la estrategia para soluciones de IA/ML generativa y predictiva utilizando la suite de GCP (Vertex AI, BigQuery, Gemini Enterprise, etc.). Gestión del Backlog: Crear, priorizar y mantener, asegurando que las historias de usuario (User Stories) que reflejen las necesidades reales de negocio y los criterios de aceptación técnicos. Maximizador de Valor: Colaborar directamente con los stakeholders clave para traducir problemas de negocio en casos de uso viables de IA. Sinergia con Delivery: Trabajar codo a codo con el equipo de Project Managers para garantizar que la visión de producto se alinee con la ejecución y los tiempos de entrega. Evaluación de Impacto: Definir y monitorear KPIs de producto, precisando el ROI y el impacto real de los modelos implementados en producción. 📌 Requisitos: Experiencia: Senior como Product Owner en proyectos de IA Conocimiento GCP: Dominio del ecosistema de datos e IA en Google Cloud Platform (Vertex AI, BigQuery ML, AutoML y MLOps básico). Fundamentos de IA/ML: Entendimiento conceptual de arquitecturas LLM, RAG, Machine Learning tradicional y ciclo de vida de los datos. Metodologías Ágiles: Dominio comprobado de frameworks Agile (Scrum, Kanban). Comunicación: Traducir requisitos de negocio complejos a lenguaje técnico. Valorable: Certificaciones: Titulaciones oficiales de GCP (Professional Data Engineer, Professional Cloud Architect) o de PO (CSPO, PSPO). Entorno: Experiencia previa en consultoría IT. Información adicional ⭐ Condiciones: Atractiva banda salarial (fijo + variable) Modelo de trabajo: teletrabajo Beneficios sociales (Clases de inglés, servicio de fisioterapia y portal de descuentos) Amplio catálogo de retribución flexible Plan de Carrera + acceso a formación continua",
-   "criteria": {}
-  },
-  {
-   "id": "4496339719",
-   "title": "Especialista Data & AI Product Owner en Áreas Corporativas",
-   "company": "Iberia",
-   "location": "Greater Madrid Metropolitan Area",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4496339719",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4505344978",
-   "title": "Product Owner",
-   "company": "Lognext",
-   "location": "Spain",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4505344978",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ],
-   "description": "En Lognext llevamos 20 años acompañando a empresas como Verisure, BNP Paribas o AXA a resolver retos tecnológicos complejos, con talento experto de alto rendimiento, que convierte la tecnología en resultados de negocio. Buscamos un Product Owner con experiencia en gestión de productos digitales, metodologías ágiles e inteligencia artificial aplicada al desarrollo de software para incorporarse a nuestro equipo en una multinacional líder en el sector de la seguridad. Buscamos un perfil con mentalidad de producto, orientación a negocio y capacidad para actuar como nexo entre los equipos de tecnología y las diferentes áreas de negocio, impulsando la evolución de soluciones digitales. 🔍 ¿Qué buscamos? • Grado en Ingeniería Informática, Administración y Dirección de Empresas, Product Management o disciplina equivalente. • Al menos 5 años de experiencia profesional en entornos IT, productos digitales, análisis de negocio o gestión de producto. • Experiencia demostrable como Product Owner, Business Analyst o posiciones similares dentro de equipos ágiles de desarrollo de software. • Experiencia en gestión y priorización del Product Backlog, definición de requisitos, historias de usuario y criterios de aceptación. • Conocimiento del ciclo de vida del desarrollo de software (SDLC), metodologías ágiles, gestión de releases y aseguramiento de la calidad. • Experiencia en gestión de stakeholders, dependencias y prioridades entre equipos de negocio y tecnología. • Conocimiento práctico de herramientas de inteligencia artificial generativa, automatización o agentes de IA aplicados a la gestión de producto y al desarrollo de software. • Se valorará contar con background técnico y conocimientos de arquitectura de software, APIs, integraciones y flujos de datos. • Se valorará experiencia en proyectos relacionados con Sales, Marketing, CRM o plataformas comerciales. • Se valorará el conocimiento de herramientas como GitHub Copilot, flujos de trabajo con agentes de IA y automatización de pruebas o documentación. • Capacidad de comunicación, negociación, organización, autonomía y orientación a la mejora continua. • Nivel de inglés mínimo B2 para trabajar en un entorno internacional. 🛠️ ¿Cuáles serán tus principales funciones y responsabilidades? • Gestionar, mantener y priorizar el Product Backlog, garantizando su alineación con los objetivos de negocio, las necesidades de los diferentes países y la capacidad de desarrollo de los equipos. • Traducir las necesidades de negocio en historias de usuario, criterios de aceptación y objetivos de producto medibles. • Colaborar estrechamente con los equipos de Scrum, Engineering, QA, SRE, Architecture, UX y Business durante todo el ciclo de desarrollo del producto. • Impulsar la incorporación de agentes de inteligencia artificial y herramientas de IA en el ciclo de vida del desarrollo de software, identificando oportunidades para mejorar la productividad, calidad y eficiencia de los equipos. • Participar en la definición del roadmap de producto, la planificación de releases y la gestión de prioridades, riesgos y dependencias. • Coordinar las necesidades de los diferentes mercados y stakeholders internacionales en Europa y Latinoamérica. • Promover la mejora continua, la excelencia operativa y una cultura de producto orientada a generar valor para el negocio y el cliente final. 🏆 ¿Qué ofrecemos? • 💰 Rango salarial: 50.000 € – 55.000 € brutos anuales. • 🏠 Modalidad de trabajo 100% en remoto. • 💼 Retribución flexible. • 📚 Bolsa de formación técnica, certificaciones e idiomas. • 📄 Convenio de aplicación: Convenio colectivo estatal de empresas de consultoría, tecnologías de la información y estudios de mercado y de la opinión pública. Únete a un equipo de Nexters que impulsa la evolución de productos digitales, integrando inteligencia artificial y tecnologías innovadoras en proyectos internacionales con impacto directo en el negocio. En Lognext apostamos por la igualdad entre mujeres y hombres y prueba de ello t",
-   "criteria": {}
-  },
-  {
-   "id": "4505353520",
-   "title": "Senior Director - Performance Marketing (Remote)",
-   "company": "Puffy",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4505353520",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "head of growth@Madrid, Community of Madrid, Spain"
-   ],
-   "description": "Ready to own Puffy’s $1M+ monthly ad budget and use AI to decide which campaigns to launch and where to spend more to grow sales profitably? Total annual cash compensation: Up to USD $240,000 + comprehensive benefits Base salary up to USD $200,000/year + monthly performance bonus of up to 20% of base Location: Remote (Global) Potential career path: Senior Director – Performance Marketing → VP of Performance Marketing → Chief Marketing Officer. Career progression that takes 4-5 years elsewhere can happen in 1-2 years here for high performers. The Opportunity: Puffy is a technology-driven e-commerce business with over $1 billion in lifetime sales, powered by analytics, data and artificial intelligence.Our teams bring together software development, quality assurance, machine learning and AI, marketing, design, conversion rate optimisation, talent augmentation, HR, operations, legal, finance and customer success. Reporting directly to the CEO, you’ll lead paid media across Google and Meta, owning capital allocation, measurement, creative testing and the performance marketing team. You’ll use AI to support analysis and challenge spending decisions, applying your commercial judgment to decide where to scale, hold or pull back. You’ll build the decision systems that help the team act consistently and remain accountable for growing sales while protecting contribution margin. The Problems You'll Own: Primary: Decide what to launch and where the budget goes: A multi-million-dollar monthly budget runs across Google and Meta, and every standard campaign type is already live and optimized: brand and non-brand search, PMax, Meta prospecting and retargeting, Shopping and feed. Growth now has to come from what isn't running: new campaign structures, new creative, a different mix of spend. Secondary: Build the system that runs the scaling decisions: Design and document the rules that govern spend, when to pause, when to increase budget, when to pull back, and the measurement each decision depends on. The system should run the scaling without day-to-day executive oversight. What You'll Own: Capital allocation: Allocate multi-million-dollar monthly budgets across Google and Meta based on what the next dollar earns, not average platform-reported return on ad spend (ROAS). Bring a weekly recommendation to the CEO showing where to move spend, the expected return and the risks. Measurement and profitability: Own one view of paid media performance. Reconcile platform attribution with actual orders and revenue, track the marketing efficiency ratio (MER), and use incrementality tests to see which sales ads actually caused. Measure contribution margin after product returns and financing costs. Bidding and budget rules: Build and document rules for bidding, budget limits, and when to pause, hold, scale or pull back. Specify how much evidence each decision needs and when to escalate. Make the playbook usable by any team member before automating repeatable steps. Creative testing: Build a pipeline of concepts and briefs. Label tests so the team can distinguish a new idea from a variation, and analyze what gets viewers to stop and what keeps them watching. Apply those findings to the next round of ads, including user-generated content (UGC) and creator-authorized ads (whitelisting). Retail promotions: Plan when to concentrate spend around the retail calendar, how to present financing offers, and which messages shoppers should see from first impression through checkout. Test whether a promotion adds profitable sales. New campaigns and channels: Launch new structures and creative on Google and Meta. Identify paid channels beyond them, rank each opportunity by its investment case, and design pilots with a budget, a success measure and a clear decision to stop or scale. Team leadership: Set priorities, coach and assess senior direct reports and specialists, and develop the skills the function needs. Work with Analytics on measurement and the creative team on br",
-   "criteria": {}
-  },
-  {
-   "id": "4487905741",
-   "title": "Growth Marketing Manager",
-   "company": "Smartness",
-   "location": "Spain",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4487905741",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "head of growth@Madrid, Community of Madrid, Spain",
-    "growth lead@Spain"
-   ],
-   "description": "About The Company At Smartness , we are building the future of hospitality tech. Our SaaS helps lodging providers boost revenues by 30%+ and get more direct bookings. We are the fastest-growing B2B SaaS in the industry, trusted by 4,000+ clients across 40+ countries , with billions of euros in bookings processed. Backed by top international investors and named one of Italy's Top 10 LinkedIn Startups, we are on a mission to scale globally. Want to grow with us? Let's go! About The Role We're looking for a Growth Marketing Manager to take ownership of our paid acquisition strategy, drive measurable business growth, and help Smartness scale across international markets. You'll join a lean, high-performing Marketing team of five people , where everyone takes ownership, moves fast, and contributes beyond their specific area of expertise. This isn't a role for someone who simply manages advertising campaigns. We're looking for someone who combines deep performance marketing expertise with a hands-on, entrepreneurial mindset, strong analytical skills, and a genuine passion for AI and experimentation. You'll manage a significant advertising budget of approximately €250,000 per month , with the goal of generating at least €400,000 in monthly ARR through paid acquisition . Your Main Responsibilities Will Include Performance marketing strategy: define and execute paid acquisition strategies aligned with Smartness' business objectives, focusing on lead generation, customer acquisition, and revenue growth across multiple markets. Paid campaign management & optimization: take full ownership of campaigns across Google Ads, Meta Ads, and other relevant platforms, continuously optimizing performance, conversion rates, and acquisition costs. Budget ownership & ROI optimization: manage significant monthly advertising investments, making data-driven decisions to maximize efficiency, profitability, and return on investment. Creative strategy & production: own the entire creative production process, from identifying and coordinating external creators and partners in Italy and the DACH region to collaborating with internal stakeholders and ensuring high-quality, on-time delivery. Continuous creative testing: drive a fast-paced creative experimentation process, ensuring weekly content refreshes to prevent audience fatigue, test new approaches, and continuously improve campaign performance. Analytics, tracking & reporting: monitor key performance indicators, analyze campaign data, and turn insights into concrete actions. You'll use tools such as Google Analytics, Google Tag Manager, and HubSpot to evaluate performance and identify opportunities for improvement. New acquisition channels & experimentation: proactively identify, propose, and test new acquisition strategies, channels, and approaches to accelerate growth. AI-powered initiatives & special projects: leverage AI tools, automation, and vibe coding to build solutions, improve processes, and take ownership of projects beyond traditional performance marketing, from identifying opportunities to execution and measurement. Cross-functional collaboration: work closely with Marketing, Sales, Customer Experience, and other teams to improve lead quality, conversion rates, customer acquisition, and overall business performance. What are we looking for? Strong performance marketing experience: you have at least 7 years of relevant experience in performance marketing, with a proven track record of managing and scaling paid acquisition campaigns. Experience managing significant budgets: you've already managed advertising budgets of approximately €250,000 per month for a single client or business, and you know how to allocate resources effectively to maximize results. Deep expertise in paid advertising: you have advanced, hands-on knowledge of Google Ads, Meta Ads, and other relevant acquisition platforms, and you know how to continuously improve campaign performance. Data-driven thinking: you're highly anal",
-   "criteria": {}
-  },
-  {
-   "id": "4506510699",
-   "title": "Director de pricing – distribución B2B. Material eléctrico",
-   "company": "W Hunt España",
-   "location": "Leganés, Community of Madrid, Spain",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4506510699",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "pricing@Madrid, Community of Madrid, Spain",
-    "pricing@Spain [remote]",
-    "head of monetization@Spain [remote]"
-   ],
-   "description": "Desde W Executive – Sales & Marketing buscamos un Director de Pricing para incorporarse a una multinacional líder mundial en distribución B2B de material eléctrico, soluciones y servicios relacionados. Buscamos un profesional que quiera dar un salto a una posición estratégica de primer nivel y asumir un reto apasionante: liderar la evolución del modelo de Pricing de una gran compañía, impulsando la transformación hacia una gestión omnicanal, más automatizada y orientada a maximizar la rentabilidad del negocio. Con más de 2 millones de referencias, más de 100 familias de productos y más de 1.500 fabricantes, la compañía ofrece un entorno de gran complejidad y un proyecto con un importante recorrido de transformación. ¿Cuál será tu misión? Liderar la estrategia de Pricing en España, trabajando directamente con la Vicepresidencia de Sales & Marketing y convirtiendo los datos y el conocimiento del mercado en decisiones que impulsen las ventas, optimicen los márgenes y mejoren la competitividad. Tus principales responsabilidades: Definir e impulsar la estrategia de Pricing, alineada con los objetivos de negocio. Liderar la evolución del modelo de precios omnicanal: online, puntos de venta y canal comercial. Impulsar la automatización y digitalización de los procesos y herramientas de Pricing, presentando y defendiendo propuestas de transformación ante la alta dirección. Optimizar precios, descuentos y márgenes comerciales. Liderar y desarrollar un equipo de tres profesionales. Trabajar estrechamente con las áreas de Ventas, Marketing, Compras y Finanzas. Participar activamente en comités internacionales de Pricing, presentando planes, propuestas y resultados ante interlocutores C-Level. ¿Qué buscamos? (H/M/D) Formación superior en Ingeniería, Matemáticas, Finanzas o disciplinas afines, con especialización en negocio. Experiencia en Pricing, preferiblemente en entornos B2B industriales, distribución o sectores con modelos de negocio complejos. Idealmente, entre 6 y 12 años. Experiencia liderando equipos y proyectos de transformación. Sólida visión comercial, capacidad analítica y orientación a resultados. Capacidad de influencia, comunicación e interlocución con diferentes niveles de la organización, especialmente alta dirección. Inglés fluido. Se valorará experiencia con SAP y herramientas especializadas de Pricing como Pricefx o Vendavo. ¿Qué ofrece el proyecto? Una oportunidad para asumir una posición estratégica de primer nivel, trabajando directamente con la Vicepresidencia de Sales & Marketing, liderando un equipo de tres profesionales y participando en comités internacionales de Pricing, con interlocución directa con la alta dirección. Un proyecto de transformación con gran visibilidad, responsabilidad y capacidad de impacto en el negocio. 📍 Ubicación: Leganés (Madrid).",
-   "criteria": {},
    "remote": true
   },
   {
-   "id": "4483716241",
-   "title": "Head of Global Engineering Steriles Operations",
-   "company": "Viatris",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4483716241",
-   "first_seen": "2026-12-30T10:40:18+00:00",
+   "id": "4500490416",
+   "title": "Sales Director, Commercial Equipment EU",
+   "company": "Sensata Technologies",
+   "location": "Hengelo, Overijssel, Netherlands",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4500490416",
+   "first_seen": "2027-01-02T10:45:25+00:00",
    "searches": [
-    "head of operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4483712501",
-   "title": "Head of Global Engineering Steriles Operations",
-   "company": "Viatris",
-   "location": "Greater Madrid Metropolitan Area",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4483712501",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "head of operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4505355510",
-   "title": "Global Data Lead",
-   "company": "Exolum",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4505355510",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "chief of staff@Madrid, Community of Madrid, Spain",
-    "chief of staff@Spain"
-   ]
-  },
-  {
-   "id": "4506505856",
-   "title": "Head of Product",
-   "company": "Promaynov Advisory Services Pvt. Ltd",
-   "location": "Delhi, India",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4506505856",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "head of product@Worldwide [remote]",
-    "chief product officer@Worldwide [remote]"
+    "sales director@European Union [remote]"
    ],
-   "remote": true,
-   "description": "Product Head Own the product vision, strategy and roadmap for a large-scale, technology-driven digital commerce ecosystem. Location: New Delhi, South Delhi | Experience: 18+ Years | Employment: Full-time | Work Mode: Work from Office About the Organisation The organisation is focused on building and operating a technology-driven digital commerce platform that enables seamless customer experiences, ecosystem-wide collaboration and innovation. The platform aims to: Provide a high-quality customer interface for digital commerce. Serve as a reference application for other ecosystem participants. Enable rapid testing and adoption of new customer propositions and platform capabilities. Develop sustainable business models and scalable platform solutions. Drive customer demand and accelerate digital commerce adoption. Act as a technology and operating partner for high-traffic applications. Build innovative applications and solutions that can be leveraged across the wider ecosystem. The Role We are seeking a visionary Product Manager with a proven track record of building and scaling large, complex technology ecosystems. You will own and drive the organisation's product vision, strategy and execution roadmap, shaping its contribution to India's digital commerce ecosystem. This includes defining priorities across categories and building scalable platform capabilities that enable ecosystem-wide growth. This is a senior leadership role with exposure to executive leadership, industry partners, ecosystem participants and regulatory stakeholders. What You'll Own Own the organisation's product vision, strategy and execution roadmap, ensuring alignment with its business mandate and strategic objectives. Lead the evolution of product capabilities, platform specifications, APIs and architecture, partnering with Technology, Engineering, Architecture, Policy, Business and Operations leadership. Drive ecosystem growth by building strategic partnerships with enterprises, industry bodies, technology providers, government bodies and regulatory stakeholders. Identify emerging market, technology and policy trends to shape product investments and maintain a competitive edge in digital commerce innovation. Build and lead a world-class product organisation by developing product leadership talent, establishing operating models and fostering a culture of customer obsession and experimentation. Serve as a key strategic advisor to the leadership team on product strategy, ecosystem evolution, technology trends and the competitive landscape. What Success Looks Like You become the owner of the organisation's product vision and execution — someone who can align category-level priorities to a coherent platform strategy, contribute to ecosystem growth and build a product organisation that delivers with execution excellence. What We're Looking For 18+ years of experience in Product Management, Platform Strategy, Digital Commerce, Marketplace or Technology Leadership roles. A proven track record of building and scaling large, complex technology ecosystems, with enterprise-scale product strategies and high-performing product organisations. Deep expertise in digital platforms, open networks, ecosystem-led growth, product strategy, interoperability, APIs and technology-driven transformation. Experience working with executive leadership, industry partners, ecosystem participants and regulatory stakeholders to drive adoption and network effects. The ability to define long-term vision, influence across complex stakeholder environments and build world-class product teams. A Strong Plus Experience across Logistics & Supply Chain | Travel & Tourism | Financial Services / FinTech | Retail | Digital Commerce.",
-   "criteria": {}
+   "remote": true
   },
   {
-   "id": "4505337065",
-   "title": "Head of Product, AI Cloud",
-   "company": "Bitdeer (NASDAQ: BTDR)",
-   "location": "San Jose, CA",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4505337065",
-   "first_seen": "2026-12-30T10:40:18+00:00",
+   "id": "4507594284",
+   "title": "DIRETTORE VENDITE NAZIONALE GDO",
+   "company": "LHH",
+   "location": "Milan, Lombardy, Italy",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507594284",
+   "first_seen": "2027-01-02T10:45:25+00:00",
    "searches": [
-    "head of product@Worldwide [remote]"
+    "sales director@European Union [remote]"
    ],
-   "remote": true,
-   "description": "About Bitdeer Technologies Group Bitdeer is a world-leading technology company for AI and Bitcoin mining infrastructure. Bitdeer is committed to providing comprehensive Bitcoin mining solutions for its customers and building AI computational infrastructure to support the AI revolution. Bitdeer handles complex processes involved in computing such as equipment procurement, transport logistics, data center design and construction, equipment management, and daily operations. Bitdeer also offers advanced cloud capabilities to customers with high demand for artificial intelligence. Headquartered in Singapore, Bitdeer has deployed data centers across multiple countries, including the United States, Norway, Bhutan, and Ethiopia. To learn more, visit https://ir.bitdeer.com/ Position Overview We are seeking a Head of Product, AI Cloud to lead the product strategy, portfolio, commercialization, and team development for our AI cloud infrastructure platform. Centered on GPU cloud computing, this role will oversee the development of our cloud infrastructure, AI training and inference platforms, and related product capabilities. This leader will be responsible for transforming the company’s global data center and GPU resources into a unified, standardized, and scalable AI cloud platform. The ideal candidate brings experience from a leading public cloud provider, GPU cloud platform, or specialized AI infrastructure (\"neocloud\") company. This individual should combine a strong understanding of cloud and AI infrastructure with the ability to develop product strategy, identify market opportunities, lead product teams, and drive execution across functions. Key Responsibilities Define the overall product strategy, product architecture, and long-term roadmap for the company’s AI cloud platform, including market positioning, core product offerings, and investment priorities. Lead the product portfolio across GPU compute, bare metal, containers, networking, storage, resource management, and shared cloud platform capabilities. Define the product direction for AI training, inference, model deployment, and serverless inference, continuously improving the experience for developers and enterprise customers. Own product packaging, business models, pricing, metering, and SLA design, with accountability for product revenue, gross margin, resource utilization, and customer adoption. Develop a deep understanding of the needs of AI companies, developers, and large enterprises, and translate customer requirements into standardized and repeatable platform capabilities. Partner closely with engineering, infrastructure, operations, sales, and solutions teams to drive the full product lifecycle from strategy and development through launch, adoption, and ongoing optimization. Build and lead the AI cloud product organization, establishing effective processes for product decision-making, roadmap planning, requirements management, releases, and product operations. Monitor global trends in AI infrastructure, GPU technology, and cloud computing, and represent the company in strategic customer and ecosystem partner engagements. Qualifications 10+ years of experience in cloud computing, infrastructure, or enterprise technology products, including experience leading products or product teams. Product experience with a major public cloud, GPU cloud, AI infrastructure platform, or neocloud provider. Demonstrated ownership of a major cloud product line, or leadership experience in building, significantly expanding, or commercially scaling a cloud platform. Strong understanding of GPU computing, cloud infrastructure, resource scheduling, networking, storage, containers, metering, and billing. Familiarity with the major product and infrastructure requirements for large-model training, inference, model serving, and AI workloads. Strong product strategy, market judgment, and prioritization skills, with the ability to balance customer needs, technical complexity, investment requirem",
-   "criteria": {}
-  },
-  {
-   "id": "4490154586",
-   "title": "Lead Principal Product Manager, Oracle Key Vault and Key Management",
-   "company": "Oracle",
-   "location": "Redwood City, CA",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4490154586",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "product lead@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Job Description Enterprises need to keep encryption keys available, controlled, and auditable as databases move across data centers and clouds. Oracle Key Vault centralizes key management for Oracle Database Transparent Data Encryption (TDE) and supports the management of wallets, certificates, and other enterprise secrets. This role will lead the product direction for Oracle Key Vault and its next generation. You will work with customers and engineering on the key lifecycle: onboarding databases, assigning access, rotating keys, maintaining availability, recovering from failure, and understanding which keys protect which systems. The goal is to make key management easier to operate at scale while meeting the control and audit needs of security teams. Responsibilities What you will own Set the Oracle Key Vault and OKV nextgen roadmap around customer key management and TDE workflows, including migration from local wallets, rotation, high availability, and fleet operations. Validate requirements and designs with customers across on-premises, cloud, and hybrid deployments; turn adoption blockers into product changes. Partner with engineering, field teams, and product marketing to articulate the product direction and bring the right capabilities to market. What You Bring A bachelor’s degree in computer science, engineering, information systems, or a related technical field, or equivalent practical experience. 12+ years of relevant professional experience in technical product management, database platforms, data security, identity, or enterprise infrastructure, including demonstrated ownership of product strategy, delivery, and adoption. Experience leading technical products in key management, database security, or cryptography platforms, with evidence of customer validation and delivery. Working understanding of encryption keys, access controls, rotation, availability, and audit. Ability to make technical tradeoffs with engineering and explain operational value to customers and senior stakeholders. Experience with TDE, HSMs, KMIP, secrets management, and multicloud deployment is helpful. The role is focused on key management; adjacent opportunities may grow from that work. Qualifications Disclaimer: Certain U.S. based or U.S. customer or client-facing roles may be required to comply with applicable requirements, such as immunization/occupational health mandates, and/or drug testing requirements. Range and benefit information provided in this posting are specific to the stated locations only US: Hiring Range in USD from: $119,200 - $264,100 per year. May be eligible for bonus, equity, and compensation deferral. Oracle maintains broad salary ranges for its roles in order to account for variations in knowledge, skills, experience, market conditions and locations, as well as reflect Oracle's differing products, industries and lines of business. Candidates are typically placed into the range based on the preceding factors as well as internal peer equity. Oracle US offers a comprehensive benefits package which includes the following: Medical, dental, and vision insurance, including expert medical opinion Short term disability and long term disability Life insurance and AD&D Supplemental life insurance (Employee/Spouse/Child) Health care and dependent care Flexible Spending Accounts Pre-tax commuter and parking benefits 401(k) Savings and Investment Plan with company match Paid time off: Flexible Vacation is provided to all eligible employees assigned to a salaried (non-overtime eligible) position. Accrued Vacation is provided to all other employees eligible for vacation benefits. For employees working at least 35 hours per week, the vacation accrual rate is 13 days annually for the first three years of employment and 18 days annually for subsequent years of employment. Vacation accrual is prorated for employees working between 20 and 34 hours per week. Employees working fewer than 20 hours per week are not eligible for vacation. 11 paid",
-   "criteria": {}
-  },
-  {
-   "id": "4499884211",
-   "title": "Lead Product Manager, Healthcare",
-   "company": "CLEAR",
-   "location": "New York, NY",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4499884211",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "product lead@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "CLEAR is building THE secure identity company of the future. Our mission is to make experiences safer and easier—physically and digitally. With more than 43 million Members and a growing network of partners across the world, CLEAR's secure identity platform is transforming the way people live, work, and travel. Whether it’s at the airport, stadium, or throughout your everyday life, CLEAR unlocks the magic of frictionless experiences. CLEAR1’s healthcare product portfolio helps health systems verify identity and secure access for patients, healthcare employees, and clinicians. Built on our trusted identity platform, we help patients verify their identity and access care, health systems verify employees during onboarding and when they need to regain access, and clinicians authenticate for workflows like electronic prescribing of controlled substances (EPCS). We work with electronic health record (EHR) partners such as Epic and Oracle Health to bring CLEAR into patient and clinician workflows. As a Lead PM, you will lead the strategy and execution of CLEAR1’s healthcare portfolio, balancing investments across patient identity, workforce identity for clinical and non-clinical staff, and clinician authentication. What you’ll do: Own the product strategy and roadmap for patient identity and access, healthcare workforce identity, and clinician authentication Translate complex healthcare customer, clinical, technical, security, and regulatory needs into clear product direction, prioritization, and compelling business cases Partner with Design and Engineering to build intuitive, reliable products that fit into how patients access care, staff onboard and regain access, and clinicians work Work with health systems, EHR partners, and cross-functional teams to validate needs with patients, workforce IT and security teams, and clinical leaders, and drive adoption Shape company-level strategy by defining where CLEAR can solve shared identity needs across healthcare and where workflows require distinct solutions How you’ll measure success: Adoption and sustained use across patient, workforce, and clinician products Product delivery directly drives expansion in revenue for the healthcare business within CLEAR1 Delivery of roadmap milestones on time and with high quality Measurable improvements for patients and health systems, such as faster appointment check-in, easier access to care teams, and fewer manual identity checks and access-related support requests. What you’re great at: 7+ years of experience in product management, ideally in healthcare, regulated, or operationally complex environments Proven ability to deliver high-quality, scalable products that drive measurable business and customer impact Understanding of health system operations and the ability to navigate patient access, workforce identity and access management, and clinical workflows within EHR ecosystems Translating complex customer, technical, and regulatory requirements into clear, actionable product strategies Influencing and aligning cross-functional stakeholders, including senior executives, customers, partners, and technical teams Balancing strategic thinking with deep execution and attention to detail Communicating complex technical concepts clearly to diverse audiences Operating effectively in ambiguous, fast-paced environments with a strong sense of ownership Passion for building customer-centric products and improving the experience for patients, healthcare staff, and clinicians How You'll be Rewarded: At CLEAR, we help YOU move forward - because when you’re at your best, we’re at our best. You’ll work with talented team members motivated by our mission of making experiences safer and easier. Our offices are bright and energetic with an open concept and plenty of conference rooms and casual co-working spaces. We also offer catered lunches every day and have fully stocked kitchens. Outside of the office, we invest in your well-being and learning & development with s",
-   "criteria": {}
-  },
-  {
-   "id": "4505342427",
-   "title": "Lead Product Manager Colleague Platforms - Barclaycard Payments, BPL",
-   "company": "Barclays",
-   "location": "Northampton, England, United Kingdom",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4505342427",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "product lead@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Purpose of the role To manage a specific product or portfolio and set the strategic direction. Provide support to the bank's senior management team, and to manage product development risk across the organisation. Accountabilities Development of strategic direction for a specific product or portfolio, including the implementation of up to date methodologies and processes. Management of a specific product or portfolio, including oversight of colleagues and their performance, implementation of departmental goals and objectives, oversight of department efficiency and effectiveness. . Relationship management of specific product or portfolio stakeholders, including identifying relevant stakeholders, and maintenance of the quality of external third party services. Development and implementation of policies and procedures for the specific product or portfolio. Management of specific product or portfolio risk, including identification of potential risks, development of strategies to mitigate those risks, and maintenance of alignment between the bank’s specific product or portfolio and compliance functions. . Monitoring the financial performance of the specific product or portfolio, including revenue, profitability, and cost control. Conducting thorough market research to understand market trends, competitive landscape, and regulatory changes to identify market opportunities. Vice President Expectations To contribute or set strategy, drive requirements and make recommendations for change. Plan resources, budgets, and policies; manage and maintain policies/ processes; deliver continuous improvements and escalate breaches of policies/procedures.. If managing a team, they define jobs and responsibilities, planning for the department’s future needs and operations, counselling employees on performance and contributing to employee pay decisions/changes. They may also lead a number of specialists to influence the operations of a department, in alignment with strategic as well as tactical priorities, while balancing short and long term goals and ensuring that budgets and schedules meet corporate requirements.. If the position has leadership responsibilities, People Leaders are expected to demonstrate a clear set of leadership behaviours to create an environment for colleagues to thrive and deliver to a consistently excellent standard. The four LEAD behaviours are: L – Listen and be authentic, E – Energise and inspire, A – Align across the enterprise, D – Develop others.. OR for an individual contributor, they will be a subject matter expert within own discipline and will guide technical direction. They will lead collaborative, multi-year assignments and guide team members through structured assignments, identify the need for the inclusion of other areas of specialisation to complete assignments. They will train, guide and coach less experienced specialists and provide information affecting long term profits, organisational risks and strategic decisions.. Advise key stakeholders, including functional leadership teams and senior management on functional and cross functional areas of impact and alignment. Manage and mitigate risks through assessment, in support of the control and governance agenda. Demonstrate leadership and accountability for managing risk and strengthening controls in relation to the work your team does. Demonstrate comprehensive understanding of the organisation functions to contribute to achieving the goals of the business. Collaborate with other areas of work, for business aligned support areas to keep up to speed with business activity and the business strategies. Create solutions based on sophisticated analytical thought comparing and selecting complex alternatives. In-depth analysis with interpretative thinking will be required to define problems and develop innovative solutions. Adopt and include the outcomes of extensive research in problem solving processes. Seek out, build and maintain trusting relationships and partne",
-   "criteria": {}
-  },
-  {
-   "id": "4507359162",
-   "title": "Senior Product Manager Digital Assets",
-   "company": "IPID",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4507359162",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "senior product manager@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "Who We Are At IPID, we're building trust in global payments. Our account verification solutions help financial institutions, payment service providers, and enterprises verify account ownership before payments are sent, reducing fraud, improving compliance, and helping money reach the right recipient with confidence. Founded by industry veterans from organisations including SWIFT and Thomson Reuters, IPID combines deep payments expertise with modern technology to help make global payments safer, simpler, and more reliable. As we continue to grow, we're looking for talented people who enjoy solving meaningful problems and want to make a visible impact in a fast-moving global fintech. The Opportunity Stablecoins are becoming part of mainstream payment infrastructure, and businesses need to know who and what they are paying before money moves. As Senior Product Manager, Digital Assets, you will build the verification layer that answers that question, so payments reach the right recipient with confidence. You will own this new vertical end-to-end: talking to banks, fintechs, exchanges and wallets, shaping the strategy and business case, then taking it through MVP, launch, first customers and scale. You will work side by side with Engineering, Sales and external partners, and your decisions will shape how IPID shows up in stablecoin payments globally. If you want to help build trust in global payments and turn an open problem into a product and a business, we'd like to hear from you. What You'll Be Doing Build and own a new digital assets vertical, focused mainly on stablecoins, by defining its vision, target segments, business case and go-to-market approach, and by building our capability to verify identity in the digital assets space. Talk directly with customers including banks, fintechs, exchanges, wallets, remittance companies and other digital-asset businesses to understand their problems. Turn those problems into simple products and APIs that customers can integrate and use. Explore how identity, wallet ownership, blockchain intelligence, fraud, sanctions and other signals can come together into a simple decision before a payment is made. Define MVPs and make pragmatic decisions about what we build ourselves and where we partner. Work closely with Engineering to build, test and iterate quickly. Lead pilots and design partnerships with early customers, and support Sales with product input to convert the first customer. Define product-level success across adoption, coverage, product quality and revenue, track revenue contribution with Sales and the CPO, and regularly review product performance and client relationships Requirements What We're Looking For Minimum 7 years of product management experience in crypto, stablecoins, cross-border payments or fintech. Comfort with ambiguity, and the judgement to work out the right problem with customers before deciding what to build. A good understanding of wallets, blockchain transactions and digital-asset infrastructure, plus working knowledge of the wider ecosystem, including the regulatory and compliance landscape Experience taking an ambiguous problem from discovery into a real product. Enough technical depth to be comfortable discussing APIs, wallet interactions, blockchain infrastructure and external data providers. Strong customer discovery skills and the confidence to work directly with sophisticated financial institutions and fintechs. A commercial mindset. You naturally think about who will buy the product, why they need it and how we scale it, not only what features we should build. The ability to work across Product, Engineering, Sales, and external partners Good-to-have Exposure to blockchain analytics, sanctions or fraud data providers, or experience building identity and verification products. Benefits What We Offer Meaningful Impact - Help build trust in global payments by solving real-world challenges for financial institutions, fintechs, and businesses worldwide. Learn",
-   "criteria": {}
-  },
-  {
-   "id": "4491755192",
-   "title": "Senior Product Manager - Core Seller Experience (POS)",
-   "company": "StubHub",
-   "location": "New York, NY",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4491755192",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "senior product manager@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "StubHub is on a mission to redefine the live event experience on a global scale. Whether someone is looking to attend their first event or their hundredth, we’re here to delight them all the way from the moment they start looking for a ticket until they step through the gate. The same goes for our sellers. From fans selling a single ticket to the promoters of a worldwide stadium tour, we want StubHub to be the safest, most convenient way to offer a ticket to the millions of fans who browse our platform around the world. StubHub is looking for a Senior Product Manager to lead the rollout of our POS Platform Reach Pro. Building on a product already serving some of the largest ticket sellers, you’ll help shape its next phase of growth by making powerful seller tools more accessible and intuitive. You’ll own the strategy and execution for this initiative, starting with understanding how sellers operate, what they need from their software, and what would motivate them to switch platforms. You’ll translate those insights into product experiences, positioning, and a roadmap that drives adoption and long-term engagement. This is an opportunity to combine customer discovery, strong UX judgment, and analytical thinking to help an established platform reach a broader market. Location: Hybrid (3 days in office / 2 days remote) – New York, NY About The Team The POS team builds software that ticket sellers use to manage their businesses. After establishing the platform with large sellers, we’re expanding our focus to the needs of all sellers. Our challenge is to understand where these sellers need the same powerful capabilities and where a simpler experience would better serve them. We work closely across Product, Engineering, Design, Analytics, and Sales to solve seller problems and turn customer insights into useful products. For sellers, we’re focused on building an experience that enables customers to discover, adopt, and get value from the platform through a product-led approach. What You’ll Do Own the product strategy for sellers within our POS platform, translating customer needs and business goals into a prioritized, measurable roadmap Lead discovery with current and prospective sellers to understand their workflows, pain points, and existing tools, identifying what would motivate them to adopt or switch to our platform Define how our POS experience should evolve for smaller businesses, determining where to simplify workflows, reduce complexity, or introduce capabilities tailored to their needs Partner closely with Design to create intuitive user experiences, contributing hands-on product and UX judgment through early concepts, mockups, and feedback on key interactions Shape product positioning and go-to-market planning with cross-functional partners, connecting the needs uncovered in discovery to a clear value proposition for sellers Build experiences that support product-led growth, helping sellers get started, discover relevant capabilities, and find ongoing value with less reliance on individual sales support Lead execution with Engineering and cross-functional partners, writing clear requirements, sequencing delivery, and making thoughtful tradeoffs between immediate improvements and longer-term investments Define and analyze metrics across adoption, engagement, and retention, using product data, seller feedback, and experimentation to guide iteration and measure impact What You’ve Done 5+ years of experience in Product Management or equivalent, with a track record of building and shipping technology products from discovery through launch and iteration Built SaaS products or other software that customers use regularly to manage workflows or run their businesses; experience serving SMB customers or driving product-led growth is a plus Demonstrated strong customer discovery skills, translating conversations and observed user behavior into product priorities and measurable improvements Applied strong UX/UI judgment to simplify com",
-   "criteria": {}
-  },
-  {
-   "id": "4506502415",
-   "title": "Senior Product Manager",
-   "company": "Scapia",
-   "location": "Bengaluru, Karnataka, India",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4506502415",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "growth product manager@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "About Us Scapia! A credit card that’s out there to make travel happen for people, by converting their everyday expenses into travel experiences. We’re a bunch of passionate people who work together, brainstorm, and debate with each other, and don’t stop until we’re proud of our work. Customer delight tops everything else! We’ve worked hard to create an environment of honesty and passion that sets everyone up for success. Role We are looking for a Senior Product Manager – Card Growth to own and scale how new users discover, choose, and apply for the Scapia card. This is a growth and acquisition role at heart: you will build the products, surfaces, and experiments that bring users to Scapia and turn intent into card applications. You will obsess over the consumer - who they are, what they want from Scapia, and why they do or don’t apply - and translate that understanding into experiences that convert. You will work closely with engineering, design, data, marketing, and growth to build seamless, tasteful, and high-converting acquisition experiences for our users. What you’ll do? Own a Pillar in Growth Charter Own a growth category end-to-end - roadmap, targets, experiments, and outcomes. Build user experiences giving users a reason to engage with Scapia well before they are ready for a card. Closely understand the user lifecycle across awareness, consideration, conversion. Get deeper in KYC flows, approval journeys, card activation, transactions, billing, and repayments to leverage what is needed for more growth. Craft the User Experience Build an evidence-based mental model of who the Scapia user is - what makes them apply, and what makes them drop. Care about how the experience feels, not just what the metric says. Push back on ugly hacks and dark patterns when a better solution is within reach. Work hand-in-hand with design to ship acquisition and onboarding surfaces that are tasteful, fast, and frictionless. Balance short-term conversion gains with long-term user trust — find creative solutions when the two conflict, or escalate the trade-off transparently. Product Execution Translate consumer insight and business needs into clear PRDs, user stories, and product specs. Work with engineering and design to deliver high-quality features, launches, and iterative improvements. Run a high-velocity experiment cadence with clear hypotheses, success metrics, and kill criteria for every bet. Data & Insights Define product KPIs and track performance using data dashboards. Use analytics and attribution to understand what’s driving acquisition and where to invest next. Know your metrics cold - current value, trend, and what’s moving them. AI-Driven Innovation Use AI tools to optimise workflows for yourself and your team. Build intelligent features and internal tools that accelerate growth. Profile 4-6 years of product management experience, ideally in consumer tech, fintech, or high-growth B2C. Demonstrated experience with growth, acquisition, or funnel/conversion use cases - you’ve owned a growth metric and moved it. Deep consumer intuition - you understand how users think and decide, backed by research and evidence, not assumption. Strong UX sensibility - you have taste and care about how experiences feel, and can partner tightly with design. Strong analytical and problem-solving skills with a data-driven, experiment-first mindset. Proven ability to ship customer-facing products at scale and own them end-to-end. Experience collaborating across engineering, design, marketing, and business stakeholders. Understanding of credit card, payments, or travel ecosystems is a plus.",
-   "criteria": {}
-  },
-  {
-   "id": "4500267825",
-   "title": "Growth Product Manager",
-   "company": "iwoca Deutschland",
-   "location": "Berlin, Germany",
-   "date": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4500267825",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "growth product manager@Worldwide [remote]"
-   ],
-   "remote": true,
-   "description": "The company Small businesses move fast. Opportunities often don’t wait, and cash flow pressures can appear overnight. To keep going, and growing, SMEs need finance that’s as flexible and responsive as they are. That's why we built iwoca. Our smart technology, data science and five-star customer service ensures business owners can act with the speed, confidence and control they need, exactly when it's needed. We’ve already cleared the way for 100,000 businesses with more than £4 billion in funding. Our passionate team is driven to help even more SMEs succeed, through access to better finance and other services that make running a business easier. Our ultimate mission is to support one million SMEs in their defining moments, creating lasting impact for the communities and economies they drive. Hybrid in Berlin or London We’re looking for a Growth Product Manager Own the systems that decide which German businesses iwoca reaches, and the journey they take from first click to submitted loan application. You’ll join a team that is still being built, with a data scientist in place and engineers being hired in parallel. A good fit if you like working from first principles, and would rather run an experiment than win an argument. The team The DE Acquisition Tech team builds the systems behind how German businesses discover iwoca and apply for funding: the models that decide which businesses to approach, the eligibility checks that tell a business early whether iwoca can help, and the signup flow itself. Product, analytics, data science and engineering sit in the same squad by design, so the team can go from hypothesis to shipped change without waiting on anyone else. The German marketing and sales teams depend on this work: the team’s models decide who they contact, and its journeys decide how many of those businesses convert. The team is being built right now. It currently includes a data scientist, and we’re hiring engineers in parallel – so you would join early enough to shape how the team operates. The role This role sits between iwoca’s German commercial teams – marketing, sales and commercial strategy – and the technical squad that builds for them. Reporting into the Head of Direct Acquisition, you will own acquisition and activation outcomes for the German market: finding the opportunities, defining the hypotheses, and working with engineering, data, marketing and sales to build, test and iterate. The scope is broad. We’re not looking for someone with deep expertise in every domain the team covers – spanning product development, analytics, UX and data science – but rather someone intellectually curious, and skilled at asking the right questions. Own the funnel from first visit to application Own every step of that journey, including the signup flow itself and the eligibility checks inside it. Set the roadmap for acquisition and the signup journey, and decide what the squad builds next. Own the scoring and segmentation that decides where marketing spends and who sales calls first. Build with your technical squad Ship lead scoring systems, eligibility checkers and signup flows with the team’s data scientist and the engineers we’re hiring. Rework website content, signup flows and decisioning logic with marketing and sales, to convert more of the businesses that already reach iwoca. Strip friction out of the signup journey, so that applying for funding takes minutes rather than an afternoon. Be the first call when the numbers look wrong Act as the technical partner for German marketing, sales and channel management on attribution, tracking and data pipeline problems. Investigate and resolve data quality issues – broken dashboards, misattributed traffic, unexplained volume changes – often at short notice. Give channel managers access to, and guidance on, the attribution logic behind their numbers. Keep the tracking and attribution systems trustworthy, so every decision downstream rests on numbers the team believes. Run the experiment",
-   "criteria": {}
+   "remote": true
   },
   {
    "id": "4506507794",
@@ -4656,394 +4462,8 @@
    "url": "https://www.linkedin.com/jobs/view/4505041693",
    "first_seen": "2027-01-02T10:36:43+00:00",
    "searches": [
-    "head of sales@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4507066882",
-   "title": "Product Manager - Money Flows",
-   "company": "Ebury",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507066882",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4497415229",
-   "title": "Global Product Manager",
-   "company": "VOIS",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4497415229",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4506254258",
-   "title": "Product Owner (ES)",
-   "company": "Nodes & Links",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4506254258",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "product manager@Madrid, Community of Madrid, Spain",
-    "growth product manager@Spain [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4507058921",
-   "title": "PRODUCT MANAGER / PRODUCT OWNER",
-   "company": "PrimeIT España",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507058921",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "product manager@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4473887754",
-   "title": "Tax&Legal | Associate/Senior Associate Transfer Pricing (Madrid)",
-   "company": "PwC España",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4473887754",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "pricing@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4490905227",
-   "title": "Responsable Analítica B2B - TotalEnergies",
-   "company": "TotalEnergies",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4490905227",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "pricing@Madrid, Community of Madrid, Spain",
-    "revenue operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4493416115",
-   "title": "Director/a Soporte a la Operación de Servicio Técnico",
-   "company": "Movistar Prosegur Alarmas",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4493416115",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "strategy and operations@Madrid, Community of Madrid, Spain",
-    "head of operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4505080806",
-   "title": "Cost Transformation Manager",
-   "company": "Tenth Revolution Group",
-   "location": "Alcobendas, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505080806",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "strategy and operations@Madrid, Community of Madrid, Spain",
-    "chief of staff@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4507062718",
-   "title": "Responsable de Delegación",
-   "company": "Main Clue",
-   "location": "Azuqueca de Henares, Castile-La Mancha, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507062718",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "head of operations@Madrid, Community of Madrid, Spain",
-    "general manager@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4499406655",
-   "title": "Revenue Analyst (CX)",
-   "company": "Pleo",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4499406655",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "revenue operations@Madrid, Community of Madrid, Spain",
-    "revenue operations@Spain"
-   ]
-  },
-  {
-   "id": "4498485725",
-   "title": "Global Sales Project Manager",
-   "company": "Docplanner",
-   "location": "Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4498485725",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "revenue operations@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4507026538",
-   "title": "STORE MANAGER | MADRID",
-   "company": "llaollao®",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507026538",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "general manager@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4506253695",
-   "title": "Store Manager Futbol Emotion (CC Vaguada)",
-   "company": "Fútbol Emotion",
-   "location": "Madrid, Community of Madrid, Spain",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4506253695",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "general manager@Madrid, Community of Madrid, Spain"
-   ]
-  },
-  {
-   "id": "4507046478",
-   "title": "Head of Product, Connect",
-   "company": "Nuitée",
-   "location": "London, England, United Kingdom",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507046478",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "head of product@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4507045505",
-   "title": "Head of Product, Connect",
-   "company": "Nuitée",
-   "location": "Dublin, County Dublin, Ireland",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507045505",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "head of product@Worldwide [remote]",
-    "head of product@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505321104",
-   "title": "Head of Product",
-   "company": "Mention Me",
-   "location": "London Area, United Kingdom",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505321104",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "head of product@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4486571451",
-   "title": "Head of Product, Angling",
-   "company": "onXmaps, Inc.",
-   "location": "United States",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4486571451",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "head of product@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4507072811",
-   "title": "Head of Product",
-   "company": "Mention Me",
-   "location": "London, England, United Kingdom",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507072811",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "head of product@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505312802",
-   "title": "Lead Product Manager",
-   "company": "Netcompany",
-   "location": "Edinburgh, Scotland, United Kingdom",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505312802",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "product lead@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4499846230",
-   "title": "Lead Product Manager, TradeNet",
-   "company": "GovTech Singapore",
-   "location": "Singapore",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4499846230",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "product lead@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505321470",
-   "title": "Lead Product Manager",
-   "company": "Netcompany",
-   "location": "Birmingham, England, United Kingdom",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505321470",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "product lead@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4491293930",
-   "title": "Lead Product Manager, Offchain Intelligence & Agentic Collection",
-   "company": "Chainalysis",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4491293930",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "product lead@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4505878647",
-   "title": "Senior Technical Product Manager | B2B Foundation",
-   "company": "Kaufland e-commerce",
-   "location": "Berlin, Berlin, Germany",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505878647",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "senior product manager@Worldwide [remote]",
-    "senior product manager@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4507055974",
-   "title": "Senior Product Manager",
-   "company": "Cafeto Software",
-   "location": "Bogota, D.C., Capital District, Colombia",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507055974",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "senior product manager@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4490192011",
-   "title": "Senior Game Product Manager - Riftbound",
-   "company": "Riot Games",
-   "location": "Shanghai, Shanghai, China",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4490192011",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "senior product manager@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4507038606",
-   "title": "Senior Product Manager F/H - CDI",
-   "company": "Kazaar",
-   "location": "St.-Ouen, Île-de-France, France",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4507038606",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "senior product manager@Worldwide [remote]",
-    "senior product manager@European Union [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4498602369",
-   "title": "Senior Product Manager, Search Growth",
-   "company": "Google",
-   "location": "San Francisco, CA",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4498602369",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "growth product manager@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4498601442",
-   "title": "Senior Product Manager, Search Growth",
-   "company": "Google",
-   "location": "Mountain View, CA",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4498601442",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "growth product manager@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4497563424",
-   "title": "Senior Product Manager - Growth",
-   "company": "Found",
-   "location": "United States",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4497563424",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "growth product manager@Worldwide [remote]"
-   ],
-   "remote": true
-  },
-  {
-   "id": "4490682894",
-   "title": "Principal Product Led Growth Manager",
-   "company": "Paychex",
-   "location": "Katy, TX",
-   "date": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4490682894",
-   "first_seen": "2026-12-30T10:40:18+00:00",
-   "searches": [
-    "growth product manager@Worldwide [remote]"
+    "head of sales@European Union [remote]",
+    "sales director@European Union [remote]"
    ],
    "remote": true
   },
