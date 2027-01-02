@@ -1,14 +1,22 @@
 {
- "generated_utc": "2027-01-01T18:48:00+00:00",
+ "generated_utc": "2027-01-02T00:49:11+00:00",
  "jobage_days": 3,
- "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=head+of+sales&location=Spain&f_TPR=r259200&start=0; saved what was collected",
+ "stopped": "LinkedIn kept refusing (429) at https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4505778958; saved what was collected",
  "searches_this_run": {
-  "chief of staff@Spain": 10,
-  "chief of staff@European Union [remote]": 10,
-  "founder associate@Spain": 10,
-  "associate general manager@Spain": 10
+  "head of sales@Spain": 10,
+  "sales director@Spain": 10,
+  "head of sales@Madrid, Community of Madrid, Spain": 10,
+  "sales director@Barcelona, Catalonia, Spain": 10,
+  "GTM@Barcelona, Catalonia, Spain": 10,
+  "GTM@Madrid, Community of Madrid, Spain": 10,
+  "head of GTM@Spain [remote]": 10,
+  "GTM engineer@Spain": 10,
+  "sales enablement@Spain": 10,
+  "sales operations@Spain": 10,
+  "head of business development@Spain": 10,
+  "sales strategy@Spain": 10
  },
- "next_search": 46,
+ "next_search": 58,
  "jobs": [
   {
    "id": "4505778958",
@@ -20,7 +28,10 @@
    "first_seen": "2027-01-01T08:50:31+00:00",
    "searches": [
     "VP sales@Spain [remote]",
-    "head of sales@Barcelona, Catalonia, Spain"
+    "head of sales@Barcelona, Catalonia, Spain",
+    "head of sales@Spain",
+    "sales director@Barcelona, Catalonia, Spain",
+    "head of business development@Spain"
    ],
    "remote": true
   },
@@ -71,8 +82,13 @@
    "url": "https://www.linkedin.com/jobs/view/4500120667",
    "first_seen": "2027-01-01T14:45:49+00:00",
    "searches": [
-    "head of growth@Barcelona, Catalonia, Spain"
-   ]
+    "head of growth@Barcelona, Catalonia, Spain",
+    "sales director@Barcelona, Catalonia, Spain",
+    "GTM@Barcelona, Catalonia, Spain",
+    "head of GTM@Spain [remote]",
+    "head of business development@Spain"
+   ],
+   "remote": true
   },
   {
    "id": "4505776976",
@@ -167,7 +183,8 @@
    "url": "https://www.linkedin.com/jobs/view/4505791427",
    "first_seen": "2027-01-01T16:18:47+00:00",
    "searches": [
-    "revenue operations@Barcelona, Catalonia, Spain"
+    "revenue operations@Barcelona, Catalonia, Spain",
+    "GTM@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -332,6 +349,147 @@
    ]
   },
   {
+   "id": "4499702979",
+   "title": "VP of Sales",
+   "company": "Maisa",
+   "location": "Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4499702979",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "head of sales@Spain",
+    "head of sales@Madrid, Community of Madrid, Spain",
+    "head of GTM@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501098205",
+   "title": "Head of Sales, Europe",
+   "company": "Hyperscale",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4501098205",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "head of sales@Spain",
+    "head of sales@Madrid, Community of Madrid, Spain",
+    "head of GTM@Spain [remote]",
+    "head of business development@Spain"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4501345447",
+   "title": "Advisory Partnerships Lead",
+   "company": "Payhawk",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4501345447",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "sales director@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4505785730",
+   "title": "Strategic Partner Business Developer DACH Market",
+   "company": "Factorial",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4505785730",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4500861753",
+   "title": "Head of Strategy and Application Marketing",
+   "company": "Danfoss",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4500861753",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM@Madrid, Community of Madrid, Spain",
+    "head of GTM@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4498369667",
+   "title": "Sr Product Manager",
+   "company": "Gilead Sciences",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4498369667",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4492433046",
+   "title": "Pre-sales Engineer (German speaker)",
+   "company": "OneTrust",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4492433046",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM engineer@Spain"
+   ]
+  },
+  {
+   "id": "4483064881",
+   "title": "Sales Engineer, Barcelona",
+   "company": "Cato Networks",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4483064881",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM engineer@Spain"
+   ]
+  },
+  {
+   "id": "4491863958",
+   "title": "Commercial Training & Education Manager – Iberia",
+   "company": "Smith+Nephew",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4491863958",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "sales enablement@Spain"
+   ]
+  },
+  {
+   "id": "4491863959",
+   "title": "Commercial Training & Education Manager – Iberia",
+   "company": "Smith+Nephew",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4491863959",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "sales enablement@Spain"
+   ]
+  },
+  {
+   "id": "4492467690",
+   "title": "Training Manager",
+   "company": "MSC Cruises",
+   "location": "Valencia, Valencian Community, Spain",
+   "date": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4492467690",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "sales enablement@Spain"
+   ]
+  },
+  {
    "id": "4507559518",
    "title": "Customer Trade Analyst Regional Accounts",
    "company": "Reckitt",
@@ -366,7 +524,10 @@
    "searches": [
     "head of revenue operations@Spain",
     "sales enablement@European Union [remote]",
-    "revenue operations@Barcelona, Catalonia, Spain"
+    "revenue operations@Barcelona, Catalonia, Spain",
+    "sales director@Barcelona, Catalonia, Spain",
+    "GTM@Barcelona, Catalonia, Spain",
+    "sales enablement@Spain"
    ],
    "remote": true
   },
@@ -380,7 +541,10 @@
    "first_seen": "2026-12-31T10:42:13+00:00",
    "searches": [
     "country manager@Spain",
-    "VP sales@Spain [remote]"
+    "VP sales@Spain [remote]",
+    "head of sales@Madrid, Community of Madrid, Spain",
+    "head of GTM@Spain [remote]",
+    "head of business development@Spain"
    ],
    "remote": true
   },
@@ -416,7 +580,8 @@
     "head of product@Barcelona, Catalonia, Spain",
     "head of growth@Barcelona, Catalonia, Spain",
     "monetization@Barcelona, Catalonia, Spain",
-    "chief of staff@Barcelona, Catalonia, Spain"
+    "chief of staff@Barcelona, Catalonia, Spain",
+    "GTM@Barcelona, Catalonia, Spain"
    ],
    "remote": true
   },
@@ -507,7 +672,8 @@
    "url": "https://www.linkedin.com/jobs/view/4507833121",
    "first_seen": "2027-01-01T00:48:44+00:00",
    "searches": [
-    "head of growth@Spain [remote]"
+    "head of growth@Spain [remote]",
+    "GTM@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -681,7 +847,8 @@
    "url": "https://www.linkedin.com/jobs/view/4483880104",
    "first_seen": "2027-01-01T08:50:31+00:00",
    "searches": [
-    "chief operating officer@Spain [remote]"
+    "chief operating officer@Spain [remote]",
+    "head of business development@Spain"
    ],
    "remote": true
   },
@@ -724,7 +891,9 @@
    "first_seen": "2027-01-01T08:50:31+00:00",
    "searches": [
     "VP sales@Spain [remote]",
-    "associate general manager@Spain"
+    "associate general manager@Spain",
+    "head of sales@Madrid, Community of Madrid, Spain",
+    "head of business development@Spain"
    ],
    "remote": true
   },
@@ -737,7 +906,10 @@
    "url": "https://www.linkedin.com/jobs/view/4507593131",
    "first_seen": "2027-01-01T08:50:31+00:00",
    "searches": [
-    "VP sales@Spain [remote]"
+    "VP sales@Spain [remote]",
+    "head of sales@Spain",
+    "sales director@Spain",
+    "head of sales@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -905,7 +1077,10 @@
    "first_seen": "2027-01-01T11:26:47+00:00",
    "searches": [
     "strategy and operations@Barcelona, Catalonia, Spain",
-    "head of sales@Barcelona, Catalonia, Spain"
+    "head of sales@Barcelona, Catalonia, Spain",
+    "sales director@Barcelona, Catalonia, Spain",
+    "GTM@Barcelona, Catalonia, Spain",
+    "sales strategy@Spain"
    ]
   },
   {
@@ -992,7 +1167,8 @@
    "url": "https://www.linkedin.com/jobs/view/4476339543",
    "first_seen": "2027-01-01T12:49:41+00:00",
    "searches": [
-    "head of sales@Barcelona, Catalonia, Spain"
+    "head of sales@Barcelona, Catalonia, Spain",
+    "sales director@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -1004,7 +1180,8 @@
    "url": "https://www.linkedin.com/jobs/view/4498717019",
    "first_seen": "2027-01-01T12:49:41+00:00",
    "searches": [
-    "head of sales@Barcelona, Catalonia, Spain"
+    "head of sales@Barcelona, Catalonia, Spain",
+    "sales director@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -1016,7 +1193,8 @@
    "url": "https://www.linkedin.com/jobs/view/4391149594",
    "first_seen": "2027-01-01T14:45:49+00:00",
    "searches": [
-    "head of growth@Barcelona, Catalonia, Spain"
+    "head of growth@Barcelona, Catalonia, Spain",
+    "GTM@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -1148,7 +1326,8 @@
    "url": "https://www.linkedin.com/jobs/view/4505753675",
    "first_seen": "2027-01-01T16:18:47+00:00",
    "searches": [
-    "revenue operations@Barcelona, Catalonia, Spain"
+    "revenue operations@Barcelona, Catalonia, Spain",
+    "sales operations@Spain"
    ]
   },
   {
@@ -1295,6 +1474,277 @@
    "first_seen": "2027-01-01T18:48:00+00:00",
    "searches": [
     "founder associate@Spain"
+   ]
+  },
+  {
+   "id": "4505741083",
+   "title": "Director/a Comercial FMCG",
+   "company": "AANPAK PEOPLE SOLUTIONS",
+   "location": "Greater Vigo Metropolitan Area",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4505741083",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "head of sales@Spain",
+    "sales director@Spain",
+    "sales strategy@Spain"
+   ]
+  },
+  {
+   "id": "4507805050",
+   "title": "Director Commercial Excellence EMEA & LATAM (Flexible Location)",
+   "company": "Sonova Group",
+   "location": "Alicante, Valencian Community, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507805050",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "sales director@Spain",
+    "head of GTM@Spain [remote]",
+    "sales strategy@Spain"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4505722921",
+   "title": "Director de oficina",
+   "company": "DUBOR COMERCIAL Y MARKETING SL",
+   "location": "Martorell, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4505722921",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "sales director@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4483593060",
+   "title": "HCP Head Western Europe - Barcelona",
+   "company": "Opella",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4483593060",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM@Barcelona, Catalonia, Spain",
+    "head of GTM@Spain [remote]"
+   ],
+   "remote": true
+  },
+  {
+   "id": "4483874346",
+   "title": "Product Marketing Manager (Pump Services)",
+   "company": "Sulzer",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4483874346",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4500839070",
+   "title": "Field Marketing Manager",
+   "company": "Check Point Software",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4500839070",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4505748874",
+   "title": "Founding Marketing, B2B AI & SaaS (German speaking - m/f/d)",
+   "company": "PULT",
+   "location": "Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4505748874",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4507598590",
+   "title": "Acquisition Manager (GTM)",
+   "company": "Finaer Compañía de Garantías",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507598590",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4507818805",
+   "title": "Head of Growth",
+   "company": "The Flex",
+   "location": "Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507818805",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4494186264",
+   "title": "Product Engineer (x/f/m) - Growth",
+   "company": "Alan",
+   "location": "Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4494186264",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM engineer@Spain"
+   ]
+  },
+  {
+   "id": "4491180992",
+   "title": "BIOGAS SALES AREA MANAGER",
+   "company": "Atlas Copco Group",
+   "location": "Éibar, Basque Country, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4491180992",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM engineer@Spain"
+   ]
+  },
+  {
+   "id": "4505740210",
+   "title": "Junior Technical Sales Engineer",
+   "company": "NT Sensors",
+   "location": "Vila-seca de Solcina, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4505740210",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM engineer@Spain"
+   ]
+  },
+  {
+   "id": "4506709752",
+   "title": "Ingeniero de Soluciones - Preventa",
+   "company": "OnTarget Communications",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4506709752",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM engineer@Spain"
+   ]
+  },
+  {
+   "id": "4506733116",
+   "title": "Electrophysiology Therapies Commercial Skills Training Principal Specialist",
+   "company": "Jobgether",
+   "location": "Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4506733116",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "sales enablement@Spain"
+   ]
+  },
+  {
+   "id": "4491596128",
+   "title": "Sales Operations Manager (m/f) Salesforce CRM, Revenue Operations & Commercial Excellence – ESAM Region",
+   "company": "RIB Software",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4491596128",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "sales operations@Spain"
+   ]
+  },
+  {
+   "id": "4491849827",
+   "title": "Global Senior Sales Operations Growth Specialist",
+   "company": "Docplanner",
+   "location": "Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4491849827",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "sales operations@Spain"
+   ]
+  },
+  {
+   "id": "4506727566",
+   "title": "Asistente Administración de Ventas / ADV - (H/M) - Contrato indefinido - Barcelona",
+   "company": "Wifirst",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4506727566",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "sales operations@Spain"
+   ]
+  },
+  {
+   "id": "4506744560",
+   "title": "Sales Operations Support Specialist – B2B laboratory & industrial solutions",
+   "company": "Mettler-Toledo International, Inc",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4506744560",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "sales operations@Spain"
+   ]
+  },
+  {
+   "id": "4506717800",
+   "title": "Assistant(e) Administration des Ventes / ADV - Barcelone",
+   "company": "Wifirst",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4506717800",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "sales operations@Spain"
+   ]
+  },
+  {
+   "id": "4500846966",
+   "title": "Head of Surety Spain",
+   "company": "Munich Re",
+   "location": "Greater Madrid Metropolitan Area",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4500846966",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "head of business development@Spain"
+   ]
+  },
+  {
+   "id": "4506579852",
+   "title": "Head of Partnerships",
+   "company": "dLocal",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4506579852",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "head of business development@Spain"
+   ]
+  },
+  {
+   "id": "4490802806",
+   "title": "Sales Manager, Iberia - Digital Natives",
+   "company": "Cloudflare",
+   "location": "Spain",
+   "date": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4490802806",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "sales strategy@Spain"
    ]
   },
   {
@@ -2055,7 +2505,9 @@
     "growth lead@Spain",
     "head of growth@Spain [remote]",
     "founding team@Spain [remote]",
-    "head of growth@Barcelona, Catalonia, Spain"
+    "head of growth@Barcelona, Catalonia, Spain",
+    "GTM@Barcelona, Catalonia, Spain",
+    "head of GTM@Spain [remote]"
    ],
    "remote": true
   },
@@ -2316,7 +2768,8 @@
    "first_seen": "2026-12-30T23:25:18+00:00",
    "searches": [
     "business operations@Spain",
-    "commercial operations@Spain"
+    "commercial operations@Spain",
+    "sales operations@Spain"
    ]
   },
   {
@@ -2358,7 +2811,12 @@
    "searches": [
     "commercial director@Spain",
     "head of revenue operations@Spain",
-    "VP sales@Spain [remote]"
+    "VP sales@Spain [remote]",
+    "head of sales@Spain",
+    "sales director@Spain",
+    "head of GTM@Spain [remote]",
+    "head of business development@Spain",
+    "sales strategy@Spain"
    ],
    "remote": true
   },
@@ -2373,7 +2831,10 @@
    "searches": [
     "commercial director@Spain",
     "head of revenue operations@Spain",
-    "head of monetization@Spain [remote]"
+    "head of monetization@Spain [remote]",
+    "head of sales@Spain",
+    "sales director@Spain",
+    "sales strategy@Spain"
    ],
    "remote": true
   },
@@ -2401,7 +2862,12 @@
     "commercial director@Spain",
     "head of revenue operations@Spain",
     "commercial operations@Spain",
-    "head of monetization@Spain [remote]"
+    "head of monetization@Spain [remote]",
+    "sales director@Spain",
+    "head of sales@Madrid, Community of Madrid, Spain",
+    "sales enablement@Spain",
+    "sales operations@Spain",
+    "sales strategy@Spain"
    ],
    "remote": true
   },
@@ -2416,7 +2882,9 @@
    "searches": [
     "commercial director@Spain",
     "commercial excellence@Spain",
-    "head of revenue operations@Spain"
+    "head of revenue operations@Spain",
+    "head of sales@Madrid, Community of Madrid, Spain",
+    "sales enablement@Spain"
    ]
   },
   {
@@ -2530,7 +2998,9 @@
    "first_seen": "2026-12-31T06:40:16+00:00",
    "searches": [
     "commercial excellence@Spain",
-    "head of revenue operations@Spain"
+    "head of revenue operations@Spain",
+    "sales enablement@Spain",
+    "sales strategy@Spain"
    ]
   },
   {
@@ -2774,7 +3244,8 @@
    "url": "https://www.linkedin.com/jobs/view/4497751611",
    "first_seen": "2026-12-31T10:42:13+00:00",
    "searches": [
-    "revenue operations@Spain"
+    "revenue operations@Spain",
+    "sales operations@Spain"
    ]
   },
   {
@@ -2786,7 +3257,8 @@
    "url": "https://www.linkedin.com/jobs/view/4505383164",
    "first_seen": "2026-12-31T10:42:13+00:00",
    "searches": [
-    "revenue operations@Spain"
+    "revenue operations@Spain",
+    "GTM engineer@Spain"
    ]
   },
   {
@@ -2876,7 +3348,8 @@
    "url": "https://www.linkedin.com/jobs/view/4507395202",
    "first_seen": "2026-12-31T14:46:29+00:00",
    "searches": [
-    "sales enablement@European Union [remote]"
+    "sales enablement@European Union [remote]",
+    "sales enablement@Spain"
    ],
    "remote": true
   },
@@ -2915,7 +3388,8 @@
    "url": "https://www.linkedin.com/jobs/view/4507506475",
    "first_seen": "2026-12-31T14:46:29+00:00",
    "searches": [
-    "sales enablement@European Union [remote]"
+    "sales enablement@European Union [remote]",
+    "sales enablement@Spain"
    ],
    "remote": true
   },
@@ -2993,7 +3467,8 @@
    "url": "https://www.linkedin.com/jobs/view/4502155699",
    "first_seen": "2026-12-31T18:43:22+00:00",
    "searches": [
-    "commercial operations@Spain"
+    "commercial operations@Spain",
+    "sales operations@Spain"
    ]
   },
   {
@@ -3060,7 +3535,13 @@
    "url": "https://www.linkedin.com/jobs/view/4505044486",
    "first_seen": "2027-01-01T08:50:31+00:00",
    "searches": [
-    "VP sales@Spain [remote]"
+    "VP sales@Spain [remote]",
+    "head of sales@Spain",
+    "sales director@Spain",
+    "head of sales@Madrid, Community of Madrid, Spain",
+    "head of GTM@Spain [remote]",
+    "head of business development@Spain",
+    "sales strategy@Spain"
    ],
    "remote": true
   },
@@ -3073,7 +3554,10 @@
    "url": "https://www.linkedin.com/jobs/view/4491839090",
    "first_seen": "2027-01-01T08:50:31+00:00",
    "searches": [
-    "VP sales@Spain [remote]"
+    "VP sales@Spain [remote]",
+    "head of sales@Spain",
+    "sales director@Spain",
+    "head of sales@Madrid, Community of Madrid, Spain"
    ],
    "remote": true
   },
@@ -3274,7 +3758,8 @@
    "url": "https://www.linkedin.com/jobs/view/4505392193",
    "first_seen": "2027-01-01T12:49:41+00:00",
    "searches": [
-    "head of sales@Barcelona, Catalonia, Spain"
+    "head of sales@Barcelona, Catalonia, Spain",
+    "sales director@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -3286,7 +3771,8 @@
    "url": "https://www.linkedin.com/jobs/view/4507371010",
    "first_seen": "2027-01-01T12:49:41+00:00",
    "searches": [
-    "head of sales@Barcelona, Catalonia, Spain"
+    "head of sales@Barcelona, Catalonia, Spain",
+    "sales director@Barcelona, Catalonia, Spain"
    ]
   },
   {
@@ -3520,6 +4006,105 @@
    "first_seen": "2027-01-01T18:48:00+00:00",
    "searches": [
     "associate general manager@Spain"
+   ]
+  },
+  {
+   "id": "4489757453",
+   "title": "Director, Account Executive, SMB | EMEA",
+   "company": "Deel",
+   "location": "Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4489757453",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "head of sales@Spain",
+    "sales director@Spain",
+    "head of sales@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4507363393",
+   "title": "Director/a Comercial",
+   "company": "Paul Marlex",
+   "location": "Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4507363393",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "sales director@Spain"
+   ]
+  },
+  {
+   "id": "4507516683",
+   "title": "Field Demand Generation Specialist",
+   "company": "PTC",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4507516683",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM@Barcelona, Catalonia, Spain"
+   ]
+  },
+  {
+   "id": "4499372187",
+   "title": "Business Development Manager (BDM) – Wiz / Cloud Security.",
+   "company": "Devoteam",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4499372187",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM@Madrid, Community of Madrid, Spain"
+   ]
+  },
+  {
+   "id": "4503924699",
+   "title": "Senior Product Marketing Engineer, Postgres",
+   "company": "ClickHouse",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4503924699",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM@Madrid, Community of Madrid, Spain",
+    "GTM engineer@Spain"
+   ]
+  },
+  {
+   "id": "4506523290",
+   "title": "Technical Sales Engineer",
+   "company": "Mize",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4506523290",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM engineer@Spain"
+   ]
+  },
+  {
+   "id": "4507347876",
+   "title": "Ingeniero/a de Servicios (JUNIOR)",
+   "company": "Main Clue",
+   "location": "Barcelona, Catalonia, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4507347876",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "GTM engineer@Spain"
+   ]
+  },
+  {
+   "id": "4450135053",
+   "title": "Gerente de Canales Comerciales",
+   "company": "ENGIE España",
+   "location": "Madrid, Community of Madrid, Spain",
+   "date": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4450135053",
+   "first_seen": "2027-01-02T00:49:11+00:00",
+   "searches": [
+    "sales strategy@Spain"
    ]
   },
   {
